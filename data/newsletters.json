@@ -350249,6 +350249,1019 @@
       ],
       "publishedAt": "2026-11-27T22:12:00Z",
       "links": []
+    },
+    {
+      "id": "digest-4268153c-8a3e-8115-9781-c3ed424ef962",
+      "channel": "newsletters",
+      "source": "notion",
+      "kind": "Agent-written digest",
+      "domain": "Daily newsletter digest",
+      "title": "Life in sterilized soil, GTA floods Los Santos, JoJo is free - Saturday, November 28, 2026",
+      "url": "",
+      "description": "Saturday, November 28, 2026 - Morning Edition",
+      "body": "Saturday, November 28, 2026 - Morning Edition\n\nToday's Numbers\n\n• 6: the number of years that biologically important chemical reactions kept going in sterilized soil, with no life in it at all, offering a new clue about how life on Earth may have gotten its start.\n\n• 5.18: the meters of flooding that could swamp Los Santos by 2300 in a high-emissions future, according to researchers who flooded GTA V to model sea level rise in real Los Angeles.\n\n• 80: the number of items on Hunter Harris's 2026 gift guide, eighty of them, which she calls stunningly useful, lovely, or life-changing.\n\nQuotes of the Day\n\n• \"Resolved fights can make a relationship anti-fragile\" (David Roberts, after 41 years of marriage)\n\n• \"There are not so many relationship updates that genuinely rise to the level of I should've gotten a push notification about this\" (Hunter Harris, on JoJo Siwa and Chris Hughes breaking up)\n\nScience & Strange\n\nOctopuses have a step-by-step playbook for squeezing through holes. Researchers watched common and Mayan octopuses work their way through holes in an acrylic panel and found a consistent routine. For wider gaps it takes three steps: probe with an arm, thread a few arms through, then use the arms already across to push against the wall and yank the rest of the body through. For tighter gaps they add a fourth step, sending the remaining arms through first and then deforming the mantle to squeeze the head across. The whole trick could help engineers build soft robots that crawl through rubble. (WIRED)\n\nDark matter might have its own periodic table. A team of five physicists is exploring a \"mirror sector\" of particles with their own forces, a riff on the Mirror Twin Higgs idea proposed two decades ago to explain the Higgs boson's mass. Their math says dark particles could combine into dark nuclei and atoms, including dark versions of elements as complex as carbon, though with different rules: in their model, dark hydrogen would be unstable. Nothing has been observed, so this is pure theory for now, but if dark atoms exist, a dark periodic table would be the way to sort them. (WIRED)\n\nThe Culture\n\nA food newsletter is selling t-shirts, and you have to email to get one. Panayiota Soutis of The Goal Is To Eat has four designs made with Antoine Lazaroo of And Tees, printed in Paris on vintage and deadstock blanks, each a one of one. The run includes slogans like \"When the goal is to eat the whole world's delicious\" and \"A bureau in the business of appetite.\" Each tee is 70 pounds before postage, first come first served, with paid subscribers prioritized, and orders go to panayiota@tgite.com this weekend. (The Goal Is To Eat)\n\nQuick Hits & Curiosities\n\n• Plum Sykes says the secret to Christmas party dressing is Helmut Newton chic: sharp tailoring, satin stilettos, split skirts and silver lamé, worn as social armour against men who go funny when women dress a little dark. (P.S. by Plum Sykes)\n\n• Counterpoint's Saturday cartoon roundup has the week's best political cartoons, from Trump and Putin to presidential corporate favors and grand theft auto as a metaphor for Washington. (Counterpoint)\n\n• Hunter Harris on Vanity Fair's Taylor Swift story: it took one year and over 100 interviews to not really land anywhere new or interesting, and burned a bridge with a celebrity who would not have granted an interview anyway. (Hung Up)",
+      "blocks": [
+        {
+          "type": "heading_1",
+          "runs": [
+            {
+              "text": "Saturday, November 28, 2026 - Morning Edition",
+              "url": "",
+              "bold": false,
+              "italic": false
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "runs": [
+            {
+              "text": "Today's Numbers",
+              "url": "",
+              "bold": true,
+              "italic": false
+            }
+          ]
+        },
+        {
+          "type": "bulleted_list_item",
+          "runs": [
+            {
+              "text": "6",
+              "url": "https://www.wired.com/",
+              "bold": true,
+              "italic": false
+            },
+            {
+              "text": ": the number of years that biologically important chemical reactions kept going in sterilized soil, with no life in it at all, offering a new clue about how life on Earth may have gotten its start.",
+              "url": "",
+              "bold": false,
+              "italic": false
+            }
+          ]
+        },
+        {
+          "type": "bulleted_list_item",
+          "runs": [
+            {
+              "text": "5.18",
+              "url": "https://www.wired.com/",
+              "bold": true,
+              "italic": false
+            },
+            {
+              "text": ": the meters of flooding that could swamp Los Santos by 2300 in a high-emissions future, according to researchers who flooded GTA V to model sea level rise in real Los Angeles.",
+              "url": "",
+              "bold": false,
+              "italic": false
+            }
+          ]
+        },
+        {
+          "type": "bulleted_list_item",
+          "runs": [
+            {
+              "text": "80",
+              "url": "https://hunterharris.substack.com/p/jojo-free-wa",
+              "bold": true,
+              "italic": false
+            },
+            {
+              "text": ": the number of items on Hunter Harris's 2026 gift guide, eighty of them, which she calls stunningly useful, lovely, or life-changing.",
+              "url": "",
+              "bold": false,
+              "italic": false
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "runs": [
+            {
+              "text": "Quotes of the Day",
+              "url": "",
+              "bold": true,
+              "italic": false
+            }
+          ]
+        },
+        {
+          "type": "bulleted_list_item",
+          "runs": [
+            {
+              "text": "\"Resolved fights can make a relationship anti-fragile\" (David Roberts, after 41 years of marriage)",
+              "url": "",
+              "bold": false,
+              "italic": false
+            }
+          ]
+        },
+        {
+          "type": "bulleted_list_item",
+          "runs": [
+            {
+              "text": "\"There are not so many relationship updates that genuinely rise to the level of I should've gotten a push notification about this\" (Hunter Harris, on JoJo Siwa and Chris Hughes breaking up)",
+              "url": "",
+              "bold": false,
+              "italic": false
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "runs": [
+            {
+              "text": "Science & Strange",
+              "url": "",
+              "bold": true,
+              "italic": false
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "runs": [
+            {
+              "text": "Octopuses have a step-by-step playbook for squeezing through holes.",
+              "url": "",
+              "bold": true,
+              "italic": false
+            },
+            {
+              "text": " Researchers watched common and Mayan octopuses work their way through holes in an acrylic panel and found a consistent routine. For wider gaps it takes three steps: probe with an arm, thread a few arms through, then use the arms already across to push against the wall and yank the rest of the body through. For tighter gaps they add a fourth step, sending the remaining arms through first and then deforming the mantle to squeeze the head across. The whole trick could help engineers build soft robots that crawl through rubble. (",
+              "url": "",
+              "bold": false,
+              "italic": false
+            },
+            {
+              "text": "WIRED",
+              "url": "https://www.wired.com/",
+              "bold": false,
+              "italic": false
+            },
+            {
+              "text": ")",
+              "url": "",
+              "bold": false,
+              "italic": false
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "runs": [
+            {
+              "text": "Dark matter might have its own periodic table.",
+              "url": "",
+              "bold": true,
+              "italic": false
+            },
+            {
+              "text": " A team of five physicists is exploring a \"mirror sector\" of particles with their own forces, a riff on the Mirror Twin Higgs idea proposed two decades ago to explain the Higgs boson's mass. Their math says dark particles could combine into dark nuclei and atoms, including dark versions of elements as complex as carbon, though with different rules: in their model, dark hydrogen would be unstable. Nothing has been observed, so this is pure theory for now, but if dark atoms exist, a dark periodic table would be the way to sort them. (",
+              "url": "",
+              "bold": false,
+              "italic": false
+            },
+            {
+              "text": "WIRED",
+              "url": "https://www.wired.com/",
+              "bold": false,
+              "italic": false
+            },
+            {
+              "text": ")",
+              "url": "",
+              "bold": false,
+              "italic": false
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "runs": [
+            {
+              "text": "The Culture",
+              "url": "",
+              "bold": true,
+              "italic": false
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "runs": [
+            {
+              "text": "A food newsletter is selling t-shirts, and you have to email to get one.",
+              "url": "",
+              "bold": true,
+              "italic": false
+            },
+            {
+              "text": " Panayiota Soutis of The Goal Is To Eat has four designs made with Antoine Lazaroo of And Tees, printed in Paris on vintage and deadstock blanks, each a one of one. The run includes slogans like \"When the goal is to eat the whole world's delicious\" and \"A bureau in the business of appetite.\" Each tee is 70 pounds before postage, first come first served, with paid subscribers prioritized, and orders go to ",
+              "url": "",
+              "bold": false,
+              "italic": false
+            },
+            {
+              "text": "panayiota@tgite.com",
+              "url": "",
+              "bold": false,
+              "italic": false
+            },
+            {
+              "text": " this weekend. (",
+              "url": "",
+              "bold": false,
+              "italic": false
+            },
+            {
+              "text": "The Goal Is To Eat",
+              "url": "https://tgite.substack.com/p/tee-mail-20",
+              "bold": false,
+              "italic": false
+            },
+            {
+              "text": ")",
+              "url": "",
+              "bold": false,
+              "italic": false
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "runs": [
+            {
+              "text": "Quick Hits & Curiosities",
+              "url": "",
+              "bold": true,
+              "italic": false
+            }
+          ]
+        },
+        {
+          "type": "bulleted_list_item",
+          "runs": [
+            {
+              "text": "Plum Sykes says the secret to Christmas party dressing is Helmut Newton chic: sharp tailoring, satin stilettos, split skirts and silver lamé, worn as social armour against men who go funny when women dress a little dark. (",
+              "url": "",
+              "bold": false,
+              "italic": false
+            },
+            {
+              "text": "P.S. by Plum Sykes",
+              "url": "https://plumsykes.substack.com/",
+              "bold": false,
+              "italic": false
+            },
+            {
+              "text": ")",
+              "url": "",
+              "bold": false,
+              "italic": false
+            }
+          ]
+        },
+        {
+          "type": "bulleted_list_item",
+          "runs": [
+            {
+              "text": "Counterpoint's Saturday cartoon roundup has the week's best political cartoons, from Trump and Putin to presidential corporate favors and grand theft auto as a metaphor for Washington. (",
+              "url": "",
+              "bold": false,
+              "italic": false
+            },
+            {
+              "text": "Counterpoint",
+              "url": "https://counterpoint.substack.com/p/saturday-bonus-cartoons-21b",
+              "bold": false,
+              "italic": false
+            },
+            {
+              "text": ")",
+              "url": "",
+              "bold": false,
+              "italic": false
+            }
+          ]
+        },
+        {
+          "type": "bulleted_list_item",
+          "runs": [
+            {
+              "text": "Hunter Harris on Vanity Fair's Taylor Swift story: it took one year and over 100 interviews to not really land anywhere new or interesting, and burned a bridge with a celebrity who would not have granted an interview anyway. (",
+              "url": "",
+              "bold": false,
+              "italic": false
+            },
+            {
+              "text": "Hung Up",
+              "url": "https://hunterharris.substack.com/p/jojo-free-wa",
+              "bold": false,
+              "italic": false
+            },
+            {
+              "text": ")",
+              "url": "",
+              "bold": false,
+              "italic": false
+            }
+          ]
+        }
+      ],
+      "publishedAt": "2026-11-28T13:04:00Z",
+      "links": [
+        {
+          "title": "WIRED",
+          "url": "https://www.wired.com/"
+        },
+        {
+          "title": "Hung Up",
+          "url": "https://hunterharris.substack.com/p/jojo-free-wa"
+        },
+        {
+          "title": "The Goal Is To Eat",
+          "url": "https://tgite.substack.com/p/tee-mail-20"
+        },
+        {
+          "title": "P.S. by Plum Sykes",
+          "url": "https://plumsykes.substack.com/"
+        },
+        {
+          "title": "Counterpoint",
+          "url": "https://counterpoint.substack.com/p/saturday-bonus-cartoons-21b"
+        }
+      ],
+      "versions": {
+        "morning": {
+          "body": "Saturday, November 28, 2026 - Morning Edition\n\nToday's Numbers\n\n• 6: the number of years that biologically important chemical reactions kept going in sterilized soil, with no life in it at all, offering a new clue about how life on Earth may have gotten its start.\n\n• 5.18: the meters of flooding that could swamp Los Santos by 2300 in a high-emissions future, according to researchers who flooded GTA V to model sea level rise in real Los Angeles.\n\n• 80: the number of items on Hunter Harris's 2026 gift guide, eighty of them, which she calls stunningly useful, lovely, or life-changing.\n\nQuotes of the Day\n\n• \"Resolved fights can make a relationship anti-fragile\" (David Roberts, after 41 years of marriage)\n\n• \"There are not so many relationship updates that genuinely rise to the level of I should've gotten a push notification about this\" (Hunter Harris, on JoJo Siwa and Chris Hughes breaking up)\n\nScience & Strange\n\nOctopuses have a step-by-step playbook for squeezing through holes. Researchers watched common and Mayan octopuses work their way through holes in an acrylic panel and found a consistent routine. For wider gaps it takes three steps: probe with an arm, thread a few arms through, then use the arms already across to push against the wall and yank the rest of the body through. For tighter gaps they add a fourth step, sending the remaining arms through first and then deforming the mantle to squeeze the head across. The whole trick could help engineers build soft robots that crawl through rubble. (WIRED)\n\nDark matter might have its own periodic table. A team of five physicists is exploring a \"mirror sector\" of particles with their own forces, a riff on the Mirror Twin Higgs idea proposed two decades ago to explain the Higgs boson's mass. Their math says dark particles could combine into dark nuclei and atoms, including dark versions of elements as complex as carbon, though with different rules: in their model, dark hydrogen would be unstable. Nothing has been observed, so this is pure theory for now, but if dark atoms exist, a dark periodic table would be the way to sort them. (WIRED)\n\nThe Culture\n\nA food newsletter is selling t-shirts, and you have to email to get one. Panayiota Soutis of The Goal Is To Eat has four designs made with Antoine Lazaroo of And Tees, printed in Paris on vintage and deadstock blanks, each a one of one. The run includes slogans like \"When the goal is to eat the whole world's delicious\" and \"A bureau in the business of appetite.\" Each tee is 70 pounds before postage, first come first served, with paid subscribers prioritized, and orders go to panayiota@tgite.com this weekend. (The Goal Is To Eat)\n\nQuick Hits & Curiosities\n\n• Plum Sykes says the secret to Christmas party dressing is Helmut Newton chic: sharp tailoring, satin stilettos, split skirts and silver lamé, worn as social armour against men who go funny when women dress a little dark. (P.S. by Plum Sykes)\n\n• Counterpoint's Saturday cartoon roundup has the week's best political cartoons, from Trump and Putin to presidential corporate favors and grand theft auto as a metaphor for Washington. (Counterpoint)\n\n• Hunter Harris on Vanity Fair's Taylor Swift story: it took one year and over 100 interviews to not really land anywhere new or interesting, and burned a bridge with a celebrity who would not have granted an interview anyway. (Hung Up)",
+          "blocks": [
+            {
+              "type": "heading_1",
+              "runs": [
+                {
+                  "text": "Saturday, November 28, 2026 - Morning Edition",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "runs": [
+                {
+                  "text": "Today's Numbers",
+                  "url": "",
+                  "bold": true,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "bulleted_list_item",
+              "runs": [
+                {
+                  "text": "6",
+                  "url": "https://www.wired.com/",
+                  "bold": true,
+                  "italic": false
+                },
+                {
+                  "text": ": the number of years that biologically important chemical reactions kept going in sterilized soil, with no life in it at all, offering a new clue about how life on Earth may have gotten its start.",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "bulleted_list_item",
+              "runs": [
+                {
+                  "text": "5.18",
+                  "url": "https://www.wired.com/",
+                  "bold": true,
+                  "italic": false
+                },
+                {
+                  "text": ": the meters of flooding that could swamp Los Santos by 2300 in a high-emissions future, according to researchers who flooded GTA V to model sea level rise in real Los Angeles.",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "bulleted_list_item",
+              "runs": [
+                {
+                  "text": "80",
+                  "url": "https://hunterharris.substack.com/p/jojo-free-wa",
+                  "bold": true,
+                  "italic": false
+                },
+                {
+                  "text": ": the number of items on Hunter Harris's 2026 gift guide, eighty of them, which she calls stunningly useful, lovely, or life-changing.",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "runs": [
+                {
+                  "text": "Quotes of the Day",
+                  "url": "",
+                  "bold": true,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "bulleted_list_item",
+              "runs": [
+                {
+                  "text": "\"Resolved fights can make a relationship anti-fragile\" (David Roberts, after 41 years of marriage)",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "bulleted_list_item",
+              "runs": [
+                {
+                  "text": "\"There are not so many relationship updates that genuinely rise to the level of I should've gotten a push notification about this\" (Hunter Harris, on JoJo Siwa and Chris Hughes breaking up)",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "runs": [
+                {
+                  "text": "Science & Strange",
+                  "url": "",
+                  "bold": true,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "runs": [
+                {
+                  "text": "Octopuses have a step-by-step playbook for squeezing through holes.",
+                  "url": "",
+                  "bold": true,
+                  "italic": false
+                },
+                {
+                  "text": " Researchers watched common and Mayan octopuses work their way through holes in an acrylic panel and found a consistent routine. For wider gaps it takes three steps: probe with an arm, thread a few arms through, then use the arms already across to push against the wall and yank the rest of the body through. For tighter gaps they add a fourth step, sending the remaining arms through first and then deforming the mantle to squeeze the head across. The whole trick could help engineers build soft robots that crawl through rubble. (",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": "WIRED",
+                  "url": "https://www.wired.com/",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": ")",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "runs": [
+                {
+                  "text": "Dark matter might have its own periodic table.",
+                  "url": "",
+                  "bold": true,
+                  "italic": false
+                },
+                {
+                  "text": " A team of five physicists is exploring a \"mirror sector\" of particles with their own forces, a riff on the Mirror Twin Higgs idea proposed two decades ago to explain the Higgs boson's mass. Their math says dark particles could combine into dark nuclei and atoms, including dark versions of elements as complex as carbon, though with different rules: in their model, dark hydrogen would be unstable. Nothing has been observed, so this is pure theory for now, but if dark atoms exist, a dark periodic table would be the way to sort them. (",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": "WIRED",
+                  "url": "https://www.wired.com/",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": ")",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "runs": [
+                {
+                  "text": "The Culture",
+                  "url": "",
+                  "bold": true,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "runs": [
+                {
+                  "text": "A food newsletter is selling t-shirts, and you have to email to get one.",
+                  "url": "",
+                  "bold": true,
+                  "italic": false
+                },
+                {
+                  "text": " Panayiota Soutis of The Goal Is To Eat has four designs made with Antoine Lazaroo of And Tees, printed in Paris on vintage and deadstock blanks, each a one of one. The run includes slogans like \"When the goal is to eat the whole world's delicious\" and \"A bureau in the business of appetite.\" Each tee is 70 pounds before postage, first come first served, with paid subscribers prioritized, and orders go to ",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": "panayiota@tgite.com",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": " this weekend. (",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": "The Goal Is To Eat",
+                  "url": "https://tgite.substack.com/p/tee-mail-20",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": ")",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "runs": [
+                {
+                  "text": "Quick Hits & Curiosities",
+                  "url": "",
+                  "bold": true,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "bulleted_list_item",
+              "runs": [
+                {
+                  "text": "Plum Sykes says the secret to Christmas party dressing is Helmut Newton chic: sharp tailoring, satin stilettos, split skirts and silver lamé, worn as social armour against men who go funny when women dress a little dark. (",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": "P.S. by Plum Sykes",
+                  "url": "https://plumsykes.substack.com/",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": ")",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "bulleted_list_item",
+              "runs": [
+                {
+                  "text": "Counterpoint's Saturday cartoon roundup has the week's best political cartoons, from Trump and Putin to presidential corporate favors and grand theft auto as a metaphor for Washington. (",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": "Counterpoint",
+                  "url": "https://counterpoint.substack.com/p/saturday-bonus-cartoons-21b",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": ")",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "bulleted_list_item",
+              "runs": [
+                {
+                  "text": "Hunter Harris on Vanity Fair's Taylor Swift story: it took one year and over 100 interviews to not really land anywhere new or interesting, and burned a bridge with a celebrity who would not have granted an interview anyway. (",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": "Hung Up",
+                  "url": "https://hunterharris.substack.com/p/jojo-free-wa",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": ")",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                }
+              ]
+            }
+          ],
+          "links": [
+            {
+              "title": "WIRED",
+              "url": "https://www.wired.com/"
+            },
+            {
+              "title": "Hung Up",
+              "url": "https://hunterharris.substack.com/p/jojo-free-wa"
+            },
+            {
+              "title": "The Goal Is To Eat",
+              "url": "https://tgite.substack.com/p/tee-mail-20"
+            },
+            {
+              "title": "P.S. by Plum Sykes",
+              "url": "https://plumsykes.substack.com/"
+            },
+            {
+              "title": "Counterpoint",
+              "url": "https://counterpoint.substack.com/p/saturday-bonus-cartoons-21b"
+            }
+          ]
+        },
+        "full": {
+          "body": "Saturday, November 28, 2026 - Morning Edition\n\nToday's Numbers\n\n• 6: the number of years that biologically important chemical reactions kept going in sterilized soil, with no life in it at all, offering a new clue about how life on Earth may have gotten its start.\n\n• 5.18: the meters of flooding that could swamp Los Santos by 2300 in a high-emissions future, according to researchers who flooded GTA V to model sea level rise in real Los Angeles.\n\n• 80: the number of items on Hunter Harris's 2026 gift guide, eighty of them, which she calls stunningly useful, lovely, or life-changing.\n\nQuotes of the Day\n\n• \"Resolved fights can make a relationship anti-fragile\" (David Roberts, after 41 years of marriage)\n\n• \"There are not so many relationship updates that genuinely rise to the level of I should've gotten a push notification about this\" (Hunter Harris, on JoJo Siwa and Chris Hughes breaking up)\n\nScience & Strange\n\nOctopuses have a step-by-step playbook for squeezing through holes. Researchers watched common and Mayan octopuses work their way through holes in an acrylic panel and found a consistent routine. For wider gaps it takes three steps: probe with an arm, thread a few arms through, then use the arms already across to push against the wall and yank the rest of the body through. For tighter gaps they add a fourth step, sending the remaining arms through first and then deforming the mantle to squeeze the head across. The whole trick could help engineers build soft robots that crawl through rubble. (WIRED)\n\nDark matter might have its own periodic table. A team of five physicists is exploring a \"mirror sector\" of particles with their own forces, a riff on the Mirror Twin Higgs idea proposed two decades ago to explain the Higgs boson's mass. Their math says dark particles could combine into dark nuclei and atoms, including dark versions of elements as complex as carbon, though with different rules: in their model, dark hydrogen would be unstable. Nothing has been observed, so this is pure theory for now, but if dark atoms exist, a dark periodic table would be the way to sort them. (WIRED)\n\nThe Culture\n\nA food newsletter is selling t-shirts, and you have to email to get one. Panayiota Soutis of The Goal Is To Eat has four designs made with Antoine Lazaroo of And Tees, printed in Paris on vintage and deadstock blanks, each a one of one. The run includes slogans like \"When the goal is to eat the whole world's delicious\" and \"A bureau in the business of appetite.\" Each tee is 70 pounds before postage, first come first served, with paid subscribers prioritized, and orders go to panayiota@tgite.com this weekend. (The Goal Is To Eat)\n\nQuick Hits & Curiosities\n\n• Plum Sykes says the secret to Christmas party dressing is Helmut Newton chic: sharp tailoring, satin stilettos, split skirts and silver lamé, worn as social armour against men who go funny when women dress a little dark. (P.S. by Plum Sykes)\n\n• Counterpoint's Saturday cartoon roundup has the week's best political cartoons, from Trump and Putin to presidential corporate favors and grand theft auto as a metaphor for Washington. (Counterpoint)\n\n• Hunter Harris on Vanity Fair's Taylor Swift story: it took one year and over 100 interviews to not really land anywhere new or interesting, and burned a bridge with a celebrity who would not have granted an interview anyway. (Hung Up)",
+          "blocks": [
+            {
+              "type": "heading_1",
+              "runs": [
+                {
+                  "text": "Saturday, November 28, 2026 - Morning Edition",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "runs": [
+                {
+                  "text": "Today's Numbers",
+                  "url": "",
+                  "bold": true,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "bulleted_list_item",
+              "runs": [
+                {
+                  "text": "6",
+                  "url": "https://www.wired.com/",
+                  "bold": true,
+                  "italic": false
+                },
+                {
+                  "text": ": the number of years that biologically important chemical reactions kept going in sterilized soil, with no life in it at all, offering a new clue about how life on Earth may have gotten its start.",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "bulleted_list_item",
+              "runs": [
+                {
+                  "text": "5.18",
+                  "url": "https://www.wired.com/",
+                  "bold": true,
+                  "italic": false
+                },
+                {
+                  "text": ": the meters of flooding that could swamp Los Santos by 2300 in a high-emissions future, according to researchers who flooded GTA V to model sea level rise in real Los Angeles.",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "bulleted_list_item",
+              "runs": [
+                {
+                  "text": "80",
+                  "url": "https://hunterharris.substack.com/p/jojo-free-wa",
+                  "bold": true,
+                  "italic": false
+                },
+                {
+                  "text": ": the number of items on Hunter Harris's 2026 gift guide, eighty of them, which she calls stunningly useful, lovely, or life-changing.",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "runs": [
+                {
+                  "text": "Quotes of the Day",
+                  "url": "",
+                  "bold": true,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "bulleted_list_item",
+              "runs": [
+                {
+                  "text": "\"Resolved fights can make a relationship anti-fragile\" (David Roberts, after 41 years of marriage)",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "bulleted_list_item",
+              "runs": [
+                {
+                  "text": "\"There are not so many relationship updates that genuinely rise to the level of I should've gotten a push notification about this\" (Hunter Harris, on JoJo Siwa and Chris Hughes breaking up)",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "runs": [
+                {
+                  "text": "Science & Strange",
+                  "url": "",
+                  "bold": true,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "runs": [
+                {
+                  "text": "Octopuses have a step-by-step playbook for squeezing through holes.",
+                  "url": "",
+                  "bold": true,
+                  "italic": false
+                },
+                {
+                  "text": " Researchers watched common and Mayan octopuses work their way through holes in an acrylic panel and found a consistent routine. For wider gaps it takes three steps: probe with an arm, thread a few arms through, then use the arms already across to push against the wall and yank the rest of the body through. For tighter gaps they add a fourth step, sending the remaining arms through first and then deforming the mantle to squeeze the head across. The whole trick could help engineers build soft robots that crawl through rubble. (",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": "WIRED",
+                  "url": "https://www.wired.com/",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": ")",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "runs": [
+                {
+                  "text": "Dark matter might have its own periodic table.",
+                  "url": "",
+                  "bold": true,
+                  "italic": false
+                },
+                {
+                  "text": " A team of five physicists is exploring a \"mirror sector\" of particles with their own forces, a riff on the Mirror Twin Higgs idea proposed two decades ago to explain the Higgs boson's mass. Their math says dark particles could combine into dark nuclei and atoms, including dark versions of elements as complex as carbon, though with different rules: in their model, dark hydrogen would be unstable. Nothing has been observed, so this is pure theory for now, but if dark atoms exist, a dark periodic table would be the way to sort them. (",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": "WIRED",
+                  "url": "https://www.wired.com/",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": ")",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "runs": [
+                {
+                  "text": "The Culture",
+                  "url": "",
+                  "bold": true,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "runs": [
+                {
+                  "text": "A food newsletter is selling t-shirts, and you have to email to get one.",
+                  "url": "",
+                  "bold": true,
+                  "italic": false
+                },
+                {
+                  "text": " Panayiota Soutis of The Goal Is To Eat has four designs made with Antoine Lazaroo of And Tees, printed in Paris on vintage and deadstock blanks, each a one of one. The run includes slogans like \"When the goal is to eat the whole world's delicious\" and \"A bureau in the business of appetite.\" Each tee is 70 pounds before postage, first come first served, with paid subscribers prioritized, and orders go to ",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": "panayiota@tgite.com",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": " this weekend. (",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": "The Goal Is To Eat",
+                  "url": "https://tgite.substack.com/p/tee-mail-20",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": ")",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "runs": [
+                {
+                  "text": "Quick Hits & Curiosities",
+                  "url": "",
+                  "bold": true,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "bulleted_list_item",
+              "runs": [
+                {
+                  "text": "Plum Sykes says the secret to Christmas party dressing is Helmut Newton chic: sharp tailoring, satin stilettos, split skirts and silver lamé, worn as social armour against men who go funny when women dress a little dark. (",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": "P.S. by Plum Sykes",
+                  "url": "https://plumsykes.substack.com/",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": ")",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "bulleted_list_item",
+              "runs": [
+                {
+                  "text": "Counterpoint's Saturday cartoon roundup has the week's best political cartoons, from Trump and Putin to presidential corporate favors and grand theft auto as a metaphor for Washington. (",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": "Counterpoint",
+                  "url": "https://counterpoint.substack.com/p/saturday-bonus-cartoons-21b",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": ")",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "bulleted_list_item",
+              "runs": [
+                {
+                  "text": "Hunter Harris on Vanity Fair's Taylor Swift story: it took one year and over 100 interviews to not really land anywhere new or interesting, and burned a bridge with a celebrity who would not have granted an interview anyway. (",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": "Hung Up",
+                  "url": "https://hunterharris.substack.com/p/jojo-free-wa",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": ")",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                }
+              ]
+            }
+          ],
+          "links": [
+            {
+              "title": "WIRED",
+              "url": "https://www.wired.com/"
+            },
+            {
+              "title": "Hung Up",
+              "url": "https://hunterharris.substack.com/p/jojo-free-wa"
+            },
+            {
+              "title": "The Goal Is To Eat",
+              "url": "https://tgite.substack.com/p/tee-mail-20"
+            },
+            {
+              "title": "P.S. by Plum Sykes",
+              "url": "https://plumsykes.substack.com/"
+            },
+            {
+              "title": "Counterpoint",
+              "url": "https://counterpoint.substack.com/p/saturday-bonus-cartoons-21b"
+            }
+          ]
+        }
+      }
     }
   ]
 }
