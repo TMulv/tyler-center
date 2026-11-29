@@ -355694,6 +355694,437 @@
           ]
         }
       }
+    },
+    {
+      "id": "digest-64d8153c-8a3e-8383-9a92-811065c18f59",
+      "channel": "newsletters",
+      "source": "notion",
+      "kind": "Agent-written digest",
+      "domain": "Daily newsletter digest",
+      "title": "The No-Chop Future: 5 a.m. Lies, AI Hacking & Hot Honey Squash",
+      "url": "",
+      "description": "Sunday’s mail says the future is arriving in several contradictory forms: work gets better when you ignore the clock, organizations survive by designing for succession, AI is both a hacking tool and a career earthquake, and dinner should involve almost no chopping.",
+      "body": "Sunday’s mail says the future is arriving in several contradictory forms: work gets better when you ignore the clock, organizations survive by designing for succession, AI is both a hacking tool and a career earthquake, and dinner should involve almost no chopping.\n\nBest links\n\n• The 5 a.m. lie — JA Westenberg makes the useful distinction between an early hour and an interruption-free hour. Pick one important task, decide it the night before, and do it before consuming everyone else’s inputs. The best productivity hack may be sleeping enough to work at your actual creative peak.\n\n• The AI tool hacking the planet — 404 Media leads with ARTEX, an AI hacking framework tied to breaches, then detours through Google’s proposed 24/7 AI TV channel—with you as the main character—and a “data center” that apparently does not want to be called one.\n\n• The global smart-glasses crackdown — WIRED Daily reports that businesses and institutions from the U.S. to Australia are restricting Ray-Ban Meta-style glasses. Also hiding in the same issue: a graph-theory “sandwich” conjecture and a space telescope that spent 22 years watching gamma-ray bursts before burning up in Earth’s atmosphere.\n\nWorth reading\n\n• Design change before change designs you — In PM Researcher, the Waystar succession disaster becomes a systems lesson: rules should be changeable by the people affected by them, with local decisions handled locally and broad decisions handled broadly. If only one person can change the rules, the crisis is already scheduled.\n\n• Coding is solved—now what? — Lenny’s conversation with Simon Willison is a 74-minute snapshot of engineering at the end of 2026: AI mania, “deep blue” existential angst, vibe-coded games, prompt injection, and the increasingly necessary marketing co-founder.\n\n• The year in five charts — Semafor Business tries to make a wild year legible: record IPOs, the unknowable price of AI compute, a reshaped U.S.–China trade relationship, pickier lenders, and collapsing entry-level on-ramps. The useful subtext: the charts matter, but the mood at the zoning meeting may matter too.\n\nFood & places\n\n• Post-Thanksgiving maximal flavor, minimal labor — NYT Cooking’s chile-crisp Alfredo is butter, chile crisp, cream, pasta and spinach—no chopping, no heroic cleanup. The newsletter’s best reader move: add shrimp and garlic, then fold the shrimp back in at the end.\n\n• The squash encore — Melissa Clark’s sheet-pan squash and chickpeas gets hot honey, yogurt and leftover cranberry sauce. It sounds like Thanksgiving leftovers wandered into a very good vegetable restaurant.\n\nSmall human artifacts\n\n• What gifts actually do — The New York Times Morning collects gifts that expanded a life: a restored recording of a dead mother’s singing, a transistor radio that opened the world, a children’s baking kit that became a lifelong hobby, and a neighborhood-funded doll. The pattern is less “expensive” than “you saw me, and you changed my range of motion.”\n\nIdeas to steal\n\n• From Brain Food: don’t say no for someone who might say yes.\n\n• Decide tomorrow’s most important task before bed, make it startable in one minute, and protect the first clear-headed block—not necessarily the first block on the clock.\n\n• Design organizations so rules can change without waiting for a single heroic or disastrous person.\n\nOne-liners\n\n• “Waking up earlier isn’t going to give you more of those hours; it’ll just give you more tired hours.” — JA Westenberg\n\n• “Good to great usually happens after everybody’s worn out.” — Bing Gordon, via Brain Food\n\n• “What happens is you handle hard better.” — Kara Lawson, via Brain Food",
+      "blocks": [
+        {
+          "type": "quote",
+          "runs": [
+            {
+              "text": "Sunday’s mail says the future is arriving in several contradictory forms: work gets better when you ignore the clock, organizations survive by designing for succession, AI is both a hacking tool and a career earthquake, and dinner should involve almost no chopping.",
+              "url": "",
+              "bold": false,
+              "italic": false
+            }
+          ]
+        },
+        {
+          "type": "heading_2",
+          "runs": [
+            {
+              "text": "Best links",
+              "url": "",
+              "bold": false,
+              "italic": false
+            }
+          ]
+        },
+        {
+          "type": "bulleted_list_item",
+          "runs": [
+            {
+              "text": "The 5 a.m. lie",
+              "url": "",
+              "bold": true,
+              "italic": false
+            },
+            {
+              "text": " — ",
+              "url": "",
+              "bold": false,
+              "italic": false
+            },
+            {
+              "text": "JA Westenberg",
+              "url": "",
+              "bold": false,
+              "italic": false
+            },
+            {
+              "text": " makes the useful distinction between an early hour and an interruption-free hour. Pick one important task, decide it the night before, and do it before consuming everyone else’s inputs. The best productivity hack may be sleeping enough to work at your actual creative peak.",
+              "url": "",
+              "bold": false,
+              "italic": false
+            }
+          ]
+        },
+        {
+          "type": "bulleted_list_item",
+          "runs": [
+            {
+              "text": "The AI tool hacking the planet",
+              "url": "",
+              "bold": true,
+              "italic": false
+            },
+            {
+              "text": " — ",
+              "url": "",
+              "bold": false,
+              "italic": false
+            },
+            {
+              "text": "404 Media",
+              "url": "",
+              "bold": false,
+              "italic": false
+            },
+            {
+              "text": " leads with ARTEX, an AI hacking framework tied to breaches, then detours through Google’s proposed 24/7 AI TV channel—with you as the main character—and a “data center” that apparently does not want to be called one.",
+              "url": "",
+              "bold": false,
+              "italic": false
+            }
+          ]
+        },
+        {
+          "type": "bulleted_list_item",
+          "runs": [
+            {
+              "text": "The global smart-glasses crackdown",
+              "url": "",
+              "bold": true,
+              "italic": false
+            },
+            {
+              "text": " — ",
+              "url": "",
+              "bold": false,
+              "italic": false
+            },
+            {
+              "text": "WIRED Daily",
+              "url": "",
+              "bold": false,
+              "italic": false
+            },
+            {
+              "text": " reports that businesses and institutions from the U.S. to Australia are restricting Ray-Ban Meta-style glasses. Also hiding in the same issue: a graph-theory “sandwich” conjecture and a space telescope that spent 22 years watching gamma-ray bursts before burning up in Earth’s atmosphere.",
+              "url": "",
+              "bold": false,
+              "italic": false
+            }
+          ]
+        },
+        {
+          "type": "heading_2",
+          "runs": [
+            {
+              "text": "Worth reading",
+              "url": "",
+              "bold": false,
+              "italic": false
+            }
+          ]
+        },
+        {
+          "type": "bulleted_list_item",
+          "runs": [
+            {
+              "text": "Design change before change designs you",
+              "url": "",
+              "bold": true,
+              "italic": false
+            },
+            {
+              "text": " — In ",
+              "url": "",
+              "bold": false,
+              "italic": false
+            },
+            {
+              "text": "PM Researcher",
+              "url": "",
+              "bold": false,
+              "italic": false
+            },
+            {
+              "text": ", the Waystar succession disaster becomes a systems lesson: rules should be changeable by the people affected by them, with local decisions handled locally and broad decisions handled broadly. If only one person can change the rules, the crisis is already scheduled.",
+              "url": "",
+              "bold": false,
+              "italic": false
+            }
+          ]
+        },
+        {
+          "type": "bulleted_list_item",
+          "runs": [
+            {
+              "text": "Coding is solved—now what?",
+              "url": "",
+              "bold": true,
+              "italic": false
+            },
+            {
+              "text": " — ",
+              "url": "",
+              "bold": false,
+              "italic": false
+            },
+            {
+              "text": "Lenny’s conversation with Simon Willison",
+              "url": "",
+              "bold": false,
+              "italic": false
+            },
+            {
+              "text": " is a 74-minute snapshot of engineering at the end of 2026: AI mania, “deep blue” existential angst, vibe-coded games, prompt injection, and the increasingly necessary marketing co-founder.",
+              "url": "",
+              "bold": false,
+              "italic": false
+            }
+          ]
+        },
+        {
+          "type": "bulleted_list_item",
+          "runs": [
+            {
+              "text": "The year in five charts",
+              "url": "",
+              "bold": true,
+              "italic": false
+            },
+            {
+              "text": " — ",
+              "url": "",
+              "bold": false,
+              "italic": false
+            },
+            {
+              "text": "Semafor Business",
+              "url": "",
+              "bold": false,
+              "italic": false
+            },
+            {
+              "text": " tries to make a wild year legible: record IPOs, the unknowable price of AI compute, a reshaped U.S.–China trade relationship, pickier lenders, and collapsing entry-level on-ramps. The useful subtext: the charts matter, but the mood at the zoning meeting may matter too.",
+              "url": "",
+              "bold": false,
+              "italic": false
+            }
+          ]
+        },
+        {
+          "type": "heading_2",
+          "runs": [
+            {
+              "text": "Food & places",
+              "url": "",
+              "bold": false,
+              "italic": false
+            }
+          ]
+        },
+        {
+          "type": "bulleted_list_item",
+          "runs": [
+            {
+              "text": "Post-Thanksgiving maximal flavor, minimal labor",
+              "url": "",
+              "bold": true,
+              "italic": false
+            },
+            {
+              "text": " — ",
+              "url": "",
+              "bold": false,
+              "italic": false
+            },
+            {
+              "text": "NYT Cooking’s chile-crisp Alfredo",
+              "url": "",
+              "bold": false,
+              "italic": false
+            },
+            {
+              "text": " is butter, chile crisp, cream, pasta and spinach—no chopping, no heroic cleanup. The newsletter’s best reader move: add shrimp and garlic, then fold the shrimp back in at the end.",
+              "url": "",
+              "bold": false,
+              "italic": false
+            }
+          ]
+        },
+        {
+          "type": "bulleted_list_item",
+          "runs": [
+            {
+              "text": "The squash encore",
+              "url": "",
+              "bold": true,
+              "italic": false
+            },
+            {
+              "text": " — ",
+              "url": "",
+              "bold": false,
+              "italic": false
+            },
+            {
+              "text": "Melissa Clark’s sheet-pan squash and chickpeas",
+              "url": "",
+              "bold": false,
+              "italic": false
+            },
+            {
+              "text": " gets hot honey, yogurt and leftover cranberry sauce. It sounds like Thanksgiving leftovers wandered into a very good vegetable restaurant.",
+              "url": "",
+              "bold": false,
+              "italic": false
+            }
+          ]
+        },
+        {
+          "type": "heading_2",
+          "runs": [
+            {
+              "text": "Small human artifacts",
+              "url": "",
+              "bold": false,
+              "italic": false
+            }
+          ]
+        },
+        {
+          "type": "bulleted_list_item",
+          "runs": [
+            {
+              "text": "What gifts actually do",
+              "url": "",
+              "bold": true,
+              "italic": false
+            },
+            {
+              "text": " — ",
+              "url": "",
+              "bold": false,
+              "italic": false
+            },
+            {
+              "text": "The New York Times Morning",
+              "url": "",
+              "bold": false,
+              "italic": false
+            },
+            {
+              "text": " collects gifts that expanded a life: a restored recording of a dead mother’s singing, a transistor radio that opened the world, a children’s baking kit that became a lifelong hobby, and a neighborhood-funded doll. The pattern is less “expensive” than “you saw me, and you changed my range of motion.”",
+              "url": "",
+              "bold": false,
+              "italic": false
+            }
+          ]
+        },
+        {
+          "type": "heading_2",
+          "runs": [
+            {
+              "text": "Ideas to steal",
+              "url": "",
+              "bold": false,
+              "italic": false
+            }
+          ]
+        },
+        {
+          "type": "bulleted_list_item",
+          "runs": [
+            {
+              "text": "From ",
+              "url": "",
+              "bold": false,
+              "italic": false
+            },
+            {
+              "text": "Brain Food",
+              "url": "",
+              "bold": false,
+              "italic": false
+            },
+            {
+              "text": ": don’t say no for someone who might say yes.",
+              "url": "",
+              "bold": false,
+              "italic": false
+            }
+          ]
+        },
+        {
+          "type": "bulleted_list_item",
+          "runs": [
+            {
+              "text": "Decide tomorrow’s most important task before bed, make it startable in one minute, and protect the first clear-headed block—not necessarily the first block on the clock.",
+              "url": "",
+              "bold": false,
+              "italic": false
+            }
+          ]
+        },
+        {
+          "type": "bulleted_list_item",
+          "runs": [
+            {
+              "text": "Design organizations so rules can change without waiting for a single heroic or disastrous person.",
+              "url": "",
+              "bold": false,
+              "italic": false
+            }
+          ]
+        },
+        {
+          "type": "heading_2",
+          "runs": [
+            {
+              "text": "One-liners",
+              "url": "",
+              "bold": false,
+              "italic": false
+            }
+          ]
+        },
+        {
+          "type": "bulleted_list_item",
+          "runs": [
+            {
+              "text": "“Waking up earlier isn’t going to give you more of those hours; it’ll just give you more tired hours.” — JA Westenberg",
+              "url": "",
+              "bold": false,
+              "italic": false
+            }
+          ]
+        },
+        {
+          "type": "bulleted_list_item",
+          "runs": [
+            {
+              "text": "“Good to great usually happens after everybody’s worn out.” — Bing Gordon, via Brain Food",
+              "url": "",
+              "bold": false,
+              "italic": false
+            }
+          ]
+        },
+        {
+          "type": "bulleted_list_item",
+          "runs": [
+            {
+              "text": "“What happens is you handle hard better.” — Kara Lawson, via Brain Food",
+              "url": "",
+              "bold": false,
+              "italic": false
+            }
+          ]
+        }
+      ],
+      "publishedAt": "2026-11-29T22:13:00Z",
+      "links": []
     }
   ]
 }
