@@ -353907,6 +353907,1214 @@
       ],
       "publishedAt": "2026-11-28T22:12:00Z",
       "links": []
+    },
+    {
+      "id": "digest-4278153c-8a3e-8152-9944-d4daf5306005",
+      "channel": "newsletters",
+      "source": "notion",
+      "kind": "Agent-written digest",
+      "domain": "Daily newsletter digest",
+      "title": "ARTEX hacks the planet, Google 24/7 AI TV channel, Meta glasses crackdown - Sunday, November 29, 2026",
+      "url": "",
+      "description": "Sunday, November 29, 2026 - Morning Edition",
+      "body": "Sunday, November 29, 2026 - Morning Edition\n\nToday's Numbers\n\n• 22: years the Neil Gehrels Swift Observatory kept watch after launching on a two year mission, catching thousands of gamma-ray bursts and stars being shredded by black holes before it finally burned up in Earth's atmosphere.\n\n• 24/7: Google's plan for an AI TV channel that never stops, with you as the main character.\n\n• one-tenth: the price of the fake luxury furniture flooding social media, shipped straight from the Chinese city where the dupes are made.\n\nQuotes of the Day\n\n• \"It will never get easier. What happens is you handle hard better.\" (Kara Lawson, Duke coach, on growth)\n\n• \"Only those who will risk going too far can possibly find out just how far one can go.\" (T. S. Eliot, on pushing yourself)\n\n• \"There's all kinds of propaganda making people believe that impatience will pay off, but impatience is a sure way to lose money. I've always taken the long view.\" (Joe Rosenfield, investor, on patience)\n\nAI & The Machines\n\nAn AI hacking framework called ARTEX is behind breaches around the world, and the people distributing it talked to 404 Media. Joseph Cox and the team spoke to the distributors of a tool that automates hacking at scale. The code is already copied everywhere, which means stopping the original authors barely matters now. The podcast digs into how the tool spread and why it keeps showing up in breach after breach. (404 Media)\n\nFrom the US to Australia, the backlash against Meta smart glasses is turning into real rules. WIRED mapped the global crackdown as businesses and institutions restrict Ray-Ban Meta specs. The question underneath it all is simple: nobody wants to be filmed by a stranger's glasses without knowing it. (WIRED)\n\nScience & Space\n\nTeeth found in caves in southern China may belong to a human species nobody knew existed. Move over, Neanderthals and Denisovans. The teeth hint that multiple human lineages were wandering around at the same time, and the family tree keeps getting messier. (404 Media)\n\nMathematicians spent decades making a sandwich, sort of, and it unlocks a new way to map complex networks. Solving the graph sandwich conjecture gives researchers a way to analyze networks that were nearly impossible to compare together, which matters for everything from biology to social graphs. (WIRED)\n\nThe Culture\n\nGTA VI is the year's biggest game, and in single console households it has become a relationship negotiation. While a loud minority calls it a \"cuck simulator,\" real couples are figuring out how to split play time on one PlayStation. What you learn about a person from how they share GTA VI turns out to be a lot. (404 Media)\n\nQuick Hits & Curiosities\n\n• Apple's new parental controls in iOS 27 took one WIRED writer two months to set up, even with Apple's help, and he calls the whole thing an absolute bloody nightmare. (WIRED)\n\n• Bing Gordon, the former Chief Creative Officer of Electronic Arts and ex Amazon board member, tells Shane Parrish the origin story of Amazon Prime, the principles behind Amazon's success, and lessons David Ogilvy never put in his books. (Farnam Street)",
+      "blocks": [
+        {
+          "type": "heading_1",
+          "runs": [
+            {
+              "text": "Sunday, November 29, 2026 - Morning Edition",
+              "url": "",
+              "bold": false,
+              "italic": false
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "runs": [
+            {
+              "text": "Today's Numbers",
+              "url": "",
+              "bold": true,
+              "italic": false
+            }
+          ]
+        },
+        {
+          "type": "bulleted_list_item",
+          "runs": [
+            {
+              "text": "22",
+              "url": "https://www.wired.com/story/swift-saw-the-secrets-of-space-before-falling-to-earth/",
+              "bold": true,
+              "italic": false
+            },
+            {
+              "text": ": years the Neil Gehrels Swift Observatory kept watch after launching on a two year mission, catching thousands of gamma-ray bursts and stars being shredded by black holes before it finally burned up in Earth's atmosphere.",
+              "url": "",
+              "bold": false,
+              "italic": false
+            }
+          ]
+        },
+        {
+          "type": "bulleted_list_item",
+          "runs": [
+            {
+              "text": "24/7",
+              "url": "https://www.404media.co/google-wants-to-make-a-24-7-ai-tv-channel-youll-be-the-main-character/",
+              "bold": true,
+              "italic": false
+            },
+            {
+              "text": ": Google's plan for an AI TV channel that never stops, with you as the main character.",
+              "url": "",
+              "bold": false,
+              "italic": false
+            }
+          ]
+        },
+        {
+          "type": "bulleted_list_item",
+          "runs": [
+            {
+              "text": "one-tenth",
+              "url": "https://www.wired.com/story/foshan-china-dupes-furniture/",
+              "bold": true,
+              "italic": false
+            },
+            {
+              "text": ": the price of the fake luxury furniture flooding social media, shipped straight from the Chinese city where the dupes are made.",
+              "url": "",
+              "bold": false,
+              "italic": false
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "runs": [
+            {
+              "text": "Quotes of the Day",
+              "url": "",
+              "bold": true,
+              "italic": false
+            }
+          ]
+        },
+        {
+          "type": "bulleted_list_item",
+          "runs": [
+            {
+              "text": "\"It will never get easier. What happens is you handle hard better.\" (Kara Lawson, Duke coach, on growth)",
+              "url": "",
+              "bold": false,
+              "italic": false
+            }
+          ]
+        },
+        {
+          "type": "bulleted_list_item",
+          "runs": [
+            {
+              "text": "\"Only those who will risk going too far can possibly find out just how far one can go.\" (T. S. Eliot, on pushing yourself)",
+              "url": "",
+              "bold": false,
+              "italic": false
+            }
+          ]
+        },
+        {
+          "type": "bulleted_list_item",
+          "runs": [
+            {
+              "text": "\"There's all kinds of propaganda making people believe that impatience will pay off, but impatience is a sure way to lose money. I've always taken the long view.\" (Joe Rosenfield, investor, on patience)",
+              "url": "",
+              "bold": false,
+              "italic": false
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "runs": [
+            {
+              "text": "AI & The Machines",
+              "url": "",
+              "bold": true,
+              "italic": false
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "runs": [
+            {
+              "text": "An AI hacking framework called ARTEX is behind breaches around the world, and the people distributing it talked to 404 Media.",
+              "url": "",
+              "bold": true,
+              "italic": false
+            },
+            {
+              "text": " Joseph Cox and the team spoke to the distributors of a tool that automates hacking at scale. The code is already copied everywhere, which means stopping the original authors barely matters now. The podcast digs into how the tool spread and why it keeps showing up in breach after breach. (",
+              "url": "",
+              "bold": false,
+              "italic": false
+            },
+            {
+              "text": "404 Media",
+              "url": "https://www.404media.co/the-code-is-already-copied-everywhere-the-ai-hacking-tool-causing-havoc-around-the-world-artex-github/",
+              "bold": false,
+              "italic": false
+            },
+            {
+              "text": ")",
+              "url": "",
+              "bold": false,
+              "italic": false
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "runs": [
+            {
+              "text": "From the US to Australia, the backlash against Meta smart glasses is turning into real rules.",
+              "url": "",
+              "bold": true,
+              "italic": false
+            },
+            {
+              "text": " WIRED mapped the global crackdown as businesses and institutions restrict Ray-Ban Meta specs. The question underneath it all is simple: nobody wants to be filmed by a stranger's glasses without knowing it. (",
+              "url": "",
+              "bold": false,
+              "italic": false
+            },
+            {
+              "text": "WIRED",
+              "url": "https://www.wired.com/story/a-complete-guide-to-the-global-crackdown-on-meta-smart-glasses/",
+              "bold": false,
+              "italic": false
+            },
+            {
+              "text": ")",
+              "url": "",
+              "bold": false,
+              "italic": false
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "runs": [
+            {
+              "text": "Science & Space",
+              "url": "",
+              "bold": true,
+              "italic": false
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "runs": [
+            {
+              "text": "Teeth found in caves in southern China may belong to a human species nobody knew existed.",
+              "url": "",
+              "bold": true,
+              "italic": false
+            },
+            {
+              "text": " Move over, Neanderthals and Denisovans. The teeth hint that multiple human lineages were wandering around at the same time, and the family tree keeps getting messier. (",
+              "url": "",
+              "bold": false,
+              "italic": false
+            },
+            {
+              "text": "404 Media",
+              "url": "https://www.404media.co/scientists-discovered-a-mysterious-lost-human-species/",
+              "bold": false,
+              "italic": false
+            },
+            {
+              "text": ")",
+              "url": "",
+              "bold": false,
+              "italic": false
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "runs": [
+            {
+              "text": "Mathematicians spent decades making a sandwich, sort of, and it unlocks a new way to map complex networks.",
+              "url": "",
+              "bold": true,
+              "italic": false
+            },
+            {
+              "text": " Solving the graph sandwich conjecture gives researchers a way to analyze networks that were nearly impossible to compare together, which matters for everything from biology to social graphs. (",
+              "url": "",
+              "bold": false,
+              "italic": false
+            },
+            {
+              "text": "WIRED",
+              "url": "https://www.wired.com/story/mathematicians-spent-decades-making-a-sandwich-well-sort-of/",
+              "bold": false,
+              "italic": false
+            },
+            {
+              "text": ")",
+              "url": "",
+              "bold": false,
+              "italic": false
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "runs": [
+            {
+              "text": "The Culture",
+              "url": "",
+              "bold": true,
+              "italic": false
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "runs": [
+            {
+              "text": "GTA VI is the year's biggest game, and in single console households it has become a relationship negotiation.",
+              "url": "",
+              "bold": true,
+              "italic": false
+            },
+            {
+              "text": " While a loud minority calls it a \"cuck simulator,\" real couples are figuring out how to split play time on one PlayStation. What you learn about a person from how they share GTA VI turns out to be a lot. (",
+              "url": "",
+              "bold": false,
+              "italic": false
+            },
+            {
+              "text": "404 Media",
+              "url": "https://www.404media.co/gta-vi-sharing-playstation-console-accounts/",
+              "bold": false,
+              "italic": false
+            },
+            {
+              "text": ")",
+              "url": "",
+              "bold": false,
+              "italic": false
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "runs": [
+            {
+              "text": "Quick Hits & Curiosities",
+              "url": "",
+              "bold": true,
+              "italic": false
+            }
+          ]
+        },
+        {
+          "type": "bulleted_list_item",
+          "runs": [
+            {
+              "text": "Apple's new parental controls in iOS 27 took one WIRED writer two months to set up, even with Apple's help, and he calls the whole thing an absolute bloody nightmare. (",
+              "url": "",
+              "bold": false,
+              "italic": false
+            },
+            {
+              "text": "WIRED",
+              "url": "https://www.wired.com/story/apple-new-ios-parental-controls-nightmare/",
+              "bold": false,
+              "italic": false
+            },
+            {
+              "text": ")",
+              "url": "",
+              "bold": false,
+              "italic": false
+            }
+          ]
+        },
+        {
+          "type": "bulleted_list_item",
+          "runs": [
+            {
+              "text": "Bing Gordon, the former Chief Creative Officer of Electronic Arts and ex Amazon board member, tells Shane Parrish the origin story of Amazon Prime, the principles behind Amazon's success, and lessons David Ogilvy never put in his books. (",
+              "url": "",
+              "bold": false,
+              "italic": false
+            },
+            {
+              "text": "Farnam Street",
+              "url": "https://fs.blog/knowledge-project-podcast/bing-gordon/",
+              "bold": false,
+              "italic": false
+            },
+            {
+              "text": ")",
+              "url": "",
+              "bold": false,
+              "italic": false
+            }
+          ]
+        }
+      ],
+      "publishedAt": "2026-11-29T13:05:00Z",
+      "links": [
+        {
+          "title": "22",
+          "url": "https://www.wired.com/story/swift-saw-the-secrets-of-space-before-falling-to-earth/"
+        },
+        {
+          "title": "24/7",
+          "url": "https://www.404media.co/google-wants-to-make-a-24-7-ai-tv-channel-youll-be-the-main-character/"
+        },
+        {
+          "title": "one-tenth",
+          "url": "https://www.wired.com/story/foshan-china-dupes-furniture/"
+        },
+        {
+          "title": "404 Media",
+          "url": "https://www.404media.co/the-code-is-already-copied-everywhere-the-ai-hacking-tool-causing-havoc-around-the-world-artex-github/"
+        },
+        {
+          "title": "WIRED",
+          "url": "https://www.wired.com/story/a-complete-guide-to-the-global-crackdown-on-meta-smart-glasses/"
+        },
+        {
+          "title": "404 Media",
+          "url": "https://www.404media.co/scientists-discovered-a-mysterious-lost-human-species/"
+        },
+        {
+          "title": "WIRED",
+          "url": "https://www.wired.com/story/mathematicians-spent-decades-making-a-sandwich-well-sort-of/"
+        },
+        {
+          "title": "404 Media",
+          "url": "https://www.404media.co/gta-vi-sharing-playstation-console-accounts/"
+        },
+        {
+          "title": "WIRED",
+          "url": "https://www.wired.com/story/apple-new-ios-parental-controls-nightmare/"
+        },
+        {
+          "title": "Farnam Street",
+          "url": "https://fs.blog/knowledge-project-podcast/bing-gordon/"
+        }
+      ],
+      "versions": {
+        "morning": {
+          "body": "Sunday, November 29, 2026 - Morning Edition\n\nToday's Numbers\n\n• 22: years the Neil Gehrels Swift Observatory kept watch after launching on a two year mission, catching thousands of gamma-ray bursts and stars being shredded by black holes before it finally burned up in Earth's atmosphere.\n\n• 24/7: Google's plan for an AI TV channel that never stops, with you as the main character.\n\n• one-tenth: the price of the fake luxury furniture flooding social media, shipped straight from the Chinese city where the dupes are made.\n\nQuotes of the Day\n\n• \"It will never get easier. What happens is you handle hard better.\" (Kara Lawson, Duke coach, on growth)\n\n• \"Only those who will risk going too far can possibly find out just how far one can go.\" (T. S. Eliot, on pushing yourself)\n\n• \"There's all kinds of propaganda making people believe that impatience will pay off, but impatience is a sure way to lose money. I've always taken the long view.\" (Joe Rosenfield, investor, on patience)\n\nAI & The Machines\n\nAn AI hacking framework called ARTEX is behind breaches around the world, and the people distributing it talked to 404 Media. Joseph Cox and the team spoke to the distributors of a tool that automates hacking at scale. The code is already copied everywhere, which means stopping the original authors barely matters now. The podcast digs into how the tool spread and why it keeps showing up in breach after breach. (404 Media)\n\nFrom the US to Australia, the backlash against Meta smart glasses is turning into real rules. WIRED mapped the global crackdown as businesses and institutions restrict Ray-Ban Meta specs. The question underneath it all is simple: nobody wants to be filmed by a stranger's glasses without knowing it. (WIRED)\n\nScience & Space\n\nTeeth found in caves in southern China may belong to a human species nobody knew existed. Move over, Neanderthals and Denisovans. The teeth hint that multiple human lineages were wandering around at the same time, and the family tree keeps getting messier. (404 Media)\n\nMathematicians spent decades making a sandwich, sort of, and it unlocks a new way to map complex networks. Solving the graph sandwich conjecture gives researchers a way to analyze networks that were nearly impossible to compare together, which matters for everything from biology to social graphs. (WIRED)\n\nThe Culture\n\nGTA VI is the year's biggest game, and in single console households it has become a relationship negotiation. While a loud minority calls it a \"cuck simulator,\" real couples are figuring out how to split play time on one PlayStation. What you learn about a person from how they share GTA VI turns out to be a lot. (404 Media)\n\nQuick Hits & Curiosities\n\n• Apple's new parental controls in iOS 27 took one WIRED writer two months to set up, even with Apple's help, and he calls the whole thing an absolute bloody nightmare. (WIRED)\n\n• Bing Gordon, the former Chief Creative Officer of Electronic Arts and ex Amazon board member, tells Shane Parrish the origin story of Amazon Prime, the principles behind Amazon's success, and lessons David Ogilvy never put in his books. (Farnam Street)",
+          "blocks": [
+            {
+              "type": "heading_1",
+              "runs": [
+                {
+                  "text": "Sunday, November 29, 2026 - Morning Edition",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "runs": [
+                {
+                  "text": "Today's Numbers",
+                  "url": "",
+                  "bold": true,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "bulleted_list_item",
+              "runs": [
+                {
+                  "text": "22",
+                  "url": "https://www.wired.com/story/swift-saw-the-secrets-of-space-before-falling-to-earth/",
+                  "bold": true,
+                  "italic": false
+                },
+                {
+                  "text": ": years the Neil Gehrels Swift Observatory kept watch after launching on a two year mission, catching thousands of gamma-ray bursts and stars being shredded by black holes before it finally burned up in Earth's atmosphere.",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "bulleted_list_item",
+              "runs": [
+                {
+                  "text": "24/7",
+                  "url": "https://www.404media.co/google-wants-to-make-a-24-7-ai-tv-channel-youll-be-the-main-character/",
+                  "bold": true,
+                  "italic": false
+                },
+                {
+                  "text": ": Google's plan for an AI TV channel that never stops, with you as the main character.",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "bulleted_list_item",
+              "runs": [
+                {
+                  "text": "one-tenth",
+                  "url": "https://www.wired.com/story/foshan-china-dupes-furniture/",
+                  "bold": true,
+                  "italic": false
+                },
+                {
+                  "text": ": the price of the fake luxury furniture flooding social media, shipped straight from the Chinese city where the dupes are made.",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "runs": [
+                {
+                  "text": "Quotes of the Day",
+                  "url": "",
+                  "bold": true,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "bulleted_list_item",
+              "runs": [
+                {
+                  "text": "\"It will never get easier. What happens is you handle hard better.\" (Kara Lawson, Duke coach, on growth)",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "bulleted_list_item",
+              "runs": [
+                {
+                  "text": "\"Only those who will risk going too far can possibly find out just how far one can go.\" (T. S. Eliot, on pushing yourself)",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "bulleted_list_item",
+              "runs": [
+                {
+                  "text": "\"There's all kinds of propaganda making people believe that impatience will pay off, but impatience is a sure way to lose money. I've always taken the long view.\" (Joe Rosenfield, investor, on patience)",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "runs": [
+                {
+                  "text": "AI & The Machines",
+                  "url": "",
+                  "bold": true,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "runs": [
+                {
+                  "text": "An AI hacking framework called ARTEX is behind breaches around the world, and the people distributing it talked to 404 Media.",
+                  "url": "",
+                  "bold": true,
+                  "italic": false
+                },
+                {
+                  "text": " Joseph Cox and the team spoke to the distributors of a tool that automates hacking at scale. The code is already copied everywhere, which means stopping the original authors barely matters now. The podcast digs into how the tool spread and why it keeps showing up in breach after breach. (",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": "404 Media",
+                  "url": "https://www.404media.co/the-code-is-already-copied-everywhere-the-ai-hacking-tool-causing-havoc-around-the-world-artex-github/",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": ")",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "runs": [
+                {
+                  "text": "From the US to Australia, the backlash against Meta smart glasses is turning into real rules.",
+                  "url": "",
+                  "bold": true,
+                  "italic": false
+                },
+                {
+                  "text": " WIRED mapped the global crackdown as businesses and institutions restrict Ray-Ban Meta specs. The question underneath it all is simple: nobody wants to be filmed by a stranger's glasses without knowing it. (",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": "WIRED",
+                  "url": "https://www.wired.com/story/a-complete-guide-to-the-global-crackdown-on-meta-smart-glasses/",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": ")",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "runs": [
+                {
+                  "text": "Science & Space",
+                  "url": "",
+                  "bold": true,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "runs": [
+                {
+                  "text": "Teeth found in caves in southern China may belong to a human species nobody knew existed.",
+                  "url": "",
+                  "bold": true,
+                  "italic": false
+                },
+                {
+                  "text": " Move over, Neanderthals and Denisovans. The teeth hint that multiple human lineages were wandering around at the same time, and the family tree keeps getting messier. (",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": "404 Media",
+                  "url": "https://www.404media.co/scientists-discovered-a-mysterious-lost-human-species/",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": ")",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "runs": [
+                {
+                  "text": "Mathematicians spent decades making a sandwich, sort of, and it unlocks a new way to map complex networks.",
+                  "url": "",
+                  "bold": true,
+                  "italic": false
+                },
+                {
+                  "text": " Solving the graph sandwich conjecture gives researchers a way to analyze networks that were nearly impossible to compare together, which matters for everything from biology to social graphs. (",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": "WIRED",
+                  "url": "https://www.wired.com/story/mathematicians-spent-decades-making-a-sandwich-well-sort-of/",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": ")",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "runs": [
+                {
+                  "text": "The Culture",
+                  "url": "",
+                  "bold": true,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "runs": [
+                {
+                  "text": "GTA VI is the year's biggest game, and in single console households it has become a relationship negotiation.",
+                  "url": "",
+                  "bold": true,
+                  "italic": false
+                },
+                {
+                  "text": " While a loud minority calls it a \"cuck simulator,\" real couples are figuring out how to split play time on one PlayStation. What you learn about a person from how they share GTA VI turns out to be a lot. (",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": "404 Media",
+                  "url": "https://www.404media.co/gta-vi-sharing-playstation-console-accounts/",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": ")",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "runs": [
+                {
+                  "text": "Quick Hits & Curiosities",
+                  "url": "",
+                  "bold": true,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "bulleted_list_item",
+              "runs": [
+                {
+                  "text": "Apple's new parental controls in iOS 27 took one WIRED writer two months to set up, even with Apple's help, and he calls the whole thing an absolute bloody nightmare. (",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": "WIRED",
+                  "url": "https://www.wired.com/story/apple-new-ios-parental-controls-nightmare/",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": ")",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "bulleted_list_item",
+              "runs": [
+                {
+                  "text": "Bing Gordon, the former Chief Creative Officer of Electronic Arts and ex Amazon board member, tells Shane Parrish the origin story of Amazon Prime, the principles behind Amazon's success, and lessons David Ogilvy never put in his books. (",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": "Farnam Street",
+                  "url": "https://fs.blog/knowledge-project-podcast/bing-gordon/",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": ")",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                }
+              ]
+            }
+          ],
+          "links": [
+            {
+              "title": "22",
+              "url": "https://www.wired.com/story/swift-saw-the-secrets-of-space-before-falling-to-earth/"
+            },
+            {
+              "title": "24/7",
+              "url": "https://www.404media.co/google-wants-to-make-a-24-7-ai-tv-channel-youll-be-the-main-character/"
+            },
+            {
+              "title": "one-tenth",
+              "url": "https://www.wired.com/story/foshan-china-dupes-furniture/"
+            },
+            {
+              "title": "404 Media",
+              "url": "https://www.404media.co/the-code-is-already-copied-everywhere-the-ai-hacking-tool-causing-havoc-around-the-world-artex-github/"
+            },
+            {
+              "title": "WIRED",
+              "url": "https://www.wired.com/story/a-complete-guide-to-the-global-crackdown-on-meta-smart-glasses/"
+            },
+            {
+              "title": "404 Media",
+              "url": "https://www.404media.co/scientists-discovered-a-mysterious-lost-human-species/"
+            },
+            {
+              "title": "WIRED",
+              "url": "https://www.wired.com/story/mathematicians-spent-decades-making-a-sandwich-well-sort-of/"
+            },
+            {
+              "title": "404 Media",
+              "url": "https://www.404media.co/gta-vi-sharing-playstation-console-accounts/"
+            },
+            {
+              "title": "WIRED",
+              "url": "https://www.wired.com/story/apple-new-ios-parental-controls-nightmare/"
+            },
+            {
+              "title": "Farnam Street",
+              "url": "https://fs.blog/knowledge-project-podcast/bing-gordon/"
+            }
+          ]
+        },
+        "full": {
+          "body": "Sunday, November 29, 2026 - Morning Edition\n\nToday's Numbers\n\n• 22: years the Neil Gehrels Swift Observatory kept watch after launching on a two year mission, catching thousands of gamma-ray bursts and stars being shredded by black holes before it finally burned up in Earth's atmosphere.\n\n• 24/7: Google's plan for an AI TV channel that never stops, with you as the main character.\n\n• one-tenth: the price of the fake luxury furniture flooding social media, shipped straight from the Chinese city where the dupes are made.\n\nQuotes of the Day\n\n• \"It will never get easier. What happens is you handle hard better.\" (Kara Lawson, Duke coach, on growth)\n\n• \"Only those who will risk going too far can possibly find out just how far one can go.\" (T. S. Eliot, on pushing yourself)\n\n• \"There's all kinds of propaganda making people believe that impatience will pay off, but impatience is a sure way to lose money. I've always taken the long view.\" (Joe Rosenfield, investor, on patience)\n\nAI & The Machines\n\nAn AI hacking framework called ARTEX is behind breaches around the world, and the people distributing it talked to 404 Media. Joseph Cox and the team spoke to the distributors of a tool that automates hacking at scale. The code is already copied everywhere, which means stopping the original authors barely matters now. The podcast digs into how the tool spread and why it keeps showing up in breach after breach. (404 Media)\n\nFrom the US to Australia, the backlash against Meta smart glasses is turning into real rules. WIRED mapped the global crackdown as businesses and institutions restrict Ray-Ban Meta specs. The question underneath it all is simple: nobody wants to be filmed by a stranger's glasses without knowing it. (WIRED)\n\nScience & Space\n\nTeeth found in caves in southern China may belong to a human species nobody knew existed. Move over, Neanderthals and Denisovans. The teeth hint that multiple human lineages were wandering around at the same time, and the family tree keeps getting messier. (404 Media)\n\nMathematicians spent decades making a sandwich, sort of, and it unlocks a new way to map complex networks. Solving the graph sandwich conjecture gives researchers a way to analyze networks that were nearly impossible to compare together, which matters for everything from biology to social graphs. (WIRED)\n\nThe Culture\n\nGTA VI is the year's biggest game, and in single console households it has become a relationship negotiation. While a loud minority calls it a \"cuck simulator,\" real couples are figuring out how to split play time on one PlayStation. What you learn about a person from how they share GTA VI turns out to be a lot. (404 Media)\n\nQuick Hits & Curiosities\n\n• Apple's new parental controls in iOS 27 took one WIRED writer two months to set up, even with Apple's help, and he calls the whole thing an absolute bloody nightmare. (WIRED)\n\n• Bing Gordon, the former Chief Creative Officer of Electronic Arts and ex Amazon board member, tells Shane Parrish the origin story of Amazon Prime, the principles behind Amazon's success, and lessons David Ogilvy never put in his books. (Farnam Street)",
+          "blocks": [
+            {
+              "type": "heading_1",
+              "runs": [
+                {
+                  "text": "Sunday, November 29, 2026 - Morning Edition",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "runs": [
+                {
+                  "text": "Today's Numbers",
+                  "url": "",
+                  "bold": true,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "bulleted_list_item",
+              "runs": [
+                {
+                  "text": "22",
+                  "url": "https://www.wired.com/story/swift-saw-the-secrets-of-space-before-falling-to-earth/",
+                  "bold": true,
+                  "italic": false
+                },
+                {
+                  "text": ": years the Neil Gehrels Swift Observatory kept watch after launching on a two year mission, catching thousands of gamma-ray bursts and stars being shredded by black holes before it finally burned up in Earth's atmosphere.",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "bulleted_list_item",
+              "runs": [
+                {
+                  "text": "24/7",
+                  "url": "https://www.404media.co/google-wants-to-make-a-24-7-ai-tv-channel-youll-be-the-main-character/",
+                  "bold": true,
+                  "italic": false
+                },
+                {
+                  "text": ": Google's plan for an AI TV channel that never stops, with you as the main character.",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "bulleted_list_item",
+              "runs": [
+                {
+                  "text": "one-tenth",
+                  "url": "https://www.wired.com/story/foshan-china-dupes-furniture/",
+                  "bold": true,
+                  "italic": false
+                },
+                {
+                  "text": ": the price of the fake luxury furniture flooding social media, shipped straight from the Chinese city where the dupes are made.",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "runs": [
+                {
+                  "text": "Quotes of the Day",
+                  "url": "",
+                  "bold": true,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "bulleted_list_item",
+              "runs": [
+                {
+                  "text": "\"It will never get easier. What happens is you handle hard better.\" (Kara Lawson, Duke coach, on growth)",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "bulleted_list_item",
+              "runs": [
+                {
+                  "text": "\"Only those who will risk going too far can possibly find out just how far one can go.\" (T. S. Eliot, on pushing yourself)",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "bulleted_list_item",
+              "runs": [
+                {
+                  "text": "\"There's all kinds of propaganda making people believe that impatience will pay off, but impatience is a sure way to lose money. I've always taken the long view.\" (Joe Rosenfield, investor, on patience)",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "runs": [
+                {
+                  "text": "AI & The Machines",
+                  "url": "",
+                  "bold": true,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "runs": [
+                {
+                  "text": "An AI hacking framework called ARTEX is behind breaches around the world, and the people distributing it talked to 404 Media.",
+                  "url": "",
+                  "bold": true,
+                  "italic": false
+                },
+                {
+                  "text": " Joseph Cox and the team spoke to the distributors of a tool that automates hacking at scale. The code is already copied everywhere, which means stopping the original authors barely matters now. The podcast digs into how the tool spread and why it keeps showing up in breach after breach. (",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": "404 Media",
+                  "url": "https://www.404media.co/the-code-is-already-copied-everywhere-the-ai-hacking-tool-causing-havoc-around-the-world-artex-github/",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": ")",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "runs": [
+                {
+                  "text": "From the US to Australia, the backlash against Meta smart glasses is turning into real rules.",
+                  "url": "",
+                  "bold": true,
+                  "italic": false
+                },
+                {
+                  "text": " WIRED mapped the global crackdown as businesses and institutions restrict Ray-Ban Meta specs. The question underneath it all is simple: nobody wants to be filmed by a stranger's glasses without knowing it. (",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": "WIRED",
+                  "url": "https://www.wired.com/story/a-complete-guide-to-the-global-crackdown-on-meta-smart-glasses/",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": ")",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "runs": [
+                {
+                  "text": "Science & Space",
+                  "url": "",
+                  "bold": true,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "runs": [
+                {
+                  "text": "Teeth found in caves in southern China may belong to a human species nobody knew existed.",
+                  "url": "",
+                  "bold": true,
+                  "italic": false
+                },
+                {
+                  "text": " Move over, Neanderthals and Denisovans. The teeth hint that multiple human lineages were wandering around at the same time, and the family tree keeps getting messier. (",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": "404 Media",
+                  "url": "https://www.404media.co/scientists-discovered-a-mysterious-lost-human-species/",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": ")",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "runs": [
+                {
+                  "text": "Mathematicians spent decades making a sandwich, sort of, and it unlocks a new way to map complex networks.",
+                  "url": "",
+                  "bold": true,
+                  "italic": false
+                },
+                {
+                  "text": " Solving the graph sandwich conjecture gives researchers a way to analyze networks that were nearly impossible to compare together, which matters for everything from biology to social graphs. (",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": "WIRED",
+                  "url": "https://www.wired.com/story/mathematicians-spent-decades-making-a-sandwich-well-sort-of/",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": ")",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "runs": [
+                {
+                  "text": "The Culture",
+                  "url": "",
+                  "bold": true,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "runs": [
+                {
+                  "text": "GTA VI is the year's biggest game, and in single console households it has become a relationship negotiation.",
+                  "url": "",
+                  "bold": true,
+                  "italic": false
+                },
+                {
+                  "text": " While a loud minority calls it a \"cuck simulator,\" real couples are figuring out how to split play time on one PlayStation. What you learn about a person from how they share GTA VI turns out to be a lot. (",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": "404 Media",
+                  "url": "https://www.404media.co/gta-vi-sharing-playstation-console-accounts/",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": ")",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "runs": [
+                {
+                  "text": "Quick Hits & Curiosities",
+                  "url": "",
+                  "bold": true,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "bulleted_list_item",
+              "runs": [
+                {
+                  "text": "Apple's new parental controls in iOS 27 took one WIRED writer two months to set up, even with Apple's help, and he calls the whole thing an absolute bloody nightmare. (",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": "WIRED",
+                  "url": "https://www.wired.com/story/apple-new-ios-parental-controls-nightmare/",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": ")",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "bulleted_list_item",
+              "runs": [
+                {
+                  "text": "Bing Gordon, the former Chief Creative Officer of Electronic Arts and ex Amazon board member, tells Shane Parrish the origin story of Amazon Prime, the principles behind Amazon's success, and lessons David Ogilvy never put in his books. (",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": "Farnam Street",
+                  "url": "https://fs.blog/knowledge-project-podcast/bing-gordon/",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": ")",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                }
+              ]
+            }
+          ],
+          "links": [
+            {
+              "title": "22",
+              "url": "https://www.wired.com/story/swift-saw-the-secrets-of-space-before-falling-to-earth/"
+            },
+            {
+              "title": "24/7",
+              "url": "https://www.404media.co/google-wants-to-make-a-24-7-ai-tv-channel-youll-be-the-main-character/"
+            },
+            {
+              "title": "one-tenth",
+              "url": "https://www.wired.com/story/foshan-china-dupes-furniture/"
+            },
+            {
+              "title": "404 Media",
+              "url": "https://www.404media.co/the-code-is-already-copied-everywhere-the-ai-hacking-tool-causing-havoc-around-the-world-artex-github/"
+            },
+            {
+              "title": "WIRED",
+              "url": "https://www.wired.com/story/a-complete-guide-to-the-global-crackdown-on-meta-smart-glasses/"
+            },
+            {
+              "title": "404 Media",
+              "url": "https://www.404media.co/scientists-discovered-a-mysterious-lost-human-species/"
+            },
+            {
+              "title": "WIRED",
+              "url": "https://www.wired.com/story/mathematicians-spent-decades-making-a-sandwich-well-sort-of/"
+            },
+            {
+              "title": "404 Media",
+              "url": "https://www.404media.co/gta-vi-sharing-playstation-console-accounts/"
+            },
+            {
+              "title": "WIRED",
+              "url": "https://www.wired.com/story/apple-new-ios-parental-controls-nightmare/"
+            },
+            {
+              "title": "Farnam Street",
+              "url": "https://fs.blog/knowledge-project-podcast/bing-gordon/"
+            }
+          ]
+        }
+      }
     }
   ]
 }
