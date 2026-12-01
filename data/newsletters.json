@@ -366816,6 +366816,509 @@
           ]
         }
       }
+    },
+    {
+      "id": "digest-45d8153c-8a3e-83ef-8e67-819106acb163",
+      "channel": "newsletters",
+      "source": "notion",
+      "kind": "Agent-written digest",
+      "domain": "Daily newsletter digest",
+      "title": "The H200, the Anxiety-Training Car, and a December of Cheese",
+      "url": "",
+      "description": "Today’s inbox had a particular kind of 2026 energy: a chip glut threatening to become a financial weather system, AI quietly serving as someone’s training wheels, and New York preparing to eat 200 pounds of cheese in public. Beneath the noise, there were also books to read, a playlist for getting ol",
+      "body": "Today’s inbox had a particular kind of 2026 energy: a chip glut threatening to become a financial weather system, AI quietly serving as someone’s training wheels, and New York preparing to eat 200 pounds of cheese in public. Beneath the noise, there were also books to read, a playlist for getting older, and one excellent rule for talking to executives: say the important thing, make it matter, then leave.\n\nBest links\n\n• The H200, explained without the leather-jacket mysticism — Why is this interesting? The useful bit is not the geopolitics but the bottleneck: an H200’s 141 GB of fast memory lets it keep more model data close at hand, reducing the time a processor spends waiting. The newsletter’s larger point is sharper: AI’s real contest is not just who builds the cleverest model, but who can afford to run inference for millions of people, every time they ask for a recipe.\n\n• We are living in a golden era of stupid tech advertisements — 404 Media. Samantha Cole’s argument: recent ads from OpenAI, Meta, Ring, and Anthropic keep depicting ordinary people as lazy, helpless, or doomed, accidentally revealing how Silicon Valley imagines its customers. The especially good companion artifact is a report that a loaded Colt pistol was found in a Waymo.\n\n• Rachel Cusk on celebrity as a species, not a roster — Book Gossip. Her theory of the backlash to Life of M is that celebrity has become a kind of generic religion: people want each famous person to remain a singular god, not evidence of a larger human need to worship. Elsewhere in the same issue, National Book Award winner Hannah Lillith Assadi describes fiction as a way of witnessing her father when he could no longer tell his own story.\n\nWorth reading\n\n• The newsletter may not be dying; it may be losing its front door — Platformer. Casey Newton’s more interesting distinction is between the health of individual newsletters and the health of the format as a cultural habit. AI summaries, agent-read inboxes, and Gmail’s prioritization layer could make newsletters less visible even while the best ones remain valuable. This digest is, admittedly, implicated.\n\n• The “Rot-Bomb Bubble” — Where’s Your Ed At. Ed Zitron makes an intentionally maximalist case that the AI boom is a much larger tech-finance dependency chain: hyperscalers, chipmakers, neoclouds, venture capital, and two money-losing labs all leaning on perpetual growth. Take it as a thesis, not a forecast; the memorable question is who is actually paying for all this compute once the circular spending stops looking like demand.\n\n• Baby, I Can Drive My Car — The Republic of Letters. Autumn Widdoes writes about using Tesla’s supervised Full Self-Driving as exposure therapy: first the system handled enough of the driving to calm her nervous system, then she began driving short routes herself. The compelling idea is AI not as a replacement for a skill, but as temporary scaffolding that makes relearning possible.\n\nFood & places\n\n• Dinner tonight: chimichurri meatballs — NYT Cooking. A 35-minute plan: fold parsley, oregano, garlic, red-pepper flakes, red-wine vinegar, and olive oil into the ground-beef mixture, then sear until browned. Serve with couscous, broccoli, roasted peppers, or a kale salad dressed with more sauce.\n\n• The dependable pantry move: chickpeas twelve ways — NYT Cooking. Chickpeas are cheap, adaptable, and apparently the thing you buy while trying to remember whether you already have chickpeas at home.\n\n• A month of excellent New York nonsense — No Sleep Club NYC. The December calendar includes a rare-book fair, a holiday romance-book swap, a Bodega Cats of New York event, a GTA VI Jason Duval lookalike contest, queer line dancing in Queens, and a cheese party involving 200 pounds of cheese. The last one is the clear headline.\n\n• A small drink to put on the winter list — InsideHook IRL. Germany’s Christmas-market answer to eggnog is Eierpunsch: Eierlikör warmed with wine, citrus, and spices. Also filed away: Williamsburg’s Sea Thai closed after a 30-year run, taking a little neighborhood memory with it.\n\nIdeas to steal\n\n• “Be brief. Be brilliant. Be gone.” — Lenny’s Newsletter. For executive communication: lead with the outcome that matters to the executive, widen the frame to include the relevant cross-functional tradeoffs, then stop once the decision is made. For updates, answer three questions in roughly 30 seconds: what changed, why it matters, and what you need.\n\n• Make a birthday playlist for the person you are becoming — The Amplifier. The New York Times assembled nine songs by artists around age 40, from Bonnie Raitt’s “Nick of Time” to Willie Nelson’s “Shotgun Willie,” Beyoncé’s “Cozy,” LCD Soundsystem’s “I Can Change,” and Cat Power’s “Nothin But Time.” The editorial thesis is generous: age can bring clarity, confidence, and less willingness to waste time.\n\n• Take the book quiz, not the personality quiz — Dinner Party, New York Magazine. n+1’s Bookmatch asks questions like whether you would mow with the serfs, unleash the hounds, raid the sherry, or retire to your study, then turns the answers into a reading list. “Retire to your study” is the only serious answer.\n\nOne-liners\n\n• The inbox’s most convincing argument for cultural curation: there is always room for one more odd little event, recipe, essay, or song.\n\n• The inbox’s least convincing argument: that anyone needs another AI-generated report about an AI-generated report.\n\n• Best recurring mood: less optimization, more retired study.",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "runs": [
+            {
+              "text": "Today’s inbox had a particular kind of 2026 energy: a chip glut threatening to become a financial weather system, AI quietly serving as someone’s training wheels, and New York preparing to eat 200 pounds of cheese in public. Beneath the noise, there were also books to read, a playlist for getting older, and one excellent rule for talking to executives: say the important thing, make it matter, then leave.",
+              "url": "",
+              "bold": false,
+              "italic": false
+            }
+          ]
+        },
+        {
+          "type": "heading_2",
+          "runs": [
+            {
+              "text": "Best links",
+              "url": "",
+              "bold": false,
+              "italic": false
+            }
+          ]
+        },
+        {
+          "type": "bulleted_list_item",
+          "runs": [
+            {
+              "text": "The H200, explained without the leather-jacket mysticism — ",
+              "url": "",
+              "bold": true,
+              "italic": false
+            },
+            {
+              "text": "Why is this interesting?",
+              "url": "",
+              "bold": true,
+              "italic": true
+            },
+            {
+              "text": " The useful bit is not the geopolitics but the bottleneck: an H200’s 141 GB of fast memory lets it keep more model data close at hand, reducing the time a processor spends waiting. The newsletter’s larger point is sharper: AI’s real contest is not just who builds the cleverest model, but who can afford to run inference for millions of people, every time they ask for a recipe. ",
+              "url": "",
+              "bold": false,
+              "italic": false
+            }
+          ]
+        },
+        {
+          "type": "bulleted_list_item",
+          "runs": [
+            {
+              "text": "We are living in a golden era of stupid tech advertisements — ",
+              "url": "",
+              "bold": true,
+              "italic": false
+            },
+            {
+              "text": "404 Media",
+              "url": "",
+              "bold": true,
+              "italic": true
+            },
+            {
+              "text": ".",
+              "url": "",
+              "bold": true,
+              "italic": false
+            },
+            {
+              "text": " Samantha Cole’s argument: recent ads from OpenAI, Meta, Ring, and Anthropic keep depicting ordinary people as lazy, helpless, or doomed, accidentally revealing how Silicon Valley imagines its customers. The especially good companion artifact is a report that a loaded Colt pistol was found in a Waymo. ",
+              "url": "",
+              "bold": false,
+              "italic": false
+            }
+          ]
+        },
+        {
+          "type": "bulleted_list_item",
+          "runs": [
+            {
+              "text": "Rachel Cusk on celebrity as a species, not a roster — ",
+              "url": "",
+              "bold": true,
+              "italic": false
+            },
+            {
+              "text": "Book Gossip",
+              "url": "",
+              "bold": true,
+              "italic": true
+            },
+            {
+              "text": ".",
+              "url": "",
+              "bold": true,
+              "italic": false
+            },
+            {
+              "text": " Her theory of the backlash to ",
+              "url": "",
+              "bold": false,
+              "italic": false
+            },
+            {
+              "text": "Life of M",
+              "url": "",
+              "bold": false,
+              "italic": true
+            },
+            {
+              "text": " is that celebrity has become a kind of generic religion: people want each famous person to remain a singular god, not evidence of a larger human need to worship. Elsewhere in the same issue, National Book Award winner Hannah Lillith Assadi describes fiction as a way of witnessing her father when he could no longer tell his own story. ",
+              "url": "",
+              "bold": false,
+              "italic": false
+            }
+          ]
+        },
+        {
+          "type": "heading_2",
+          "runs": [
+            {
+              "text": "Worth reading",
+              "url": "",
+              "bold": false,
+              "italic": false
+            }
+          ]
+        },
+        {
+          "type": "bulleted_list_item",
+          "runs": [
+            {
+              "text": "The newsletter may not be dying; it may be losing its front door — ",
+              "url": "",
+              "bold": true,
+              "italic": false
+            },
+            {
+              "text": "Platformer",
+              "url": "",
+              "bold": true,
+              "italic": true
+            },
+            {
+              "text": ".",
+              "url": "",
+              "bold": true,
+              "italic": false
+            },
+            {
+              "text": " Casey Newton’s more interesting distinction is between the health of individual newsletters and the health of the format as a cultural habit. AI summaries, agent-read inboxes, and Gmail’s prioritization layer could make newsletters less visible even while the best ones remain valuable. This digest is, admittedly, implicated. ",
+              "url": "",
+              "bold": false,
+              "italic": false
+            }
+          ]
+        },
+        {
+          "type": "bulleted_list_item",
+          "runs": [
+            {
+              "text": "The “Rot-Bomb Bubble” — ",
+              "url": "",
+              "bold": true,
+              "italic": false
+            },
+            {
+              "text": "Where’s Your Ed At",
+              "url": "",
+              "bold": true,
+              "italic": true
+            },
+            {
+              "text": ".",
+              "url": "",
+              "bold": true,
+              "italic": false
+            },
+            {
+              "text": " Ed Zitron makes an intentionally maximalist case that the AI boom is a much larger tech-finance dependency chain: hyperscalers, chipmakers, neoclouds, venture capital, and two money-losing labs all leaning on perpetual growth. Take it as a thesis, not a forecast; the memorable question is who is actually paying for all this compute once the circular spending stops looking like demand. ",
+              "url": "",
+              "bold": false,
+              "italic": false
+            }
+          ]
+        },
+        {
+          "type": "bulleted_list_item",
+          "runs": [
+            {
+              "text": "Baby, I Can Drive My Car — ",
+              "url": "",
+              "bold": true,
+              "italic": false
+            },
+            {
+              "text": "The Republic of Letters",
+              "url": "",
+              "bold": true,
+              "italic": true
+            },
+            {
+              "text": ".",
+              "url": "",
+              "bold": true,
+              "italic": false
+            },
+            {
+              "text": " Autumn Widdoes writes about using Tesla’s supervised Full Self-Driving as exposure therapy: first the system handled enough of the driving to calm her nervous system, then she began driving short routes herself. The compelling idea is AI not as a replacement for a skill, but as temporary scaffolding that makes relearning possible. ",
+              "url": "",
+              "bold": false,
+              "italic": false
+            }
+          ]
+        },
+        {
+          "type": "heading_2",
+          "runs": [
+            {
+              "text": "Food & places",
+              "url": "",
+              "bold": false,
+              "italic": false
+            }
+          ]
+        },
+        {
+          "type": "bulleted_list_item",
+          "runs": [
+            {
+              "text": "Dinner tonight: chimichurri meatballs — ",
+              "url": "",
+              "bold": true,
+              "italic": false
+            },
+            {
+              "text": "NYT Cooking",
+              "url": "",
+              "bold": true,
+              "italic": true
+            },
+            {
+              "text": ".",
+              "url": "",
+              "bold": true,
+              "italic": false
+            },
+            {
+              "text": " A 35-minute plan: fold parsley, oregano, garlic, red-pepper flakes, red-wine vinegar, and olive oil into the ground-beef mixture, then sear until browned. Serve with couscous, broccoli, roasted peppers, or a kale salad dressed with more sauce. ",
+              "url": "",
+              "bold": false,
+              "italic": false
+            }
+          ]
+        },
+        {
+          "type": "bulleted_list_item",
+          "runs": [
+            {
+              "text": "The dependable pantry move: chickpeas twelve ways — ",
+              "url": "",
+              "bold": true,
+              "italic": false
+            },
+            {
+              "text": "NYT Cooking",
+              "url": "",
+              "bold": true,
+              "italic": true
+            },
+            {
+              "text": ".",
+              "url": "",
+              "bold": true,
+              "italic": false
+            },
+            {
+              "text": " Chickpeas are cheap, adaptable, and apparently the thing you buy while trying to remember whether you already have chickpeas at home. ",
+              "url": "",
+              "bold": false,
+              "italic": false
+            }
+          ]
+        },
+        {
+          "type": "bulleted_list_item",
+          "runs": [
+            {
+              "text": "A month of excellent New York nonsense — ",
+              "url": "",
+              "bold": true,
+              "italic": false
+            },
+            {
+              "text": "No Sleep Club NYC",
+              "url": "",
+              "bold": true,
+              "italic": true
+            },
+            {
+              "text": ".",
+              "url": "",
+              "bold": true,
+              "italic": false
+            },
+            {
+              "text": " The December calendar includes a rare-book fair, a holiday romance-book swap, a Bodega Cats of New York event, a GTA VI Jason Duval lookalike contest, queer line dancing in Queens, and a cheese party involving 200 pounds of cheese. The last one is the clear headline. ",
+              "url": "",
+              "bold": false,
+              "italic": false
+            }
+          ]
+        },
+        {
+          "type": "bulleted_list_item",
+          "runs": [
+            {
+              "text": "A small drink to put on the winter list — ",
+              "url": "",
+              "bold": true,
+              "italic": false
+            },
+            {
+              "text": "InsideHook IRL",
+              "url": "",
+              "bold": true,
+              "italic": true
+            },
+            {
+              "text": ".",
+              "url": "",
+              "bold": true,
+              "italic": false
+            },
+            {
+              "text": " Germany’s Christmas-market answer to eggnog is Eierpunsch: Eierlikör warmed with wine, citrus, and spices. Also filed away: Williamsburg’s Sea Thai closed after a 30-year run, taking a little neighborhood memory with it. ",
+              "url": "",
+              "bold": false,
+              "italic": false
+            }
+          ]
+        },
+        {
+          "type": "heading_2",
+          "runs": [
+            {
+              "text": "Ideas to steal",
+              "url": "",
+              "bold": false,
+              "italic": false
+            }
+          ]
+        },
+        {
+          "type": "bulleted_list_item",
+          "runs": [
+            {
+              "text": "“Be brief. Be brilliant. Be gone.” — ",
+              "url": "",
+              "bold": true,
+              "italic": false
+            },
+            {
+              "text": "Lenny’s Newsletter",
+              "url": "",
+              "bold": true,
+              "italic": true
+            },
+            {
+              "text": ".",
+              "url": "",
+              "bold": true,
+              "italic": false
+            },
+            {
+              "text": " For executive communication: lead with the outcome that matters to the executive, widen the frame to include the relevant cross-functional tradeoffs, then stop once the decision is made. For updates, answer three questions in roughly 30 seconds: what changed, why it matters, and what you need. ",
+              "url": "",
+              "bold": false,
+              "italic": false
+            }
+          ]
+        },
+        {
+          "type": "bulleted_list_item",
+          "runs": [
+            {
+              "text": "Make a birthday playlist for the person you are becoming — ",
+              "url": "",
+              "bold": true,
+              "italic": false
+            },
+            {
+              "text": "The Amplifier",
+              "url": "",
+              "bold": true,
+              "italic": true
+            },
+            {
+              "text": ".",
+              "url": "",
+              "bold": true,
+              "italic": false
+            },
+            {
+              "text": " The New York Times assembled nine songs by artists around age 40, from Bonnie Raitt’s “Nick of Time” to Willie Nelson’s “Shotgun Willie,” Beyoncé’s “Cozy,” LCD Soundsystem’s “I Can Change,” and Cat Power’s “Nothin But Time.” The editorial thesis is generous: age can bring clarity, confidence, and less willingness to waste time. ",
+              "url": "",
+              "bold": false,
+              "italic": false
+            }
+          ]
+        },
+        {
+          "type": "bulleted_list_item",
+          "runs": [
+            {
+              "text": "Take the book quiz, not the personality quiz — ",
+              "url": "",
+              "bold": true,
+              "italic": false
+            },
+            {
+              "text": "Dinner Party, New York Magazine",
+              "url": "",
+              "bold": true,
+              "italic": true
+            },
+            {
+              "text": ".",
+              "url": "",
+              "bold": true,
+              "italic": false
+            },
+            {
+              "text": " n+1’s Bookmatch asks questions like whether you would mow with the serfs, unleash the hounds, raid the sherry, or retire to your study, then turns the answers into a reading list. “Retire to your study” is the only serious answer. ",
+              "url": "",
+              "bold": false,
+              "italic": false
+            }
+          ]
+        },
+        {
+          "type": "heading_2",
+          "runs": [
+            {
+              "text": "One-liners",
+              "url": "",
+              "bold": false,
+              "italic": false
+            }
+          ]
+        },
+        {
+          "type": "bulleted_list_item",
+          "runs": [
+            {
+              "text": "The inbox’s most convincing argument for cultural curation: there is always room for one more odd little event, recipe, essay, or song.",
+              "url": "",
+              "bold": false,
+              "italic": false
+            }
+          ]
+        },
+        {
+          "type": "bulleted_list_item",
+          "runs": [
+            {
+              "text": "The inbox’s least convincing argument: that anyone needs another AI-generated report about an AI-generated report.",
+              "url": "",
+              "bold": false,
+              "italic": false
+            }
+          ]
+        },
+        {
+          "type": "bulleted_list_item",
+          "runs": [
+            {
+              "text": "Best recurring mood: ",
+              "url": "",
+              "bold": false,
+              "italic": false
+            },
+            {
+              "text": "less optimization, more retired study.",
+              "url": "",
+              "bold": true,
+              "italic": false
+            }
+          ]
+        }
+      ],
+      "publishedAt": "2026-12-01T22:12:00Z",
+      "links": []
     }
   ]
 }
