@@ -368285,6 +368285,2084 @@
       ],
       "publishedAt": "2026-12-01T22:12:00Z",
       "links": []
+    },
+    {
+      "id": "digest-42a8153c-8a3e-813d-8d2b-d9f2785eb77b",
+      "channel": "newsletters",
+      "source": "notion",
+      "kind": "Agent-written digest",
+      "domain": "Daily newsletter digest",
+      "title": "Huang takes the hot seat, buy-once games win, Americas first population drop - Wednesday, December 2, 2026",
+      "url": "",
+      "description": "Wednesday, December 2, 2026 - Morning Edition",
+      "body": "Wednesday, December 2, 2026 - Morning Edition\n\nToday's Numbers\n\n• 6%: Alphabet is down almost 6% this year, its second-worst January to November stretch in a decade, and AI eating into Search is a big part of the story.\n\n• $400,000: what uberwealthy AI workers in San Francisco are paying elite private chefs who can handle their niche diets, including no shrimp for the effective altruists among them.\n\n• 23%: the odds of a government shutdown on December 12, holding steady for weeks and down from around 40% before the election.\n\n• $500 million: what Scopely spent marketing Monopoly Go at launch, nearly twice the reported total budget of Grand Theft Auto 5.\n\nQuotes of the Day\n\n• \"I do not believe that I ever provided sensitive or confidential information about NVIDIA or anything else to Alice Huang\" (Jensen Huang, in prepared remarks to House lawmakers)\n\n• \"Trust the companies that make the games, not the ones that only run the store.\" (Joost van Dreunen, in After Babel)\n\n• \"Wrong opinions and practices gradually yield to fact and argument.\" (John Stuart Mill, quoted in The Argument)\n\nAI & The Machines\n\nAmazon's open-weight Ergo is a homegrown answer to China. Amazon says Ergo is its most capable open-weight AI model to date, giving the US a homegrown open-weight option to compete with Chinese models and proprietary labs. Open-weight means anyone can download and run it, which is why the race matters: whoever ships the best open model sets the defaults for everyone building on top of it. (WIRED)\n\nGoogle wants Search to become your personal knowledge agent. According to a document seen by Business Insider, Google plans to transform Search into a \"personal knowledge agent\" tuned to each person's needs and context, with agentic capabilities built in. The pitch is progress for the individual. The subtext is Google trying to stay the front door to the internet as chatbots take over. (Business Insider)\n\nMoney & Power\n\nJensen Huang took the hot seat in Washington. Nvidia's CEO testified behind closed doors to House lawmakers on Tuesday, telling them he never shared sensitive information with Alice Huang, the woman he had an affair with who US intelligence reportedly believes is a Chinese spy. He also said he did not believe her data center company diverted chips to China, even though Bloomberg tracked a GB300 rack with Megaspeed-linked serial numbers to a Shanghai site. The Commerce Department has since closed a loophole that let American chips be reached remotely by US adversaries. Huang faces the Senate Banking Committee in public on Thursday. (Bloomberg)\n\nAmerica's population is about to shrink for the first time in a century. Brookings researchers estimate the US population will fall in 2026, the first drop in at least a hundred years, driven by the Trump administration's hardline immigration policies as immigrants leave by force and by choice. It is a demographic milestone with huge downstream effects on the workforce, housing, and growth. (Brookings)\n\nThree immigration rulings flew under the radar this week. Federal judges in Florida ordered ICE, again, to hold real bond hearings or let people go. A Ninth Circuit panel ruled Haitians who lost TPS cannot use that lost status to keep deportation cases on hold. And the Fifth Circuit reopened one man's attempt to prove he is a US citizen, while laying out how hard the law makes it to try. (Migrant Insider)\n\nThe Culture\n\nThe safest video games are the ones you buy once. NYU professor Joost van Dreunen argues a game's safety comes down to its business model. Buy-once games like Nintendo titles, Minecraft, Stardew Valley, and Astro Bot have an ending and no store trying to upsell your kid. Free-to-play games are built to keep kids engaged forever and sell them things along the way. The economics are brutal: Roblox took in $4.9 billion in 2025 and has never reported a profit, and when it made age checks mandatory for chat, daily users fell from 144 million to 123 million in six months. (After Babel)\n\nThe foot tattoo is girlhood's first act of rebellion. Hunter Harris makes the case for the small, concealable tattoo a girl gets at 19, a private toe-dip into grown-up decision-making, right next to the emotional support inner-wrist tattoo. It is sweetly desperate to be witnessed and responsibly unguarded at the same time. (Hung Up)\n\nCreeps are using open-source tools to stalk their dates. Tools that once needed tech savvy or a private investigator's budget are now accessible to anyone, and singles are paying the price. What used to be a niche worry is now a normal part of dating. (WIRED)\n\nGiving up on persuasion is cope. Dan Williams argues that writing people off as deluded is a mistake. Roughly 75% of both Republican and Democratic voters view the other side as brainwashed, yet research suggests even people who seem unreachable can be persuaded by the right arguments from sources they trust. Despair about reason, he says, pushes liberals toward illiberal answers like controlling the information environment. (The Argument)\n\nQuick Hits & Curiosities\n\n• A Navy fighter pilot told the Wall Street Journal he was more anxious about forgetting an Uncrustable on a mission than getting shot down by Iran, as the war in Iran strains the sandwich supply aboard a ship in the Arabian Sea. (The Wall Street Journal)\n\n• Waymo is trying to find whoever left a loaded gun inside one of its cars in San Francisco. (404 Media)\n\n• Epitalon, a peptide now available by prescription in the US, traces its roots to a Soviet meat-processing plant. (The New York Times)\n\n• Neuralink got FDA approval to launch the first pivotal trial for an implantable brain-computer interface in the US, widening its lead in the brain implant race. (WIRED)\n\n• Death Valley got more rain yesterday than it normally does in a year, as the storm hitting Southern California shattered the daily rainfall record for the driest place in the US. (WIRED)\n\n• A year after his Olivia Nuzzi series drove a wave of paid subscribers to his Telos Substack, Ryan Lizza has mysteriously vanished. (Status)\n\n• Nvidia announced a GPU system for outer space it plans to launch in partnership with SpaceX next year, one of more than 10 press releases it posted on Tuesday. (Nvidia)",
+      "blocks": [
+        {
+          "type": "heading_1",
+          "runs": [
+            {
+              "text": "Wednesday, December 2, 2026 - Morning Edition",
+              "url": "",
+              "bold": false,
+              "italic": false
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "runs": [
+            {
+              "text": "Today's Numbers",
+              "url": "",
+              "bold": true,
+              "italic": false
+            }
+          ]
+        },
+        {
+          "type": "bulleted_list_item",
+          "runs": [
+            {
+              "text": "6%",
+              "url": "https://www.profgmedia.com/p/how-is-ai-really-impacting-google",
+              "bold": true,
+              "italic": false
+            },
+            {
+              "text": ": Alphabet is down almost 6% this year, its second-worst January to November stretch in a decade, and AI eating into Search is a big part of the story.",
+              "url": "",
+              "bold": false,
+              "italic": false
+            }
+          ]
+        },
+        {
+          "type": "bulleted_list_item",
+          "runs": [
+            {
+              "text": "$400,000",
+              "url": "https://www.piratewires.com/",
+              "bold": true,
+              "italic": false
+            },
+            {
+              "text": ": what uberwealthy AI workers in San Francisco are paying elite private chefs who can handle their niche diets, including no shrimp for the effective altruists among them.",
+              "url": "",
+              "bold": false,
+              "italic": false
+            }
+          ]
+        },
+        {
+          "type": "bulleted_list_item",
+          "runs": [
+            {
+              "text": "23%",
+              "url": "https://sherwood.news/",
+              "bold": true,
+              "italic": false
+            },
+            {
+              "text": ": the odds of a government shutdown on December 12, holding steady for weeks and down from around 40% before the election.",
+              "url": "",
+              "bold": false,
+              "italic": false
+            }
+          ]
+        },
+        {
+          "type": "bulleted_list_item",
+          "runs": [
+            {
+              "text": "$500 million",
+              "url": "https://www.afterbabel.com/p/safe-video-games",
+              "bold": true,
+              "italic": false
+            },
+            {
+              "text": ": what Scopely spent marketing Monopoly Go at launch, nearly twice the reported total budget of Grand Theft Auto 5.",
+              "url": "",
+              "bold": false,
+              "italic": false
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "runs": [
+            {
+              "text": "Quotes of the Day",
+              "url": "",
+              "bold": true,
+              "italic": false
+            }
+          ]
+        },
+        {
+          "type": "bulleted_list_item",
+          "runs": [
+            {
+              "text": "\"I do not believe that I ever provided sensitive or confidential information about NVIDIA or anything else to Alice Huang\"",
+              "url": "https://sherwood.news/",
+              "bold": false,
+              "italic": false
+            },
+            {
+              "text": " (Jensen Huang, in prepared remarks to House lawmakers)",
+              "url": "",
+              "bold": false,
+              "italic": false
+            }
+          ]
+        },
+        {
+          "type": "bulleted_list_item",
+          "runs": [
+            {
+              "text": "\"Trust the companies that make the games, not the ones that only run the store.\"",
+              "url": "https://www.afterbabel.com/p/safe-video-games",
+              "bold": false,
+              "italic": false
+            },
+            {
+              "text": " (Joost van Dreunen, in After Babel)",
+              "url": "",
+              "bold": false,
+              "italic": false
+            }
+          ]
+        },
+        {
+          "type": "bulleted_list_item",
+          "runs": [
+            {
+              "text": "\"Wrong opinions and practices gradually yield to fact and argument.\"",
+              "url": "https://www.theargumentmag.com/p/are-they-deluded-or-are-you-bad-at",
+              "bold": false,
+              "italic": false
+            },
+            {
+              "text": " (John Stuart Mill, quoted in The Argument)",
+              "url": "",
+              "bold": false,
+              "italic": false
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "runs": [
+            {
+              "text": "AI & The Machines",
+              "url": "",
+              "bold": true,
+              "italic": false
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "runs": [
+            {
+              "text": "Amazon's open-weight Ergo is a homegrown answer to China.",
+              "url": "",
+              "bold": true,
+              "italic": false
+            },
+            {
+              "text": " Amazon says Ergo is its most capable open-weight AI model to date, giving the US a homegrown open-weight option to compete with Chinese models and proprietary labs. Open-weight means anyone can download and run it, which is why the race matters: whoever ships the best open model sets the defaults for everyone building on top of it. (",
+              "url": "",
+              "bold": false,
+              "italic": false
+            },
+            {
+              "text": "WIRED",
+              "url": "https://www.wired.com/",
+              "bold": false,
+              "italic": false
+            },
+            {
+              "text": ")",
+              "url": "",
+              "bold": false,
+              "italic": false
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "runs": [
+            {
+              "text": "Google wants Search to become your personal knowledge agent.",
+              "url": "",
+              "bold": true,
+              "italic": false
+            },
+            {
+              "text": " According to a document seen by Business Insider, Google plans to transform Search into a \"personal knowledge agent\" tuned to each person's needs and context, with agentic capabilities built in. The pitch is progress for the individual. The subtext is Google trying to stay the front door to the internet as chatbots take over. (",
+              "url": "",
+              "bold": false,
+              "italic": false
+            },
+            {
+              "text": "Business Insider",
+              "url": "https://www.businessinsider.com/google-search-ai-personal-knowledge-agent-vision-2026-11",
+              "bold": false,
+              "italic": false
+            },
+            {
+              "text": ")",
+              "url": "",
+              "bold": false,
+              "italic": false
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "runs": [
+            {
+              "text": "Money & Power",
+              "url": "",
+              "bold": true,
+              "italic": false
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "runs": [
+            {
+              "text": "Jensen Huang took the hot seat in Washington.",
+              "url": "",
+              "bold": true,
+              "italic": false
+            },
+            {
+              "text": " Nvidia's CEO testified behind closed doors to House lawmakers on Tuesday, telling them he never shared sensitive information with Alice Huang, the woman he had an affair with who US intelligence reportedly believes is a Chinese spy. He also said he did not believe her data center company diverted chips to China, even though Bloomberg tracked a GB300 rack with Megaspeed-linked serial numbers to a Shanghai site. The Commerce Department has since closed a loophole that let American chips be reached remotely by US adversaries. Huang faces the Senate Banking Committee in public on Thursday. (",
+              "url": "",
+              "bold": false,
+              "italic": false
+            },
+            {
+              "text": "Bloomberg",
+              "url": "https://www.bloomberg.com/news/articles/2026-11-27/nvidia-blackwell-chips-turn-up-at-china-site-tied-to-alice-huang",
+              "bold": false,
+              "italic": false
+            },
+            {
+              "text": ")",
+              "url": "",
+              "bold": false,
+              "italic": false
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "runs": [
+            {
+              "text": "America's population is about to shrink for the first time in a century.",
+              "url": "",
+              "bold": true,
+              "italic": false
+            },
+            {
+              "text": " Brookings researchers estimate the US population will fall in 2026, the first drop in at least a hundred years, driven by the Trump administration's hardline immigration policies as immigrants leave by force and by choice. It is a demographic milestone with huge downstream effects on the workforce, housing, and growth. (",
+              "url": "",
+              "bold": false,
+              "italic": false
+            },
+            {
+              "text": "Brookings",
+              "url": "https://www.brookings.edu/articles/macroeconomic-implications-of-immigration-flows-2025-2028-december-2026-update/",
+              "bold": false,
+              "italic": false
+            },
+            {
+              "text": ")",
+              "url": "",
+              "bold": false,
+              "italic": false
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "runs": [
+            {
+              "text": "Three immigration rulings flew under the radar this week.",
+              "url": "",
+              "bold": true,
+              "italic": false
+            },
+            {
+              "text": " Federal judges in Florida ordered ICE, again, to hold real bond hearings or let people go. A Ninth Circuit panel ruled Haitians who lost TPS cannot use that lost status to keep deportation cases on hold. And the Fifth Circuit reopened one man's attempt to prove he is a US citizen, while laying out how hard the law makes it to try. (",
+              "url": "",
+              "bold": false,
+              "italic": false
+            },
+            {
+              "text": "Migrant Insider",
+              "url": "https://migrantinsider.com/p/three-immigration-scoops-everyone",
+              "bold": false,
+              "italic": false
+            },
+            {
+              "text": ")",
+              "url": "",
+              "bold": false,
+              "italic": false
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "runs": [
+            {
+              "text": "The Culture",
+              "url": "",
+              "bold": true,
+              "italic": false
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "runs": [
+            {
+              "text": "The safest video games are the ones you buy once.",
+              "url": "",
+              "bold": true,
+              "italic": false
+            },
+            {
+              "text": " NYU professor Joost van Dreunen argues a game's safety comes down to its business model. Buy-once games like Nintendo titles, Minecraft, Stardew Valley, and Astro Bot have an ending and no store trying to upsell your kid. Free-to-play games are built to keep kids engaged forever and sell them things along the way. The economics are brutal: Roblox took in $4.9 billion in 2025 and has never reported a profit, and when it made age checks mandatory for chat, daily users fell from 144 million to 123 million in six months. (",
+              "url": "",
+              "bold": false,
+              "italic": false
+            },
+            {
+              "text": "After Babel",
+              "url": "https://www.afterbabel.com/p/safe-video-games",
+              "bold": false,
+              "italic": false
+            },
+            {
+              "text": ")",
+              "url": "",
+              "bold": false,
+              "italic": false
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "runs": [
+            {
+              "text": "The foot tattoo is girlhood's first act of rebellion.",
+              "url": "",
+              "bold": true,
+              "italic": false
+            },
+            {
+              "text": " Hunter Harris makes the case for the small, concealable tattoo a girl gets at 19, a private toe-dip into grown-up decision-making, right next to the emotional support inner-wrist tattoo. It is sweetly desperate to be witnessed and responsibly unguarded at the same time. (",
+              "url": "",
+              "bold": false,
+              "italic": false
+            },
+            {
+              "text": "Hung Up",
+              "url": "https://hunterharris.substack.com/p/foot-tattoo-ideas-ode",
+              "bold": false,
+              "italic": false
+            },
+            {
+              "text": ")",
+              "url": "",
+              "bold": false,
+              "italic": false
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "runs": [
+            {
+              "text": "Creeps are using open-source tools to stalk their dates.",
+              "url": "",
+              "bold": true,
+              "italic": false
+            },
+            {
+              "text": " Tools that once needed tech savvy or a private investigator's budget are now accessible to anyone, and singles are paying the price. What used to be a niche worry is now a normal part of dating. (",
+              "url": "",
+              "bold": false,
+              "italic": false
+            },
+            {
+              "text": "WIRED",
+              "url": "https://www.wired.com/",
+              "bold": false,
+              "italic": false
+            },
+            {
+              "text": ")",
+              "url": "",
+              "bold": false,
+              "italic": false
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "runs": [
+            {
+              "text": "Giving up on persuasion is cope.",
+              "url": "",
+              "bold": true,
+              "italic": false
+            },
+            {
+              "text": " Dan Williams argues that writing people off as deluded is a mistake. Roughly 75% of both Republican and Democratic voters view the other side as brainwashed, yet research suggests even people who seem unreachable can be persuaded by the right arguments from sources they trust. Despair about reason, he says, pushes liberals toward illiberal answers like controlling the information environment. (",
+              "url": "",
+              "bold": false,
+              "italic": false
+            },
+            {
+              "text": "The Argument",
+              "url": "https://www.theargumentmag.com/p/are-they-deluded-or-are-you-bad-at",
+              "bold": false,
+              "italic": false
+            },
+            {
+              "text": ")",
+              "url": "",
+              "bold": false,
+              "italic": false
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "runs": [
+            {
+              "text": "Quick Hits & Curiosities",
+              "url": "",
+              "bold": true,
+              "italic": false
+            }
+          ]
+        },
+        {
+          "type": "bulleted_list_item",
+          "runs": [
+            {
+              "text": "A Navy fighter pilot told the Wall Street Journal he was more anxious about forgetting an Uncrustable on a mission than getting shot down by Iran, as the war in Iran strains the sandwich supply aboard a ship in the Arabian Sea. (",
+              "url": "",
+              "bold": false,
+              "italic": false
+            },
+            {
+              "text": "The Wall Street Journal",
+              "url": "https://www.wsj.com/lifestyle/workplace/us-navy-uncrustables-smuckers-aircraft-carrier-04fa4784",
+              "bold": false,
+              "italic": false
+            },
+            {
+              "text": ")",
+              "url": "",
+              "bold": false,
+              "italic": false
+            }
+          ]
+        },
+        {
+          "type": "bulleted_list_item",
+          "runs": [
+            {
+              "text": "Waymo is trying to find whoever left a loaded gun inside one of its cars in San Francisco. (",
+              "url": "",
+              "bold": false,
+              "italic": false
+            },
+            {
+              "text": "404 Media",
+              "url": "https://www.404media.co/waymo-is-trying-to-find-whoever-left-a-loaded-gun-in-one-of-its-cars/",
+              "bold": false,
+              "italic": false
+            },
+            {
+              "text": ")",
+              "url": "",
+              "bold": false,
+              "italic": false
+            }
+          ]
+        },
+        {
+          "type": "bulleted_list_item",
+          "runs": [
+            {
+              "text": "Epitalon, a peptide now available by prescription in the US, traces its roots to a Soviet meat-processing plant. (",
+              "url": "",
+              "bold": false,
+              "italic": false
+            },
+            {
+              "text": "The New York Times",
+              "url": "https://www.nytimes.com/2026/11/28/science/epitalon-peptide-soviet-history.html",
+              "bold": false,
+              "italic": false
+            },
+            {
+              "text": ")",
+              "url": "",
+              "bold": false,
+              "italic": false
+            }
+          ]
+        },
+        {
+          "type": "bulleted_list_item",
+          "runs": [
+            {
+              "text": "Neuralink got FDA approval to launch the first pivotal trial for an implantable brain-computer interface in the US, widening its lead in the brain implant race. (",
+              "url": "",
+              "bold": false,
+              "italic": false
+            },
+            {
+              "text": "WIRED",
+              "url": "https://www.wired.com/",
+              "bold": false,
+              "italic": false
+            },
+            {
+              "text": ")",
+              "url": "",
+              "bold": false,
+              "italic": false
+            }
+          ]
+        },
+        {
+          "type": "bulleted_list_item",
+          "runs": [
+            {
+              "text": "Death Valley got more rain yesterday than it normally does in a year, as the storm hitting Southern California shattered the daily rainfall record for the driest place in the US. (",
+              "url": "",
+              "bold": false,
+              "italic": false
+            },
+            {
+              "text": "WIRED",
+              "url": "https://www.wired.com/",
+              "bold": false,
+              "italic": false
+            },
+            {
+              "text": ")",
+              "url": "",
+              "bold": false,
+              "italic": false
+            }
+          ]
+        },
+        {
+          "type": "bulleted_list_item",
+          "runs": [
+            {
+              "text": "A year after his Olivia Nuzzi series drove a wave of paid subscribers to his Telos Substack, Ryan Lizza has mysteriously vanished. (",
+              "url": "",
+              "bold": false,
+              "italic": false
+            },
+            {
+              "text": "Status",
+              "url": "https://www.status.news/",
+              "bold": false,
+              "italic": false
+            },
+            {
+              "text": ")",
+              "url": "",
+              "bold": false,
+              "italic": false
+            }
+          ]
+        },
+        {
+          "type": "bulleted_list_item",
+          "runs": [
+            {
+              "text": "Nvidia announced a GPU system for outer space it plans to launch in partnership with SpaceX next year, one of more than 10 press releases it posted on Tuesday. (",
+              "url": "",
+              "bold": false,
+              "italic": false
+            },
+            {
+              "text": "Nvidia",
+              "url": "https://nvidianews.nvidia.com/news/nvidia-launches-vera-rubin-nvl72-space-computing-platform-in-partnership-with-spacex",
+              "bold": false,
+              "italic": false
+            },
+            {
+              "text": ")",
+              "url": "",
+              "bold": false,
+              "italic": false
+            }
+          ]
+        }
+      ],
+      "publishedAt": "2026-12-02T13:01:00Z",
+      "links": [
+        {
+          "title": "6%",
+          "url": "https://www.profgmedia.com/p/how-is-ai-really-impacting-google"
+        },
+        {
+          "title": "$400,000",
+          "url": "https://www.piratewires.com/"
+        },
+        {
+          "title": "\"I do not believe that I ever provided sensitive or confidential information about NVIDIA or anything else to Alice Huang\"",
+          "url": "https://sherwood.news/"
+        },
+        {
+          "title": "After Babel",
+          "url": "https://www.afterbabel.com/p/safe-video-games"
+        },
+        {
+          "title": "The Argument",
+          "url": "https://www.theargumentmag.com/p/are-they-deluded-or-are-you-bad-at"
+        },
+        {
+          "title": "WIRED",
+          "url": "https://www.wired.com/"
+        },
+        {
+          "title": "Business Insider",
+          "url": "https://www.businessinsider.com/google-search-ai-personal-knowledge-agent-vision-2026-11"
+        },
+        {
+          "title": "Bloomberg",
+          "url": "https://www.bloomberg.com/news/articles/2026-11-27/nvidia-blackwell-chips-turn-up-at-china-site-tied-to-alice-huang"
+        },
+        {
+          "title": "Brookings",
+          "url": "https://www.brookings.edu/articles/macroeconomic-implications-of-immigration-flows-2025-2028-december-2026-update/"
+        },
+        {
+          "title": "Migrant Insider",
+          "url": "https://migrantinsider.com/p/three-immigration-scoops-everyone"
+        },
+        {
+          "title": "Hung Up",
+          "url": "https://hunterharris.substack.com/p/foot-tattoo-ideas-ode"
+        },
+        {
+          "title": "The Wall Street Journal",
+          "url": "https://www.wsj.com/lifestyle/workplace/us-navy-uncrustables-smuckers-aircraft-carrier-04fa4784"
+        },
+        {
+          "title": "404 Media",
+          "url": "https://www.404media.co/waymo-is-trying-to-find-whoever-left-a-loaded-gun-in-one-of-its-cars/"
+        },
+        {
+          "title": "The New York Times",
+          "url": "https://www.nytimes.com/2026/11/28/science/epitalon-peptide-soviet-history.html"
+        },
+        {
+          "title": "Status",
+          "url": "https://www.status.news/"
+        },
+        {
+          "title": "Nvidia",
+          "url": "https://nvidianews.nvidia.com/news/nvidia-launches-vera-rubin-nvl72-space-computing-platform-in-partnership-with-spacex"
+        }
+      ],
+      "versions": {
+        "morning": {
+          "body": "Wednesday, December 2, 2026 - Morning Edition\n\nToday's Numbers\n\n• 6%: Alphabet is down almost 6% this year, its second-worst January to November stretch in a decade, and AI eating into Search is a big part of the story.\n\n• $400,000: what uberwealthy AI workers in San Francisco are paying elite private chefs who can handle their niche diets, including no shrimp for the effective altruists among them.\n\n• 23%: the odds of a government shutdown on December 12, holding steady for weeks and down from around 40% before the election.\n\n• $500 million: what Scopely spent marketing Monopoly Go at launch, nearly twice the reported total budget of Grand Theft Auto 5.\n\nQuotes of the Day\n\n• \"I do not believe that I ever provided sensitive or confidential information about NVIDIA or anything else to Alice Huang\" (Jensen Huang, in prepared remarks to House lawmakers)\n\n• \"Trust the companies that make the games, not the ones that only run the store.\" (Joost van Dreunen, in After Babel)\n\n• \"Wrong opinions and practices gradually yield to fact and argument.\" (John Stuart Mill, quoted in The Argument)\n\nAI & The Machines\n\nAmazon's open-weight Ergo is a homegrown answer to China. Amazon says Ergo is its most capable open-weight AI model to date, giving the US a homegrown open-weight option to compete with Chinese models and proprietary labs. Open-weight means anyone can download and run it, which is why the race matters: whoever ships the best open model sets the defaults for everyone building on top of it. (WIRED)\n\nGoogle wants Search to become your personal knowledge agent. According to a document seen by Business Insider, Google plans to transform Search into a \"personal knowledge agent\" tuned to each person's needs and context, with agentic capabilities built in. The pitch is progress for the individual. The subtext is Google trying to stay the front door to the internet as chatbots take over. (Business Insider)\n\nMoney & Power\n\nJensen Huang took the hot seat in Washington. Nvidia's CEO testified behind closed doors to House lawmakers on Tuesday, telling them he never shared sensitive information with Alice Huang, the woman he had an affair with who US intelligence reportedly believes is a Chinese spy. He also said he did not believe her data center company diverted chips to China, even though Bloomberg tracked a GB300 rack with Megaspeed-linked serial numbers to a Shanghai site. The Commerce Department has since closed a loophole that let American chips be reached remotely by US adversaries. Huang faces the Senate Banking Committee in public on Thursday. (Bloomberg)\n\nAmerica's population is about to shrink for the first time in a century. Brookings researchers estimate the US population will fall in 2026, the first drop in at least a hundred years, driven by the Trump administration's hardline immigration policies as immigrants leave by force and by choice. It is a demographic milestone with huge downstream effects on the workforce, housing, and growth. (Brookings)\n\nThree immigration rulings flew under the radar this week. Federal judges in Florida ordered ICE, again, to hold real bond hearings or let people go. A Ninth Circuit panel ruled Haitians who lost TPS cannot use that lost status to keep deportation cases on hold. And the Fifth Circuit reopened one man's attempt to prove he is a US citizen, while laying out how hard the law makes it to try. (Migrant Insider)\n\nThe Culture\n\nThe safest video games are the ones you buy once. NYU professor Joost van Dreunen argues a game's safety comes down to its business model. Buy-once games like Nintendo titles, Minecraft, Stardew Valley, and Astro Bot have an ending and no store trying to upsell your kid. Free-to-play games are built to keep kids engaged forever and sell them things along the way. The economics are brutal: Roblox took in $4.9 billion in 2025 and has never reported a profit, and when it made age checks mandatory for chat, daily users fell from 144 million to 123 million in six months. (After Babel)\n\nThe foot tattoo is girlhood's first act of rebellion. Hunter Harris makes the case for the small, concealable tattoo a girl gets at 19, a private toe-dip into grown-up decision-making, right next to the emotional support inner-wrist tattoo. It is sweetly desperate to be witnessed and responsibly unguarded at the same time. (Hung Up)\n\nCreeps are using open-source tools to stalk their dates. Tools that once needed tech savvy or a private investigator's budget are now accessible to anyone, and singles are paying the price. What used to be a niche worry is now a normal part of dating. (WIRED)\n\nGiving up on persuasion is cope. Dan Williams argues that writing people off as deluded is a mistake. Roughly 75% of both Republican and Democratic voters view the other side as brainwashed, yet research suggests even people who seem unreachable can be persuaded by the right arguments from sources they trust. Despair about reason, he says, pushes liberals toward illiberal answers like controlling the information environment. (The Argument)\n\nQuick Hits & Curiosities\n\n• A Navy fighter pilot told the Wall Street Journal he was more anxious about forgetting an Uncrustable on a mission than getting shot down by Iran, as the war in Iran strains the sandwich supply aboard a ship in the Arabian Sea. (The Wall Street Journal)\n\n• Waymo is trying to find whoever left a loaded gun inside one of its cars in San Francisco. (404 Media)\n\n• Epitalon, a peptide now available by prescription in the US, traces its roots to a Soviet meat-processing plant. (The New York Times)\n\n• Neuralink got FDA approval to launch the first pivotal trial for an implantable brain-computer interface in the US, widening its lead in the brain implant race. (WIRED)\n\n• Death Valley got more rain yesterday than it normally does in a year, as the storm hitting Southern California shattered the daily rainfall record for the driest place in the US. (WIRED)\n\n• A year after his Olivia Nuzzi series drove a wave of paid subscribers to his Telos Substack, Ryan Lizza has mysteriously vanished. (Status)\n\n• Nvidia announced a GPU system for outer space it plans to launch in partnership with SpaceX next year, one of more than 10 press releases it posted on Tuesday. (Nvidia)",
+          "blocks": [
+            {
+              "type": "heading_1",
+              "runs": [
+                {
+                  "text": "Wednesday, December 2, 2026 - Morning Edition",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "runs": [
+                {
+                  "text": "Today's Numbers",
+                  "url": "",
+                  "bold": true,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "bulleted_list_item",
+              "runs": [
+                {
+                  "text": "6%",
+                  "url": "https://www.profgmedia.com/p/how-is-ai-really-impacting-google",
+                  "bold": true,
+                  "italic": false
+                },
+                {
+                  "text": ": Alphabet is down almost 6% this year, its second-worst January to November stretch in a decade, and AI eating into Search is a big part of the story.",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "bulleted_list_item",
+              "runs": [
+                {
+                  "text": "$400,000",
+                  "url": "https://www.piratewires.com/",
+                  "bold": true,
+                  "italic": false
+                },
+                {
+                  "text": ": what uberwealthy AI workers in San Francisco are paying elite private chefs who can handle their niche diets, including no shrimp for the effective altruists among them.",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "bulleted_list_item",
+              "runs": [
+                {
+                  "text": "23%",
+                  "url": "https://sherwood.news/",
+                  "bold": true,
+                  "italic": false
+                },
+                {
+                  "text": ": the odds of a government shutdown on December 12, holding steady for weeks and down from around 40% before the election.",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "bulleted_list_item",
+              "runs": [
+                {
+                  "text": "$500 million",
+                  "url": "https://www.afterbabel.com/p/safe-video-games",
+                  "bold": true,
+                  "italic": false
+                },
+                {
+                  "text": ": what Scopely spent marketing Monopoly Go at launch, nearly twice the reported total budget of Grand Theft Auto 5.",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "runs": [
+                {
+                  "text": "Quotes of the Day",
+                  "url": "",
+                  "bold": true,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "bulleted_list_item",
+              "runs": [
+                {
+                  "text": "\"I do not believe that I ever provided sensitive or confidential information about NVIDIA or anything else to Alice Huang\"",
+                  "url": "https://sherwood.news/",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": " (Jensen Huang, in prepared remarks to House lawmakers)",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "bulleted_list_item",
+              "runs": [
+                {
+                  "text": "\"Trust the companies that make the games, not the ones that only run the store.\"",
+                  "url": "https://www.afterbabel.com/p/safe-video-games",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": " (Joost van Dreunen, in After Babel)",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "bulleted_list_item",
+              "runs": [
+                {
+                  "text": "\"Wrong opinions and practices gradually yield to fact and argument.\"",
+                  "url": "https://www.theargumentmag.com/p/are-they-deluded-or-are-you-bad-at",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": " (John Stuart Mill, quoted in The Argument)",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "runs": [
+                {
+                  "text": "AI & The Machines",
+                  "url": "",
+                  "bold": true,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "runs": [
+                {
+                  "text": "Amazon's open-weight Ergo is a homegrown answer to China.",
+                  "url": "",
+                  "bold": true,
+                  "italic": false
+                },
+                {
+                  "text": " Amazon says Ergo is its most capable open-weight AI model to date, giving the US a homegrown open-weight option to compete with Chinese models and proprietary labs. Open-weight means anyone can download and run it, which is why the race matters: whoever ships the best open model sets the defaults for everyone building on top of it. (",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": "WIRED",
+                  "url": "https://www.wired.com/",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": ")",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "runs": [
+                {
+                  "text": "Google wants Search to become your personal knowledge agent.",
+                  "url": "",
+                  "bold": true,
+                  "italic": false
+                },
+                {
+                  "text": " According to a document seen by Business Insider, Google plans to transform Search into a \"personal knowledge agent\" tuned to each person's needs and context, with agentic capabilities built in. The pitch is progress for the individual. The subtext is Google trying to stay the front door to the internet as chatbots take over. (",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": "Business Insider",
+                  "url": "https://www.businessinsider.com/google-search-ai-personal-knowledge-agent-vision-2026-11",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": ")",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "runs": [
+                {
+                  "text": "Money & Power",
+                  "url": "",
+                  "bold": true,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "runs": [
+                {
+                  "text": "Jensen Huang took the hot seat in Washington.",
+                  "url": "",
+                  "bold": true,
+                  "italic": false
+                },
+                {
+                  "text": " Nvidia's CEO testified behind closed doors to House lawmakers on Tuesday, telling them he never shared sensitive information with Alice Huang, the woman he had an affair with who US intelligence reportedly believes is a Chinese spy. He also said he did not believe her data center company diverted chips to China, even though Bloomberg tracked a GB300 rack with Megaspeed-linked serial numbers to a Shanghai site. The Commerce Department has since closed a loophole that let American chips be reached remotely by US adversaries. Huang faces the Senate Banking Committee in public on Thursday. (",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": "Bloomberg",
+                  "url": "https://www.bloomberg.com/news/articles/2026-11-27/nvidia-blackwell-chips-turn-up-at-china-site-tied-to-alice-huang",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": ")",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "runs": [
+                {
+                  "text": "America's population is about to shrink for the first time in a century.",
+                  "url": "",
+                  "bold": true,
+                  "italic": false
+                },
+                {
+                  "text": " Brookings researchers estimate the US population will fall in 2026, the first drop in at least a hundred years, driven by the Trump administration's hardline immigration policies as immigrants leave by force and by choice. It is a demographic milestone with huge downstream effects on the workforce, housing, and growth. (",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": "Brookings",
+                  "url": "https://www.brookings.edu/articles/macroeconomic-implications-of-immigration-flows-2025-2028-december-2026-update/",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": ")",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "runs": [
+                {
+                  "text": "Three immigration rulings flew under the radar this week.",
+                  "url": "",
+                  "bold": true,
+                  "italic": false
+                },
+                {
+                  "text": " Federal judges in Florida ordered ICE, again, to hold real bond hearings or let people go. A Ninth Circuit panel ruled Haitians who lost TPS cannot use that lost status to keep deportation cases on hold. And the Fifth Circuit reopened one man's attempt to prove he is a US citizen, while laying out how hard the law makes it to try. (",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": "Migrant Insider",
+                  "url": "https://migrantinsider.com/p/three-immigration-scoops-everyone",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": ")",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "runs": [
+                {
+                  "text": "The Culture",
+                  "url": "",
+                  "bold": true,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "runs": [
+                {
+                  "text": "The safest video games are the ones you buy once.",
+                  "url": "",
+                  "bold": true,
+                  "italic": false
+                },
+                {
+                  "text": " NYU professor Joost van Dreunen argues a game's safety comes down to its business model. Buy-once games like Nintendo titles, Minecraft, Stardew Valley, and Astro Bot have an ending and no store trying to upsell your kid. Free-to-play games are built to keep kids engaged forever and sell them things along the way. The economics are brutal: Roblox took in $4.9 billion in 2025 and has never reported a profit, and when it made age checks mandatory for chat, daily users fell from 144 million to 123 million in six months. (",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": "After Babel",
+                  "url": "https://www.afterbabel.com/p/safe-video-games",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": ")",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "runs": [
+                {
+                  "text": "The foot tattoo is girlhood's first act of rebellion.",
+                  "url": "",
+                  "bold": true,
+                  "italic": false
+                },
+                {
+                  "text": " Hunter Harris makes the case for the small, concealable tattoo a girl gets at 19, a private toe-dip into grown-up decision-making, right next to the emotional support inner-wrist tattoo. It is sweetly desperate to be witnessed and responsibly unguarded at the same time. (",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": "Hung Up",
+                  "url": "https://hunterharris.substack.com/p/foot-tattoo-ideas-ode",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": ")",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "runs": [
+                {
+                  "text": "Creeps are using open-source tools to stalk their dates.",
+                  "url": "",
+                  "bold": true,
+                  "italic": false
+                },
+                {
+                  "text": " Tools that once needed tech savvy or a private investigator's budget are now accessible to anyone, and singles are paying the price. What used to be a niche worry is now a normal part of dating. (",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": "WIRED",
+                  "url": "https://www.wired.com/",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": ")",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "runs": [
+                {
+                  "text": "Giving up on persuasion is cope.",
+                  "url": "",
+                  "bold": true,
+                  "italic": false
+                },
+                {
+                  "text": " Dan Williams argues that writing people off as deluded is a mistake. Roughly 75% of both Republican and Democratic voters view the other side as brainwashed, yet research suggests even people who seem unreachable can be persuaded by the right arguments from sources they trust. Despair about reason, he says, pushes liberals toward illiberal answers like controlling the information environment. (",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": "The Argument",
+                  "url": "https://www.theargumentmag.com/p/are-they-deluded-or-are-you-bad-at",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": ")",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "runs": [
+                {
+                  "text": "Quick Hits & Curiosities",
+                  "url": "",
+                  "bold": true,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "bulleted_list_item",
+              "runs": [
+                {
+                  "text": "A Navy fighter pilot told the Wall Street Journal he was more anxious about forgetting an Uncrustable on a mission than getting shot down by Iran, as the war in Iran strains the sandwich supply aboard a ship in the Arabian Sea. (",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": "The Wall Street Journal",
+                  "url": "https://www.wsj.com/lifestyle/workplace/us-navy-uncrustables-smuckers-aircraft-carrier-04fa4784",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": ")",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "bulleted_list_item",
+              "runs": [
+                {
+                  "text": "Waymo is trying to find whoever left a loaded gun inside one of its cars in San Francisco. (",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": "404 Media",
+                  "url": "https://www.404media.co/waymo-is-trying-to-find-whoever-left-a-loaded-gun-in-one-of-its-cars/",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": ")",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "bulleted_list_item",
+              "runs": [
+                {
+                  "text": "Epitalon, a peptide now available by prescription in the US, traces its roots to a Soviet meat-processing plant. (",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": "The New York Times",
+                  "url": "https://www.nytimes.com/2026/11/28/science/epitalon-peptide-soviet-history.html",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": ")",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "bulleted_list_item",
+              "runs": [
+                {
+                  "text": "Neuralink got FDA approval to launch the first pivotal trial for an implantable brain-computer interface in the US, widening its lead in the brain implant race. (",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": "WIRED",
+                  "url": "https://www.wired.com/",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": ")",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "bulleted_list_item",
+              "runs": [
+                {
+                  "text": "Death Valley got more rain yesterday than it normally does in a year, as the storm hitting Southern California shattered the daily rainfall record for the driest place in the US. (",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": "WIRED",
+                  "url": "https://www.wired.com/",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": ")",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "bulleted_list_item",
+              "runs": [
+                {
+                  "text": "A year after his Olivia Nuzzi series drove a wave of paid subscribers to his Telos Substack, Ryan Lizza has mysteriously vanished. (",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": "Status",
+                  "url": "https://www.status.news/",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": ")",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "bulleted_list_item",
+              "runs": [
+                {
+                  "text": "Nvidia announced a GPU system for outer space it plans to launch in partnership with SpaceX next year, one of more than 10 press releases it posted on Tuesday. (",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": "Nvidia",
+                  "url": "https://nvidianews.nvidia.com/news/nvidia-launches-vera-rubin-nvl72-space-computing-platform-in-partnership-with-spacex",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": ")",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                }
+              ]
+            }
+          ],
+          "links": [
+            {
+              "title": "6%",
+              "url": "https://www.profgmedia.com/p/how-is-ai-really-impacting-google"
+            },
+            {
+              "title": "$400,000",
+              "url": "https://www.piratewires.com/"
+            },
+            {
+              "title": "\"I do not believe that I ever provided sensitive or confidential information about NVIDIA or anything else to Alice Huang\"",
+              "url": "https://sherwood.news/"
+            },
+            {
+              "title": "After Babel",
+              "url": "https://www.afterbabel.com/p/safe-video-games"
+            },
+            {
+              "title": "The Argument",
+              "url": "https://www.theargumentmag.com/p/are-they-deluded-or-are-you-bad-at"
+            },
+            {
+              "title": "WIRED",
+              "url": "https://www.wired.com/"
+            },
+            {
+              "title": "Business Insider",
+              "url": "https://www.businessinsider.com/google-search-ai-personal-knowledge-agent-vision-2026-11"
+            },
+            {
+              "title": "Bloomberg",
+              "url": "https://www.bloomberg.com/news/articles/2026-11-27/nvidia-blackwell-chips-turn-up-at-china-site-tied-to-alice-huang"
+            },
+            {
+              "title": "Brookings",
+              "url": "https://www.brookings.edu/articles/macroeconomic-implications-of-immigration-flows-2025-2028-december-2026-update/"
+            },
+            {
+              "title": "Migrant Insider",
+              "url": "https://migrantinsider.com/p/three-immigration-scoops-everyone"
+            },
+            {
+              "title": "Hung Up",
+              "url": "https://hunterharris.substack.com/p/foot-tattoo-ideas-ode"
+            },
+            {
+              "title": "The Wall Street Journal",
+              "url": "https://www.wsj.com/lifestyle/workplace/us-navy-uncrustables-smuckers-aircraft-carrier-04fa4784"
+            },
+            {
+              "title": "404 Media",
+              "url": "https://www.404media.co/waymo-is-trying-to-find-whoever-left-a-loaded-gun-in-one-of-its-cars/"
+            },
+            {
+              "title": "The New York Times",
+              "url": "https://www.nytimes.com/2026/11/28/science/epitalon-peptide-soviet-history.html"
+            },
+            {
+              "title": "Status",
+              "url": "https://www.status.news/"
+            },
+            {
+              "title": "Nvidia",
+              "url": "https://nvidianews.nvidia.com/news/nvidia-launches-vera-rubin-nvl72-space-computing-platform-in-partnership-with-spacex"
+            }
+          ]
+        },
+        "full": {
+          "body": "Wednesday, December 2, 2026 - Morning Edition\n\nToday's Numbers\n\n• 6%: Alphabet is down almost 6% this year, its second-worst January to November stretch in a decade, and AI eating into Search is a big part of the story.\n\n• $400,000: what uberwealthy AI workers in San Francisco are paying elite private chefs who can handle their niche diets, including no shrimp for the effective altruists among them.\n\n• 23%: the odds of a government shutdown on December 12, holding steady for weeks and down from around 40% before the election.\n\n• $500 million: what Scopely spent marketing Monopoly Go at launch, nearly twice the reported total budget of Grand Theft Auto 5.\n\nQuotes of the Day\n\n• \"I do not believe that I ever provided sensitive or confidential information about NVIDIA or anything else to Alice Huang\" (Jensen Huang, in prepared remarks to House lawmakers)\n\n• \"Trust the companies that make the games, not the ones that only run the store.\" (Joost van Dreunen, in After Babel)\n\n• \"Wrong opinions and practices gradually yield to fact and argument.\" (John Stuart Mill, quoted in The Argument)\n\nAI & The Machines\n\nAmazon's open-weight Ergo is a homegrown answer to China. Amazon says Ergo is its most capable open-weight AI model to date, giving the US a homegrown open-weight option to compete with Chinese models and proprietary labs. Open-weight means anyone can download and run it, which is why the race matters: whoever ships the best open model sets the defaults for everyone building on top of it. (WIRED)\n\nGoogle wants Search to become your personal knowledge agent. According to a document seen by Business Insider, Google plans to transform Search into a \"personal knowledge agent\" tuned to each person's needs and context, with agentic capabilities built in. The pitch is progress for the individual. The subtext is Google trying to stay the front door to the internet as chatbots take over. (Business Insider)\n\nMoney & Power\n\nJensen Huang took the hot seat in Washington. Nvidia's CEO testified behind closed doors to House lawmakers on Tuesday, telling them he never shared sensitive information with Alice Huang, the woman he had an affair with who US intelligence reportedly believes is a Chinese spy. He also said he did not believe her data center company diverted chips to China, even though Bloomberg tracked a GB300 rack with Megaspeed-linked serial numbers to a Shanghai site. The Commerce Department has since closed a loophole that let American chips be reached remotely by US adversaries. Huang faces the Senate Banking Committee in public on Thursday. (Bloomberg)\n\nAmerica's population is about to shrink for the first time in a century. Brookings researchers estimate the US population will fall in 2026, the first drop in at least a hundred years, driven by the Trump administration's hardline immigration policies as immigrants leave by force and by choice. It is a demographic milestone with huge downstream effects on the workforce, housing, and growth. (Brookings)\n\nThree immigration rulings flew under the radar this week. Federal judges in Florida ordered ICE, again, to hold real bond hearings or let people go. A Ninth Circuit panel ruled Haitians who lost TPS cannot use that lost status to keep deportation cases on hold. And the Fifth Circuit reopened one man's attempt to prove he is a US citizen, while laying out how hard the law makes it to try. (Migrant Insider)\n\nThe Culture\n\nThe safest video games are the ones you buy once. NYU professor Joost van Dreunen argues a game's safety comes down to its business model. Buy-once games like Nintendo titles, Minecraft, Stardew Valley, and Astro Bot have an ending and no store trying to upsell your kid. Free-to-play games are built to keep kids engaged forever and sell them things along the way. The economics are brutal: Roblox took in $4.9 billion in 2025 and has never reported a profit, and when it made age checks mandatory for chat, daily users fell from 144 million to 123 million in six months. (After Babel)\n\nThe foot tattoo is girlhood's first act of rebellion. Hunter Harris makes the case for the small, concealable tattoo a girl gets at 19, a private toe-dip into grown-up decision-making, right next to the emotional support inner-wrist tattoo. It is sweetly desperate to be witnessed and responsibly unguarded at the same time. (Hung Up)\n\nCreeps are using open-source tools to stalk their dates. Tools that once needed tech savvy or a private investigator's budget are now accessible to anyone, and singles are paying the price. What used to be a niche worry is now a normal part of dating. (WIRED)\n\nGiving up on persuasion is cope. Dan Williams argues that writing people off as deluded is a mistake. Roughly 75% of both Republican and Democratic voters view the other side as brainwashed, yet research suggests even people who seem unreachable can be persuaded by the right arguments from sources they trust. Despair about reason, he says, pushes liberals toward illiberal answers like controlling the information environment. (The Argument)\n\nQuick Hits & Curiosities\n\n• A Navy fighter pilot told the Wall Street Journal he was more anxious about forgetting an Uncrustable on a mission than getting shot down by Iran, as the war in Iran strains the sandwich supply aboard a ship in the Arabian Sea. (The Wall Street Journal)\n\n• Waymo is trying to find whoever left a loaded gun inside one of its cars in San Francisco. (404 Media)\n\n• Epitalon, a peptide now available by prescription in the US, traces its roots to a Soviet meat-processing plant. (The New York Times)\n\n• Neuralink got FDA approval to launch the first pivotal trial for an implantable brain-computer interface in the US, widening its lead in the brain implant race. (WIRED)\n\n• Death Valley got more rain yesterday than it normally does in a year, as the storm hitting Southern California shattered the daily rainfall record for the driest place in the US. (WIRED)\n\n• A year after his Olivia Nuzzi series drove a wave of paid subscribers to his Telos Substack, Ryan Lizza has mysteriously vanished. (Status)\n\n• Nvidia announced a GPU system for outer space it plans to launch in partnership with SpaceX next year, one of more than 10 press releases it posted on Tuesday. (Nvidia)",
+          "blocks": [
+            {
+              "type": "heading_1",
+              "runs": [
+                {
+                  "text": "Wednesday, December 2, 2026 - Morning Edition",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "runs": [
+                {
+                  "text": "Today's Numbers",
+                  "url": "",
+                  "bold": true,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "bulleted_list_item",
+              "runs": [
+                {
+                  "text": "6%",
+                  "url": "https://www.profgmedia.com/p/how-is-ai-really-impacting-google",
+                  "bold": true,
+                  "italic": false
+                },
+                {
+                  "text": ": Alphabet is down almost 6% this year, its second-worst January to November stretch in a decade, and AI eating into Search is a big part of the story.",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "bulleted_list_item",
+              "runs": [
+                {
+                  "text": "$400,000",
+                  "url": "https://www.piratewires.com/",
+                  "bold": true,
+                  "italic": false
+                },
+                {
+                  "text": ": what uberwealthy AI workers in San Francisco are paying elite private chefs who can handle their niche diets, including no shrimp for the effective altruists among them.",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "bulleted_list_item",
+              "runs": [
+                {
+                  "text": "23%",
+                  "url": "https://sherwood.news/",
+                  "bold": true,
+                  "italic": false
+                },
+                {
+                  "text": ": the odds of a government shutdown on December 12, holding steady for weeks and down from around 40% before the election.",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "bulleted_list_item",
+              "runs": [
+                {
+                  "text": "$500 million",
+                  "url": "https://www.afterbabel.com/p/safe-video-games",
+                  "bold": true,
+                  "italic": false
+                },
+                {
+                  "text": ": what Scopely spent marketing Monopoly Go at launch, nearly twice the reported total budget of Grand Theft Auto 5.",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "runs": [
+                {
+                  "text": "Quotes of the Day",
+                  "url": "",
+                  "bold": true,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "bulleted_list_item",
+              "runs": [
+                {
+                  "text": "\"I do not believe that I ever provided sensitive or confidential information about NVIDIA or anything else to Alice Huang\"",
+                  "url": "https://sherwood.news/",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": " (Jensen Huang, in prepared remarks to House lawmakers)",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "bulleted_list_item",
+              "runs": [
+                {
+                  "text": "\"Trust the companies that make the games, not the ones that only run the store.\"",
+                  "url": "https://www.afterbabel.com/p/safe-video-games",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": " (Joost van Dreunen, in After Babel)",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "bulleted_list_item",
+              "runs": [
+                {
+                  "text": "\"Wrong opinions and practices gradually yield to fact and argument.\"",
+                  "url": "https://www.theargumentmag.com/p/are-they-deluded-or-are-you-bad-at",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": " (John Stuart Mill, quoted in The Argument)",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "runs": [
+                {
+                  "text": "AI & The Machines",
+                  "url": "",
+                  "bold": true,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "runs": [
+                {
+                  "text": "Amazon's open-weight Ergo is a homegrown answer to China.",
+                  "url": "",
+                  "bold": true,
+                  "italic": false
+                },
+                {
+                  "text": " Amazon says Ergo is its most capable open-weight AI model to date, giving the US a homegrown open-weight option to compete with Chinese models and proprietary labs. Open-weight means anyone can download and run it, which is why the race matters: whoever ships the best open model sets the defaults for everyone building on top of it. (",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": "WIRED",
+                  "url": "https://www.wired.com/",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": ")",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "runs": [
+                {
+                  "text": "Google wants Search to become your personal knowledge agent.",
+                  "url": "",
+                  "bold": true,
+                  "italic": false
+                },
+                {
+                  "text": " According to a document seen by Business Insider, Google plans to transform Search into a \"personal knowledge agent\" tuned to each person's needs and context, with agentic capabilities built in. The pitch is progress for the individual. The subtext is Google trying to stay the front door to the internet as chatbots take over. (",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": "Business Insider",
+                  "url": "https://www.businessinsider.com/google-search-ai-personal-knowledge-agent-vision-2026-11",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": ")",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "runs": [
+                {
+                  "text": "Money & Power",
+                  "url": "",
+                  "bold": true,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "runs": [
+                {
+                  "text": "Jensen Huang took the hot seat in Washington.",
+                  "url": "",
+                  "bold": true,
+                  "italic": false
+                },
+                {
+                  "text": " Nvidia's CEO testified behind closed doors to House lawmakers on Tuesday, telling them he never shared sensitive information with Alice Huang, the woman he had an affair with who US intelligence reportedly believes is a Chinese spy. He also said he did not believe her data center company diverted chips to China, even though Bloomberg tracked a GB300 rack with Megaspeed-linked serial numbers to a Shanghai site. The Commerce Department has since closed a loophole that let American chips be reached remotely by US adversaries. Huang faces the Senate Banking Committee in public on Thursday. (",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": "Bloomberg",
+                  "url": "https://www.bloomberg.com/news/articles/2026-11-27/nvidia-blackwell-chips-turn-up-at-china-site-tied-to-alice-huang",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": ")",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "runs": [
+                {
+                  "text": "America's population is about to shrink for the first time in a century.",
+                  "url": "",
+                  "bold": true,
+                  "italic": false
+                },
+                {
+                  "text": " Brookings researchers estimate the US population will fall in 2026, the first drop in at least a hundred years, driven by the Trump administration's hardline immigration policies as immigrants leave by force and by choice. It is a demographic milestone with huge downstream effects on the workforce, housing, and growth. (",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": "Brookings",
+                  "url": "https://www.brookings.edu/articles/macroeconomic-implications-of-immigration-flows-2025-2028-december-2026-update/",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": ")",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "runs": [
+                {
+                  "text": "Three immigration rulings flew under the radar this week.",
+                  "url": "",
+                  "bold": true,
+                  "italic": false
+                },
+                {
+                  "text": " Federal judges in Florida ordered ICE, again, to hold real bond hearings or let people go. A Ninth Circuit panel ruled Haitians who lost TPS cannot use that lost status to keep deportation cases on hold. And the Fifth Circuit reopened one man's attempt to prove he is a US citizen, while laying out how hard the law makes it to try. (",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": "Migrant Insider",
+                  "url": "https://migrantinsider.com/p/three-immigration-scoops-everyone",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": ")",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "runs": [
+                {
+                  "text": "The Culture",
+                  "url": "",
+                  "bold": true,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "runs": [
+                {
+                  "text": "The safest video games are the ones you buy once.",
+                  "url": "",
+                  "bold": true,
+                  "italic": false
+                },
+                {
+                  "text": " NYU professor Joost van Dreunen argues a game's safety comes down to its business model. Buy-once games like Nintendo titles, Minecraft, Stardew Valley, and Astro Bot have an ending and no store trying to upsell your kid. Free-to-play games are built to keep kids engaged forever and sell them things along the way. The economics are brutal: Roblox took in $4.9 billion in 2025 and has never reported a profit, and when it made age checks mandatory for chat, daily users fell from 144 million to 123 million in six months. (",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": "After Babel",
+                  "url": "https://www.afterbabel.com/p/safe-video-games",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": ")",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "runs": [
+                {
+                  "text": "The foot tattoo is girlhood's first act of rebellion.",
+                  "url": "",
+                  "bold": true,
+                  "italic": false
+                },
+                {
+                  "text": " Hunter Harris makes the case for the small, concealable tattoo a girl gets at 19, a private toe-dip into grown-up decision-making, right next to the emotional support inner-wrist tattoo. It is sweetly desperate to be witnessed and responsibly unguarded at the same time. (",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": "Hung Up",
+                  "url": "https://hunterharris.substack.com/p/foot-tattoo-ideas-ode",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": ")",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "runs": [
+                {
+                  "text": "Creeps are using open-source tools to stalk their dates.",
+                  "url": "",
+                  "bold": true,
+                  "italic": false
+                },
+                {
+                  "text": " Tools that once needed tech savvy or a private investigator's budget are now accessible to anyone, and singles are paying the price. What used to be a niche worry is now a normal part of dating. (",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": "WIRED",
+                  "url": "https://www.wired.com/",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": ")",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "runs": [
+                {
+                  "text": "Giving up on persuasion is cope.",
+                  "url": "",
+                  "bold": true,
+                  "italic": false
+                },
+                {
+                  "text": " Dan Williams argues that writing people off as deluded is a mistake. Roughly 75% of both Republican and Democratic voters view the other side as brainwashed, yet research suggests even people who seem unreachable can be persuaded by the right arguments from sources they trust. Despair about reason, he says, pushes liberals toward illiberal answers like controlling the information environment. (",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": "The Argument",
+                  "url": "https://www.theargumentmag.com/p/are-they-deluded-or-are-you-bad-at",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": ")",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "runs": [
+                {
+                  "text": "Quick Hits & Curiosities",
+                  "url": "",
+                  "bold": true,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "bulleted_list_item",
+              "runs": [
+                {
+                  "text": "A Navy fighter pilot told the Wall Street Journal he was more anxious about forgetting an Uncrustable on a mission than getting shot down by Iran, as the war in Iran strains the sandwich supply aboard a ship in the Arabian Sea. (",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": "The Wall Street Journal",
+                  "url": "https://www.wsj.com/lifestyle/workplace/us-navy-uncrustables-smuckers-aircraft-carrier-04fa4784",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": ")",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "bulleted_list_item",
+              "runs": [
+                {
+                  "text": "Waymo is trying to find whoever left a loaded gun inside one of its cars in San Francisco. (",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": "404 Media",
+                  "url": "https://www.404media.co/waymo-is-trying-to-find-whoever-left-a-loaded-gun-in-one-of-its-cars/",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": ")",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "bulleted_list_item",
+              "runs": [
+                {
+                  "text": "Epitalon, a peptide now available by prescription in the US, traces its roots to a Soviet meat-processing plant. (",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": "The New York Times",
+                  "url": "https://www.nytimes.com/2026/11/28/science/epitalon-peptide-soviet-history.html",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": ")",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "bulleted_list_item",
+              "runs": [
+                {
+                  "text": "Neuralink got FDA approval to launch the first pivotal trial for an implantable brain-computer interface in the US, widening its lead in the brain implant race. (",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": "WIRED",
+                  "url": "https://www.wired.com/",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": ")",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "bulleted_list_item",
+              "runs": [
+                {
+                  "text": "Death Valley got more rain yesterday than it normally does in a year, as the storm hitting Southern California shattered the daily rainfall record for the driest place in the US. (",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": "WIRED",
+                  "url": "https://www.wired.com/",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": ")",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "bulleted_list_item",
+              "runs": [
+                {
+                  "text": "A year after his Olivia Nuzzi series drove a wave of paid subscribers to his Telos Substack, Ryan Lizza has mysteriously vanished. (",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": "Status",
+                  "url": "https://www.status.news/",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": ")",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "bulleted_list_item",
+              "runs": [
+                {
+                  "text": "Nvidia announced a GPU system for outer space it plans to launch in partnership with SpaceX next year, one of more than 10 press releases it posted on Tuesday. (",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": "Nvidia",
+                  "url": "https://nvidianews.nvidia.com/news/nvidia-launches-vera-rubin-nvl72-space-computing-platform-in-partnership-with-spacex",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": ")",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                }
+              ]
+            }
+          ],
+          "links": [
+            {
+              "title": "6%",
+              "url": "https://www.profgmedia.com/p/how-is-ai-really-impacting-google"
+            },
+            {
+              "title": "$400,000",
+              "url": "https://www.piratewires.com/"
+            },
+            {
+              "title": "\"I do not believe that I ever provided sensitive or confidential information about NVIDIA or anything else to Alice Huang\"",
+              "url": "https://sherwood.news/"
+            },
+            {
+              "title": "After Babel",
+              "url": "https://www.afterbabel.com/p/safe-video-games"
+            },
+            {
+              "title": "The Argument",
+              "url": "https://www.theargumentmag.com/p/are-they-deluded-or-are-you-bad-at"
+            },
+            {
+              "title": "WIRED",
+              "url": "https://www.wired.com/"
+            },
+            {
+              "title": "Business Insider",
+              "url": "https://www.businessinsider.com/google-search-ai-personal-knowledge-agent-vision-2026-11"
+            },
+            {
+              "title": "Bloomberg",
+              "url": "https://www.bloomberg.com/news/articles/2026-11-27/nvidia-blackwell-chips-turn-up-at-china-site-tied-to-alice-huang"
+            },
+            {
+              "title": "Brookings",
+              "url": "https://www.brookings.edu/articles/macroeconomic-implications-of-immigration-flows-2025-2028-december-2026-update/"
+            },
+            {
+              "title": "Migrant Insider",
+              "url": "https://migrantinsider.com/p/three-immigration-scoops-everyone"
+            },
+            {
+              "title": "Hung Up",
+              "url": "https://hunterharris.substack.com/p/foot-tattoo-ideas-ode"
+            },
+            {
+              "title": "The Wall Street Journal",
+              "url": "https://www.wsj.com/lifestyle/workplace/us-navy-uncrustables-smuckers-aircraft-carrier-04fa4784"
+            },
+            {
+              "title": "404 Media",
+              "url": "https://www.404media.co/waymo-is-trying-to-find-whoever-left-a-loaded-gun-in-one-of-its-cars/"
+            },
+            {
+              "title": "The New York Times",
+              "url": "https://www.nytimes.com/2026/11/28/science/epitalon-peptide-soviet-history.html"
+            },
+            {
+              "title": "Status",
+              "url": "https://www.status.news/"
+            },
+            {
+              "title": "Nvidia",
+              "url": "https://nvidianews.nvidia.com/news/nvidia-launches-vera-rubin-nvl72-space-computing-platform-in-partnership-with-spacex"
+            }
+          ]
+        }
+      }
     }
   ]
 }
