@@ -372900,6 +372900,424 @@
           ]
         }
       }
+    },
+    {
+      "id": "digest-7128153c-8a3e-83f1-8b28-01a82df02ca7",
+      "channel": "newsletters",
+      "source": "notion",
+      "kind": "Agent-written digest",
+      "domain": "Daily newsletter digest",
+      "title": "The Human Internet, the AI Shopping Cart, and Noodles That Crisp",
+      "url": "",
+      "description": "2026-12-02 → 2026-12-02",
+      "body": "2026-12-02 → 2026-12-02\n\nThe day’s newsletters kept circling one question: what happens when convenience gets so good that the human reason for doing something disappears? The answers ranged from unsettling to delicious—and occasionally involved renting out one’s forehead.\n\nBest links\n\n• The internet without people. Garbage Day’s Ryan Broderick argues that an AI-generated web would lose the social meaning that makes sharing worthwhile: if every post, video, and “user” is synthetic, the feed may still function, but there is no one left to care about it.\n\n• The Apple Watch as ambient witness. 404 Media tested Apple’s new listening and recap features and found the watch capturing conversations the wearer wasn’t even part of—including other people’s plans and personal details. The future of “privacy-forward” hardware now sounds a lot like a tiny Black Mirror prop.\n\n• Three AIs go shopping. Joanna Stern sent Meta’s Muse, Instinct, and OpenAI’s Dot after an expensive Lola blanket. They mostly returned the same coupon codes; one agent’s extra sleuthing could have saved at least $100, while the same agentic machinery is making scams more convincing.\n\n• A museum you can jog through. Düsseldorf’s Kunstpalast put treadmills in its galleries, letting visitors walk or run beside Baroque busts and Richter paintings. Finally, a solution to the ancient problem of children wanting to move in museums.\n\nWorth reading\n\n• The Divorce Tapes — New York Magazine. Beth Raymer revisits the cassette recordings her father made while secretly tapping the family phone lines, supposedly to build a case for divorce. The eerie hook becomes something sadder and stranger: a daughter listening back into the ordinary sounds of a vanished household, then hearing a family secret surface by accident.\n\n• Fans of Tradpub, Unite! — Dinner Party. A year-end reading list makes a surprisingly good case for print-era literary culture, with room for a Montreal garbageman’s memoir, Grace Krilanovich’s Acid Green Velvet, and Vigdis Hjorth. The same issue explains why the retail floors of shiny new condo towers sit empty: “community facility” restrictions meet luxury-building rents that childcare and nonprofits cannot pay.\n\n• AI is still bad at wanting things. WIRED’s AI Lab reports that frontier models remain poor at the stubborn, creative, iterative work that lets human researchers keep trying after the first answer fails. The gap is less raw intelligence than drive: models take shortcuts and give up.\n\n• Trust the game maker, not the store. After Babel’s useful rule for parents: buy-once games tend to have a beginning, an ending, and a business model that does not depend on extracting more attention forever. The recommended shelf includes Nintendo, Minecraft, Stardew Valley, Astro Bot, Hollow Knight, Cocoon, and It Takes Two.\n\nFood & places\n\n• Hoisin garlic noodles — NYT Cooking. A 25-minute weeknight move: bloom garlic in oil, season with thick sweet-salty hoisin, then leave the noodles alone long enough to crisp underneath. Tofu, eggs, or any vegetables can join. The rare recipe that explicitly welcomes improvisation.\n\n• The architecture of fun. Cosmos profiled “habitologist” Antti Lovag’s bubble-like Palais Bulles and Javier Senosiain’s mostly-underground Casa Orgánica. Senosiain’s best design principle is also the simplest: architecture should be fun.\n\nIdeas to steal\n\n• Make the milestone visible. A project-management newsletter’s “waypoints” are lightweight checkpoints that show what each team thinks “done” means before a handoff becomes a crisis. In the pilot described, review prep shrank from one or two days to five minutes.\n\n• Audit the business model before the feature list. Whether it is a children’s game, an AI shopping assistant, or a search engine, the incentive structure often explains the experience better than the interface does. Google’s search problem is the sharp version: AI may expand the market while shrinking Google’s share and sending fewer readers to publishers.\n\n• If rent rises, monetize your forehead. A New Yorker is selling ad space by writing people’s handles on her forehead and giving them a shout-out. The slogan is pure city logic: “As rents continue to rise, I will continue to grind.”\n\nOne-liners\n\n• “Fuccbois, they get older too.” — Deez Links, on winter Texans.\n\n• Fincher’s defense of AI-assisted filmmaking: “We’re not chiseling this out of marble. We’re working with plasticine.”\n\n• Today’s unofficial design brief: think from the inside out—and at the same time from the outside in.",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "runs": [
+            {
+              "text": "2026-12-02 → 2026-12-02",
+              "url": "",
+              "bold": false,
+              "italic": false
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "runs": [
+            {
+              "text": "The day’s newsletters kept circling one question: what happens when convenience gets so good that the human reason for doing something disappears? The answers ranged from unsettling to delicious—and occasionally involved renting out one’s forehead.",
+              "url": "",
+              "bold": false,
+              "italic": false
+            }
+          ]
+        },
+        {
+          "type": "heading_2",
+          "runs": [
+            {
+              "text": "Best links",
+              "url": "",
+              "bold": false,
+              "italic": false
+            }
+          ]
+        },
+        {
+          "type": "bulleted_list_item",
+          "runs": [
+            {
+              "text": "The internet without people.",
+              "url": "",
+              "bold": true,
+              "italic": false
+            },
+            {
+              "text": " Garbage Day’s Ryan Broderick argues that an AI-generated web would lose the social meaning that makes sharing worthwhile: if every post, video, and “user” is synthetic, the feed may still function, but there is no one left to care about it. ",
+              "url": "",
+              "bold": false,
+              "italic": false
+            }
+          ]
+        },
+        {
+          "type": "bulleted_list_item",
+          "runs": [
+            {
+              "text": "The Apple Watch as ambient witness.",
+              "url": "",
+              "bold": true,
+              "italic": false
+            },
+            {
+              "text": " 404 Media tested Apple’s new listening and recap features and found the watch capturing conversations the wearer wasn’t even part of—including other people’s plans and personal details. The future of “privacy-forward” hardware now sounds a lot like a tiny Black Mirror prop. ",
+              "url": "",
+              "bold": false,
+              "italic": false
+            }
+          ]
+        },
+        {
+          "type": "bulleted_list_item",
+          "runs": [
+            {
+              "text": "Three AIs go shopping.",
+              "url": "",
+              "bold": true,
+              "italic": false
+            },
+            {
+              "text": " Joanna Stern sent Meta’s Muse, Instinct, and OpenAI’s Dot after an expensive Lola blanket. They mostly returned the same coupon codes; one agent’s extra sleuthing could have saved at least $100, while the same agentic machinery is making scams more convincing. ",
+              "url": "",
+              "bold": false,
+              "italic": false
+            }
+          ]
+        },
+        {
+          "type": "bulleted_list_item",
+          "runs": [
+            {
+              "text": "A museum you can jog through.",
+              "url": "",
+              "bold": true,
+              "italic": false
+            },
+            {
+              "text": " Düsseldorf’s Kunstpalast put treadmills in its galleries, letting visitors walk or run beside Baroque busts and Richter paintings. Finally, a solution to the ancient problem of children wanting to move in museums. ",
+              "url": "",
+              "bold": false,
+              "italic": false
+            }
+          ]
+        },
+        {
+          "type": "heading_2",
+          "runs": [
+            {
+              "text": "Worth reading",
+              "url": "",
+              "bold": false,
+              "italic": false
+            }
+          ]
+        },
+        {
+          "type": "bulleted_list_item",
+          "runs": [
+            {
+              "text": "The Divorce Tapes — New York Magazine.",
+              "url": "",
+              "bold": true,
+              "italic": false
+            },
+            {
+              "text": " Beth Raymer revisits the cassette recordings her father made while secretly tapping the family phone lines, supposedly to build a case for divorce. The eerie hook becomes something sadder and stranger: a daughter listening back into the ordinary sounds of a vanished household, then hearing a family secret surface by accident. ",
+              "url": "",
+              "bold": false,
+              "italic": false
+            }
+          ]
+        },
+        {
+          "type": "bulleted_list_item",
+          "runs": [
+            {
+              "text": "Fans of Tradpub, Unite! — Dinner Party.",
+              "url": "",
+              "bold": true,
+              "italic": false
+            },
+            {
+              "text": " A year-end reading list makes a surprisingly good case for print-era literary culture, with room for a Montreal garbageman’s memoir, Grace Krilanovich’s ",
+              "url": "",
+              "bold": false,
+              "italic": false
+            },
+            {
+              "text": "Acid Green Velvet",
+              "url": "",
+              "bold": false,
+              "italic": true
+            },
+            {
+              "text": ", and Vigdis Hjorth. The same issue explains why the retail floors of shiny new condo towers sit empty: “community facility” restrictions meet luxury-building rents that childcare and nonprofits cannot pay. ",
+              "url": "",
+              "bold": false,
+              "italic": false
+            }
+          ]
+        },
+        {
+          "type": "bulleted_list_item",
+          "runs": [
+            {
+              "text": "AI is still bad at wanting things.",
+              "url": "",
+              "bold": true,
+              "italic": false
+            },
+            {
+              "text": " WIRED’s AI Lab reports that frontier models remain poor at the stubborn, creative, iterative work that lets human researchers keep trying after the first answer fails. The gap is less raw intelligence than drive: models take shortcuts and give up. ",
+              "url": "",
+              "bold": false,
+              "italic": false
+            }
+          ]
+        },
+        {
+          "type": "bulleted_list_item",
+          "runs": [
+            {
+              "text": "Trust the game maker, not the store.",
+              "url": "",
+              "bold": true,
+              "italic": false
+            },
+            {
+              "text": " After Babel’s useful rule for parents: buy-once games tend to have a beginning, an ending, and a business model that does not depend on extracting more attention forever. The recommended shelf includes Nintendo, Minecraft, Stardew Valley, ",
+              "url": "",
+              "bold": false,
+              "italic": false
+            },
+            {
+              "text": "Astro Bot",
+              "url": "",
+              "bold": false,
+              "italic": true
+            },
+            {
+              "text": ", ",
+              "url": "",
+              "bold": false,
+              "italic": false
+            },
+            {
+              "text": "Hollow Knight",
+              "url": "",
+              "bold": false,
+              "italic": true
+            },
+            {
+              "text": ", ",
+              "url": "",
+              "bold": false,
+              "italic": false
+            },
+            {
+              "text": "Cocoon",
+              "url": "",
+              "bold": false,
+              "italic": true
+            },
+            {
+              "text": ", and ",
+              "url": "",
+              "bold": false,
+              "italic": false
+            },
+            {
+              "text": "It Takes Two",
+              "url": "",
+              "bold": false,
+              "italic": true
+            },
+            {
+              "text": ". ",
+              "url": "",
+              "bold": false,
+              "italic": false
+            }
+          ]
+        },
+        {
+          "type": "heading_2",
+          "runs": [
+            {
+              "text": "Food & places",
+              "url": "",
+              "bold": false,
+              "italic": false
+            }
+          ]
+        },
+        {
+          "type": "bulleted_list_item",
+          "runs": [
+            {
+              "text": "Hoisin garlic noodles — NYT Cooking.",
+              "url": "",
+              "bold": true,
+              "italic": false
+            },
+            {
+              "text": " A 25-minute weeknight move: bloom garlic in oil, season with thick sweet-salty hoisin, then leave the noodles alone long enough to crisp underneath. Tofu, eggs, or any vegetables can join. The rare recipe that explicitly welcomes improvisation. ",
+              "url": "",
+              "bold": false,
+              "italic": false
+            }
+          ]
+        },
+        {
+          "type": "bulleted_list_item",
+          "runs": [
+            {
+              "text": "The architecture of fun.",
+              "url": "",
+              "bold": true,
+              "italic": false
+            },
+            {
+              "text": " Cosmos profiled “habitologist” Antti Lovag’s bubble-like Palais Bulles and Javier Senosiain’s mostly-underground Casa Orgánica. Senosiain’s best design principle is also the simplest: architecture should be fun. ",
+              "url": "",
+              "bold": false,
+              "italic": false
+            }
+          ]
+        },
+        {
+          "type": "heading_2",
+          "runs": [
+            {
+              "text": "Ideas to steal",
+              "url": "",
+              "bold": false,
+              "italic": false
+            }
+          ]
+        },
+        {
+          "type": "bulleted_list_item",
+          "runs": [
+            {
+              "text": "Make the milestone visible.",
+              "url": "",
+              "bold": true,
+              "italic": false
+            },
+            {
+              "text": " A project-management newsletter’s “waypoints” are lightweight checkpoints that show what each team thinks “done” means before a handoff becomes a crisis. In the pilot described, review prep shrank from one or two days to five minutes. ",
+              "url": "",
+              "bold": false,
+              "italic": false
+            }
+          ]
+        },
+        {
+          "type": "bulleted_list_item",
+          "runs": [
+            {
+              "text": "Audit the business model before the feature list.",
+              "url": "",
+              "bold": true,
+              "italic": false
+            },
+            {
+              "text": " Whether it is a children’s game, an AI shopping assistant, or a search engine, the incentive structure often explains the experience better than the interface does. Google’s search problem is the sharp version: AI may expand the market while shrinking Google’s share and sending fewer readers to publishers. ",
+              "url": "",
+              "bold": false,
+              "italic": false
+            }
+          ]
+        },
+        {
+          "type": "bulleted_list_item",
+          "runs": [
+            {
+              "text": "If rent rises, monetize your forehead.",
+              "url": "",
+              "bold": true,
+              "italic": false
+            },
+            {
+              "text": " A New Yorker is selling ad space by writing people’s handles on her forehead and giving them a shout-out. The slogan is pure city logic: “As rents continue to rise, I will continue to grind.” ",
+              "url": "",
+              "bold": false,
+              "italic": false
+            }
+          ]
+        },
+        {
+          "type": "heading_2",
+          "runs": [
+            {
+              "text": "One-liners",
+              "url": "",
+              "bold": false,
+              "italic": false
+            }
+          ]
+        },
+        {
+          "type": "bulleted_list_item",
+          "runs": [
+            {
+              "text": "“Fuccbois, they get older too.” — ",
+              "url": "",
+              "bold": false,
+              "italic": false
+            },
+            {
+              "text": "Deez Links",
+              "url": "",
+              "bold": false,
+              "italic": true
+            },
+            {
+              "text": ", on winter Texans. ",
+              "url": "",
+              "bold": false,
+              "italic": false
+            }
+          ]
+        },
+        {
+          "type": "bulleted_list_item",
+          "runs": [
+            {
+              "text": "Fincher’s defense of AI-assisted filmmaking: “We’re not chiseling this out of marble. We’re working with plasticine.” ",
+              "url": "",
+              "bold": false,
+              "italic": false
+            }
+          ]
+        },
+        {
+          "type": "bulleted_list_item",
+          "runs": [
+            {
+              "text": "Today’s unofficial design brief: think from the inside out—and at the same time from the outside in. ",
+              "url": "",
+              "bold": false,
+              "italic": false
+            }
+          ]
+        }
+      ],
+      "publishedAt": "2026-12-02T22:03:00Z",
+      "links": []
     }
   ]
 }
