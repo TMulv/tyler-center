@@ -373671,6 +373671,1820 @@
       ],
       "publishedAt": "2026-12-02T22:03:00Z",
       "links": []
+    },
+    {
+      "id": "digest-42b8153c-8a3e-8134-9052-d3d0c7a15c07",
+      "channel": "newsletters",
+      "source": "notion",
+      "kind": "Agent-written digest",
+      "domain": "Daily newsletter digest",
+      "title": "Buffett dies at 96, Jev's $7.5B viral video, BAAJA passes the House - Thursday, December 3, 2026",
+      "url": "",
+      "description": "Thursday, December 3, 2026 - Morning Edition",
+      "body": "Thursday, December 3, 2026 - Morning Edition\n\nToday's Numbers\n\n• 96: Warren Buffett died Tuesday at 96. His son Howard said the family lost a father, grandfather, and great-grandfather whose guidance, humor, and steady presence shaped their lives.\n\n• $3 billion: the cost of LAX's People Mover, a passenger train in construction for more than 7 years that may still miss the 2028 LA Olympics.\n\n• 30%: Flock, the license plate reader startup, is cutting nearly 30 percent of its workforce as cities abandon its cameras and it doubles down on drones.\n\n• 4,400%: what the S&P 500 has gained since late 1984. Berkshire Hathaway trounced even that over the same stretch.\n\n• 80 years: how long Stan's Sports Center served Hoboken before closing its Washington Street storefront. A cafe is expected to take the space.\n\nQuotes of the Day\n\n• \"Be fearful when others are greedy, and be greedy when others are fearful.\" (Warren Buffett, in his 2008 New York Times op-ed \"Buy American. I Am.\")\n\n• \"Put 10% of the cash in short-term government bonds and 90% in a very low-cost S&P 500 index fund.\" (Warren Buffett, in his 2013 letter to Berkshire shareholders)\n\n• \"Our family lost a father, grandfather, and great-grandfather whose guidance, humor, and steady presence shaped our lives in ways that extend far beyond his public accomplishments.\" (Howard Buffett, announcing his father's death)\n\nAI & The Machines\n\nA 36 million view launch video turned a no revenue AI startup into a $7.5 billion company. Jev, an AI model that gives short answers instead of wordy ones, went viral on X in September. Investment offers followed fast, valuing its maker TypeSafe AI at $7.5 billion, a 40x jump in under a month. The rush says a lot about how fundraising works now. Exposure on X has become central to raising money, and at least one rival startup offered to pay a big follower VC for a mention in his feed. (Newcomer)\n\nBig Tech says the internet needs to switch to post-quantum encryption now. Anthropic, OpenAI, and Microsoft are among the companies urging an immediate move, even though the cryptographic apocalypse is not quite here yet. The worry is that today's encrypted data could be harvested now and cracked later once quantum computers catch up. (WIRED)\n\nMoney & Power\n\nThe House passed the biggest permitting reform in decades, 249 to 174. The American Affordability and Jobs Act speeds up permitting and limits lawsuits against energy, infrastructure, transportation, housing, and data center projects. Fewer than a quarter of House Democrats voted for it. President Trump is scheduled to sign it today, and Stephen Miller called it \"a colossal victory.\" (Hill Heat)\n\nJensen Huang testifies before the Senate today about an alleged Chinese spy. The Nvidia CEO goes before the Senate Banking Committee over his relationship with Alice Huang. In a closed-door House session Tuesday, he acknowledged Nvidia chips have been smuggled into China, though he said Alice Huang did not do it. He also admitted to having sex with her \"3 or 4\" times and that she was left alone with his laptop and phone. (Pirate Wires)\n\nThe housing market's funk is about to be tested by a better job market. A year ago, labor and housing were both weakening, and the fear was they would drag each other down. That call turned out wrong. Construction employment bottomed out, and the boom in data center construction in 2026 overwhelmed the weakness in homebuilding. Now the question is whether a stronger job market finally pulls homebuying back with it. (The Housing Frame)\n\nThe Culture\n\nPaul Ehrlich was wrong about everything, and his eulogy left out the worst of it. The Stanford biologist died in March, and in November the Proceedings of the National Academy of Sciences called him a \"visionary\" while barely mentioning The Population Bomb, his 1968 book that predicted mass starvation. The predictions never came true, but the policies he pushed did. From 1976 to 1977, the Indian government sterilized more than 8 million people, sometimes making ration cards conditional on the procedure. Ehrlich had urged pressuring India to sterilize every man he decided had had enough children. (The Argument)\n\nQuick Hits & Curiosities\n\n• Business Insider is splitting into \"reach\" and \"depth\" teams under new CEO Christian Baesler, in another sweeping restructuring of the struggling publisher. (Status)\n\n• OpenAI rolled out its Dots agent to ChatGPT Plus subscribers. (TechCrunch)\n\n• Uber rival Bolt is acquiring Bird and Spin assets in a North American expansion. (TechCrunch)\n\n• A joke line of DAVID KIM sweatshirts, launched to mock Gen Z's PARKE and MATCHA college style sweatshirts, became a viral sensation of its own. (The New York Times)\n\n• Netflix is wooing Japan with a promise of anime growth. (Animeconomics)\n\n• Someone built a website to help you find your Spotify Wrapped audio twin. (TechCrunch)\n\n• Magnus Ditlev, the self-styled \"mad scientist\" of triathlon, is now king of the Ironman. (InsideHook)",
+      "blocks": [
+        {
+          "type": "heading_1",
+          "runs": [
+            {
+              "text": "Thursday, December 3, 2026 - Morning Edition",
+              "url": "",
+              "bold": false,
+              "italic": false
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "runs": [
+            {
+              "text": "Today's Numbers",
+              "url": "",
+              "bold": true,
+              "italic": false
+            }
+          ]
+        },
+        {
+          "type": "bulleted_list_item",
+          "runs": [
+            {
+              "text": "96",
+              "url": "https://www.wsj.com/finance/investing/warren-buffett-the-oracle-of-omaha-dies-at-96-16de725d",
+              "bold": true,
+              "italic": false
+            },
+            {
+              "text": ": Warren Buffett died Tuesday at 96. His son Howard said the family lost a father, grandfather, and great-grandfather whose guidance, humor, and steady presence shaped their lives.",
+              "url": "",
+              "bold": false,
+              "italic": false
+            }
+          ]
+        },
+        {
+          "type": "bulleted_list_item",
+          "runs": [
+            {
+              "text": "$3 billion",
+              "url": "https://www.piratewires.com/",
+              "bold": true,
+              "italic": false
+            },
+            {
+              "text": ": the cost of LAX's People Mover, a passenger train in construction for more than 7 years that may still miss the 2028 LA Olympics.",
+              "url": "",
+              "bold": false,
+              "italic": false
+            }
+          ]
+        },
+        {
+          "type": "bulleted_list_item",
+          "runs": [
+            {
+              "text": "30%",
+              "url": "https://www.wired.com/",
+              "bold": true,
+              "italic": false
+            },
+            {
+              "text": ": Flock, the license plate reader startup, is cutting nearly 30 percent of its workforce as cities abandon its cameras and it doubles down on drones.",
+              "url": "",
+              "bold": false,
+              "italic": false
+            }
+          ]
+        },
+        {
+          "type": "bulleted_list_item",
+          "runs": [
+            {
+              "text": "4,400%",
+              "url": "https://sherwood.news/",
+              "bold": true,
+              "italic": false
+            },
+            {
+              "text": ": what the S&P 500 has gained since late 1984. Berkshire Hathaway trounced even that over the same stretch.",
+              "url": "",
+              "bold": false,
+              "italic": false
+            }
+          ]
+        },
+        {
+          "type": "bulleted_list_item",
+          "runs": [
+            {
+              "text": "80 years",
+              "url": "https://www.hobokengirl.com/cafe-stans-sports-center-hoboken-nj-december-2026/",
+              "bold": true,
+              "italic": false
+            },
+            {
+              "text": ": how long Stan's Sports Center served Hoboken before closing its Washington Street storefront. A cafe is expected to take the space.",
+              "url": "",
+              "bold": false,
+              "italic": false
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "runs": [
+            {
+              "text": "Quotes of the Day",
+              "url": "",
+              "bold": true,
+              "italic": false
+            }
+          ]
+        },
+        {
+          "type": "bulleted_list_item",
+          "runs": [
+            {
+              "text": "\"Be fearful when others are greedy, and be greedy when others are fearful.\" (Warren Buffett, in his 2008 New York Times op-ed \"Buy American. I Am.\")",
+              "url": "",
+              "bold": false,
+              "italic": false
+            }
+          ]
+        },
+        {
+          "type": "bulleted_list_item",
+          "runs": [
+            {
+              "text": "\"Put 10% of the cash in short-term government bonds and 90% in a very low-cost S&P 500 index fund.\" (Warren Buffett, in his 2013 letter to Berkshire shareholders)",
+              "url": "",
+              "bold": false,
+              "italic": false
+            }
+          ]
+        },
+        {
+          "type": "bulleted_list_item",
+          "runs": [
+            {
+              "text": "\"Our family lost a father, grandfather, and great-grandfather whose guidance, humor, and steady presence shaped our lives in ways that extend far beyond his public accomplishments.\" (Howard Buffett, announcing his father's death)",
+              "url": "",
+              "bold": false,
+              "italic": false
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "runs": [
+            {
+              "text": "AI & The Machines",
+              "url": "",
+              "bold": true,
+              "italic": false
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "runs": [
+            {
+              "text": "A 36 million view launch video turned a no revenue AI startup into a $7.5 billion company.",
+              "url": "",
+              "bold": true,
+              "italic": false
+            },
+            {
+              "text": " Jev, an AI model that gives short answers instead of wordy ones, went viral on X in September. Investment offers followed fast, valuing its maker TypeSafe AI at $7.5 billion, a 40x jump in under a month. The rush says a lot about how fundraising works now. Exposure on X has become central to raising money, and at least one rival startup offered to pay a big follower VC for a mention in his feed. (",
+              "url": "",
+              "bold": false,
+              "italic": false
+            },
+            {
+              "text": "Newcomer",
+              "url": "https://www.newcomer.co/p/startups-work-to-impress-on-x-as",
+              "bold": false,
+              "italic": false
+            },
+            {
+              "text": ")",
+              "url": "",
+              "bold": false,
+              "italic": false
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "runs": [
+            {
+              "text": "Big Tech says the internet needs to switch to post-quantum encryption now.",
+              "url": "",
+              "bold": true,
+              "italic": false
+            },
+            {
+              "text": " Anthropic, OpenAI, and Microsoft are among the companies urging an immediate move, even though the cryptographic apocalypse is not quite here yet. The worry is that today's encrypted data could be harvested now and cracked later once quantum computers catch up. (",
+              "url": "",
+              "bold": false,
+              "italic": false
+            },
+            {
+              "text": "WIRED",
+              "url": "https://www.wired.com/",
+              "bold": false,
+              "italic": false
+            },
+            {
+              "text": ")",
+              "url": "",
+              "bold": false,
+              "italic": false
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "runs": [
+            {
+              "text": "Money & Power",
+              "url": "",
+              "bold": true,
+              "italic": false
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "runs": [
+            {
+              "text": "The House passed the biggest permitting reform in decades, 249 to 174.",
+              "url": "",
+              "bold": true,
+              "italic": false
+            },
+            {
+              "text": " The American Affordability and Jobs Act speeds up permitting and limits lawsuits against energy, infrastructure, transportation, housing, and data center projects. Fewer than a quarter of House Democrats voted for it. President Trump is scheduled to sign it today, and Stephen Miller called it \"a colossal victory.\" (",
+              "url": "",
+              "bold": false,
+              "italic": false
+            },
+            {
+              "text": "Hill Heat",
+              "url": "https://www.hillheat.news/",
+              "bold": false,
+              "italic": false
+            },
+            {
+              "text": ")",
+              "url": "",
+              "bold": false,
+              "italic": false
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "runs": [
+            {
+              "text": "Jensen Huang testifies before the Senate today about an alleged Chinese spy.",
+              "url": "",
+              "bold": true,
+              "italic": false
+            },
+            {
+              "text": " The Nvidia CEO goes before the Senate Banking Committee over his relationship with Alice Huang. In a closed-door House session Tuesday, he acknowledged Nvidia chips have been smuggled into China, though he said Alice Huang did not do it. He also admitted to having sex with her \"3 or 4\" times and that she was left alone with his laptop and phone. (",
+              "url": "",
+              "bold": false,
+              "italic": false
+            },
+            {
+              "text": "Pirate Wires",
+              "url": "https://www.piratewires.com/",
+              "bold": false,
+              "italic": false
+            },
+            {
+              "text": ")",
+              "url": "",
+              "bold": false,
+              "italic": false
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "runs": [
+            {
+              "text": "The housing market's funk is about to be tested by a better job market.",
+              "url": "",
+              "bold": true,
+              "italic": false
+            },
+            {
+              "text": " A year ago, labor and housing were both weakening, and the fear was they would drag each other down. That call turned out wrong. Construction employment bottomed out, and the boom in data center construction in 2026 overwhelmed the weakness in homebuilding. Now the question is whether a stronger job market finally pulls homebuying back with it. (",
+              "url": "",
+              "bold": false,
+              "italic": false
+            },
+            {
+              "text": "The Housing Frame",
+              "url": "https://conorsen.substack.com/p/housings-funk-is-about-to-be-tested",
+              "bold": false,
+              "italic": false
+            },
+            {
+              "text": ")",
+              "url": "",
+              "bold": false,
+              "italic": false
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "runs": [
+            {
+              "text": "The Culture",
+              "url": "",
+              "bold": true,
+              "italic": false
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "runs": [
+            {
+              "text": "Paul Ehrlich was wrong about everything, and his eulogy left out the worst of it.",
+              "url": "",
+              "bold": true,
+              "italic": false
+            },
+            {
+              "text": " The Stanford biologist died in March, and in November the Proceedings of the National Academy of Sciences called him a \"visionary\" while barely mentioning The Population Bomb, his 1968 book that predicted mass starvation. The predictions never came true, but the policies he pushed did. From 1976 to 1977, the Indian government sterilized more than 8 million people, sometimes making ration cards conditional on the procedure. Ehrlich had urged pressuring India to sterilize every man he decided had had enough children. (",
+              "url": "",
+              "bold": false,
+              "italic": false
+            },
+            {
+              "text": "The Argument",
+              "url": "https://www.theargumentmag.com/p/paul-ehrlich-was-wrong-about-everything",
+              "bold": false,
+              "italic": false
+            },
+            {
+              "text": ")",
+              "url": "",
+              "bold": false,
+              "italic": false
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "runs": [
+            {
+              "text": "Quick Hits & Curiosities",
+              "url": "",
+              "bold": true,
+              "italic": false
+            }
+          ]
+        },
+        {
+          "type": "bulleted_list_item",
+          "runs": [
+            {
+              "text": "Business Insider is splitting into \"reach\" and \"depth\" teams under new CEO Christian Baesler, in another sweeping restructuring of the struggling publisher. (",
+              "url": "",
+              "bold": false,
+              "italic": false
+            },
+            {
+              "text": "Status",
+              "url": "https://www.status.news/",
+              "bold": false,
+              "italic": false
+            },
+            {
+              "text": ")",
+              "url": "",
+              "bold": false,
+              "italic": false
+            }
+          ]
+        },
+        {
+          "type": "bulleted_list_item",
+          "runs": [
+            {
+              "text": "OpenAI rolled out its Dots agent to ChatGPT Plus subscribers. (",
+              "url": "",
+              "bold": false,
+              "italic": false
+            },
+            {
+              "text": "TechCrunch",
+              "url": "https://techcrunch.com/2026/12/02/openai-rolls-out-dots-agent-to-chatgpt-plus/",
+              "bold": false,
+              "italic": false
+            },
+            {
+              "text": ")",
+              "url": "",
+              "bold": false,
+              "italic": false
+            }
+          ]
+        },
+        {
+          "type": "bulleted_list_item",
+          "runs": [
+            {
+              "text": "Uber rival Bolt is acquiring Bird and Spin assets in a North American expansion. (",
+              "url": "",
+              "bold": false,
+              "italic": false
+            },
+            {
+              "text": "TechCrunch",
+              "url": "https://techcrunch.com/2026/12/02/uber-rival-bolt-to-acquire-bird-and-spin-assets-in-north-america-expansion/",
+              "bold": false,
+              "italic": false
+            },
+            {
+              "text": ")",
+              "url": "",
+              "bold": false,
+              "italic": false
+            }
+          ]
+        },
+        {
+          "type": "bulleted_list_item",
+          "runs": [
+            {
+              "text": "A joke line of DAVID KIM sweatshirts, launched to mock Gen Z's PARKE and MATCHA college style sweatshirts, became a viral sensation of its own. (",
+              "url": "",
+              "bold": false,
+              "italic": false
+            },
+            {
+              "text": "The New York Times",
+              "url": "https://www.nytimes.com/2026/12/02/style/david-kim-parke-sweatshirt.html",
+              "bold": false,
+              "italic": false
+            },
+            {
+              "text": ")",
+              "url": "",
+              "bold": false,
+              "italic": false
+            }
+          ]
+        },
+        {
+          "type": "bulleted_list_item",
+          "runs": [
+            {
+              "text": "Netflix is wooing Japan with a promise of anime growth. (",
+              "url": "",
+              "bold": false,
+              "italic": false
+            },
+            {
+              "text": "Animeconomics",
+              "url": "https://news.animenomics.com/0/netflix-woos-japan-with-anime-growth-promise",
+              "bold": false,
+              "italic": false
+            },
+            {
+              "text": ")",
+              "url": "",
+              "bold": false,
+              "italic": false
+            }
+          ]
+        },
+        {
+          "type": "bulleted_list_item",
+          "runs": [
+            {
+              "text": "Someone built a website to help you find your Spotify Wrapped audio twin. (",
+              "url": "",
+              "bold": false,
+              "italic": false
+            },
+            {
+              "text": "TechCrunch",
+              "url": "https://techcrunch.com/2026/12/02/someone-made-a-website-to-help-you-find-your-spotify-wrapped-audio-twin/",
+              "bold": false,
+              "italic": false
+            },
+            {
+              "text": ")",
+              "url": "",
+              "bold": false,
+              "italic": false
+            }
+          ]
+        },
+        {
+          "type": "bulleted_list_item",
+          "runs": [
+            {
+              "text": "Magnus Ditlev, the self-styled \"mad scientist\" of triathlon, is now king of the Ironman. (",
+              "url": "",
+              "bold": false,
+              "italic": false
+            },
+            {
+              "text": "InsideHook",
+              "url": "https://www.insidehook.com/",
+              "bold": false,
+              "italic": false
+            },
+            {
+              "text": ")",
+              "url": "",
+              "bold": false,
+              "italic": false
+            }
+          ]
+        }
+      ],
+      "publishedAt": "2026-12-03T13:03:00Z",
+      "links": [
+        {
+          "title": "96",
+          "url": "https://www.wsj.com/finance/investing/warren-buffett-the-oracle-of-omaha-dies-at-96-16de725d"
+        },
+        {
+          "title": "Pirate Wires",
+          "url": "https://www.piratewires.com/"
+        },
+        {
+          "title": "WIRED",
+          "url": "https://www.wired.com/"
+        },
+        {
+          "title": "4,400%",
+          "url": "https://sherwood.news/"
+        },
+        {
+          "title": "80 years",
+          "url": "https://www.hobokengirl.com/cafe-stans-sports-center-hoboken-nj-december-2026/"
+        },
+        {
+          "title": "Newcomer",
+          "url": "https://www.newcomer.co/p/startups-work-to-impress-on-x-as"
+        },
+        {
+          "title": "Hill Heat",
+          "url": "https://www.hillheat.news/"
+        },
+        {
+          "title": "The Housing Frame",
+          "url": "https://conorsen.substack.com/p/housings-funk-is-about-to-be-tested"
+        },
+        {
+          "title": "The Argument",
+          "url": "https://www.theargumentmag.com/p/paul-ehrlich-was-wrong-about-everything"
+        },
+        {
+          "title": "Status",
+          "url": "https://www.status.news/"
+        },
+        {
+          "title": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/02/openai-rolls-out-dots-agent-to-chatgpt-plus/"
+        },
+        {
+          "title": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/02/uber-rival-bolt-to-acquire-bird-and-spin-assets-in-north-america-expansion/"
+        },
+        {
+          "title": "The New York Times",
+          "url": "https://www.nytimes.com/2026/12/02/style/david-kim-parke-sweatshirt.html"
+        },
+        {
+          "title": "Animeconomics",
+          "url": "https://news.animenomics.com/0/netflix-woos-japan-with-anime-growth-promise"
+        },
+        {
+          "title": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/02/someone-made-a-website-to-help-you-find-your-spotify-wrapped-audio-twin/"
+        },
+        {
+          "title": "InsideHook",
+          "url": "https://www.insidehook.com/"
+        }
+      ],
+      "versions": {
+        "morning": {
+          "body": "Thursday, December 3, 2026 - Morning Edition\n\nToday's Numbers\n\n• 96: Warren Buffett died Tuesday at 96. His son Howard said the family lost a father, grandfather, and great-grandfather whose guidance, humor, and steady presence shaped their lives.\n\n• $3 billion: the cost of LAX's People Mover, a passenger train in construction for more than 7 years that may still miss the 2028 LA Olympics.\n\n• 30%: Flock, the license plate reader startup, is cutting nearly 30 percent of its workforce as cities abandon its cameras and it doubles down on drones.\n\n• 4,400%: what the S&P 500 has gained since late 1984. Berkshire Hathaway trounced even that over the same stretch.\n\n• 80 years: how long Stan's Sports Center served Hoboken before closing its Washington Street storefront. A cafe is expected to take the space.\n\nQuotes of the Day\n\n• \"Be fearful when others are greedy, and be greedy when others are fearful.\" (Warren Buffett, in his 2008 New York Times op-ed \"Buy American. I Am.\")\n\n• \"Put 10% of the cash in short-term government bonds and 90% in a very low-cost S&P 500 index fund.\" (Warren Buffett, in his 2013 letter to Berkshire shareholders)\n\n• \"Our family lost a father, grandfather, and great-grandfather whose guidance, humor, and steady presence shaped our lives in ways that extend far beyond his public accomplishments.\" (Howard Buffett, announcing his father's death)\n\nAI & The Machines\n\nA 36 million view launch video turned a no revenue AI startup into a $7.5 billion company. Jev, an AI model that gives short answers instead of wordy ones, went viral on X in September. Investment offers followed fast, valuing its maker TypeSafe AI at $7.5 billion, a 40x jump in under a month. The rush says a lot about how fundraising works now. Exposure on X has become central to raising money, and at least one rival startup offered to pay a big follower VC for a mention in his feed. (Newcomer)\n\nBig Tech says the internet needs to switch to post-quantum encryption now. Anthropic, OpenAI, and Microsoft are among the companies urging an immediate move, even though the cryptographic apocalypse is not quite here yet. The worry is that today's encrypted data could be harvested now and cracked later once quantum computers catch up. (WIRED)\n\nMoney & Power\n\nThe House passed the biggest permitting reform in decades, 249 to 174. The American Affordability and Jobs Act speeds up permitting and limits lawsuits against energy, infrastructure, transportation, housing, and data center projects. Fewer than a quarter of House Democrats voted for it. President Trump is scheduled to sign it today, and Stephen Miller called it \"a colossal victory.\" (Hill Heat)\n\nJensen Huang testifies before the Senate today about an alleged Chinese spy. The Nvidia CEO goes before the Senate Banking Committee over his relationship with Alice Huang. In a closed-door House session Tuesday, he acknowledged Nvidia chips have been smuggled into China, though he said Alice Huang did not do it. He also admitted to having sex with her \"3 or 4\" times and that she was left alone with his laptop and phone. (Pirate Wires)\n\nThe housing market's funk is about to be tested by a better job market. A year ago, labor and housing were both weakening, and the fear was they would drag each other down. That call turned out wrong. Construction employment bottomed out, and the boom in data center construction in 2026 overwhelmed the weakness in homebuilding. Now the question is whether a stronger job market finally pulls homebuying back with it. (The Housing Frame)\n\nThe Culture\n\nPaul Ehrlich was wrong about everything, and his eulogy left out the worst of it. The Stanford biologist died in March, and in November the Proceedings of the National Academy of Sciences called him a \"visionary\" while barely mentioning The Population Bomb, his 1968 book that predicted mass starvation. The predictions never came true, but the policies he pushed did. From 1976 to 1977, the Indian government sterilized more than 8 million people, sometimes making ration cards conditional on the procedure. Ehrlich had urged pressuring India to sterilize every man he decided had had enough children. (The Argument)\n\nQuick Hits & Curiosities\n\n• Business Insider is splitting into \"reach\" and \"depth\" teams under new CEO Christian Baesler, in another sweeping restructuring of the struggling publisher. (Status)\n\n• OpenAI rolled out its Dots agent to ChatGPT Plus subscribers. (TechCrunch)\n\n• Uber rival Bolt is acquiring Bird and Spin assets in a North American expansion. (TechCrunch)\n\n• A joke line of DAVID KIM sweatshirts, launched to mock Gen Z's PARKE and MATCHA college style sweatshirts, became a viral sensation of its own. (The New York Times)\n\n• Netflix is wooing Japan with a promise of anime growth. (Animeconomics)\n\n• Someone built a website to help you find your Spotify Wrapped audio twin. (TechCrunch)\n\n• Magnus Ditlev, the self-styled \"mad scientist\" of triathlon, is now king of the Ironman. (InsideHook)",
+          "blocks": [
+            {
+              "type": "heading_1",
+              "runs": [
+                {
+                  "text": "Thursday, December 3, 2026 - Morning Edition",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "runs": [
+                {
+                  "text": "Today's Numbers",
+                  "url": "",
+                  "bold": true,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "bulleted_list_item",
+              "runs": [
+                {
+                  "text": "96",
+                  "url": "https://www.wsj.com/finance/investing/warren-buffett-the-oracle-of-omaha-dies-at-96-16de725d",
+                  "bold": true,
+                  "italic": false
+                },
+                {
+                  "text": ": Warren Buffett died Tuesday at 96. His son Howard said the family lost a father, grandfather, and great-grandfather whose guidance, humor, and steady presence shaped their lives.",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "bulleted_list_item",
+              "runs": [
+                {
+                  "text": "$3 billion",
+                  "url": "https://www.piratewires.com/",
+                  "bold": true,
+                  "italic": false
+                },
+                {
+                  "text": ": the cost of LAX's People Mover, a passenger train in construction for more than 7 years that may still miss the 2028 LA Olympics.",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "bulleted_list_item",
+              "runs": [
+                {
+                  "text": "30%",
+                  "url": "https://www.wired.com/",
+                  "bold": true,
+                  "italic": false
+                },
+                {
+                  "text": ": Flock, the license plate reader startup, is cutting nearly 30 percent of its workforce as cities abandon its cameras and it doubles down on drones.",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "bulleted_list_item",
+              "runs": [
+                {
+                  "text": "4,400%",
+                  "url": "https://sherwood.news/",
+                  "bold": true,
+                  "italic": false
+                },
+                {
+                  "text": ": what the S&P 500 has gained since late 1984. Berkshire Hathaway trounced even that over the same stretch.",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "bulleted_list_item",
+              "runs": [
+                {
+                  "text": "80 years",
+                  "url": "https://www.hobokengirl.com/cafe-stans-sports-center-hoboken-nj-december-2026/",
+                  "bold": true,
+                  "italic": false
+                },
+                {
+                  "text": ": how long Stan's Sports Center served Hoboken before closing its Washington Street storefront. A cafe is expected to take the space.",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "runs": [
+                {
+                  "text": "Quotes of the Day",
+                  "url": "",
+                  "bold": true,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "bulleted_list_item",
+              "runs": [
+                {
+                  "text": "\"Be fearful when others are greedy, and be greedy when others are fearful.\" (Warren Buffett, in his 2008 New York Times op-ed \"Buy American. I Am.\")",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "bulleted_list_item",
+              "runs": [
+                {
+                  "text": "\"Put 10% of the cash in short-term government bonds and 90% in a very low-cost S&P 500 index fund.\" (Warren Buffett, in his 2013 letter to Berkshire shareholders)",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "bulleted_list_item",
+              "runs": [
+                {
+                  "text": "\"Our family lost a father, grandfather, and great-grandfather whose guidance, humor, and steady presence shaped our lives in ways that extend far beyond his public accomplishments.\" (Howard Buffett, announcing his father's death)",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "runs": [
+                {
+                  "text": "AI & The Machines",
+                  "url": "",
+                  "bold": true,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "runs": [
+                {
+                  "text": "A 36 million view launch video turned a no revenue AI startup into a $7.5 billion company.",
+                  "url": "",
+                  "bold": true,
+                  "italic": false
+                },
+                {
+                  "text": " Jev, an AI model that gives short answers instead of wordy ones, went viral on X in September. Investment offers followed fast, valuing its maker TypeSafe AI at $7.5 billion, a 40x jump in under a month. The rush says a lot about how fundraising works now. Exposure on X has become central to raising money, and at least one rival startup offered to pay a big follower VC for a mention in his feed. (",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": "Newcomer",
+                  "url": "https://www.newcomer.co/p/startups-work-to-impress-on-x-as",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": ")",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "runs": [
+                {
+                  "text": "Big Tech says the internet needs to switch to post-quantum encryption now.",
+                  "url": "",
+                  "bold": true,
+                  "italic": false
+                },
+                {
+                  "text": " Anthropic, OpenAI, and Microsoft are among the companies urging an immediate move, even though the cryptographic apocalypse is not quite here yet. The worry is that today's encrypted data could be harvested now and cracked later once quantum computers catch up. (",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": "WIRED",
+                  "url": "https://www.wired.com/",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": ")",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "runs": [
+                {
+                  "text": "Money & Power",
+                  "url": "",
+                  "bold": true,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "runs": [
+                {
+                  "text": "The House passed the biggest permitting reform in decades, 249 to 174.",
+                  "url": "",
+                  "bold": true,
+                  "italic": false
+                },
+                {
+                  "text": " The American Affordability and Jobs Act speeds up permitting and limits lawsuits against energy, infrastructure, transportation, housing, and data center projects. Fewer than a quarter of House Democrats voted for it. President Trump is scheduled to sign it today, and Stephen Miller called it \"a colossal victory.\" (",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": "Hill Heat",
+                  "url": "https://www.hillheat.news/",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": ")",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "runs": [
+                {
+                  "text": "Jensen Huang testifies before the Senate today about an alleged Chinese spy.",
+                  "url": "",
+                  "bold": true,
+                  "italic": false
+                },
+                {
+                  "text": " The Nvidia CEO goes before the Senate Banking Committee over his relationship with Alice Huang. In a closed-door House session Tuesday, he acknowledged Nvidia chips have been smuggled into China, though he said Alice Huang did not do it. He also admitted to having sex with her \"3 or 4\" times and that she was left alone with his laptop and phone. (",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": "Pirate Wires",
+                  "url": "https://www.piratewires.com/",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": ")",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "runs": [
+                {
+                  "text": "The housing market's funk is about to be tested by a better job market.",
+                  "url": "",
+                  "bold": true,
+                  "italic": false
+                },
+                {
+                  "text": " A year ago, labor and housing were both weakening, and the fear was they would drag each other down. That call turned out wrong. Construction employment bottomed out, and the boom in data center construction in 2026 overwhelmed the weakness in homebuilding. Now the question is whether a stronger job market finally pulls homebuying back with it. (",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": "The Housing Frame",
+                  "url": "https://conorsen.substack.com/p/housings-funk-is-about-to-be-tested",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": ")",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "runs": [
+                {
+                  "text": "The Culture",
+                  "url": "",
+                  "bold": true,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "runs": [
+                {
+                  "text": "Paul Ehrlich was wrong about everything, and his eulogy left out the worst of it.",
+                  "url": "",
+                  "bold": true,
+                  "italic": false
+                },
+                {
+                  "text": " The Stanford biologist died in March, and in November the Proceedings of the National Academy of Sciences called him a \"visionary\" while barely mentioning The Population Bomb, his 1968 book that predicted mass starvation. The predictions never came true, but the policies he pushed did. From 1976 to 1977, the Indian government sterilized more than 8 million people, sometimes making ration cards conditional on the procedure. Ehrlich had urged pressuring India to sterilize every man he decided had had enough children. (",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": "The Argument",
+                  "url": "https://www.theargumentmag.com/p/paul-ehrlich-was-wrong-about-everything",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": ")",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "runs": [
+                {
+                  "text": "Quick Hits & Curiosities",
+                  "url": "",
+                  "bold": true,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "bulleted_list_item",
+              "runs": [
+                {
+                  "text": "Business Insider is splitting into \"reach\" and \"depth\" teams under new CEO Christian Baesler, in another sweeping restructuring of the struggling publisher. (",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": "Status",
+                  "url": "https://www.status.news/",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": ")",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "bulleted_list_item",
+              "runs": [
+                {
+                  "text": "OpenAI rolled out its Dots agent to ChatGPT Plus subscribers. (",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": "TechCrunch",
+                  "url": "https://techcrunch.com/2026/12/02/openai-rolls-out-dots-agent-to-chatgpt-plus/",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": ")",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "bulleted_list_item",
+              "runs": [
+                {
+                  "text": "Uber rival Bolt is acquiring Bird and Spin assets in a North American expansion. (",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": "TechCrunch",
+                  "url": "https://techcrunch.com/2026/12/02/uber-rival-bolt-to-acquire-bird-and-spin-assets-in-north-america-expansion/",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": ")",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "bulleted_list_item",
+              "runs": [
+                {
+                  "text": "A joke line of DAVID KIM sweatshirts, launched to mock Gen Z's PARKE and MATCHA college style sweatshirts, became a viral sensation of its own. (",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": "The New York Times",
+                  "url": "https://www.nytimes.com/2026/12/02/style/david-kim-parke-sweatshirt.html",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": ")",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "bulleted_list_item",
+              "runs": [
+                {
+                  "text": "Netflix is wooing Japan with a promise of anime growth. (",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": "Animeconomics",
+                  "url": "https://news.animenomics.com/0/netflix-woos-japan-with-anime-growth-promise",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": ")",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "bulleted_list_item",
+              "runs": [
+                {
+                  "text": "Someone built a website to help you find your Spotify Wrapped audio twin. (",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": "TechCrunch",
+                  "url": "https://techcrunch.com/2026/12/02/someone-made-a-website-to-help-you-find-your-spotify-wrapped-audio-twin/",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": ")",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "bulleted_list_item",
+              "runs": [
+                {
+                  "text": "Magnus Ditlev, the self-styled \"mad scientist\" of triathlon, is now king of the Ironman. (",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": "InsideHook",
+                  "url": "https://www.insidehook.com/",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": ")",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                }
+              ]
+            }
+          ],
+          "links": [
+            {
+              "title": "96",
+              "url": "https://www.wsj.com/finance/investing/warren-buffett-the-oracle-of-omaha-dies-at-96-16de725d"
+            },
+            {
+              "title": "Pirate Wires",
+              "url": "https://www.piratewires.com/"
+            },
+            {
+              "title": "WIRED",
+              "url": "https://www.wired.com/"
+            },
+            {
+              "title": "4,400%",
+              "url": "https://sherwood.news/"
+            },
+            {
+              "title": "80 years",
+              "url": "https://www.hobokengirl.com/cafe-stans-sports-center-hoboken-nj-december-2026/"
+            },
+            {
+              "title": "Newcomer",
+              "url": "https://www.newcomer.co/p/startups-work-to-impress-on-x-as"
+            },
+            {
+              "title": "Hill Heat",
+              "url": "https://www.hillheat.news/"
+            },
+            {
+              "title": "The Housing Frame",
+              "url": "https://conorsen.substack.com/p/housings-funk-is-about-to-be-tested"
+            },
+            {
+              "title": "The Argument",
+              "url": "https://www.theargumentmag.com/p/paul-ehrlich-was-wrong-about-everything"
+            },
+            {
+              "title": "Status",
+              "url": "https://www.status.news/"
+            },
+            {
+              "title": "TechCrunch",
+              "url": "https://techcrunch.com/2026/12/02/openai-rolls-out-dots-agent-to-chatgpt-plus/"
+            },
+            {
+              "title": "TechCrunch",
+              "url": "https://techcrunch.com/2026/12/02/uber-rival-bolt-to-acquire-bird-and-spin-assets-in-north-america-expansion/"
+            },
+            {
+              "title": "The New York Times",
+              "url": "https://www.nytimes.com/2026/12/02/style/david-kim-parke-sweatshirt.html"
+            },
+            {
+              "title": "Animeconomics",
+              "url": "https://news.animenomics.com/0/netflix-woos-japan-with-anime-growth-promise"
+            },
+            {
+              "title": "TechCrunch",
+              "url": "https://techcrunch.com/2026/12/02/someone-made-a-website-to-help-you-find-your-spotify-wrapped-audio-twin/"
+            },
+            {
+              "title": "InsideHook",
+              "url": "https://www.insidehook.com/"
+            }
+          ]
+        },
+        "full": {
+          "body": "Thursday, December 3, 2026 - Morning Edition\n\nToday's Numbers\n\n• 96: Warren Buffett died Tuesday at 96. His son Howard said the family lost a father, grandfather, and great-grandfather whose guidance, humor, and steady presence shaped their lives.\n\n• $3 billion: the cost of LAX's People Mover, a passenger train in construction for more than 7 years that may still miss the 2028 LA Olympics.\n\n• 30%: Flock, the license plate reader startup, is cutting nearly 30 percent of its workforce as cities abandon its cameras and it doubles down on drones.\n\n• 4,400%: what the S&P 500 has gained since late 1984. Berkshire Hathaway trounced even that over the same stretch.\n\n• 80 years: how long Stan's Sports Center served Hoboken before closing its Washington Street storefront. A cafe is expected to take the space.\n\nQuotes of the Day\n\n• \"Be fearful when others are greedy, and be greedy when others are fearful.\" (Warren Buffett, in his 2008 New York Times op-ed \"Buy American. I Am.\")\n\n• \"Put 10% of the cash in short-term government bonds and 90% in a very low-cost S&P 500 index fund.\" (Warren Buffett, in his 2013 letter to Berkshire shareholders)\n\n• \"Our family lost a father, grandfather, and great-grandfather whose guidance, humor, and steady presence shaped our lives in ways that extend far beyond his public accomplishments.\" (Howard Buffett, announcing his father's death)\n\nAI & The Machines\n\nA 36 million view launch video turned a no revenue AI startup into a $7.5 billion company. Jev, an AI model that gives short answers instead of wordy ones, went viral on X in September. Investment offers followed fast, valuing its maker TypeSafe AI at $7.5 billion, a 40x jump in under a month. The rush says a lot about how fundraising works now. Exposure on X has become central to raising money, and at least one rival startup offered to pay a big follower VC for a mention in his feed. (Newcomer)\n\nBig Tech says the internet needs to switch to post-quantum encryption now. Anthropic, OpenAI, and Microsoft are among the companies urging an immediate move, even though the cryptographic apocalypse is not quite here yet. The worry is that today's encrypted data could be harvested now and cracked later once quantum computers catch up. (WIRED)\n\nMoney & Power\n\nThe House passed the biggest permitting reform in decades, 249 to 174. The American Affordability and Jobs Act speeds up permitting and limits lawsuits against energy, infrastructure, transportation, housing, and data center projects. Fewer than a quarter of House Democrats voted for it. President Trump is scheduled to sign it today, and Stephen Miller called it \"a colossal victory.\" (Hill Heat)\n\nJensen Huang testifies before the Senate today about an alleged Chinese spy. The Nvidia CEO goes before the Senate Banking Committee over his relationship with Alice Huang. In a closed-door House session Tuesday, he acknowledged Nvidia chips have been smuggled into China, though he said Alice Huang did not do it. He also admitted to having sex with her \"3 or 4\" times and that she was left alone with his laptop and phone. (Pirate Wires)\n\nThe housing market's funk is about to be tested by a better job market. A year ago, labor and housing were both weakening, and the fear was they would drag each other down. That call turned out wrong. Construction employment bottomed out, and the boom in data center construction in 2026 overwhelmed the weakness in homebuilding. Now the question is whether a stronger job market finally pulls homebuying back with it. (The Housing Frame)\n\nThe Culture\n\nPaul Ehrlich was wrong about everything, and his eulogy left out the worst of it. The Stanford biologist died in March, and in November the Proceedings of the National Academy of Sciences called him a \"visionary\" while barely mentioning The Population Bomb, his 1968 book that predicted mass starvation. The predictions never came true, but the policies he pushed did. From 1976 to 1977, the Indian government sterilized more than 8 million people, sometimes making ration cards conditional on the procedure. Ehrlich had urged pressuring India to sterilize every man he decided had had enough children. (The Argument)\n\nQuick Hits & Curiosities\n\n• Business Insider is splitting into \"reach\" and \"depth\" teams under new CEO Christian Baesler, in another sweeping restructuring of the struggling publisher. (Status)\n\n• OpenAI rolled out its Dots agent to ChatGPT Plus subscribers. (TechCrunch)\n\n• Uber rival Bolt is acquiring Bird and Spin assets in a North American expansion. (TechCrunch)\n\n• A joke line of DAVID KIM sweatshirts, launched to mock Gen Z's PARKE and MATCHA college style sweatshirts, became a viral sensation of its own. (The New York Times)\n\n• Netflix is wooing Japan with a promise of anime growth. (Animeconomics)\n\n• Someone built a website to help you find your Spotify Wrapped audio twin. (TechCrunch)\n\n• Magnus Ditlev, the self-styled \"mad scientist\" of triathlon, is now king of the Ironman. (InsideHook)",
+          "blocks": [
+            {
+              "type": "heading_1",
+              "runs": [
+                {
+                  "text": "Thursday, December 3, 2026 - Morning Edition",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "runs": [
+                {
+                  "text": "Today's Numbers",
+                  "url": "",
+                  "bold": true,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "bulleted_list_item",
+              "runs": [
+                {
+                  "text": "96",
+                  "url": "https://www.wsj.com/finance/investing/warren-buffett-the-oracle-of-omaha-dies-at-96-16de725d",
+                  "bold": true,
+                  "italic": false
+                },
+                {
+                  "text": ": Warren Buffett died Tuesday at 96. His son Howard said the family lost a father, grandfather, and great-grandfather whose guidance, humor, and steady presence shaped their lives.",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "bulleted_list_item",
+              "runs": [
+                {
+                  "text": "$3 billion",
+                  "url": "https://www.piratewires.com/",
+                  "bold": true,
+                  "italic": false
+                },
+                {
+                  "text": ": the cost of LAX's People Mover, a passenger train in construction for more than 7 years that may still miss the 2028 LA Olympics.",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "bulleted_list_item",
+              "runs": [
+                {
+                  "text": "30%",
+                  "url": "https://www.wired.com/",
+                  "bold": true,
+                  "italic": false
+                },
+                {
+                  "text": ": Flock, the license plate reader startup, is cutting nearly 30 percent of its workforce as cities abandon its cameras and it doubles down on drones.",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "bulleted_list_item",
+              "runs": [
+                {
+                  "text": "4,400%",
+                  "url": "https://sherwood.news/",
+                  "bold": true,
+                  "italic": false
+                },
+                {
+                  "text": ": what the S&P 500 has gained since late 1984. Berkshire Hathaway trounced even that over the same stretch.",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "bulleted_list_item",
+              "runs": [
+                {
+                  "text": "80 years",
+                  "url": "https://www.hobokengirl.com/cafe-stans-sports-center-hoboken-nj-december-2026/",
+                  "bold": true,
+                  "italic": false
+                },
+                {
+                  "text": ": how long Stan's Sports Center served Hoboken before closing its Washington Street storefront. A cafe is expected to take the space.",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "runs": [
+                {
+                  "text": "Quotes of the Day",
+                  "url": "",
+                  "bold": true,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "bulleted_list_item",
+              "runs": [
+                {
+                  "text": "\"Be fearful when others are greedy, and be greedy when others are fearful.\" (Warren Buffett, in his 2008 New York Times op-ed \"Buy American. I Am.\")",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "bulleted_list_item",
+              "runs": [
+                {
+                  "text": "\"Put 10% of the cash in short-term government bonds and 90% in a very low-cost S&P 500 index fund.\" (Warren Buffett, in his 2013 letter to Berkshire shareholders)",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "bulleted_list_item",
+              "runs": [
+                {
+                  "text": "\"Our family lost a father, grandfather, and great-grandfather whose guidance, humor, and steady presence shaped our lives in ways that extend far beyond his public accomplishments.\" (Howard Buffett, announcing his father's death)",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "runs": [
+                {
+                  "text": "AI & The Machines",
+                  "url": "",
+                  "bold": true,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "runs": [
+                {
+                  "text": "A 36 million view launch video turned a no revenue AI startup into a $7.5 billion company.",
+                  "url": "",
+                  "bold": true,
+                  "italic": false
+                },
+                {
+                  "text": " Jev, an AI model that gives short answers instead of wordy ones, went viral on X in September. Investment offers followed fast, valuing its maker TypeSafe AI at $7.5 billion, a 40x jump in under a month. The rush says a lot about how fundraising works now. Exposure on X has become central to raising money, and at least one rival startup offered to pay a big follower VC for a mention in his feed. (",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": "Newcomer",
+                  "url": "https://www.newcomer.co/p/startups-work-to-impress-on-x-as",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": ")",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "runs": [
+                {
+                  "text": "Big Tech says the internet needs to switch to post-quantum encryption now.",
+                  "url": "",
+                  "bold": true,
+                  "italic": false
+                },
+                {
+                  "text": " Anthropic, OpenAI, and Microsoft are among the companies urging an immediate move, even though the cryptographic apocalypse is not quite here yet. The worry is that today's encrypted data could be harvested now and cracked later once quantum computers catch up. (",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": "WIRED",
+                  "url": "https://www.wired.com/",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": ")",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "runs": [
+                {
+                  "text": "Money & Power",
+                  "url": "",
+                  "bold": true,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "runs": [
+                {
+                  "text": "The House passed the biggest permitting reform in decades, 249 to 174.",
+                  "url": "",
+                  "bold": true,
+                  "italic": false
+                },
+                {
+                  "text": " The American Affordability and Jobs Act speeds up permitting and limits lawsuits against energy, infrastructure, transportation, housing, and data center projects. Fewer than a quarter of House Democrats voted for it. President Trump is scheduled to sign it today, and Stephen Miller called it \"a colossal victory.\" (",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": "Hill Heat",
+                  "url": "https://www.hillheat.news/",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": ")",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "runs": [
+                {
+                  "text": "Jensen Huang testifies before the Senate today about an alleged Chinese spy.",
+                  "url": "",
+                  "bold": true,
+                  "italic": false
+                },
+                {
+                  "text": " The Nvidia CEO goes before the Senate Banking Committee over his relationship with Alice Huang. In a closed-door House session Tuesday, he acknowledged Nvidia chips have been smuggled into China, though he said Alice Huang did not do it. He also admitted to having sex with her \"3 or 4\" times and that she was left alone with his laptop and phone. (",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": "Pirate Wires",
+                  "url": "https://www.piratewires.com/",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": ")",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "runs": [
+                {
+                  "text": "The housing market's funk is about to be tested by a better job market.",
+                  "url": "",
+                  "bold": true,
+                  "italic": false
+                },
+                {
+                  "text": " A year ago, labor and housing were both weakening, and the fear was they would drag each other down. That call turned out wrong. Construction employment bottomed out, and the boom in data center construction in 2026 overwhelmed the weakness in homebuilding. Now the question is whether a stronger job market finally pulls homebuying back with it. (",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": "The Housing Frame",
+                  "url": "https://conorsen.substack.com/p/housings-funk-is-about-to-be-tested",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": ")",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "runs": [
+                {
+                  "text": "The Culture",
+                  "url": "",
+                  "bold": true,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "runs": [
+                {
+                  "text": "Paul Ehrlich was wrong about everything, and his eulogy left out the worst of it.",
+                  "url": "",
+                  "bold": true,
+                  "italic": false
+                },
+                {
+                  "text": " The Stanford biologist died in March, and in November the Proceedings of the National Academy of Sciences called him a \"visionary\" while barely mentioning The Population Bomb, his 1968 book that predicted mass starvation. The predictions never came true, but the policies he pushed did. From 1976 to 1977, the Indian government sterilized more than 8 million people, sometimes making ration cards conditional on the procedure. Ehrlich had urged pressuring India to sterilize every man he decided had had enough children. (",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": "The Argument",
+                  "url": "https://www.theargumentmag.com/p/paul-ehrlich-was-wrong-about-everything",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": ")",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "runs": [
+                {
+                  "text": "Quick Hits & Curiosities",
+                  "url": "",
+                  "bold": true,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "bulleted_list_item",
+              "runs": [
+                {
+                  "text": "Business Insider is splitting into \"reach\" and \"depth\" teams under new CEO Christian Baesler, in another sweeping restructuring of the struggling publisher. (",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": "Status",
+                  "url": "https://www.status.news/",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": ")",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "bulleted_list_item",
+              "runs": [
+                {
+                  "text": "OpenAI rolled out its Dots agent to ChatGPT Plus subscribers. (",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": "TechCrunch",
+                  "url": "https://techcrunch.com/2026/12/02/openai-rolls-out-dots-agent-to-chatgpt-plus/",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": ")",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "bulleted_list_item",
+              "runs": [
+                {
+                  "text": "Uber rival Bolt is acquiring Bird and Spin assets in a North American expansion. (",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": "TechCrunch",
+                  "url": "https://techcrunch.com/2026/12/02/uber-rival-bolt-to-acquire-bird-and-spin-assets-in-north-america-expansion/",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": ")",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "bulleted_list_item",
+              "runs": [
+                {
+                  "text": "A joke line of DAVID KIM sweatshirts, launched to mock Gen Z's PARKE and MATCHA college style sweatshirts, became a viral sensation of its own. (",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": "The New York Times",
+                  "url": "https://www.nytimes.com/2026/12/02/style/david-kim-parke-sweatshirt.html",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": ")",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "bulleted_list_item",
+              "runs": [
+                {
+                  "text": "Netflix is wooing Japan with a promise of anime growth. (",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": "Animeconomics",
+                  "url": "https://news.animenomics.com/0/netflix-woos-japan-with-anime-growth-promise",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": ")",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "bulleted_list_item",
+              "runs": [
+                {
+                  "text": "Someone built a website to help you find your Spotify Wrapped audio twin. (",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": "TechCrunch",
+                  "url": "https://techcrunch.com/2026/12/02/someone-made-a-website-to-help-you-find-your-spotify-wrapped-audio-twin/",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": ")",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "bulleted_list_item",
+              "runs": [
+                {
+                  "text": "Magnus Ditlev, the self-styled \"mad scientist\" of triathlon, is now king of the Ironman. (",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": "InsideHook",
+                  "url": "https://www.insidehook.com/",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": ")",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                }
+              ]
+            }
+          ],
+          "links": [
+            {
+              "title": "96",
+              "url": "https://www.wsj.com/finance/investing/warren-buffett-the-oracle-of-omaha-dies-at-96-16de725d"
+            },
+            {
+              "title": "Pirate Wires",
+              "url": "https://www.piratewires.com/"
+            },
+            {
+              "title": "WIRED",
+              "url": "https://www.wired.com/"
+            },
+            {
+              "title": "4,400%",
+              "url": "https://sherwood.news/"
+            },
+            {
+              "title": "80 years",
+              "url": "https://www.hobokengirl.com/cafe-stans-sports-center-hoboken-nj-december-2026/"
+            },
+            {
+              "title": "Newcomer",
+              "url": "https://www.newcomer.co/p/startups-work-to-impress-on-x-as"
+            },
+            {
+              "title": "Hill Heat",
+              "url": "https://www.hillheat.news/"
+            },
+            {
+              "title": "The Housing Frame",
+              "url": "https://conorsen.substack.com/p/housings-funk-is-about-to-be-tested"
+            },
+            {
+              "title": "The Argument",
+              "url": "https://www.theargumentmag.com/p/paul-ehrlich-was-wrong-about-everything"
+            },
+            {
+              "title": "Status",
+              "url": "https://www.status.news/"
+            },
+            {
+              "title": "TechCrunch",
+              "url": "https://techcrunch.com/2026/12/02/openai-rolls-out-dots-agent-to-chatgpt-plus/"
+            },
+            {
+              "title": "TechCrunch",
+              "url": "https://techcrunch.com/2026/12/02/uber-rival-bolt-to-acquire-bird-and-spin-assets-in-north-america-expansion/"
+            },
+            {
+              "title": "The New York Times",
+              "url": "https://www.nytimes.com/2026/12/02/style/david-kim-parke-sweatshirt.html"
+            },
+            {
+              "title": "Animeconomics",
+              "url": "https://news.animenomics.com/0/netflix-woos-japan-with-anime-growth-promise"
+            },
+            {
+              "title": "TechCrunch",
+              "url": "https://techcrunch.com/2026/12/02/someone-made-a-website-to-help-you-find-your-spotify-wrapped-audio-twin/"
+            },
+            {
+              "title": "InsideHook",
+              "url": "https://www.insidehook.com/"
+            }
+          ]
+        }
+      }
     }
   ]
 }
