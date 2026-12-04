@@ -379192,6 +379192,1859 @@
       ],
       "publishedAt": "2026-12-03T22:04:00Z",
       "links": []
+    },
+    {
+      "id": "digest-42c8153c-8a3e-81e7-9842-d38de7586ae7",
+      "channel": "newsletters",
+      "source": "notion",
+      "kind": "Agent-written digest",
+      "domain": "Daily newsletter digest",
+      "title": "Huang's Senate grilling, AI proves Riemann, Spotify's Wrapped billions - Friday, December 4, 2026",
+      "url": "",
+      "description": "Friday, December 4, 2026 - Morning Edition",
+      "body": "Friday, December 4, 2026 - Morning Edition\n\nToday's Numbers\n\n• 2°C: the first month in recorded history to run 2 degrees Celsius warmer than preindustrial times. The extreme warming of the past few years is the part that should worry you more.\n\n• 788 million: Spotify's monthly active users, up 11 percent from last year, as the streamer closes in on 800 million. Premium users hit 306 million.\n\n• $1.7 billion: the class action a Hinge user filed after the app banned him without explanation, alleging its policies disproportionately hit men and racial minorities. He says he was spending $500 a month chasing matches.\n\n• $2,195: the price of Snap's new smart glasses, which start shipping this week. One reviewer who wore them for a week found extensive flaws.\n\n• 4%: the Bank of England's new interest rate, which has one Mayfair finance worker so broke she is walking to work to save on tube fare.\n\nQuotes of the Day\n\n• \"You show me the man and I'll show you the crime.\" (Sean Monahan, 8Ball, on the incentives lining up to remove Trump from office) (8Ball)\n\n• \"fake news\" (Howard Lutnick, Commerce Secretary, blasting CBS News chief Bari Weiss) (Status)\n\nAI & The Machines\n\nAI just proved the most famous unsolved math problem, and nobody understands the proof. In the last few months, the frontier labs have produced AI-assisted proofs across math, theoretical computer science, and cryptography. In November, Anthropic mathematician Levent Alpoge published an AI-assisted proof of the Riemann hypothesis, the most important unsolved problem in mathematics. The catch is that nobody, including Alpoge, knows what the proof is actually saying. Oxford professor Ben Green wrote that no human mathematician could come close to giving a coherent talk on even the broad strategy. Derek Thompson pairs this with baseball, where 2026 was the first year in history that all four MVP and Cy Young winners were unanimous, because voters now defer to WAR, a stat almost no fan can explain. Both stories point to the same paradox. We are building machines that deliver answers we cannot parse, and the struggle to understand was doing quiet work all along. (Derek Thompson)\n\nJensen Huang spent three hours in front of the Senate trying to convince them he is neither dishonest nor dangerously naive. The Nvidia CEO faced questions about an alleged affair with a Chinese intelligence agent and about China's access to Nvidia chips. Senator Elizabeth Warren lit into him and, in the hearing's most replayed moment, referred to Alibaba as \"Ali Abba\" three times before a staffer rescued her. Senator John Kennedy guffawed when Huang said the advances of a woman 20 years his junior raised no red flags. Beyond the theater, Huang argued chip leaks are not coming from Nvidia's direct customers and that complying with US export controls will not secure the full supply chain. He now looks ready to lock down Blackwell supply after the lashing. (Pirate Wires)\n\nThe NSA says update your encryption now, and Big Tech agrees, which is the part that should make you nervous. On Wednesday the NSA urged businesses to update the encryption systems that underpin much of the internet. OpenAI and Anthropic quickly released their own statement saying, basically, the government is onto something. The leading theory is that one of the AI labs discovered an algorithm that can crack a key encryption method. That would explain why Microsoft, the FAA, and others all coincidentally updated their tech in lockstep last month. Nobody is saying it plainly, and crypto investor Nic Carter thinks the vagueness is deliberate, so as not to tip off actors like North Korea. The good news is that everyone panicking at once is very motivating for the security chiefs in charge of fixing it. (WIRED)\n\nThe strangest AI safety argument this week is that Trump needs more power, not less. Kobe Yank-Jacobs argues that AI is moving too fast to wait for a judge every time a model needs shutting down, and too fast to wait out the Trump presidency to get the law right. The FRONTIER Act, a bipartisan bill from Reps. Jay Obernolte and Lori Trahan, would let the Commerce Department shut down a model, with companies able to seek an expedited hearing within 10 days. Trahan updated the bill to name recursive self-improvement, AI building its own successors with minimal human oversight, as a catastrophic risk. A separate SAFE AI Act draft released yesterday includes similar presidential shutdown authority. The counterargument is obvious and the author concedes it. Trump has already used export authority to effectively shut down a frontier Anthropic model release, and the Pentagon named Anthropic a supply chain risk when it refused to let its model be used for autonomous weapons and mass surveillance. (The Argument)\n\nMoney & Power\n\nCBS local stations are losing decades of institutional knowledge in a single week. Buyout offers from David Ellison's Skydance have triggered a wave of departures across CBS owned-and-operated stations. In Baltimore, anchor Denise Koch is leaving WJZ after more than 40 years. Chicago evening anchor Joe Donlon is set to depart, and Denver is losing 43-year investigative reporter Brian Maass. They are among scores of staffers accepting buyouts and set to leave as soon as Friday, with some staying until February. Staffers at CNN and CBS News are circulating goodbye notes too. The remaining staff are worried about the loss of trust and know-how that walks out the door with them. (Status)\n\nBitcoin just fell to its lowest level in more than two years. The drop followed late-night statements from Washington and major tech companies about the future of encryption. When the government and the AI labs both start talking cryptically about encryption in the same week, crypto markets hear the alarm. (Yahoo Finance)\n\nThe Culture\n\nBad Bunny is Spotify's global top artist for the fifth time, and the numbers are silly. The Puerto Rican rapper and singer, who is headlining the Super Bowl halftime show, beat Drake and Taylor Swift and finished number one in 21 countries. Forty percent of his streams came from countries where Spanish is not the predominant language. It is the latest reminder that Wrapped is no longer a year-end gimmick. It has become a cultural event on par with a holiday ad campaign. (Spotify)\n\nAI toys are facing extinction this Christmas. The AI-powered toys that were supposed to be the hot gift of the season have been delisted on Amazon and are soon to be banned in New York and California. The makers are now pivoting toward the elderly, which tells you everything about how the year went. There is not much holiday cheer left in the category. (WIRED)\n\nQuick Hits & Curiosities\n\n• France's last two orcas, Wikie and Keijo, are still waiting to be rescued as their aquarium deteriorates and covert drone operators watch from above. (WIRED)\n\n• Fart fetish content is soaring on Clips4Sale, and censorship is partly to blame for farts taking over the internet. (WIRED)\n\n• UNESCO granted Chinese cuisine intangible cultural status, citing knife skills, marinating, fermenting, stir-frying, and braising. (UNESCO)\n\n• Disney gave a weirdly long presentation on its Super Bowl plans, and CNBC learned nothing of much significance from it. (CNBC)\n\n• Troy Aikman is set to leave the ESPN NFL booth. (Status)",
+      "blocks": [
+        {
+          "type": "heading_1",
+          "runs": [
+            {
+              "text": "Friday, December 4, 2026 - Morning Edition",
+              "url": "",
+              "bold": false,
+              "italic": false
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "runs": [
+            {
+              "text": "Today's Numbers",
+              "url": "",
+              "bold": true,
+              "italic": false
+            }
+          ]
+        },
+        {
+          "type": "bulleted_list_item",
+          "runs": [
+            {
+              "text": "2°C",
+              "url": "https://www.wired.com/",
+              "bold": true,
+              "italic": false
+            },
+            {
+              "text": ": the first month in recorded history to run 2 degrees Celsius warmer than preindustrial times. The extreme warming of the past few years is the part that should worry you more.",
+              "url": "",
+              "bold": false,
+              "italic": false
+            }
+          ]
+        },
+        {
+          "type": "bulleted_list_item",
+          "runs": [
+            {
+              "text": "788 million",
+              "url": "https://finance.yahoo.com/markets/stocks/articles/spotify-stock-rises-6-despite-143200807.html",
+              "bold": true,
+              "italic": false
+            },
+            {
+              "text": ": Spotify's monthly active users, up 11 percent from last year, as the streamer closes in on 800 million. Premium users hit 306 million.",
+              "url": "",
+              "bold": false,
+              "italic": false
+            }
+          ]
+        },
+        {
+          "type": "bulleted_list_item",
+          "runs": [
+            {
+              "text": "$1.7 billion",
+              "url": "https://piratewires.substack.com/",
+              "bold": true,
+              "italic": false
+            },
+            {
+              "text": ": the class action a Hinge user filed after the app banned him without explanation, alleging its policies disproportionately hit men and racial minorities. He says he was spending $500 a month chasing matches.",
+              "url": "",
+              "bold": false,
+              "italic": false
+            }
+          ]
+        },
+        {
+          "type": "bulleted_list_item",
+          "runs": [
+            {
+              "text": "$2,195",
+              "url": "https://www.bloomberg.com/news/features/2026-12-03/snap-specs-review-2-195-ar-glasses-aren-t-ready-for-consumers",
+              "bold": true,
+              "italic": false
+            },
+            {
+              "text": ": the price of Snap's new smart glasses, which start shipping this week. One reviewer who wore them for a week found extensive flaws.",
+              "url": "",
+              "bold": false,
+              "italic": false
+            }
+          ]
+        },
+        {
+          "type": "bulleted_list_item",
+          "runs": [
+            {
+              "text": "4%",
+              "url": "https://plumsykes.substack.com/p/mayfair-finance-girls-productivity",
+              "bold": true,
+              "italic": false
+            },
+            {
+              "text": ": the Bank of England's new interest rate, which has one Mayfair finance worker so broke she is walking to work to save on tube fare.",
+              "url": "",
+              "bold": false,
+              "italic": false
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "runs": [
+            {
+              "text": "Quotes of the Day",
+              "url": "",
+              "bold": true,
+              "italic": false
+            }
+          ]
+        },
+        {
+          "type": "bulleted_list_item",
+          "runs": [
+            {
+              "text": "\"You show me the man and I'll show you the crime.\" (Sean Monahan, 8Ball, on the incentives lining up to remove Trump from office) (",
+              "url": "",
+              "bold": false,
+              "italic": false
+            },
+            {
+              "text": "8Ball",
+              "url": "https://www.8ball.report/p/the-lame-duck-and-the-cooked-goose",
+              "bold": false,
+              "italic": false
+            },
+            {
+              "text": ")",
+              "url": "",
+              "bold": false,
+              "italic": false
+            }
+          ]
+        },
+        {
+          "type": "bulleted_list_item",
+          "runs": [
+            {
+              "text": "\"fake news\" (Howard Lutnick, Commerce Secretary, blasting CBS News chief Bari Weiss) (",
+              "url": "",
+              "bold": false,
+              "italic": false
+            },
+            {
+              "text": "Status",
+              "url": "https://www.status.news/",
+              "bold": false,
+              "italic": false
+            },
+            {
+              "text": ")",
+              "url": "",
+              "bold": false,
+              "italic": false
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "runs": [
+            {
+              "text": "AI & The Machines",
+              "url": "",
+              "bold": true,
+              "italic": false
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "runs": [
+            {
+              "text": "AI just proved the most famous unsolved math problem, and nobody understands the proof.",
+              "url": "",
+              "bold": true,
+              "italic": false
+            },
+            {
+              "text": " In the last few months, the frontier labs have produced AI-assisted proofs across math, theoretical computer science, and cryptography. In November, Anthropic mathematician Levent Alpoge published an AI-assisted proof of the Riemann hypothesis, the most important unsolved problem in mathematics. The catch is that nobody, including Alpoge, knows what the proof is actually saying. Oxford professor Ben Green wrote that no human mathematician could come close to giving a coherent talk on even the broad strategy. Derek Thompson pairs this with baseball, where 2026 was the first year in history that all four MVP and Cy Young winners were unanimous, because voters now defer to WAR, a stat almost no fan can explain. Both stories point to the same paradox. We are building machines that deliver answers we cannot parse, and the struggle to understand was doing quiet work all along. (",
+              "url": "",
+              "bold": false,
+              "italic": false
+            },
+            {
+              "text": "Derek Thompson",
+              "url": "https://www.derekthompson.org/p/what-happens-when-we-build-a-machine",
+              "bold": false,
+              "italic": false
+            },
+            {
+              "text": ")",
+              "url": "",
+              "bold": false,
+              "italic": false
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "runs": [
+            {
+              "text": "Jensen Huang spent three hours in front of the Senate trying to convince them he is neither dishonest nor dangerously naive.",
+              "url": "",
+              "bold": true,
+              "italic": false
+            },
+            {
+              "text": " The Nvidia CEO faced questions about an alleged affair with a Chinese intelligence agent and about China's access to Nvidia chips. Senator Elizabeth Warren lit into him and, in the hearing's most replayed moment, referred to Alibaba as \"Ali Abba\" three times before a staffer rescued her. Senator John Kennedy guffawed when Huang said the advances of a woman 20 years his junior raised no red flags. Beyond the theater, Huang argued chip leaks are not coming from Nvidia's direct customers and that complying with US export controls will not secure the full supply chain. He now looks ready to lock down Blackwell supply after the lashing. (",
+              "url": "",
+              "bold": false,
+              "italic": false
+            },
+            {
+              "text": "Pirate Wires",
+              "url": "https://piratewires.substack.com/",
+              "bold": false,
+              "italic": false
+            },
+            {
+              "text": ")",
+              "url": "",
+              "bold": false,
+              "italic": false
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "runs": [
+            {
+              "text": "The NSA says update your encryption now, and Big Tech agrees, which is the part that should make you nervous.",
+              "url": "",
+              "bold": true,
+              "italic": false
+            },
+            {
+              "text": " On Wednesday the NSA urged businesses to update the encryption systems that underpin much of the internet. OpenAI and Anthropic quickly released their own statement saying, basically, the government is onto something. The leading theory is that one of the AI labs discovered an algorithm that can crack a key encryption method. That would explain why Microsoft, the FAA, and others all coincidentally updated their tech in lockstep last month. Nobody is saying it plainly, and crypto investor Nic Carter thinks the vagueness is deliberate, so as not to tip off actors like North Korea. The good news is that everyone panicking at once is very motivating for the security chiefs in charge of fixing it. (",
+              "url": "",
+              "bold": false,
+              "italic": false
+            },
+            {
+              "text": "WIRED",
+              "url": "https://www.wired.com/",
+              "bold": false,
+              "italic": false
+            },
+            {
+              "text": ")",
+              "url": "",
+              "bold": false,
+              "italic": false
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "runs": [
+            {
+              "text": "The strangest AI safety argument this week is that Trump needs more power, not less.",
+              "url": "",
+              "bold": true,
+              "italic": false
+            },
+            {
+              "text": " Kobe Yank-Jacobs argues that AI is moving too fast to wait for a judge every time a model needs shutting down, and too fast to wait out the Trump presidency to get the law right. The FRONTIER Act, a bipartisan bill from Reps. Jay Obernolte and Lori Trahan, would let the Commerce Department shut down a model, with companies able to seek an expedited hearing within 10 days. Trahan updated the bill to name recursive self-improvement, AI building its own successors with minimal human oversight, as a catastrophic risk. A separate SAFE AI Act draft released yesterday includes similar presidential shutdown authority. The counterargument is obvious and the author concedes it. Trump has already used export authority to effectively shut down a frontier Anthropic model release, and the Pentagon named Anthropic a supply chain risk when it refused to let its model be used for autonomous weapons and mass surveillance. (",
+              "url": "",
+              "bold": false,
+              "italic": false
+            },
+            {
+              "text": "The Argument",
+              "url": "https://www.theargumentmag.com/p/let-trump-pull-the-plug",
+              "bold": false,
+              "italic": false
+            },
+            {
+              "text": ")",
+              "url": "",
+              "bold": false,
+              "italic": false
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "runs": [
+            {
+              "text": "Money & Power",
+              "url": "",
+              "bold": true,
+              "italic": false
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "runs": [
+            {
+              "text": "CBS local stations are losing decades of institutional knowledge in a single week.",
+              "url": "",
+              "bold": true,
+              "italic": false
+            },
+            {
+              "text": " Buyout offers from David Ellison's Skydance have triggered a wave of departures across CBS owned-and-operated stations. In Baltimore, anchor Denise Koch is leaving WJZ after more than 40 years. Chicago evening anchor Joe Donlon is set to depart, and Denver is losing 43-year investigative reporter Brian Maass. They are among scores of staffers accepting buyouts and set to leave as soon as Friday, with some staying until February. Staffers at CNN and CBS News are circulating goodbye notes too. The remaining staff are worried about the loss of trust and know-how that walks out the door with them. (",
+              "url": "",
+              "bold": false,
+              "italic": false
+            },
+            {
+              "text": "Status",
+              "url": "https://www.status.news/",
+              "bold": false,
+              "italic": false
+            },
+            {
+              "text": ")",
+              "url": "",
+              "bold": false,
+              "italic": false
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "runs": [
+            {
+              "text": "Bitcoin just fell to its lowest level in more than two years.",
+              "url": "",
+              "bold": true,
+              "italic": false
+            },
+            {
+              "text": " The drop followed late-night statements from Washington and major tech companies about the future of encryption. When the government and the AI labs both start talking cryptically about encryption in the same week, crypto markets hear the alarm. (",
+              "url": "",
+              "bold": false,
+              "italic": false
+            },
+            {
+              "text": "Yahoo Finance",
+              "url": "https://finance.yahoo.com/markets/article/bitcoin-crashes-to-a-two-year-low-as-washington-and-big-tech-sounds-an-encryption-alarm-140327203.html",
+              "bold": false,
+              "italic": false
+            },
+            {
+              "text": ")",
+              "url": "",
+              "bold": false,
+              "italic": false
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "runs": [
+            {
+              "text": "The Culture",
+              "url": "",
+              "bold": true,
+              "italic": false
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "runs": [
+            {
+              "text": "Bad Bunny is Spotify's global top artist for the fifth time, and the numbers are silly.",
+              "url": "",
+              "bold": true,
+              "italic": false
+            },
+            {
+              "text": " The Puerto Rican rapper and singer, who is headlining the Super Bowl halftime show, beat Drake and Taylor Swift and finished number one in 21 countries. Forty percent of his streams came from countries where Spanish is not the predominant language. It is the latest reminder that Wrapped is no longer a year-end gimmick. It has become a cultural event on par with a holiday ad campaign. (",
+              "url": "",
+              "bold": false,
+              "italic": false
+            },
+            {
+              "text": "Spotify",
+              "url": "https://newsroom.spotify.com/2026-12-02/2026-wrapped-top-artists-songs-albums-podcasts-audiobooks/",
+              "bold": false,
+              "italic": false
+            },
+            {
+              "text": ")",
+              "url": "",
+              "bold": false,
+              "italic": false
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "runs": [
+            {
+              "text": "AI toys are facing extinction this Christmas.",
+              "url": "",
+              "bold": true,
+              "italic": false
+            },
+            {
+              "text": " The AI-powered toys that were supposed to be the hot gift of the season have been delisted on Amazon and are soon to be banned in New York and California. The makers are now pivoting toward the elderly, which tells you everything about how the year went. There is not much holiday cheer left in the category. (",
+              "url": "",
+              "bold": false,
+              "italic": false
+            },
+            {
+              "text": "WIRED",
+              "url": "https://www.wired.com/",
+              "bold": false,
+              "italic": false
+            },
+            {
+              "text": ")",
+              "url": "",
+              "bold": false,
+              "italic": false
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "runs": [
+            {
+              "text": "Quick Hits & Curiosities",
+              "url": "",
+              "bold": true,
+              "italic": false
+            }
+          ]
+        },
+        {
+          "type": "bulleted_list_item",
+          "runs": [
+            {
+              "text": "France's last two orcas, Wikie and Keijo, are still waiting to be rescued as their aquarium deteriorates and covert drone operators watch from above. (",
+              "url": "",
+              "bold": false,
+              "italic": false
+            },
+            {
+              "text": "WIRED",
+              "url": "https://www.wired.com/",
+              "bold": false,
+              "italic": false
+            },
+            {
+              "text": ")",
+              "url": "",
+              "bold": false,
+              "italic": false
+            }
+          ]
+        },
+        {
+          "type": "bulleted_list_item",
+          "runs": [
+            {
+              "text": "Fart fetish content is soaring on Clips4Sale, and censorship is partly to blame for farts taking over the internet. (",
+              "url": "",
+              "bold": false,
+              "italic": false
+            },
+            {
+              "text": "WIRED",
+              "url": "https://www.wired.com/",
+              "bold": false,
+              "italic": false
+            },
+            {
+              "text": ")",
+              "url": "",
+              "bold": false,
+              "italic": false
+            }
+          ]
+        },
+        {
+          "type": "bulleted_list_item",
+          "runs": [
+            {
+              "text": "UNESCO granted Chinese cuisine intangible cultural status, citing knife skills, marinating, fermenting, stir-frying, and braising. (",
+              "url": "",
+              "bold": false,
+              "italic": false
+            },
+            {
+              "text": "UNESCO",
+              "url": "https://ich.unesco.org/en/RL/chinese-cuisine-knowledge-and-practices-of-the-chinese-people-regarding-the-preparation-and-enjoyment-of-food-02444",
+              "bold": false,
+              "italic": false
+            },
+            {
+              "text": ")",
+              "url": "",
+              "bold": false,
+              "italic": false
+            }
+          ]
+        },
+        {
+          "type": "bulleted_list_item",
+          "runs": [
+            {
+              "text": "Disney gave a weirdly long presentation on its Super Bowl plans, and CNBC learned nothing of much significance from it. (",
+              "url": "",
+              "bold": false,
+              "italic": false
+            },
+            {
+              "text": "CNBC",
+              "url": "https://www.cnbc.com/2026/12/03/disneys-super-bowl-blitz.html",
+              "bold": false,
+              "italic": false
+            },
+            {
+              "text": ")",
+              "url": "",
+              "bold": false,
+              "italic": false
+            }
+          ]
+        },
+        {
+          "type": "bulleted_list_item",
+          "runs": [
+            {
+              "text": "Troy Aikman is set to leave the ESPN NFL booth. (",
+              "url": "",
+              "bold": false,
+              "italic": false
+            },
+            {
+              "text": "Status",
+              "url": "https://www.status.news/",
+              "bold": false,
+              "italic": false
+            },
+            {
+              "text": ")",
+              "url": "",
+              "bold": false,
+              "italic": false
+            }
+          ]
+        }
+      ],
+      "publishedAt": "2026-12-04T13:05:00Z",
+      "links": [
+        {
+          "title": "WIRED",
+          "url": "https://www.wired.com/"
+        },
+        {
+          "title": "788 million",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/spotify-stock-rises-6-despite-143200807.html"
+        },
+        {
+          "title": "Pirate Wires",
+          "url": "https://piratewires.substack.com/"
+        },
+        {
+          "title": "$2,195",
+          "url": "https://www.bloomberg.com/news/features/2026-12-03/snap-specs-review-2-195-ar-glasses-aren-t-ready-for-consumers"
+        },
+        {
+          "title": "4%",
+          "url": "https://plumsykes.substack.com/p/mayfair-finance-girls-productivity"
+        },
+        {
+          "title": "8Ball",
+          "url": "https://www.8ball.report/p/the-lame-duck-and-the-cooked-goose"
+        },
+        {
+          "title": "Status",
+          "url": "https://www.status.news/"
+        },
+        {
+          "title": "Derek Thompson",
+          "url": "https://www.derekthompson.org/p/what-happens-when-we-build-a-machine"
+        },
+        {
+          "title": "The Argument",
+          "url": "https://www.theargumentmag.com/p/let-trump-pull-the-plug"
+        },
+        {
+          "title": "Yahoo Finance",
+          "url": "https://finance.yahoo.com/markets/article/bitcoin-crashes-to-a-two-year-low-as-washington-and-big-tech-sounds-an-encryption-alarm-140327203.html"
+        },
+        {
+          "title": "Spotify",
+          "url": "https://newsroom.spotify.com/2026-12-02/2026-wrapped-top-artists-songs-albums-podcasts-audiobooks/"
+        },
+        {
+          "title": "UNESCO",
+          "url": "https://ich.unesco.org/en/RL/chinese-cuisine-knowledge-and-practices-of-the-chinese-people-regarding-the-preparation-and-enjoyment-of-food-02444"
+        },
+        {
+          "title": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/03/disneys-super-bowl-blitz.html"
+        }
+      ],
+      "versions": {
+        "morning": {
+          "body": "Friday, December 4, 2026 - Morning Edition\n\nToday's Numbers\n\n• 2°C: the first month in recorded history to run 2 degrees Celsius warmer than preindustrial times. The extreme warming of the past few years is the part that should worry you more.\n\n• 788 million: Spotify's monthly active users, up 11 percent from last year, as the streamer closes in on 800 million. Premium users hit 306 million.\n\n• $1.7 billion: the class action a Hinge user filed after the app banned him without explanation, alleging its policies disproportionately hit men and racial minorities. He says he was spending $500 a month chasing matches.\n\n• $2,195: the price of Snap's new smart glasses, which start shipping this week. One reviewer who wore them for a week found extensive flaws.\n\n• 4%: the Bank of England's new interest rate, which has one Mayfair finance worker so broke she is walking to work to save on tube fare.\n\nQuotes of the Day\n\n• \"You show me the man and I'll show you the crime.\" (Sean Monahan, 8Ball, on the incentives lining up to remove Trump from office) (8Ball)\n\n• \"fake news\" (Howard Lutnick, Commerce Secretary, blasting CBS News chief Bari Weiss) (Status)\n\nAI & The Machines\n\nAI just proved the most famous unsolved math problem, and nobody understands the proof. In the last few months, the frontier labs have produced AI-assisted proofs across math, theoretical computer science, and cryptography. In November, Anthropic mathematician Levent Alpoge published an AI-assisted proof of the Riemann hypothesis, the most important unsolved problem in mathematics. The catch is that nobody, including Alpoge, knows what the proof is actually saying. Oxford professor Ben Green wrote that no human mathematician could come close to giving a coherent talk on even the broad strategy. Derek Thompson pairs this with baseball, where 2026 was the first year in history that all four MVP and Cy Young winners were unanimous, because voters now defer to WAR, a stat almost no fan can explain. Both stories point to the same paradox. We are building machines that deliver answers we cannot parse, and the struggle to understand was doing quiet work all along. (Derek Thompson)\n\nJensen Huang spent three hours in front of the Senate trying to convince them he is neither dishonest nor dangerously naive. The Nvidia CEO faced questions about an alleged affair with a Chinese intelligence agent and about China's access to Nvidia chips. Senator Elizabeth Warren lit into him and, in the hearing's most replayed moment, referred to Alibaba as \"Ali Abba\" three times before a staffer rescued her. Senator John Kennedy guffawed when Huang said the advances of a woman 20 years his junior raised no red flags. Beyond the theater, Huang argued chip leaks are not coming from Nvidia's direct customers and that complying with US export controls will not secure the full supply chain. He now looks ready to lock down Blackwell supply after the lashing. (Pirate Wires)\n\nThe NSA says update your encryption now, and Big Tech agrees, which is the part that should make you nervous. On Wednesday the NSA urged businesses to update the encryption systems that underpin much of the internet. OpenAI and Anthropic quickly released their own statement saying, basically, the government is onto something. The leading theory is that one of the AI labs discovered an algorithm that can crack a key encryption method. That would explain why Microsoft, the FAA, and others all coincidentally updated their tech in lockstep last month. Nobody is saying it plainly, and crypto investor Nic Carter thinks the vagueness is deliberate, so as not to tip off actors like North Korea. The good news is that everyone panicking at once is very motivating for the security chiefs in charge of fixing it. (WIRED)\n\nThe strangest AI safety argument this week is that Trump needs more power, not less. Kobe Yank-Jacobs argues that AI is moving too fast to wait for a judge every time a model needs shutting down, and too fast to wait out the Trump presidency to get the law right. The FRONTIER Act, a bipartisan bill from Reps. Jay Obernolte and Lori Trahan, would let the Commerce Department shut down a model, with companies able to seek an expedited hearing within 10 days. Trahan updated the bill to name recursive self-improvement, AI building its own successors with minimal human oversight, as a catastrophic risk. A separate SAFE AI Act draft released yesterday includes similar presidential shutdown authority. The counterargument is obvious and the author concedes it. Trump has already used export authority to effectively shut down a frontier Anthropic model release, and the Pentagon named Anthropic a supply chain risk when it refused to let its model be used for autonomous weapons and mass surveillance. (The Argument)\n\nMoney & Power\n\nCBS local stations are losing decades of institutional knowledge in a single week. Buyout offers from David Ellison's Skydance have triggered a wave of departures across CBS owned-and-operated stations. In Baltimore, anchor Denise Koch is leaving WJZ after more than 40 years. Chicago evening anchor Joe Donlon is set to depart, and Denver is losing 43-year investigative reporter Brian Maass. They are among scores of staffers accepting buyouts and set to leave as soon as Friday, with some staying until February. Staffers at CNN and CBS News are circulating goodbye notes too. The remaining staff are worried about the loss of trust and know-how that walks out the door with them. (Status)\n\nBitcoin just fell to its lowest level in more than two years. The drop followed late-night statements from Washington and major tech companies about the future of encryption. When the government and the AI labs both start talking cryptically about encryption in the same week, crypto markets hear the alarm. (Yahoo Finance)\n\nThe Culture\n\nBad Bunny is Spotify's global top artist for the fifth time, and the numbers are silly. The Puerto Rican rapper and singer, who is headlining the Super Bowl halftime show, beat Drake and Taylor Swift and finished number one in 21 countries. Forty percent of his streams came from countries where Spanish is not the predominant language. It is the latest reminder that Wrapped is no longer a year-end gimmick. It has become a cultural event on par with a holiday ad campaign. (Spotify)\n\nAI toys are facing extinction this Christmas. The AI-powered toys that were supposed to be the hot gift of the season have been delisted on Amazon and are soon to be banned in New York and California. The makers are now pivoting toward the elderly, which tells you everything about how the year went. There is not much holiday cheer left in the category. (WIRED)\n\nQuick Hits & Curiosities\n\n• France's last two orcas, Wikie and Keijo, are still waiting to be rescued as their aquarium deteriorates and covert drone operators watch from above. (WIRED)\n\n• Fart fetish content is soaring on Clips4Sale, and censorship is partly to blame for farts taking over the internet. (WIRED)\n\n• UNESCO granted Chinese cuisine intangible cultural status, citing knife skills, marinating, fermenting, stir-frying, and braising. (UNESCO)\n\n• Disney gave a weirdly long presentation on its Super Bowl plans, and CNBC learned nothing of much significance from it. (CNBC)\n\n• Troy Aikman is set to leave the ESPN NFL booth. (Status)",
+          "blocks": [
+            {
+              "type": "heading_1",
+              "runs": [
+                {
+                  "text": "Friday, December 4, 2026 - Morning Edition",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "runs": [
+                {
+                  "text": "Today's Numbers",
+                  "url": "",
+                  "bold": true,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "bulleted_list_item",
+              "runs": [
+                {
+                  "text": "2°C",
+                  "url": "https://www.wired.com/",
+                  "bold": true,
+                  "italic": false
+                },
+                {
+                  "text": ": the first month in recorded history to run 2 degrees Celsius warmer than preindustrial times. The extreme warming of the past few years is the part that should worry you more.",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "bulleted_list_item",
+              "runs": [
+                {
+                  "text": "788 million",
+                  "url": "https://finance.yahoo.com/markets/stocks/articles/spotify-stock-rises-6-despite-143200807.html",
+                  "bold": true,
+                  "italic": false
+                },
+                {
+                  "text": ": Spotify's monthly active users, up 11 percent from last year, as the streamer closes in on 800 million. Premium users hit 306 million.",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "bulleted_list_item",
+              "runs": [
+                {
+                  "text": "$1.7 billion",
+                  "url": "https://piratewires.substack.com/",
+                  "bold": true,
+                  "italic": false
+                },
+                {
+                  "text": ": the class action a Hinge user filed after the app banned him without explanation, alleging its policies disproportionately hit men and racial minorities. He says he was spending $500 a month chasing matches.",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "bulleted_list_item",
+              "runs": [
+                {
+                  "text": "$2,195",
+                  "url": "https://www.bloomberg.com/news/features/2026-12-03/snap-specs-review-2-195-ar-glasses-aren-t-ready-for-consumers",
+                  "bold": true,
+                  "italic": false
+                },
+                {
+                  "text": ": the price of Snap's new smart glasses, which start shipping this week. One reviewer who wore them for a week found extensive flaws.",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "bulleted_list_item",
+              "runs": [
+                {
+                  "text": "4%",
+                  "url": "https://plumsykes.substack.com/p/mayfair-finance-girls-productivity",
+                  "bold": true,
+                  "italic": false
+                },
+                {
+                  "text": ": the Bank of England's new interest rate, which has one Mayfair finance worker so broke she is walking to work to save on tube fare.",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "runs": [
+                {
+                  "text": "Quotes of the Day",
+                  "url": "",
+                  "bold": true,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "bulleted_list_item",
+              "runs": [
+                {
+                  "text": "\"You show me the man and I'll show you the crime.\" (Sean Monahan, 8Ball, on the incentives lining up to remove Trump from office) (",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": "8Ball",
+                  "url": "https://www.8ball.report/p/the-lame-duck-and-the-cooked-goose",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": ")",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "bulleted_list_item",
+              "runs": [
+                {
+                  "text": "\"fake news\" (Howard Lutnick, Commerce Secretary, blasting CBS News chief Bari Weiss) (",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": "Status",
+                  "url": "https://www.status.news/",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": ")",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "runs": [
+                {
+                  "text": "AI & The Machines",
+                  "url": "",
+                  "bold": true,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "runs": [
+                {
+                  "text": "AI just proved the most famous unsolved math problem, and nobody understands the proof.",
+                  "url": "",
+                  "bold": true,
+                  "italic": false
+                },
+                {
+                  "text": " In the last few months, the frontier labs have produced AI-assisted proofs across math, theoretical computer science, and cryptography. In November, Anthropic mathematician Levent Alpoge published an AI-assisted proof of the Riemann hypothesis, the most important unsolved problem in mathematics. The catch is that nobody, including Alpoge, knows what the proof is actually saying. Oxford professor Ben Green wrote that no human mathematician could come close to giving a coherent talk on even the broad strategy. Derek Thompson pairs this with baseball, where 2026 was the first year in history that all four MVP and Cy Young winners were unanimous, because voters now defer to WAR, a stat almost no fan can explain. Both stories point to the same paradox. We are building machines that deliver answers we cannot parse, and the struggle to understand was doing quiet work all along. (",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": "Derek Thompson",
+                  "url": "https://www.derekthompson.org/p/what-happens-when-we-build-a-machine",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": ")",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "runs": [
+                {
+                  "text": "Jensen Huang spent three hours in front of the Senate trying to convince them he is neither dishonest nor dangerously naive.",
+                  "url": "",
+                  "bold": true,
+                  "italic": false
+                },
+                {
+                  "text": " The Nvidia CEO faced questions about an alleged affair with a Chinese intelligence agent and about China's access to Nvidia chips. Senator Elizabeth Warren lit into him and, in the hearing's most replayed moment, referred to Alibaba as \"Ali Abba\" three times before a staffer rescued her. Senator John Kennedy guffawed when Huang said the advances of a woman 20 years his junior raised no red flags. Beyond the theater, Huang argued chip leaks are not coming from Nvidia's direct customers and that complying with US export controls will not secure the full supply chain. He now looks ready to lock down Blackwell supply after the lashing. (",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": "Pirate Wires",
+                  "url": "https://piratewires.substack.com/",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": ")",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "runs": [
+                {
+                  "text": "The NSA says update your encryption now, and Big Tech agrees, which is the part that should make you nervous.",
+                  "url": "",
+                  "bold": true,
+                  "italic": false
+                },
+                {
+                  "text": " On Wednesday the NSA urged businesses to update the encryption systems that underpin much of the internet. OpenAI and Anthropic quickly released their own statement saying, basically, the government is onto something. The leading theory is that one of the AI labs discovered an algorithm that can crack a key encryption method. That would explain why Microsoft, the FAA, and others all coincidentally updated their tech in lockstep last month. Nobody is saying it plainly, and crypto investor Nic Carter thinks the vagueness is deliberate, so as not to tip off actors like North Korea. The good news is that everyone panicking at once is very motivating for the security chiefs in charge of fixing it. (",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": "WIRED",
+                  "url": "https://www.wired.com/",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": ")",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "runs": [
+                {
+                  "text": "The strangest AI safety argument this week is that Trump needs more power, not less.",
+                  "url": "",
+                  "bold": true,
+                  "italic": false
+                },
+                {
+                  "text": " Kobe Yank-Jacobs argues that AI is moving too fast to wait for a judge every time a model needs shutting down, and too fast to wait out the Trump presidency to get the law right. The FRONTIER Act, a bipartisan bill from Reps. Jay Obernolte and Lori Trahan, would let the Commerce Department shut down a model, with companies able to seek an expedited hearing within 10 days. Trahan updated the bill to name recursive self-improvement, AI building its own successors with minimal human oversight, as a catastrophic risk. A separate SAFE AI Act draft released yesterday includes similar presidential shutdown authority. The counterargument is obvious and the author concedes it. Trump has already used export authority to effectively shut down a frontier Anthropic model release, and the Pentagon named Anthropic a supply chain risk when it refused to let its model be used for autonomous weapons and mass surveillance. (",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": "The Argument",
+                  "url": "https://www.theargumentmag.com/p/let-trump-pull-the-plug",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": ")",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "runs": [
+                {
+                  "text": "Money & Power",
+                  "url": "",
+                  "bold": true,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "runs": [
+                {
+                  "text": "CBS local stations are losing decades of institutional knowledge in a single week.",
+                  "url": "",
+                  "bold": true,
+                  "italic": false
+                },
+                {
+                  "text": " Buyout offers from David Ellison's Skydance have triggered a wave of departures across CBS owned-and-operated stations. In Baltimore, anchor Denise Koch is leaving WJZ after more than 40 years. Chicago evening anchor Joe Donlon is set to depart, and Denver is losing 43-year investigative reporter Brian Maass. They are among scores of staffers accepting buyouts and set to leave as soon as Friday, with some staying until February. Staffers at CNN and CBS News are circulating goodbye notes too. The remaining staff are worried about the loss of trust and know-how that walks out the door with them. (",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": "Status",
+                  "url": "https://www.status.news/",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": ")",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "runs": [
+                {
+                  "text": "Bitcoin just fell to its lowest level in more than two years.",
+                  "url": "",
+                  "bold": true,
+                  "italic": false
+                },
+                {
+                  "text": " The drop followed late-night statements from Washington and major tech companies about the future of encryption. When the government and the AI labs both start talking cryptically about encryption in the same week, crypto markets hear the alarm. (",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": "Yahoo Finance",
+                  "url": "https://finance.yahoo.com/markets/article/bitcoin-crashes-to-a-two-year-low-as-washington-and-big-tech-sounds-an-encryption-alarm-140327203.html",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": ")",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "runs": [
+                {
+                  "text": "The Culture",
+                  "url": "",
+                  "bold": true,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "runs": [
+                {
+                  "text": "Bad Bunny is Spotify's global top artist for the fifth time, and the numbers are silly.",
+                  "url": "",
+                  "bold": true,
+                  "italic": false
+                },
+                {
+                  "text": " The Puerto Rican rapper and singer, who is headlining the Super Bowl halftime show, beat Drake and Taylor Swift and finished number one in 21 countries. Forty percent of his streams came from countries where Spanish is not the predominant language. It is the latest reminder that Wrapped is no longer a year-end gimmick. It has become a cultural event on par with a holiday ad campaign. (",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": "Spotify",
+                  "url": "https://newsroom.spotify.com/2026-12-02/2026-wrapped-top-artists-songs-albums-podcasts-audiobooks/",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": ")",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "runs": [
+                {
+                  "text": "AI toys are facing extinction this Christmas.",
+                  "url": "",
+                  "bold": true,
+                  "italic": false
+                },
+                {
+                  "text": " The AI-powered toys that were supposed to be the hot gift of the season have been delisted on Amazon and are soon to be banned in New York and California. The makers are now pivoting toward the elderly, which tells you everything about how the year went. There is not much holiday cheer left in the category. (",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": "WIRED",
+                  "url": "https://www.wired.com/",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": ")",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "runs": [
+                {
+                  "text": "Quick Hits & Curiosities",
+                  "url": "",
+                  "bold": true,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "bulleted_list_item",
+              "runs": [
+                {
+                  "text": "France's last two orcas, Wikie and Keijo, are still waiting to be rescued as their aquarium deteriorates and covert drone operators watch from above. (",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": "WIRED",
+                  "url": "https://www.wired.com/",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": ")",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "bulleted_list_item",
+              "runs": [
+                {
+                  "text": "Fart fetish content is soaring on Clips4Sale, and censorship is partly to blame for farts taking over the internet. (",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": "WIRED",
+                  "url": "https://www.wired.com/",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": ")",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "bulleted_list_item",
+              "runs": [
+                {
+                  "text": "UNESCO granted Chinese cuisine intangible cultural status, citing knife skills, marinating, fermenting, stir-frying, and braising. (",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": "UNESCO",
+                  "url": "https://ich.unesco.org/en/RL/chinese-cuisine-knowledge-and-practices-of-the-chinese-people-regarding-the-preparation-and-enjoyment-of-food-02444",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": ")",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "bulleted_list_item",
+              "runs": [
+                {
+                  "text": "Disney gave a weirdly long presentation on its Super Bowl plans, and CNBC learned nothing of much significance from it. (",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": "CNBC",
+                  "url": "https://www.cnbc.com/2026/12/03/disneys-super-bowl-blitz.html",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": ")",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "bulleted_list_item",
+              "runs": [
+                {
+                  "text": "Troy Aikman is set to leave the ESPN NFL booth. (",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": "Status",
+                  "url": "https://www.status.news/",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": ")",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                }
+              ]
+            }
+          ],
+          "links": [
+            {
+              "title": "WIRED",
+              "url": "https://www.wired.com/"
+            },
+            {
+              "title": "788 million",
+              "url": "https://finance.yahoo.com/markets/stocks/articles/spotify-stock-rises-6-despite-143200807.html"
+            },
+            {
+              "title": "Pirate Wires",
+              "url": "https://piratewires.substack.com/"
+            },
+            {
+              "title": "$2,195",
+              "url": "https://www.bloomberg.com/news/features/2026-12-03/snap-specs-review-2-195-ar-glasses-aren-t-ready-for-consumers"
+            },
+            {
+              "title": "4%",
+              "url": "https://plumsykes.substack.com/p/mayfair-finance-girls-productivity"
+            },
+            {
+              "title": "8Ball",
+              "url": "https://www.8ball.report/p/the-lame-duck-and-the-cooked-goose"
+            },
+            {
+              "title": "Status",
+              "url": "https://www.status.news/"
+            },
+            {
+              "title": "Derek Thompson",
+              "url": "https://www.derekthompson.org/p/what-happens-when-we-build-a-machine"
+            },
+            {
+              "title": "The Argument",
+              "url": "https://www.theargumentmag.com/p/let-trump-pull-the-plug"
+            },
+            {
+              "title": "Yahoo Finance",
+              "url": "https://finance.yahoo.com/markets/article/bitcoin-crashes-to-a-two-year-low-as-washington-and-big-tech-sounds-an-encryption-alarm-140327203.html"
+            },
+            {
+              "title": "Spotify",
+              "url": "https://newsroom.spotify.com/2026-12-02/2026-wrapped-top-artists-songs-albums-podcasts-audiobooks/"
+            },
+            {
+              "title": "UNESCO",
+              "url": "https://ich.unesco.org/en/RL/chinese-cuisine-knowledge-and-practices-of-the-chinese-people-regarding-the-preparation-and-enjoyment-of-food-02444"
+            },
+            {
+              "title": "CNBC",
+              "url": "https://www.cnbc.com/2026/12/03/disneys-super-bowl-blitz.html"
+            }
+          ]
+        },
+        "full": {
+          "body": "Friday, December 4, 2026 - Morning Edition\n\nToday's Numbers\n\n• 2°C: the first month in recorded history to run 2 degrees Celsius warmer than preindustrial times. The extreme warming of the past few years is the part that should worry you more.\n\n• 788 million: Spotify's monthly active users, up 11 percent from last year, as the streamer closes in on 800 million. Premium users hit 306 million.\n\n• $1.7 billion: the class action a Hinge user filed after the app banned him without explanation, alleging its policies disproportionately hit men and racial minorities. He says he was spending $500 a month chasing matches.\n\n• $2,195: the price of Snap's new smart glasses, which start shipping this week. One reviewer who wore them for a week found extensive flaws.\n\n• 4%: the Bank of England's new interest rate, which has one Mayfair finance worker so broke she is walking to work to save on tube fare.\n\nQuotes of the Day\n\n• \"You show me the man and I'll show you the crime.\" (Sean Monahan, 8Ball, on the incentives lining up to remove Trump from office) (8Ball)\n\n• \"fake news\" (Howard Lutnick, Commerce Secretary, blasting CBS News chief Bari Weiss) (Status)\n\nAI & The Machines\n\nAI just proved the most famous unsolved math problem, and nobody understands the proof. In the last few months, the frontier labs have produced AI-assisted proofs across math, theoretical computer science, and cryptography. In November, Anthropic mathematician Levent Alpoge published an AI-assisted proof of the Riemann hypothesis, the most important unsolved problem in mathematics. The catch is that nobody, including Alpoge, knows what the proof is actually saying. Oxford professor Ben Green wrote that no human mathematician could come close to giving a coherent talk on even the broad strategy. Derek Thompson pairs this with baseball, where 2026 was the first year in history that all four MVP and Cy Young winners were unanimous, because voters now defer to WAR, a stat almost no fan can explain. Both stories point to the same paradox. We are building machines that deliver answers we cannot parse, and the struggle to understand was doing quiet work all along. (Derek Thompson)\n\nJensen Huang spent three hours in front of the Senate trying to convince them he is neither dishonest nor dangerously naive. The Nvidia CEO faced questions about an alleged affair with a Chinese intelligence agent and about China's access to Nvidia chips. Senator Elizabeth Warren lit into him and, in the hearing's most replayed moment, referred to Alibaba as \"Ali Abba\" three times before a staffer rescued her. Senator John Kennedy guffawed when Huang said the advances of a woman 20 years his junior raised no red flags. Beyond the theater, Huang argued chip leaks are not coming from Nvidia's direct customers and that complying with US export controls will not secure the full supply chain. He now looks ready to lock down Blackwell supply after the lashing. (Pirate Wires)\n\nThe NSA says update your encryption now, and Big Tech agrees, which is the part that should make you nervous. On Wednesday the NSA urged businesses to update the encryption systems that underpin much of the internet. OpenAI and Anthropic quickly released their own statement saying, basically, the government is onto something. The leading theory is that one of the AI labs discovered an algorithm that can crack a key encryption method. That would explain why Microsoft, the FAA, and others all coincidentally updated their tech in lockstep last month. Nobody is saying it plainly, and crypto investor Nic Carter thinks the vagueness is deliberate, so as not to tip off actors like North Korea. The good news is that everyone panicking at once is very motivating for the security chiefs in charge of fixing it. (WIRED)\n\nThe strangest AI safety argument this week is that Trump needs more power, not less. Kobe Yank-Jacobs argues that AI is moving too fast to wait for a judge every time a model needs shutting down, and too fast to wait out the Trump presidency to get the law right. The FRONTIER Act, a bipartisan bill from Reps. Jay Obernolte and Lori Trahan, would let the Commerce Department shut down a model, with companies able to seek an expedited hearing within 10 days. Trahan updated the bill to name recursive self-improvement, AI building its own successors with minimal human oversight, as a catastrophic risk. A separate SAFE AI Act draft released yesterday includes similar presidential shutdown authority. The counterargument is obvious and the author concedes it. Trump has already used export authority to effectively shut down a frontier Anthropic model release, and the Pentagon named Anthropic a supply chain risk when it refused to let its model be used for autonomous weapons and mass surveillance. (The Argument)\n\nMoney & Power\n\nCBS local stations are losing decades of institutional knowledge in a single week. Buyout offers from David Ellison's Skydance have triggered a wave of departures across CBS owned-and-operated stations. In Baltimore, anchor Denise Koch is leaving WJZ after more than 40 years. Chicago evening anchor Joe Donlon is set to depart, and Denver is losing 43-year investigative reporter Brian Maass. They are among scores of staffers accepting buyouts and set to leave as soon as Friday, with some staying until February. Staffers at CNN and CBS News are circulating goodbye notes too. The remaining staff are worried about the loss of trust and know-how that walks out the door with them. (Status)\n\nBitcoin just fell to its lowest level in more than two years. The drop followed late-night statements from Washington and major tech companies about the future of encryption. When the government and the AI labs both start talking cryptically about encryption in the same week, crypto markets hear the alarm. (Yahoo Finance)\n\nThe Culture\n\nBad Bunny is Spotify's global top artist for the fifth time, and the numbers are silly. The Puerto Rican rapper and singer, who is headlining the Super Bowl halftime show, beat Drake and Taylor Swift and finished number one in 21 countries. Forty percent of his streams came from countries where Spanish is not the predominant language. It is the latest reminder that Wrapped is no longer a year-end gimmick. It has become a cultural event on par with a holiday ad campaign. (Spotify)\n\nAI toys are facing extinction this Christmas. The AI-powered toys that were supposed to be the hot gift of the season have been delisted on Amazon and are soon to be banned in New York and California. The makers are now pivoting toward the elderly, which tells you everything about how the year went. There is not much holiday cheer left in the category. (WIRED)\n\nQuick Hits & Curiosities\n\n• France's last two orcas, Wikie and Keijo, are still waiting to be rescued as their aquarium deteriorates and covert drone operators watch from above. (WIRED)\n\n• Fart fetish content is soaring on Clips4Sale, and censorship is partly to blame for farts taking over the internet. (WIRED)\n\n• UNESCO granted Chinese cuisine intangible cultural status, citing knife skills, marinating, fermenting, stir-frying, and braising. (UNESCO)\n\n• Disney gave a weirdly long presentation on its Super Bowl plans, and CNBC learned nothing of much significance from it. (CNBC)\n\n• Troy Aikman is set to leave the ESPN NFL booth. (Status)",
+          "blocks": [
+            {
+              "type": "heading_1",
+              "runs": [
+                {
+                  "text": "Friday, December 4, 2026 - Morning Edition",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "runs": [
+                {
+                  "text": "Today's Numbers",
+                  "url": "",
+                  "bold": true,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "bulleted_list_item",
+              "runs": [
+                {
+                  "text": "2°C",
+                  "url": "https://www.wired.com/",
+                  "bold": true,
+                  "italic": false
+                },
+                {
+                  "text": ": the first month in recorded history to run 2 degrees Celsius warmer than preindustrial times. The extreme warming of the past few years is the part that should worry you more.",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "bulleted_list_item",
+              "runs": [
+                {
+                  "text": "788 million",
+                  "url": "https://finance.yahoo.com/markets/stocks/articles/spotify-stock-rises-6-despite-143200807.html",
+                  "bold": true,
+                  "italic": false
+                },
+                {
+                  "text": ": Spotify's monthly active users, up 11 percent from last year, as the streamer closes in on 800 million. Premium users hit 306 million.",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "bulleted_list_item",
+              "runs": [
+                {
+                  "text": "$1.7 billion",
+                  "url": "https://piratewires.substack.com/",
+                  "bold": true,
+                  "italic": false
+                },
+                {
+                  "text": ": the class action a Hinge user filed after the app banned him without explanation, alleging its policies disproportionately hit men and racial minorities. He says he was spending $500 a month chasing matches.",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "bulleted_list_item",
+              "runs": [
+                {
+                  "text": "$2,195",
+                  "url": "https://www.bloomberg.com/news/features/2026-12-03/snap-specs-review-2-195-ar-glasses-aren-t-ready-for-consumers",
+                  "bold": true,
+                  "italic": false
+                },
+                {
+                  "text": ": the price of Snap's new smart glasses, which start shipping this week. One reviewer who wore them for a week found extensive flaws.",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "bulleted_list_item",
+              "runs": [
+                {
+                  "text": "4%",
+                  "url": "https://plumsykes.substack.com/p/mayfair-finance-girls-productivity",
+                  "bold": true,
+                  "italic": false
+                },
+                {
+                  "text": ": the Bank of England's new interest rate, which has one Mayfair finance worker so broke she is walking to work to save on tube fare.",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "runs": [
+                {
+                  "text": "Quotes of the Day",
+                  "url": "",
+                  "bold": true,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "bulleted_list_item",
+              "runs": [
+                {
+                  "text": "\"You show me the man and I'll show you the crime.\" (Sean Monahan, 8Ball, on the incentives lining up to remove Trump from office) (",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": "8Ball",
+                  "url": "https://www.8ball.report/p/the-lame-duck-and-the-cooked-goose",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": ")",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "bulleted_list_item",
+              "runs": [
+                {
+                  "text": "\"fake news\" (Howard Lutnick, Commerce Secretary, blasting CBS News chief Bari Weiss) (",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": "Status",
+                  "url": "https://www.status.news/",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": ")",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "runs": [
+                {
+                  "text": "AI & The Machines",
+                  "url": "",
+                  "bold": true,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "runs": [
+                {
+                  "text": "AI just proved the most famous unsolved math problem, and nobody understands the proof.",
+                  "url": "",
+                  "bold": true,
+                  "italic": false
+                },
+                {
+                  "text": " In the last few months, the frontier labs have produced AI-assisted proofs across math, theoretical computer science, and cryptography. In November, Anthropic mathematician Levent Alpoge published an AI-assisted proof of the Riemann hypothesis, the most important unsolved problem in mathematics. The catch is that nobody, including Alpoge, knows what the proof is actually saying. Oxford professor Ben Green wrote that no human mathematician could come close to giving a coherent talk on even the broad strategy. Derek Thompson pairs this with baseball, where 2026 was the first year in history that all four MVP and Cy Young winners were unanimous, because voters now defer to WAR, a stat almost no fan can explain. Both stories point to the same paradox. We are building machines that deliver answers we cannot parse, and the struggle to understand was doing quiet work all along. (",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": "Derek Thompson",
+                  "url": "https://www.derekthompson.org/p/what-happens-when-we-build-a-machine",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": ")",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "runs": [
+                {
+                  "text": "Jensen Huang spent three hours in front of the Senate trying to convince them he is neither dishonest nor dangerously naive.",
+                  "url": "",
+                  "bold": true,
+                  "italic": false
+                },
+                {
+                  "text": " The Nvidia CEO faced questions about an alleged affair with a Chinese intelligence agent and about China's access to Nvidia chips. Senator Elizabeth Warren lit into him and, in the hearing's most replayed moment, referred to Alibaba as \"Ali Abba\" three times before a staffer rescued her. Senator John Kennedy guffawed when Huang said the advances of a woman 20 years his junior raised no red flags. Beyond the theater, Huang argued chip leaks are not coming from Nvidia's direct customers and that complying with US export controls will not secure the full supply chain. He now looks ready to lock down Blackwell supply after the lashing. (",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": "Pirate Wires",
+                  "url": "https://piratewires.substack.com/",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": ")",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "runs": [
+                {
+                  "text": "The NSA says update your encryption now, and Big Tech agrees, which is the part that should make you nervous.",
+                  "url": "",
+                  "bold": true,
+                  "italic": false
+                },
+                {
+                  "text": " On Wednesday the NSA urged businesses to update the encryption systems that underpin much of the internet. OpenAI and Anthropic quickly released their own statement saying, basically, the government is onto something. The leading theory is that one of the AI labs discovered an algorithm that can crack a key encryption method. That would explain why Microsoft, the FAA, and others all coincidentally updated their tech in lockstep last month. Nobody is saying it plainly, and crypto investor Nic Carter thinks the vagueness is deliberate, so as not to tip off actors like North Korea. The good news is that everyone panicking at once is very motivating for the security chiefs in charge of fixing it. (",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": "WIRED",
+                  "url": "https://www.wired.com/",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": ")",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "runs": [
+                {
+                  "text": "The strangest AI safety argument this week is that Trump needs more power, not less.",
+                  "url": "",
+                  "bold": true,
+                  "italic": false
+                },
+                {
+                  "text": " Kobe Yank-Jacobs argues that AI is moving too fast to wait for a judge every time a model needs shutting down, and too fast to wait out the Trump presidency to get the law right. The FRONTIER Act, a bipartisan bill from Reps. Jay Obernolte and Lori Trahan, would let the Commerce Department shut down a model, with companies able to seek an expedited hearing within 10 days. Trahan updated the bill to name recursive self-improvement, AI building its own successors with minimal human oversight, as a catastrophic risk. A separate SAFE AI Act draft released yesterday includes similar presidential shutdown authority. The counterargument is obvious and the author concedes it. Trump has already used export authority to effectively shut down a frontier Anthropic model release, and the Pentagon named Anthropic a supply chain risk when it refused to let its model be used for autonomous weapons and mass surveillance. (",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": "The Argument",
+                  "url": "https://www.theargumentmag.com/p/let-trump-pull-the-plug",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": ")",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "runs": [
+                {
+                  "text": "Money & Power",
+                  "url": "",
+                  "bold": true,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "runs": [
+                {
+                  "text": "CBS local stations are losing decades of institutional knowledge in a single week.",
+                  "url": "",
+                  "bold": true,
+                  "italic": false
+                },
+                {
+                  "text": " Buyout offers from David Ellison's Skydance have triggered a wave of departures across CBS owned-and-operated stations. In Baltimore, anchor Denise Koch is leaving WJZ after more than 40 years. Chicago evening anchor Joe Donlon is set to depart, and Denver is losing 43-year investigative reporter Brian Maass. They are among scores of staffers accepting buyouts and set to leave as soon as Friday, with some staying until February. Staffers at CNN and CBS News are circulating goodbye notes too. The remaining staff are worried about the loss of trust and know-how that walks out the door with them. (",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": "Status",
+                  "url": "https://www.status.news/",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": ")",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "runs": [
+                {
+                  "text": "Bitcoin just fell to its lowest level in more than two years.",
+                  "url": "",
+                  "bold": true,
+                  "italic": false
+                },
+                {
+                  "text": " The drop followed late-night statements from Washington and major tech companies about the future of encryption. When the government and the AI labs both start talking cryptically about encryption in the same week, crypto markets hear the alarm. (",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": "Yahoo Finance",
+                  "url": "https://finance.yahoo.com/markets/article/bitcoin-crashes-to-a-two-year-low-as-washington-and-big-tech-sounds-an-encryption-alarm-140327203.html",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": ")",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "runs": [
+                {
+                  "text": "The Culture",
+                  "url": "",
+                  "bold": true,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "runs": [
+                {
+                  "text": "Bad Bunny is Spotify's global top artist for the fifth time, and the numbers are silly.",
+                  "url": "",
+                  "bold": true,
+                  "italic": false
+                },
+                {
+                  "text": " The Puerto Rican rapper and singer, who is headlining the Super Bowl halftime show, beat Drake and Taylor Swift and finished number one in 21 countries. Forty percent of his streams came from countries where Spanish is not the predominant language. It is the latest reminder that Wrapped is no longer a year-end gimmick. It has become a cultural event on par with a holiday ad campaign. (",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": "Spotify",
+                  "url": "https://newsroom.spotify.com/2026-12-02/2026-wrapped-top-artists-songs-albums-podcasts-audiobooks/",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": ")",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "runs": [
+                {
+                  "text": "AI toys are facing extinction this Christmas.",
+                  "url": "",
+                  "bold": true,
+                  "italic": false
+                },
+                {
+                  "text": " The AI-powered toys that were supposed to be the hot gift of the season have been delisted on Amazon and are soon to be banned in New York and California. The makers are now pivoting toward the elderly, which tells you everything about how the year went. There is not much holiday cheer left in the category. (",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": "WIRED",
+                  "url": "https://www.wired.com/",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": ")",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "runs": [
+                {
+                  "text": "Quick Hits & Curiosities",
+                  "url": "",
+                  "bold": true,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "bulleted_list_item",
+              "runs": [
+                {
+                  "text": "France's last two orcas, Wikie and Keijo, are still waiting to be rescued as their aquarium deteriorates and covert drone operators watch from above. (",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": "WIRED",
+                  "url": "https://www.wired.com/",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": ")",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "bulleted_list_item",
+              "runs": [
+                {
+                  "text": "Fart fetish content is soaring on Clips4Sale, and censorship is partly to blame for farts taking over the internet. (",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": "WIRED",
+                  "url": "https://www.wired.com/",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": ")",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "bulleted_list_item",
+              "runs": [
+                {
+                  "text": "UNESCO granted Chinese cuisine intangible cultural status, citing knife skills, marinating, fermenting, stir-frying, and braising. (",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": "UNESCO",
+                  "url": "https://ich.unesco.org/en/RL/chinese-cuisine-knowledge-and-practices-of-the-chinese-people-regarding-the-preparation-and-enjoyment-of-food-02444",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": ")",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "bulleted_list_item",
+              "runs": [
+                {
+                  "text": "Disney gave a weirdly long presentation on its Super Bowl plans, and CNBC learned nothing of much significance from it. (",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": "CNBC",
+                  "url": "https://www.cnbc.com/2026/12/03/disneys-super-bowl-blitz.html",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": ")",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "bulleted_list_item",
+              "runs": [
+                {
+                  "text": "Troy Aikman is set to leave the ESPN NFL booth. (",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": "Status",
+                  "url": "https://www.status.news/",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": ")",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                }
+              ]
+            }
+          ],
+          "links": [
+            {
+              "title": "WIRED",
+              "url": "https://www.wired.com/"
+            },
+            {
+              "title": "788 million",
+              "url": "https://finance.yahoo.com/markets/stocks/articles/spotify-stock-rises-6-despite-143200807.html"
+            },
+            {
+              "title": "Pirate Wires",
+              "url": "https://piratewires.substack.com/"
+            },
+            {
+              "title": "$2,195",
+              "url": "https://www.bloomberg.com/news/features/2026-12-03/snap-specs-review-2-195-ar-glasses-aren-t-ready-for-consumers"
+            },
+            {
+              "title": "4%",
+              "url": "https://plumsykes.substack.com/p/mayfair-finance-girls-productivity"
+            },
+            {
+              "title": "8Ball",
+              "url": "https://www.8ball.report/p/the-lame-duck-and-the-cooked-goose"
+            },
+            {
+              "title": "Status",
+              "url": "https://www.status.news/"
+            },
+            {
+              "title": "Derek Thompson",
+              "url": "https://www.derekthompson.org/p/what-happens-when-we-build-a-machine"
+            },
+            {
+              "title": "The Argument",
+              "url": "https://www.theargumentmag.com/p/let-trump-pull-the-plug"
+            },
+            {
+              "title": "Yahoo Finance",
+              "url": "https://finance.yahoo.com/markets/article/bitcoin-crashes-to-a-two-year-low-as-washington-and-big-tech-sounds-an-encryption-alarm-140327203.html"
+            },
+            {
+              "title": "Spotify",
+              "url": "https://newsroom.spotify.com/2026-12-02/2026-wrapped-top-artists-songs-albums-podcasts-audiobooks/"
+            },
+            {
+              "title": "UNESCO",
+              "url": "https://ich.unesco.org/en/RL/chinese-cuisine-knowledge-and-practices-of-the-chinese-people-regarding-the-preparation-and-enjoyment-of-food-02444"
+            },
+            {
+              "title": "CNBC",
+              "url": "https://www.cnbc.com/2026/12/03/disneys-super-bowl-blitz.html"
+            }
+          ]
+        }
+      }
     }
   ]
 }
