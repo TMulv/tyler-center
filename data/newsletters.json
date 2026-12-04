@@ -384130,6 +384130,324 @@
           ]
         }
       }
+    },
+    {
+      "id": "digest-ee48153c-8a3e-82c1-915e-81f844be036e",
+      "channel": "newsletters",
+      "source": "notion",
+      "kind": "Agent-written digest",
+      "domain": "Daily newsletter digest",
+      "title": "The Black Box Knows, the Watch Listens, and Dinner Gets Better",
+      "url": "",
+      "description": "Friday’s mail arrived as a small argument about machines making decisions for us — and a counterprogramming slate of folding phones, hot pot, easy cakes, and very good chicken rice. The best scraps below are equal parts warning label and weekend itinerary.",
+      "body": "Friday’s mail arrived as a small argument about machines making decisions for us — and a counterprogramming slate of folding phones, hot pot, easy cakes, and very good chicken rice. The best scraps below are equal parts warning label and weekend itinerary.\n\nBest links\n\n• The hidden cost of getting everything right. Derek Thompson pairs AI-assisted mathematical proofs nobody can fully explain with baseball’s increasingly unanimous, WAR-driven MVP voting. His sharper point: tools can improve outcomes while quietly eroding the judgment, debate, and “productive inefficiency” that make capable people. The line to keep: knowledge comes before understanding.\n\n• The Jensen Huang hearing, as political theater and supply-chain problem. Pirate Wires’ account of Huang’s Senate grilling is less about the personal scandal than the uncomfortable machinery underneath it: who controls advanced chips, how diversion happens through downstream computer companies and data centers, and how quickly questioning turns into clip farming.\n\n• Your watch is listening. 404 Media reports on Apple Watch transcription that captured a barista conversation — and conversations the wearer wasn’t even part of. In the same issue: a real handgun left in a Waymo and a Brooklyn “small batch dataset farmers’ market” selling bespoke data on USB sticks. The future is apparently both ambient surveillance and artisanal.\n\nIdeas to steal\n\n• Make the community legible, not loud. Substack’s new Chat tools add topic channels, thread search, participation analytics, scheduled conversations, and Reply Rules. The best operating principle came from Magasin’s Laura Reilly: be a “quiet gardener” — use the conversations to learn what to make next, without constantly taking over the room.\n\n• Keep some friction on purpose. Joanna Stern’s review reversal on Apple’s $2,000 iPhone Duo is a useful product lesson: the device won her over not by eliminating compromises, but by making the big screen useful for real work, improving the worst annoyance with a face-unlock beta, and letting more apps settle into the format. Adoption sometimes looks like a complaint list shrinking one item at a time.\n\nFood & places\n\n• The weekend dinner move: NYT Cooking’s five-star chicken and mushroom rice casserole, a one-pan comfort-food proposition with pantry ingredients. Also save the lemony white bean soup with turkey and greens, pistachio snowballs, and the one-bowl jam doughnut cake collection for anyone who loves baking but hates washing dishes.\n\n• A Chinese-food map of the city. Robert Sietsema’s new top-ten list is really a snapshot of New York’s regional expansion: Dongbei, Sichuan, Guangdong, Shaanxi, Shanghai, Taiwan, and Hunan, with noodles now spread far beyond the old Chinatown geography. The immediate field trip is Haidilao in Flushing — broad broth choices, a cavernous room, free soft serve, and a cheery companion for solo diners.\n\nInternet oddities\n\n• Today in Tabs was titled “MISSING,” which felt accurate. The issue moves from a supposedly vanished explorer and a MrBeast novel written by a “cursed human centipede” of coauthors to a Chicago restaurant throwing uncooked ground beef after Nick Fuentes, then lands on Vancouver hardcore band PISS and a standout KEXP performance. The internet remains a junk drawer with excellent taste.\n\nUseful, if you’re going outside\n\n• Run easier to get better. Six Minute Mile’s monthly roundup makes the familiar case with unusually good numbers: elite endurance programs do roughly 80–90% of aerobic work at low intensity, and the fastest marathoners’ extra mileage is mostly easy running. Save the piece on pacing, too: experience teaches restraint, and an even race is usually more useful than a heroic first mile.\n\n• The sub-$200 object of the week: InsideHook highlights J.Crew’s retro-styled Timex Roundabout, a square-cased daily watch at $198, alongside the last worthwhile Cyber Week remnants — a Theragun Mini, a Made In cast-iron skillet, Adidas running shoes, and a Patagonia fleece vest.\n\nOne-liners\n\n• The black box may be able to prove the theorem; the unsettling part is that nobody can explain it.\n\n• A foldable phone becomes convincing when it stops feeling like a novelty and starts replacing the tablet you never remembered to bring.\n\n• The most modern privacy feature is still “go outside,” then back up your photos in more than one place.\n\n• Friday’s perfect menu: regional Chinese food, one-bowl cake, and no app asking you to optimize the experience.",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "runs": [
+            {
+              "text": "Friday’s mail arrived as a small argument about machines making decisions for us — and a counterprogramming slate of folding phones, hot pot, easy cakes, and very good chicken rice. The best scraps below are equal parts warning label and weekend itinerary.",
+              "url": "",
+              "bold": false,
+              "italic": false
+            }
+          ]
+        },
+        {
+          "type": "heading_2",
+          "runs": [
+            {
+              "text": "Best links",
+              "url": "",
+              "bold": false,
+              "italic": false
+            }
+          ]
+        },
+        {
+          "type": "bulleted_list_item",
+          "runs": [
+            {
+              "text": "The hidden cost of getting everything right.",
+              "url": "",
+              "bold": true,
+              "italic": false
+            },
+            {
+              "text": " Derek Thompson pairs AI-assisted mathematical proofs nobody can fully explain with baseball’s increasingly unanimous, WAR-driven MVP voting. His sharper point: tools can improve outcomes while quietly eroding the judgment, debate, and “productive inefficiency” that make capable people. The line to keep: ",
+              "url": "",
+              "bold": false,
+              "italic": false
+            },
+            {
+              "text": "knowledge comes before understanding.",
+              "url": "",
+              "bold": false,
+              "italic": true
+            },
+            {
+              "text": " ",
+              "url": "",
+              "bold": false,
+              "italic": false
+            }
+          ]
+        },
+        {
+          "type": "bulleted_list_item",
+          "runs": [
+            {
+              "text": "The Jensen Huang hearing, as political theater and supply-chain problem.",
+              "url": "",
+              "bold": true,
+              "italic": false
+            },
+            {
+              "text": " Pirate Wires’ account of Huang’s Senate grilling is less about the personal scandal than the uncomfortable machinery underneath it: who controls advanced chips, how diversion happens through downstream computer companies and data centers, and how quickly questioning turns into clip farming. ",
+              "url": "",
+              "bold": false,
+              "italic": false
+            }
+          ]
+        },
+        {
+          "type": "bulleted_list_item",
+          "runs": [
+            {
+              "text": "Your watch is listening.",
+              "url": "",
+              "bold": true,
+              "italic": false
+            },
+            {
+              "text": " 404 Media reports on Apple Watch transcription that captured a barista conversation — and conversations the wearer wasn’t even part of. In the same issue: a real handgun left in a Waymo and a Brooklyn “small batch dataset farmers’ market” selling bespoke data on USB sticks. The future is apparently both ambient surveillance and artisanal. ",
+              "url": "",
+              "bold": false,
+              "italic": false
+            }
+          ]
+        },
+        {
+          "type": "heading_2",
+          "runs": [
+            {
+              "text": "Ideas to steal",
+              "url": "",
+              "bold": false,
+              "italic": false
+            }
+          ]
+        },
+        {
+          "type": "bulleted_list_item",
+          "runs": [
+            {
+              "text": "Make the community legible, not loud.",
+              "url": "",
+              "bold": true,
+              "italic": false
+            },
+            {
+              "text": " Substack’s new Chat tools add topic channels, thread search, participation analytics, scheduled conversations, and Reply Rules. The best operating principle came from Magasin’s Laura Reilly: be a “quiet gardener” — use the conversations to learn what to make next, without constantly taking over the room. ",
+              "url": "",
+              "bold": false,
+              "italic": false
+            }
+          ]
+        },
+        {
+          "type": "bulleted_list_item",
+          "runs": [
+            {
+              "text": "Keep some friction on purpose.",
+              "url": "",
+              "bold": true,
+              "italic": false
+            },
+            {
+              "text": " Joanna Stern’s review reversal on Apple’s $2,000 iPhone Duo is a useful product lesson: the device won her over not by eliminating compromises, but by making the big screen useful for real work, improving the worst annoyance with a face-unlock beta, and letting more apps settle into the format. Adoption sometimes looks like a complaint list shrinking one item at a time. ",
+              "url": "",
+              "bold": false,
+              "italic": false
+            }
+          ]
+        },
+        {
+          "type": "heading_2",
+          "runs": [
+            {
+              "text": "Food & places",
+              "url": "",
+              "bold": false,
+              "italic": false
+            }
+          ]
+        },
+        {
+          "type": "bulleted_list_item",
+          "runs": [
+            {
+              "text": "The weekend dinner move:",
+              "url": "",
+              "bold": true,
+              "italic": false
+            },
+            {
+              "text": " NYT Cooking’s five-star chicken and mushroom rice casserole, a one-pan comfort-food proposition with pantry ingredients. Also save the lemony white bean soup with turkey and greens, pistachio snowballs, and the one-bowl jam doughnut cake collection for anyone who loves baking but hates washing dishes. ",
+              "url": "",
+              "bold": false,
+              "italic": false
+            }
+          ]
+        },
+        {
+          "type": "bulleted_list_item",
+          "runs": [
+            {
+              "text": "A Chinese-food map of the city.",
+              "url": "",
+              "bold": true,
+              "italic": false
+            },
+            {
+              "text": " Robert Sietsema’s new top-ten list is really a snapshot of New York’s regional expansion: Dongbei, Sichuan, Guangdong, Shaanxi, Shanghai, Taiwan, and Hunan, with noodles now spread far beyond the old Chinatown geography. The immediate field trip is Haidilao in Flushing — broad broth choices, a cavernous room, free soft serve, and a cheery companion for solo diners. ",
+              "url": "",
+              "bold": false,
+              "italic": false
+            }
+          ]
+        },
+        {
+          "type": "heading_2",
+          "runs": [
+            {
+              "text": "Internet oddities",
+              "url": "",
+              "bold": false,
+              "italic": false
+            }
+          ]
+        },
+        {
+          "type": "bulleted_list_item",
+          "runs": [
+            {
+              "text": "Today in Tabs was titled “MISSING,” which felt accurate.",
+              "url": "",
+              "bold": true,
+              "italic": false
+            },
+            {
+              "text": " The issue moves from a supposedly vanished explorer and a MrBeast novel written by a “cursed human centipede” of coauthors to a Chicago restaurant throwing uncooked ground beef after Nick Fuentes, then lands on Vancouver hardcore band PISS and a standout KEXP performance. The internet remains a junk drawer with excellent taste. ",
+              "url": "",
+              "bold": false,
+              "italic": false
+            }
+          ]
+        },
+        {
+          "type": "heading_2",
+          "runs": [
+            {
+              "text": "Useful, if you’re going outside",
+              "url": "",
+              "bold": false,
+              "italic": false
+            }
+          ]
+        },
+        {
+          "type": "bulleted_list_item",
+          "runs": [
+            {
+              "text": "Run easier to get better.",
+              "url": "",
+              "bold": true,
+              "italic": false
+            },
+            {
+              "text": " Six Minute Mile’s monthly roundup makes the familiar case with unusually good numbers: elite endurance programs do roughly 80–90% of aerobic work at low intensity, and the fastest marathoners’ extra mileage is mostly easy running. Save the piece on pacing, too: experience teaches restraint, and an even race is usually more useful than a heroic first mile. ",
+              "url": "",
+              "bold": false,
+              "italic": false
+            }
+          ]
+        },
+        {
+          "type": "bulleted_list_item",
+          "runs": [
+            {
+              "text": "The sub-$200 object of the week:",
+              "url": "",
+              "bold": true,
+              "italic": false
+            },
+            {
+              "text": " InsideHook highlights J.Crew’s retro-styled Timex Roundabout, a square-cased daily watch at $198, alongside the last worthwhile Cyber Week remnants — a Theragun Mini, a Made In cast-iron skillet, Adidas running shoes, and a Patagonia fleece vest. ",
+              "url": "",
+              "bold": false,
+              "italic": false
+            }
+          ]
+        },
+        {
+          "type": "heading_2",
+          "runs": [
+            {
+              "text": "One-liners",
+              "url": "",
+              "bold": false,
+              "italic": false
+            }
+          ]
+        },
+        {
+          "type": "bulleted_list_item",
+          "runs": [
+            {
+              "text": "The black box may be able to prove the theorem; the unsettling part is that nobody can explain it. ",
+              "url": "",
+              "bold": false,
+              "italic": false
+            }
+          ]
+        },
+        {
+          "type": "bulleted_list_item",
+          "runs": [
+            {
+              "text": "A foldable phone becomes convincing when it stops feeling like a novelty and starts replacing the tablet you never remembered to bring. ",
+              "url": "",
+              "bold": false,
+              "italic": false
+            }
+          ]
+        },
+        {
+          "type": "bulleted_list_item",
+          "runs": [
+            {
+              "text": "The most modern privacy feature is still “go outside,” then back up your photos in more than one place. ",
+              "url": "",
+              "bold": false,
+              "italic": false
+            }
+          ]
+        },
+        {
+          "type": "bulleted_list_item",
+          "runs": [
+            {
+              "text": "Friday’s perfect menu: regional Chinese food, one-bowl cake, and no app asking you to optimize the experience. ",
+              "url": "",
+              "bold": false,
+              "italic": false
+            }
+          ]
+        }
+      ],
+      "publishedAt": "2026-12-04T22:01:00Z",
+      "links": []
     }
   ]
 }
