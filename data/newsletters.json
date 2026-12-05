@@ -384956,6 +384956,1184 @@
       ],
       "publishedAt": "2026-12-04T22:01:00Z",
       "links": []
+    },
+    {
+      "id": "digest-42d8153c-8a3e-8175-b4f9-cefa1a17245e",
+      "channel": "newsletters",
+      "source": "notion",
+      "kind": "Agent-written digest",
+      "domain": "Daily newsletter digest",
+      "title": "TikTok's looksmaxxing pipeline, Gentlr's fake breakup service, the oldest little red dot - Saturday, December 5, 2026",
+      "url": "",
+      "description": "Saturday, December 5, 2026 - Morning Edition",
+      "body": "Saturday, December 5, 2026 - Morning Edition\n\nToday's Numbers\n\n• 60: meteors per hour you can expect at the peak of the Geminid shower, on the night of December 13 into the morning of December 14. The shower runs December 4 to 20, it comes from dust shed by an asteroid instead of a comet, and you need no telescope, just dark skies, warm clothes, and eyes given 15 minutes to adjust.\n\n• $450 million: the bitcoin-backed loans Trump Media took out this week, $250 million from Coinbase and $200 million from Blockchain.com, to pay off $883.5 million in convertible notes. The stock has lost about 70 percent of its value this year, and bitcoin's slide forced the company to wire $25 million on Friday to cover a margin call.\n\n• 400: megabytes of chat history the viral AI breakup service Gentlr asked users to hand over, so it could build an AI replica to comfort their ex through a \"zero rupture\" split. The whole startup was fake, a marketing stunt for a 14-minute horror short called The Replica.\n\nQuotes of the Day\n\n• \"The hare is self-assured, magnetic, and seems to offer temporary entry into a more interesting life.\" (David Roberts, on why tortoises envy hares) (David Roberts)\n\n• \"All the nerdy 'A' students ended up working for all the sociable 'C' students.\" (John Angelo, as recalled by David Roberts, on finance's tortoises and hares) (David Roberts)\n\nAI & The Machines\n\nTikTok turned fake 13-year-old boys into looksmaxxing addicts within minutes. Researchers at the Center for Countering Digital Harm created six accounts registered as 13-year-olds in the US, the UK, and Ireland, then simulated teen boys with body anxiety by scrolling, pausing, and liking. Within eight minutes, harmful looksmaxxing content showed up, including videos promoting bone smashing, the fad of striking your own face with a hammer to get a sharper jawline. Once the accounts signaled interest in the darker stuff, the algorithm steered them toward suicide and self-harm content. Test accounts that engaged with looksmaxxing saw 19 times as many suicide and self-harm recommendations in the second hour as in the first, and by then one in four posts broke TikTok's own safety rules. The report, called The Looks Trap, puts the blame on the platform, not the influencers. (WIRED)\n\nThe Culture\n\nThe most repeated image in your feed is just people talking into chunky black microphones. A Guardian Long Read by William Davies, published December 1, argues that the dominant video format today is two or three people chatting at a table or on sofas, each with a big black mic in front of them. The sets vary, airport lounges with dim lights and pot plants, wine bars with neon and exposed brick, kitchens too tidy to have seen actual cooking, or bare recording suites. The mic is the one constant, a signal that this space exists for chat above all. It works because the talk is long, loose, and parasocial, and at its best it reaches a depth that broadcast TV struggles to match. (The Guardian)\n\nSpace & Science\n\nWebb found the oldest little red dot yet, and it dates to when the universe was 3.3 percent of its current age. The object, called CW-LRD-z10, already existed just 450 million years after the Big Bang. A team led by Takumi Tanaka at the University of Tokyo pinned down its age by combining two James Webb instruments, NIRCam and MIRI, and published the result in The Astrophysical Journal Letters. Little red dots are compact, extremely red objects Webb started finding in 2022, and many astronomers think they hide growing black holes. If this one does, it may be among the earliest rapidly growing black holes ever found. (WIRED)\n\nQuick Hits & Curiosities\n\n• Jon Hamm auditioned seven times for Don Draper, and Mad Men creator Matthew Weiner first thought he was too handsome for the part. A new video walks through how the show was cast and how close it came to never happening. (YouTube)\n\n• Daniel Craig beat out 72 other names linked to James Bond, then walked out of his screen test at lunchtime because he had had enough. He still got the part. (James Bond 007)\n\n• Warren Buffett learned the ukulele at 18 to impress a girl named Betty Gallagher. She picked the other guy, but Buffett kept playing for the next 77 years, uke in hand at Berkshire shareholder meetings. (Hear Nebraska)",
+      "blocks": [
+        {
+          "type": "heading_1",
+          "runs": [
+            {
+              "text": "Saturday, December 5, 2026 - Morning Edition",
+              "url": "",
+              "bold": false,
+              "italic": false
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "runs": [
+            {
+              "text": "Today's Numbers",
+              "url": "",
+              "bold": true,
+              "italic": false
+            }
+          ]
+        },
+        {
+          "type": "bulleted_list_item",
+          "runs": [
+            {
+              "text": "60",
+              "url": "https://www.wired.com/story/the-geminid-meteor-shower-will-soon-be-at-its-peak-heres-how-to-watch-it",
+              "bold": true,
+              "italic": false
+            },
+            {
+              "text": ": meteors per hour you can expect at the peak of the Geminid shower, on the night of December 13 into the morning of December 14. The shower runs December 4 to 20, it comes from dust shed by an asteroid instead of a comet, and you need no telescope, just dark skies, warm clothes, and eyes given 15 minutes to adjust.",
+              "url": "",
+              "bold": false,
+              "italic": false
+            }
+          ]
+        },
+        {
+          "type": "bulleted_list_item",
+          "runs": [
+            {
+              "text": "$450 million",
+              "url": "https://www.wired.com/",
+              "bold": true,
+              "italic": false
+            },
+            {
+              "text": ": the bitcoin-backed loans Trump Media took out this week, $250 million from Coinbase and $200 million from ",
+              "url": "",
+              "bold": false,
+              "italic": false
+            },
+            {
+              "text": "Blockchain.com",
+              "url": "http://blockchain.com/",
+              "bold": false,
+              "italic": false
+            },
+            {
+              "text": ", to pay off $883.5 million in convertible notes. The stock has lost about 70 percent of its value this year, and bitcoin's slide forced the company to wire $25 million on Friday to cover a margin call.",
+              "url": "",
+              "bold": false,
+              "italic": false
+            }
+          ]
+        },
+        {
+          "type": "bulleted_list_item",
+          "runs": [
+            {
+              "text": "400",
+              "url": "https://www.wired.com/story/that-dystopian-ai-breakup-service-is-actually-a-marketing-stunt",
+              "bold": true,
+              "italic": false
+            },
+            {
+              "text": ": megabytes of chat history the viral AI breakup service Gentlr asked users to hand over, so it could build an AI replica to comfort their ex through a \"zero rupture\" split. The whole startup was fake, a marketing stunt for a 14-minute horror short called The Replica.",
+              "url": "",
+              "bold": false,
+              "italic": false
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "runs": [
+            {
+              "text": "Quotes of the Day",
+              "url": "",
+              "bold": true,
+              "italic": false
+            }
+          ]
+        },
+        {
+          "type": "bulleted_list_item",
+          "runs": [
+            {
+              "text": "\"The hare is self-assured, magnetic, and seems to offer temporary entry into a more interesting life.\" (David Roberts, on why tortoises envy hares) (",
+              "url": "",
+              "bold": false,
+              "italic": false
+            },
+            {
+              "text": "David Roberts",
+              "url": "https://www.davidnroberts.com/",
+              "bold": false,
+              "italic": false
+            },
+            {
+              "text": ")",
+              "url": "",
+              "bold": false,
+              "italic": false
+            }
+          ]
+        },
+        {
+          "type": "bulleted_list_item",
+          "runs": [
+            {
+              "text": "\"All the nerdy 'A' students ended up working for all the sociable 'C' students.\" (John Angelo, as recalled by David Roberts, on finance's tortoises and hares) (",
+              "url": "",
+              "bold": false,
+              "italic": false
+            },
+            {
+              "text": "David Roberts",
+              "url": "https://www.davidnroberts.com/",
+              "bold": false,
+              "italic": false
+            },
+            {
+              "text": ")",
+              "url": "",
+              "bold": false,
+              "italic": false
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "runs": [
+            {
+              "text": "AI & The Machines",
+              "url": "",
+              "bold": true,
+              "italic": false
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "runs": [
+            {
+              "text": "TikTok turned fake 13-year-old boys into looksmaxxing addicts within minutes.",
+              "url": "",
+              "bold": true,
+              "italic": false
+            },
+            {
+              "text": " Researchers at the Center for Countering Digital Harm created six accounts registered as 13-year-olds in the US, the UK, and Ireland, then simulated teen boys with body anxiety by scrolling, pausing, and liking. Within eight minutes, harmful looksmaxxing content showed up, including videos promoting bone smashing, the fad of striking your own face with a hammer to get a sharper jawline. Once the accounts signaled interest in the darker stuff, the algorithm steered them toward suicide and self-harm content. Test accounts that engaged with looksmaxxing saw 19 times as many suicide and self-harm recommendations in the second hour as in the first, and by then one in four posts broke TikTok's own safety rules. The report, called The Looks Trap, puts the blame on the platform, not the influencers. (",
+              "url": "",
+              "bold": false,
+              "italic": false
+            },
+            {
+              "text": "WIRED",
+              "url": "https://www.wired.com/",
+              "bold": false,
+              "italic": false
+            },
+            {
+              "text": ")",
+              "url": "",
+              "bold": false,
+              "italic": false
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "runs": [
+            {
+              "text": "The Culture",
+              "url": "",
+              "bold": true,
+              "italic": false
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "runs": [
+            {
+              "text": "The most repeated image in your feed is just people talking into chunky black microphones.",
+              "url": "",
+              "bold": true,
+              "italic": false
+            },
+            {
+              "text": " A Guardian Long Read by William Davies, published December 1, argues that the dominant video format today is two or three people chatting at a table or on sofas, each with a big black mic in front of them. The sets vary, airport lounges with dim lights and pot plants, wine bars with neon and exposed brick, kitchens too tidy to have seen actual cooking, or bare recording suites. The mic is the one constant, a signal that this space exists for chat above all. It works because the talk is long, loose, and parasocial, and at its best it reaches a depth that broadcast TV struggles to match. (",
+              "url": "",
+              "bold": false,
+              "italic": false
+            },
+            {
+              "text": "The Guardian",
+              "url": "https://www.theguardian.com/",
+              "bold": false,
+              "italic": false
+            },
+            {
+              "text": ")",
+              "url": "",
+              "bold": false,
+              "italic": false
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "runs": [
+            {
+              "text": "Space & Science",
+              "url": "",
+              "bold": true,
+              "italic": false
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "runs": [
+            {
+              "text": "Webb found the oldest little red dot yet, and it dates to when the universe was 3.3 percent of its current age.",
+              "url": "",
+              "bold": true,
+              "italic": false
+            },
+            {
+              "text": " The object, called CW-LRD-z10, already existed just 450 million years after the Big Bang. A team led by Takumi Tanaka at the University of Tokyo pinned down its age by combining two James Webb instruments, NIRCam and MIRI, and published the result in The Astrophysical Journal Letters. Little red dots are compact, extremely red objects Webb started finding in 2022, and many astronomers think they hide growing black holes. If this one does, it may be among the earliest rapidly growing black holes ever found. (",
+              "url": "",
+              "bold": false,
+              "italic": false
+            },
+            {
+              "text": "WIRED",
+              "url": "https://www.wired.com/story/scientists-found-the-universes-oldest-little-red-dot-yet-they-still-dont-know-what-it-is",
+              "bold": false,
+              "italic": false
+            },
+            {
+              "text": ")",
+              "url": "",
+              "bold": false,
+              "italic": false
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "runs": [
+            {
+              "text": "Quick Hits & Curiosities",
+              "url": "",
+              "bold": true,
+              "italic": false
+            }
+          ]
+        },
+        {
+          "type": "bulleted_list_item",
+          "runs": [
+            {
+              "text": "Jon Hamm auditioned seven times for Don Draper, and Mad Men creator Matthew Weiner first thought he was too handsome for the part. A new video walks through how the show was cast and how close it came to never happening. (",
+              "url": "",
+              "bold": false,
+              "italic": false
+            },
+            {
+              "text": "YouTube",
+              "url": "https://www.youtube.com/watch?v=M3Fss9__1WM",
+              "bold": false,
+              "italic": false
+            },
+            {
+              "text": ")",
+              "url": "",
+              "bold": false,
+              "italic": false
+            }
+          ]
+        },
+        {
+          "type": "bulleted_list_item",
+          "runs": [
+            {
+              "text": "Daniel Craig beat out 72 other names linked to James Bond, then walked out of his screen test at lunchtime because he had had enough. He still got the part. (",
+              "url": "",
+              "bold": false,
+              "italic": false
+            },
+            {
+              "text": "James Bond 007",
+              "url": "https://www.007.com/how-daniel-craig-became-james-bond/",
+              "bold": false,
+              "italic": false
+            },
+            {
+              "text": ")",
+              "url": "",
+              "bold": false,
+              "italic": false
+            }
+          ]
+        },
+        {
+          "type": "bulleted_list_item",
+          "runs": [
+            {
+              "text": "Warren Buffett learned the ukulele at 18 to impress a girl named Betty Gallagher. She picked the other guy, but Buffett kept playing for the next 77 years, uke in hand at Berkshire shareholder meetings. (",
+              "url": "",
+              "bold": false,
+              "italic": false
+            },
+            {
+              "text": "Hear Nebraska",
+              "url": "https://hearnebraska.org/feature/the-billionaire-and-the-ukulele-warren-buffetts-lifetime-investment-feature-story/",
+              "bold": false,
+              "italic": false
+            },
+            {
+              "text": ")",
+              "url": "",
+              "bold": false,
+              "italic": false
+            }
+          ]
+        }
+      ],
+      "publishedAt": "2026-12-05T13:10:00Z",
+      "links": [
+        {
+          "title": "60",
+          "url": "https://www.wired.com/story/the-geminid-meteor-shower-will-soon-be-at-its-peak-heres-how-to-watch-it"
+        },
+        {
+          "title": "WIRED",
+          "url": "https://www.wired.com/"
+        },
+        {
+          "title": "Blockchain.com",
+          "url": "http://blockchain.com/"
+        },
+        {
+          "title": "400",
+          "url": "https://www.wired.com/story/that-dystopian-ai-breakup-service-is-actually-a-marketing-stunt"
+        },
+        {
+          "title": "David Roberts",
+          "url": "https://www.davidnroberts.com/"
+        },
+        {
+          "title": "The Guardian",
+          "url": "https://www.theguardian.com/"
+        },
+        {
+          "title": "WIRED",
+          "url": "https://www.wired.com/story/scientists-found-the-universes-oldest-little-red-dot-yet-they-still-dont-know-what-it-is"
+        },
+        {
+          "title": "YouTube",
+          "url": "https://www.youtube.com/watch?v=M3Fss9__1WM"
+        },
+        {
+          "title": "James Bond 007",
+          "url": "https://www.007.com/how-daniel-craig-became-james-bond/"
+        },
+        {
+          "title": "Hear Nebraska",
+          "url": "https://hearnebraska.org/feature/the-billionaire-and-the-ukulele-warren-buffetts-lifetime-investment-feature-story/"
+        }
+      ],
+      "versions": {
+        "morning": {
+          "body": "Saturday, December 5, 2026 - Morning Edition\n\nToday's Numbers\n\n• 60: meteors per hour you can expect at the peak of the Geminid shower, on the night of December 13 into the morning of December 14. The shower runs December 4 to 20, it comes from dust shed by an asteroid instead of a comet, and you need no telescope, just dark skies, warm clothes, and eyes given 15 minutes to adjust.\n\n• $450 million: the bitcoin-backed loans Trump Media took out this week, $250 million from Coinbase and $200 million from Blockchain.com, to pay off $883.5 million in convertible notes. The stock has lost about 70 percent of its value this year, and bitcoin's slide forced the company to wire $25 million on Friday to cover a margin call.\n\n• 400: megabytes of chat history the viral AI breakup service Gentlr asked users to hand over, so it could build an AI replica to comfort their ex through a \"zero rupture\" split. The whole startup was fake, a marketing stunt for a 14-minute horror short called The Replica.\n\nQuotes of the Day\n\n• \"The hare is self-assured, magnetic, and seems to offer temporary entry into a more interesting life.\" (David Roberts, on why tortoises envy hares) (David Roberts)\n\n• \"All the nerdy 'A' students ended up working for all the sociable 'C' students.\" (John Angelo, as recalled by David Roberts, on finance's tortoises and hares) (David Roberts)\n\nAI & The Machines\n\nTikTok turned fake 13-year-old boys into looksmaxxing addicts within minutes. Researchers at the Center for Countering Digital Harm created six accounts registered as 13-year-olds in the US, the UK, and Ireland, then simulated teen boys with body anxiety by scrolling, pausing, and liking. Within eight minutes, harmful looksmaxxing content showed up, including videos promoting bone smashing, the fad of striking your own face with a hammer to get a sharper jawline. Once the accounts signaled interest in the darker stuff, the algorithm steered them toward suicide and self-harm content. Test accounts that engaged with looksmaxxing saw 19 times as many suicide and self-harm recommendations in the second hour as in the first, and by then one in four posts broke TikTok's own safety rules. The report, called The Looks Trap, puts the blame on the platform, not the influencers. (WIRED)\n\nThe Culture\n\nThe most repeated image in your feed is just people talking into chunky black microphones. A Guardian Long Read by William Davies, published December 1, argues that the dominant video format today is two or three people chatting at a table or on sofas, each with a big black mic in front of them. The sets vary, airport lounges with dim lights and pot plants, wine bars with neon and exposed brick, kitchens too tidy to have seen actual cooking, or bare recording suites. The mic is the one constant, a signal that this space exists for chat above all. It works because the talk is long, loose, and parasocial, and at its best it reaches a depth that broadcast TV struggles to match. (The Guardian)\n\nSpace & Science\n\nWebb found the oldest little red dot yet, and it dates to when the universe was 3.3 percent of its current age. The object, called CW-LRD-z10, already existed just 450 million years after the Big Bang. A team led by Takumi Tanaka at the University of Tokyo pinned down its age by combining two James Webb instruments, NIRCam and MIRI, and published the result in The Astrophysical Journal Letters. Little red dots are compact, extremely red objects Webb started finding in 2022, and many astronomers think they hide growing black holes. If this one does, it may be among the earliest rapidly growing black holes ever found. (WIRED)\n\nQuick Hits & Curiosities\n\n• Jon Hamm auditioned seven times for Don Draper, and Mad Men creator Matthew Weiner first thought he was too handsome for the part. A new video walks through how the show was cast and how close it came to never happening. (YouTube)\n\n• Daniel Craig beat out 72 other names linked to James Bond, then walked out of his screen test at lunchtime because he had had enough. He still got the part. (James Bond 007)\n\n• Warren Buffett learned the ukulele at 18 to impress a girl named Betty Gallagher. She picked the other guy, but Buffett kept playing for the next 77 years, uke in hand at Berkshire shareholder meetings. (Hear Nebraska)",
+          "blocks": [
+            {
+              "type": "heading_1",
+              "runs": [
+                {
+                  "text": "Saturday, December 5, 2026 - Morning Edition",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "runs": [
+                {
+                  "text": "Today's Numbers",
+                  "url": "",
+                  "bold": true,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "bulleted_list_item",
+              "runs": [
+                {
+                  "text": "60",
+                  "url": "https://www.wired.com/story/the-geminid-meteor-shower-will-soon-be-at-its-peak-heres-how-to-watch-it",
+                  "bold": true,
+                  "italic": false
+                },
+                {
+                  "text": ": meteors per hour you can expect at the peak of the Geminid shower, on the night of December 13 into the morning of December 14. The shower runs December 4 to 20, it comes from dust shed by an asteroid instead of a comet, and you need no telescope, just dark skies, warm clothes, and eyes given 15 minutes to adjust.",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "bulleted_list_item",
+              "runs": [
+                {
+                  "text": "$450 million",
+                  "url": "https://www.wired.com/",
+                  "bold": true,
+                  "italic": false
+                },
+                {
+                  "text": ": the bitcoin-backed loans Trump Media took out this week, $250 million from Coinbase and $200 million from ",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": "Blockchain.com",
+                  "url": "http://blockchain.com/",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": ", to pay off $883.5 million in convertible notes. The stock has lost about 70 percent of its value this year, and bitcoin's slide forced the company to wire $25 million on Friday to cover a margin call.",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "bulleted_list_item",
+              "runs": [
+                {
+                  "text": "400",
+                  "url": "https://www.wired.com/story/that-dystopian-ai-breakup-service-is-actually-a-marketing-stunt",
+                  "bold": true,
+                  "italic": false
+                },
+                {
+                  "text": ": megabytes of chat history the viral AI breakup service Gentlr asked users to hand over, so it could build an AI replica to comfort their ex through a \"zero rupture\" split. The whole startup was fake, a marketing stunt for a 14-minute horror short called The Replica.",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "runs": [
+                {
+                  "text": "Quotes of the Day",
+                  "url": "",
+                  "bold": true,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "bulleted_list_item",
+              "runs": [
+                {
+                  "text": "\"The hare is self-assured, magnetic, and seems to offer temporary entry into a more interesting life.\" (David Roberts, on why tortoises envy hares) (",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": "David Roberts",
+                  "url": "https://www.davidnroberts.com/",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": ")",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "bulleted_list_item",
+              "runs": [
+                {
+                  "text": "\"All the nerdy 'A' students ended up working for all the sociable 'C' students.\" (John Angelo, as recalled by David Roberts, on finance's tortoises and hares) (",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": "David Roberts",
+                  "url": "https://www.davidnroberts.com/",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": ")",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "runs": [
+                {
+                  "text": "AI & The Machines",
+                  "url": "",
+                  "bold": true,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "runs": [
+                {
+                  "text": "TikTok turned fake 13-year-old boys into looksmaxxing addicts within minutes.",
+                  "url": "",
+                  "bold": true,
+                  "italic": false
+                },
+                {
+                  "text": " Researchers at the Center for Countering Digital Harm created six accounts registered as 13-year-olds in the US, the UK, and Ireland, then simulated teen boys with body anxiety by scrolling, pausing, and liking. Within eight minutes, harmful looksmaxxing content showed up, including videos promoting bone smashing, the fad of striking your own face with a hammer to get a sharper jawline. Once the accounts signaled interest in the darker stuff, the algorithm steered them toward suicide and self-harm content. Test accounts that engaged with looksmaxxing saw 19 times as many suicide and self-harm recommendations in the second hour as in the first, and by then one in four posts broke TikTok's own safety rules. The report, called The Looks Trap, puts the blame on the platform, not the influencers. (",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": "WIRED",
+                  "url": "https://www.wired.com/",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": ")",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "runs": [
+                {
+                  "text": "The Culture",
+                  "url": "",
+                  "bold": true,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "runs": [
+                {
+                  "text": "The most repeated image in your feed is just people talking into chunky black microphones.",
+                  "url": "",
+                  "bold": true,
+                  "italic": false
+                },
+                {
+                  "text": " A Guardian Long Read by William Davies, published December 1, argues that the dominant video format today is two or three people chatting at a table or on sofas, each with a big black mic in front of them. The sets vary, airport lounges with dim lights and pot plants, wine bars with neon and exposed brick, kitchens too tidy to have seen actual cooking, or bare recording suites. The mic is the one constant, a signal that this space exists for chat above all. It works because the talk is long, loose, and parasocial, and at its best it reaches a depth that broadcast TV struggles to match. (",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": "The Guardian",
+                  "url": "https://www.theguardian.com/",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": ")",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "runs": [
+                {
+                  "text": "Space & Science",
+                  "url": "",
+                  "bold": true,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "runs": [
+                {
+                  "text": "Webb found the oldest little red dot yet, and it dates to when the universe was 3.3 percent of its current age.",
+                  "url": "",
+                  "bold": true,
+                  "italic": false
+                },
+                {
+                  "text": " The object, called CW-LRD-z10, already existed just 450 million years after the Big Bang. A team led by Takumi Tanaka at the University of Tokyo pinned down its age by combining two James Webb instruments, NIRCam and MIRI, and published the result in The Astrophysical Journal Letters. Little red dots are compact, extremely red objects Webb started finding in 2022, and many astronomers think they hide growing black holes. If this one does, it may be among the earliest rapidly growing black holes ever found. (",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": "WIRED",
+                  "url": "https://www.wired.com/story/scientists-found-the-universes-oldest-little-red-dot-yet-they-still-dont-know-what-it-is",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": ")",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "runs": [
+                {
+                  "text": "Quick Hits & Curiosities",
+                  "url": "",
+                  "bold": true,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "bulleted_list_item",
+              "runs": [
+                {
+                  "text": "Jon Hamm auditioned seven times for Don Draper, and Mad Men creator Matthew Weiner first thought he was too handsome for the part. A new video walks through how the show was cast and how close it came to never happening. (",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": "YouTube",
+                  "url": "https://www.youtube.com/watch?v=M3Fss9__1WM",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": ")",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "bulleted_list_item",
+              "runs": [
+                {
+                  "text": "Daniel Craig beat out 72 other names linked to James Bond, then walked out of his screen test at lunchtime because he had had enough. He still got the part. (",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": "James Bond 007",
+                  "url": "https://www.007.com/how-daniel-craig-became-james-bond/",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": ")",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "bulleted_list_item",
+              "runs": [
+                {
+                  "text": "Warren Buffett learned the ukulele at 18 to impress a girl named Betty Gallagher. She picked the other guy, but Buffett kept playing for the next 77 years, uke in hand at Berkshire shareholder meetings. (",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": "Hear Nebraska",
+                  "url": "https://hearnebraska.org/feature/the-billionaire-and-the-ukulele-warren-buffetts-lifetime-investment-feature-story/",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": ")",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                }
+              ]
+            }
+          ],
+          "links": [
+            {
+              "title": "60",
+              "url": "https://www.wired.com/story/the-geminid-meteor-shower-will-soon-be-at-its-peak-heres-how-to-watch-it"
+            },
+            {
+              "title": "WIRED",
+              "url": "https://www.wired.com/"
+            },
+            {
+              "title": "Blockchain.com",
+              "url": "http://blockchain.com/"
+            },
+            {
+              "title": "400",
+              "url": "https://www.wired.com/story/that-dystopian-ai-breakup-service-is-actually-a-marketing-stunt"
+            },
+            {
+              "title": "David Roberts",
+              "url": "https://www.davidnroberts.com/"
+            },
+            {
+              "title": "The Guardian",
+              "url": "https://www.theguardian.com/"
+            },
+            {
+              "title": "WIRED",
+              "url": "https://www.wired.com/story/scientists-found-the-universes-oldest-little-red-dot-yet-they-still-dont-know-what-it-is"
+            },
+            {
+              "title": "YouTube",
+              "url": "https://www.youtube.com/watch?v=M3Fss9__1WM"
+            },
+            {
+              "title": "James Bond 007",
+              "url": "https://www.007.com/how-daniel-craig-became-james-bond/"
+            },
+            {
+              "title": "Hear Nebraska",
+              "url": "https://hearnebraska.org/feature/the-billionaire-and-the-ukulele-warren-buffetts-lifetime-investment-feature-story/"
+            }
+          ]
+        },
+        "full": {
+          "body": "Saturday, December 5, 2026 - Morning Edition\n\nToday's Numbers\n\n• 60: meteors per hour you can expect at the peak of the Geminid shower, on the night of December 13 into the morning of December 14. The shower runs December 4 to 20, it comes from dust shed by an asteroid instead of a comet, and you need no telescope, just dark skies, warm clothes, and eyes given 15 minutes to adjust.\n\n• $450 million: the bitcoin-backed loans Trump Media took out this week, $250 million from Coinbase and $200 million from Blockchain.com, to pay off $883.5 million in convertible notes. The stock has lost about 70 percent of its value this year, and bitcoin's slide forced the company to wire $25 million on Friday to cover a margin call.\n\n• 400: megabytes of chat history the viral AI breakup service Gentlr asked users to hand over, so it could build an AI replica to comfort their ex through a \"zero rupture\" split. The whole startup was fake, a marketing stunt for a 14-minute horror short called The Replica.\n\nQuotes of the Day\n\n• \"The hare is self-assured, magnetic, and seems to offer temporary entry into a more interesting life.\" (David Roberts, on why tortoises envy hares) (David Roberts)\n\n• \"All the nerdy 'A' students ended up working for all the sociable 'C' students.\" (John Angelo, as recalled by David Roberts, on finance's tortoises and hares) (David Roberts)\n\nAI & The Machines\n\nTikTok turned fake 13-year-old boys into looksmaxxing addicts within minutes. Researchers at the Center for Countering Digital Harm created six accounts registered as 13-year-olds in the US, the UK, and Ireland, then simulated teen boys with body anxiety by scrolling, pausing, and liking. Within eight minutes, harmful looksmaxxing content showed up, including videos promoting bone smashing, the fad of striking your own face with a hammer to get a sharper jawline. Once the accounts signaled interest in the darker stuff, the algorithm steered them toward suicide and self-harm content. Test accounts that engaged with looksmaxxing saw 19 times as many suicide and self-harm recommendations in the second hour as in the first, and by then one in four posts broke TikTok's own safety rules. The report, called The Looks Trap, puts the blame on the platform, not the influencers. (WIRED)\n\nThe Culture\n\nThe most repeated image in your feed is just people talking into chunky black microphones. A Guardian Long Read by William Davies, published December 1, argues that the dominant video format today is two or three people chatting at a table or on sofas, each with a big black mic in front of them. The sets vary, airport lounges with dim lights and pot plants, wine bars with neon and exposed brick, kitchens too tidy to have seen actual cooking, or bare recording suites. The mic is the one constant, a signal that this space exists for chat above all. It works because the talk is long, loose, and parasocial, and at its best it reaches a depth that broadcast TV struggles to match. (The Guardian)\n\nSpace & Science\n\nWebb found the oldest little red dot yet, and it dates to when the universe was 3.3 percent of its current age. The object, called CW-LRD-z10, already existed just 450 million years after the Big Bang. A team led by Takumi Tanaka at the University of Tokyo pinned down its age by combining two James Webb instruments, NIRCam and MIRI, and published the result in The Astrophysical Journal Letters. Little red dots are compact, extremely red objects Webb started finding in 2022, and many astronomers think they hide growing black holes. If this one does, it may be among the earliest rapidly growing black holes ever found. (WIRED)\n\nQuick Hits & Curiosities\n\n• Jon Hamm auditioned seven times for Don Draper, and Mad Men creator Matthew Weiner first thought he was too handsome for the part. A new video walks through how the show was cast and how close it came to never happening. (YouTube)\n\n• Daniel Craig beat out 72 other names linked to James Bond, then walked out of his screen test at lunchtime because he had had enough. He still got the part. (James Bond 007)\n\n• Warren Buffett learned the ukulele at 18 to impress a girl named Betty Gallagher. She picked the other guy, but Buffett kept playing for the next 77 years, uke in hand at Berkshire shareholder meetings. (Hear Nebraska)",
+          "blocks": [
+            {
+              "type": "heading_1",
+              "runs": [
+                {
+                  "text": "Saturday, December 5, 2026 - Morning Edition",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "runs": [
+                {
+                  "text": "Today's Numbers",
+                  "url": "",
+                  "bold": true,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "bulleted_list_item",
+              "runs": [
+                {
+                  "text": "60",
+                  "url": "https://www.wired.com/story/the-geminid-meteor-shower-will-soon-be-at-its-peak-heres-how-to-watch-it",
+                  "bold": true,
+                  "italic": false
+                },
+                {
+                  "text": ": meteors per hour you can expect at the peak of the Geminid shower, on the night of December 13 into the morning of December 14. The shower runs December 4 to 20, it comes from dust shed by an asteroid instead of a comet, and you need no telescope, just dark skies, warm clothes, and eyes given 15 minutes to adjust.",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "bulleted_list_item",
+              "runs": [
+                {
+                  "text": "$450 million",
+                  "url": "https://www.wired.com/",
+                  "bold": true,
+                  "italic": false
+                },
+                {
+                  "text": ": the bitcoin-backed loans Trump Media took out this week, $250 million from Coinbase and $200 million from ",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": "Blockchain.com",
+                  "url": "http://blockchain.com/",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": ", to pay off $883.5 million in convertible notes. The stock has lost about 70 percent of its value this year, and bitcoin's slide forced the company to wire $25 million on Friday to cover a margin call.",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "bulleted_list_item",
+              "runs": [
+                {
+                  "text": "400",
+                  "url": "https://www.wired.com/story/that-dystopian-ai-breakup-service-is-actually-a-marketing-stunt",
+                  "bold": true,
+                  "italic": false
+                },
+                {
+                  "text": ": megabytes of chat history the viral AI breakup service Gentlr asked users to hand over, so it could build an AI replica to comfort their ex through a \"zero rupture\" split. The whole startup was fake, a marketing stunt for a 14-minute horror short called The Replica.",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "runs": [
+                {
+                  "text": "Quotes of the Day",
+                  "url": "",
+                  "bold": true,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "bulleted_list_item",
+              "runs": [
+                {
+                  "text": "\"The hare is self-assured, magnetic, and seems to offer temporary entry into a more interesting life.\" (David Roberts, on why tortoises envy hares) (",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": "David Roberts",
+                  "url": "https://www.davidnroberts.com/",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": ")",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "bulleted_list_item",
+              "runs": [
+                {
+                  "text": "\"All the nerdy 'A' students ended up working for all the sociable 'C' students.\" (John Angelo, as recalled by David Roberts, on finance's tortoises and hares) (",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": "David Roberts",
+                  "url": "https://www.davidnroberts.com/",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": ")",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "runs": [
+                {
+                  "text": "AI & The Machines",
+                  "url": "",
+                  "bold": true,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "runs": [
+                {
+                  "text": "TikTok turned fake 13-year-old boys into looksmaxxing addicts within minutes.",
+                  "url": "",
+                  "bold": true,
+                  "italic": false
+                },
+                {
+                  "text": " Researchers at the Center for Countering Digital Harm created six accounts registered as 13-year-olds in the US, the UK, and Ireland, then simulated teen boys with body anxiety by scrolling, pausing, and liking. Within eight minutes, harmful looksmaxxing content showed up, including videos promoting bone smashing, the fad of striking your own face with a hammer to get a sharper jawline. Once the accounts signaled interest in the darker stuff, the algorithm steered them toward suicide and self-harm content. Test accounts that engaged with looksmaxxing saw 19 times as many suicide and self-harm recommendations in the second hour as in the first, and by then one in four posts broke TikTok's own safety rules. The report, called The Looks Trap, puts the blame on the platform, not the influencers. (",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": "WIRED",
+                  "url": "https://www.wired.com/",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": ")",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "runs": [
+                {
+                  "text": "The Culture",
+                  "url": "",
+                  "bold": true,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "runs": [
+                {
+                  "text": "The most repeated image in your feed is just people talking into chunky black microphones.",
+                  "url": "",
+                  "bold": true,
+                  "italic": false
+                },
+                {
+                  "text": " A Guardian Long Read by William Davies, published December 1, argues that the dominant video format today is two or three people chatting at a table or on sofas, each with a big black mic in front of them. The sets vary, airport lounges with dim lights and pot plants, wine bars with neon and exposed brick, kitchens too tidy to have seen actual cooking, or bare recording suites. The mic is the one constant, a signal that this space exists for chat above all. It works because the talk is long, loose, and parasocial, and at its best it reaches a depth that broadcast TV struggles to match. (",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": "The Guardian",
+                  "url": "https://www.theguardian.com/",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": ")",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "runs": [
+                {
+                  "text": "Space & Science",
+                  "url": "",
+                  "bold": true,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "runs": [
+                {
+                  "text": "Webb found the oldest little red dot yet, and it dates to when the universe was 3.3 percent of its current age.",
+                  "url": "",
+                  "bold": true,
+                  "italic": false
+                },
+                {
+                  "text": " The object, called CW-LRD-z10, already existed just 450 million years after the Big Bang. A team led by Takumi Tanaka at the University of Tokyo pinned down its age by combining two James Webb instruments, NIRCam and MIRI, and published the result in The Astrophysical Journal Letters. Little red dots are compact, extremely red objects Webb started finding in 2022, and many astronomers think they hide growing black holes. If this one does, it may be among the earliest rapidly growing black holes ever found. (",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": "WIRED",
+                  "url": "https://www.wired.com/story/scientists-found-the-universes-oldest-little-red-dot-yet-they-still-dont-know-what-it-is",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": ")",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "runs": [
+                {
+                  "text": "Quick Hits & Curiosities",
+                  "url": "",
+                  "bold": true,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "bulleted_list_item",
+              "runs": [
+                {
+                  "text": "Jon Hamm auditioned seven times for Don Draper, and Mad Men creator Matthew Weiner first thought he was too handsome for the part. A new video walks through how the show was cast and how close it came to never happening. (",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": "YouTube",
+                  "url": "https://www.youtube.com/watch?v=M3Fss9__1WM",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": ")",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "bulleted_list_item",
+              "runs": [
+                {
+                  "text": "Daniel Craig beat out 72 other names linked to James Bond, then walked out of his screen test at lunchtime because he had had enough. He still got the part. (",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": "James Bond 007",
+                  "url": "https://www.007.com/how-daniel-craig-became-james-bond/",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": ")",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "bulleted_list_item",
+              "runs": [
+                {
+                  "text": "Warren Buffett learned the ukulele at 18 to impress a girl named Betty Gallagher. She picked the other guy, but Buffett kept playing for the next 77 years, uke in hand at Berkshire shareholder meetings. (",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": "Hear Nebraska",
+                  "url": "https://hearnebraska.org/feature/the-billionaire-and-the-ukulele-warren-buffetts-lifetime-investment-feature-story/",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": ")",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                }
+              ]
+            }
+          ],
+          "links": [
+            {
+              "title": "60",
+              "url": "https://www.wired.com/story/the-geminid-meteor-shower-will-soon-be-at-its-peak-heres-how-to-watch-it"
+            },
+            {
+              "title": "WIRED",
+              "url": "https://www.wired.com/"
+            },
+            {
+              "title": "Blockchain.com",
+              "url": "http://blockchain.com/"
+            },
+            {
+              "title": "400",
+              "url": "https://www.wired.com/story/that-dystopian-ai-breakup-service-is-actually-a-marketing-stunt"
+            },
+            {
+              "title": "David Roberts",
+              "url": "https://www.davidnroberts.com/"
+            },
+            {
+              "title": "The Guardian",
+              "url": "https://www.theguardian.com/"
+            },
+            {
+              "title": "WIRED",
+              "url": "https://www.wired.com/story/scientists-found-the-universes-oldest-little-red-dot-yet-they-still-dont-know-what-it-is"
+            },
+            {
+              "title": "YouTube",
+              "url": "https://www.youtube.com/watch?v=M3Fss9__1WM"
+            },
+            {
+              "title": "James Bond 007",
+              "url": "https://www.007.com/how-daniel-craig-became-james-bond/"
+            },
+            {
+              "title": "Hear Nebraska",
+              "url": "https://hearnebraska.org/feature/the-billionaire-and-the-ukulele-warren-buffetts-lifetime-investment-feature-story/"
+            }
+          ]
+        }
+      }
     }
   ]
 }
