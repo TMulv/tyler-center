@@ -389120,6 +389120,1544 @@
       ],
       "publishedAt": "2026-12-05T22:09:00Z",
       "links": []
+    },
+    {
+      "id": "digest-42e8153c-8a3e-8166-8605-dccb3e947501",
+      "channel": "newsletters",
+      "source": "notion",
+      "kind": "Agent-written digest",
+      "domain": "Daily newsletter digest",
+      "title": "Tardigrades that outlive a millennium, Tidal deletes 29 million AI songs, Uncrustables are the Nvidia of snacks - Sunday, December 6, 2026",
+      "url": "",
+      "description": "Sunday, December 6, 2026 - Morning Edition",
+      "body": "Sunday, December 6, 2026 - Morning Edition\n\nToday's Numbers\n\n• 1,000: years a tardigrade could survive in suspended animation on Mars, shielded from ultraviolet radiation, according to a new study in Astrobiology.\n\n• 29 million: AI-generated tracks Tidal plans to delete starting December 9, and it will reject an estimated 80,000 to 85,000 new AI songs every day after that.\n\n• $300 billion: what a new government report says the lunar economy could generate by 2050, as the U.S. government looks to mine the Moon.\n\n• 42,000: years ago humans were already loading wallabies onto boats and ferrying them across at least 60 miles of open sea, the earliest known case of people moving animals across an ocean on purpose.\n\nQuotes of the Day\n\n• \"When it's raining gold, reach for a bucket, not a thimble.\" (Warren Buffett, on acting with conviction, in Farnam Street's tribute to Buffett and Charlie Munger)\n\n• \"It is remarkable how much long-term advantage people like us have gotten by trying to be consistently not stupid, instead of trying to be very intelligent.\" (Charlie Munger, on the power of avoiding stupidity)\n\n• \"You only learn who has been swimming naked when the tide goes out.\" (Warren Buffett, on being prepared)\n\nAI & The Machines\n\nNo, encryption is not broken. A week of vague posts from big names in tech sent the internet into a panic that AI had cracked modern encryption. It started with Anthropic's haphazard rollout of research on a theoretical, highly impractical attack against lattice-based post-quantum systems. Then Elon Musk replied \"I've heard this from a few people\" to a rumor that a frontier lab cracked 2048-bit RSA. Then Cloudflare CEO Matthew Prince warned to assume anything using RSA or elliptic curve crypto was impacted, and Bitcoin tanked. None of it was backed by evidence. The real news is quieter: governments, including the U.S., now urge a faster move to post-quantum encryption, and Google and Mozilla will stop accepting web certificates signed with one widely rumored signature algorithm. (WIRED)\n\nGovernment spyware sat on the Apple App Store for months. A little-known Italian surveillance company snuck its malware, dubbed UltraMob, onto the App Store, where it stayed for six months. The spyware could turn on a phone's mic, track its location, grab all photos and videos, and in some cases read WhatsApp chats. Apple only removed the app after researchers warned it about the problem. Malware slipping past Apple's vetting is rare, but this one shows the cracks, and those cracks are exactly what governments can use to get spyware onto people's iPhones. (404 Media)\n\nThe Culture\n\nUncrustables are the Nvidia of snacks. During Jensen Huang's brutal Senate grilling over whether Nvidia chips were diverted to China, Senator Bernie Moreno reached for a snack metaphor. \"You obviously understand you don't make Uncrustables,\" he told Huang. \"You make very important, incredibly transformational technology that can be weaponized.\" The comparison is funnier than Moreno meant. Smucker's frozen pocket sandwiches just topped $1 billion in sales, net sales jumped 15 percent last quarter, and the company is capacity constrained. JM Smucker's stock is up about 30 percent over six months while Nvidia's has slumped by the same amount, and the two now trade at close to the same price. (WIRED)\n\nEddie Huang writes about the chef killed on his way home. Jie Cai Liang, a New York City chef, was jumped by three teenagers on the train home from his shift the night before Thanksgiving. He died on December 4. Huang uses the piece to trace a lifetime of slurs and small humiliations, from a third grade lunch line to being mistaken for Jeremy Lin and Bruce Lee around the world, and to sit with what this death stirs up in the Asian-American community. His ask is discipline: the facts are still coming out, the assailants' names have not been released, and anger should stay fitted to what is known. A GoFundMe for Liang's family is linked in the piece. (Canal Street Dreams)\n\nShane Parrish says goodbye to Warren and Charlie. Both men died on a Tuesday right after Thanksgiving, and Parrish's tribute is personal. He once wrote Buffett a letter about the charity lunch auction he could never afford to bid on, offering to give the same percentage of his net worth as the winning bidder. Buffett replied that the idea was clever, but not quite clever enough, and somehow still left him smiling. From Munger he took independent thinking, patience, and building a web of deserved trust. From Buffett he took staying positioned for opportunity, saying no, and keeping your head when others lose theirs. From both he took the same two lessons: act with integrity, and write your own obituary now, then live as you want to be remembered. (Farnam Street)\n\nScience & Strange Animals\n\nA new scorpion just dropped, way up high. Scientists found a new species, Brachistosternus ascotan, living only in the high-elevation volcanic landscapes of Chile's upper Loa River basin in the Atacama Desert. It is about an inch long, and it joins a family of scorpions so intense that the study's photos include one preying on a juvenile of its own species and two others killing each other. The find cements the basin as an underrated hotspot of arthropod diversity. (404 Media)\n\nFeral goats run a disputed island. Diaoyu Island, known as Uotsuri in Japan, is a craggy rock of less than two square miles in the East China Sea, contested by both countries and virtually inaccessible to people. In practice it is ruled by hundreds of feral goats descended from a single breeding pair deliberately released in 1978. Using nearly 40 years of satellite observations, researchers tracked the goats stripping vegetation, with some recovery visible since 2014, and through multiple major typhoons the herd has held steady. (404 Media)\n\nQuick Hits & Curiosities\n\n• We are living in a golden era of stupid tech advertisements, and 404 Media is keeping score. (404 Media)\n\n• A new map reveals that the empty space between stars is far more complex than astronomers once assumed. (WIRED)\n\n• Hunter Schafer and Michelle Yeoh are sci-fi's new favorite duo in Blade Runner 2099. (WIRED)",
+      "blocks": [
+        {
+          "type": "heading_1",
+          "runs": [
+            {
+              "text": "Sunday, December 6, 2026 - Morning Edition",
+              "url": "",
+              "bold": false,
+              "italic": false
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "runs": [
+            {
+              "text": "Today's Numbers",
+              "url": "",
+              "bold": true,
+              "italic": false
+            }
+          ]
+        },
+        {
+          "type": "bulleted_list_item",
+          "runs": [
+            {
+              "text": "1,000",
+              "url": "https://www.404media.co/r/1c739fb8?m=f198361c-d0c1-41bf-86df-5431cede6034",
+              "bold": true,
+              "italic": false
+            },
+            {
+              "text": ": years a tardigrade could survive in suspended animation on Mars, shielded from ultraviolet radiation, according to a new study in Astrobiology.",
+              "url": "",
+              "bold": false,
+              "italic": false
+            }
+          ]
+        },
+        {
+          "type": "bulleted_list_item",
+          "runs": [
+            {
+              "text": "29 million",
+              "url": "https://www.wired.com/story/tidal-is-building-a-safe-haven-from-ai-music-slop",
+              "bold": true,
+              "italic": false
+            },
+            {
+              "text": ": AI-generated tracks Tidal plans to delete starting December 9, and it will reject an estimated 80,000 to 85,000 new AI songs every day after that.",
+              "url": "",
+              "bold": false,
+              "italic": false
+            }
+          ]
+        },
+        {
+          "type": "bulleted_list_item",
+          "runs": [
+            {
+              "text": "$300 billion",
+              "url": "https://www.404media.co/r/c630e5b8?m=f198361c-d0c1-41bf-86df-5431cede6034",
+              "bold": true,
+              "italic": false
+            },
+            {
+              "text": ": what a new government report says the lunar economy could generate by 2050, as the U.S. government looks to mine the Moon.",
+              "url": "",
+              "bold": false,
+              "italic": false
+            }
+          ]
+        },
+        {
+          "type": "bulleted_list_item",
+          "runs": [
+            {
+              "text": "42,000",
+              "url": "https://www.404media.co/r/6884a865?m=f198361c-d0c1-41bf-86df-5431cede6034",
+              "bold": true,
+              "italic": false
+            },
+            {
+              "text": ": years ago humans were already loading wallabies onto boats and ferrying them across at least 60 miles of open sea, the earliest known case of people moving animals across an ocean on purpose.",
+              "url": "",
+              "bold": false,
+              "italic": false
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "runs": [
+            {
+              "text": "Quotes of the Day",
+              "url": "",
+              "bold": true,
+              "italic": false
+            }
+          ]
+        },
+        {
+          "type": "bulleted_list_item",
+          "runs": [
+            {
+              "text": "\"When it's raining gold, reach for a bucket, not a thimble.\" (Warren Buffett, on acting with conviction, in Farnam Street's tribute to Buffett and Charlie Munger)",
+              "url": "",
+              "bold": false,
+              "italic": false
+            }
+          ]
+        },
+        {
+          "type": "bulleted_list_item",
+          "runs": [
+            {
+              "text": "\"It is remarkable how much long-term advantage people like us have gotten by trying to be consistently not stupid, instead of trying to be very intelligent.\" (Charlie Munger, on the power of avoiding stupidity)",
+              "url": "",
+              "bold": false,
+              "italic": false
+            }
+          ]
+        },
+        {
+          "type": "bulleted_list_item",
+          "runs": [
+            {
+              "text": "\"You only learn who has been swimming naked when the tide goes out.\" (Warren Buffett, on being prepared)",
+              "url": "",
+              "bold": false,
+              "italic": false
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "runs": [
+            {
+              "text": "AI & The Machines",
+              "url": "",
+              "bold": true,
+              "italic": false
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "runs": [
+            {
+              "text": "No, encryption is not broken.",
+              "url": "",
+              "bold": true,
+              "italic": false
+            },
+            {
+              "text": " A week of vague posts from big names in tech sent the internet into a panic that AI had cracked modern encryption. It started with Anthropic's haphazard rollout of research on a theoretical, highly impractical attack against lattice-based post-quantum systems. Then Elon Musk replied \"I've heard this from a few people\" to a rumor that a frontier lab cracked 2048-bit RSA. Then Cloudflare CEO Matthew Prince warned to assume anything using RSA or elliptic curve crypto was impacted, and Bitcoin tanked. None of it was backed by evidence. The real news is quieter: governments, including the U.S., now urge a faster move to post-quantum encryption, and Google and Mozilla will stop accepting web certificates signed with one widely rumored signature algorithm. (",
+              "url": "",
+              "bold": false,
+              "italic": false
+            },
+            {
+              "text": "WIRED",
+              "url": "https://www.wired.com/story/ai-vagueposting-is-fueling-encryption-panic",
+              "bold": false,
+              "italic": false
+            },
+            {
+              "text": ")",
+              "url": "",
+              "bold": false,
+              "italic": false
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "runs": [
+            {
+              "text": "Government spyware sat on the Apple App Store for months.",
+              "url": "",
+              "bold": true,
+              "italic": false
+            },
+            {
+              "text": " A little-known Italian surveillance company snuck its malware, dubbed UltraMob, onto the App Store, where it stayed for six months. The spyware could turn on a phone's mic, track its location, grab all photos and videos, and in some cases read WhatsApp chats. Apple only removed the app after researchers warned it about the problem. Malware slipping past Apple's vetting is rare, but this one shows the cracks, and those cracks are exactly what governments can use to get spyware onto people's iPhones. (",
+              "url": "",
+              "bold": false,
+              "italic": false
+            },
+            {
+              "text": "404 Media",
+              "url": "https://www.404media.co/r/2f49f43e?m=f198361c-d0c1-41bf-86df-5431cede6034",
+              "bold": false,
+              "italic": false
+            },
+            {
+              "text": ")",
+              "url": "",
+              "bold": false,
+              "italic": false
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "runs": [
+            {
+              "text": "The Culture",
+              "url": "",
+              "bold": true,
+              "italic": false
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "runs": [
+            {
+              "text": "Uncrustables are the Nvidia of snacks.",
+              "url": "",
+              "bold": true,
+              "italic": false
+            },
+            {
+              "text": " During Jensen Huang's brutal Senate grilling over whether Nvidia chips were diverted to China, Senator Bernie Moreno reached for a snack metaphor. \"You obviously understand you don't make Uncrustables,\" he told Huang. \"You make very important, incredibly transformational technology that can be weaponized.\" The comparison is funnier than Moreno meant. Smucker's frozen pocket sandwiches just topped $1 billion in sales, net sales jumped 15 percent last quarter, and the company is capacity constrained. JM Smucker's stock is up about 30 percent over six months while Nvidia's has slumped by the same amount, and the two now trade at close to the same price. (",
+              "url": "",
+              "bold": false,
+              "italic": false
+            },
+            {
+              "text": "WIRED",
+              "url": "https://www.wired.com/story/uncrustables-is-the-nvidia-of-snacks",
+              "bold": false,
+              "italic": false
+            },
+            {
+              "text": ")",
+              "url": "",
+              "bold": false,
+              "italic": false
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "runs": [
+            {
+              "text": "Eddie Huang writes about the chef killed on his way home.",
+              "url": "",
+              "bold": true,
+              "italic": false
+            },
+            {
+              "text": " Jie Cai Liang, a New York City chef, was jumped by three teenagers on the train home from his shift the night before Thanksgiving. He died on December 4. Huang uses the piece to trace a lifetime of slurs and small humiliations, from a third grade lunch line to being mistaken for Jeremy Lin and Bruce Lee around the world, and to sit with what this death stirs up in the Asian-American community. His ask is discipline: the facts are still coming out, the assailants' names have not been released, and anger should stay fitted to what is known. A GoFundMe for Liang's family is linked in the piece. (",
+              "url": "",
+              "bold": false,
+              "italic": false
+            },
+            {
+              "text": "Canal Street Dreams",
+              "url": "https://basedfob.substack.com/p/rest-in-power-jie-cai-liang",
+              "bold": false,
+              "italic": false
+            },
+            {
+              "text": ")",
+              "url": "",
+              "bold": false,
+              "italic": false
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "runs": [
+            {
+              "text": "Shane Parrish says goodbye to Warren and Charlie.",
+              "url": "",
+              "bold": true,
+              "italic": false
+            },
+            {
+              "text": " Both men died on a Tuesday right after Thanksgiving, and Parrish's tribute is personal. He once wrote Buffett a letter about the charity lunch auction he could never afford to bid on, offering to give the same percentage of his net worth as the winning bidder. Buffett replied that the idea was clever, but not quite clever enough, and somehow still left him smiling. From Munger he took independent thinking, patience, and building a web of deserved trust. From Buffett he took staying positioned for opportunity, saying no, and keeping your head when others lose theirs. From both he took the same two lessons: act with integrity, and write your own obituary now, then live as you want to be remembered. (",
+              "url": "",
+              "bold": false,
+              "italic": false
+            },
+            {
+              "text": "Farnam Street",
+              "url": "https://fs.blog/brain-food/december-6-2026/",
+              "bold": false,
+              "italic": false
+            },
+            {
+              "text": ")",
+              "url": "",
+              "bold": false,
+              "italic": false
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "runs": [
+            {
+              "text": "Science & Strange Animals",
+              "url": "",
+              "bold": true,
+              "italic": false
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "runs": [
+            {
+              "text": "A new scorpion just dropped, way up high.",
+              "url": "",
+              "bold": true,
+              "italic": false
+            },
+            {
+              "text": " Scientists found a new species, Brachistosternus ascotan, living only in the high-elevation volcanic landscapes of Chile's upper Loa River basin in the Atacama Desert. It is about an inch long, and it joins a family of scorpions so intense that the study's photos include one preying on a juvenile of its own species and two others killing each other. The find cements the basin as an underrated hotspot of arthropod diversity. (",
+              "url": "",
+              "bold": false,
+              "italic": false
+            },
+            {
+              "text": "404 Media",
+              "url": "https://www.404media.co/r/ae62d5f0?m=f198361c-d0c1-41bf-86df-5431cede6034",
+              "bold": false,
+              "italic": false
+            },
+            {
+              "text": ")",
+              "url": "",
+              "bold": false,
+              "italic": false
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "runs": [
+            {
+              "text": "Feral goats run a disputed island.",
+              "url": "",
+              "bold": true,
+              "italic": false
+            },
+            {
+              "text": " Diaoyu Island, known as Uotsuri in Japan, is a craggy rock of less than two square miles in the East China Sea, contested by both countries and virtually inaccessible to people. In practice it is ruled by hundreds of feral goats descended from a single breeding pair deliberately released in 1978. Using nearly 40 years of satellite observations, researchers tracked the goats stripping vegetation, with some recovery visible since 2014, and through multiple major typhoons the herd has held steady. (",
+              "url": "",
+              "bold": false,
+              "italic": false
+            },
+            {
+              "text": "404 Media",
+              "url": "https://www.404media.co/r/efd62556?m=f198361c-d0c1-41bf-86df-5431cede6034",
+              "bold": false,
+              "italic": false
+            },
+            {
+              "text": ")",
+              "url": "",
+              "bold": false,
+              "italic": false
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "runs": [
+            {
+              "text": "Quick Hits & Curiosities",
+              "url": "",
+              "bold": true,
+              "italic": false
+            }
+          ]
+        },
+        {
+          "type": "bulleted_list_item",
+          "runs": [
+            {
+              "text": "We are living in a golden era of stupid tech advertisements, and 404 Media is keeping score. (",
+              "url": "",
+              "bold": false,
+              "italic": false
+            },
+            {
+              "text": "404 Media",
+              "url": "https://www.404media.co/r/3abfa013?m=f198361c-d0c1-41bf-86df-5431cede6034",
+              "bold": false,
+              "italic": false
+            },
+            {
+              "text": ")",
+              "url": "",
+              "bold": false,
+              "italic": false
+            }
+          ]
+        },
+        {
+          "type": "bulleted_list_item",
+          "runs": [
+            {
+              "text": "A new map reveals that the empty space between stars is far more complex than astronomers once assumed. (",
+              "url": "",
+              "bold": false,
+              "italic": false
+            },
+            {
+              "text": "WIRED",
+              "url": "https://www.wired.com/",
+              "bold": false,
+              "italic": false
+            },
+            {
+              "text": ")",
+              "url": "",
+              "bold": false,
+              "italic": false
+            }
+          ]
+        },
+        {
+          "type": "bulleted_list_item",
+          "runs": [
+            {
+              "text": "Hunter Schafer and Michelle Yeoh are sci-fi's new favorite duo in Blade Runner 2099. (",
+              "url": "",
+              "bold": false,
+              "italic": false
+            },
+            {
+              "text": "WIRED",
+              "url": "https://www.wired.com/",
+              "bold": false,
+              "italic": false
+            },
+            {
+              "text": ")",
+              "url": "",
+              "bold": false,
+              "italic": false
+            }
+          ]
+        }
+      ],
+      "publishedAt": "2026-12-06T13:04:00Z",
+      "links": [
+        {
+          "title": "1,000",
+          "url": "https://www.404media.co/r/1c739fb8?m=f198361c-d0c1-41bf-86df-5431cede6034"
+        },
+        {
+          "title": "29 million",
+          "url": "https://www.wired.com/story/tidal-is-building-a-safe-haven-from-ai-music-slop"
+        },
+        {
+          "title": "$300 billion",
+          "url": "https://www.404media.co/r/c630e5b8?m=f198361c-d0c1-41bf-86df-5431cede6034"
+        },
+        {
+          "title": "42,000",
+          "url": "https://www.404media.co/r/6884a865?m=f198361c-d0c1-41bf-86df-5431cede6034"
+        },
+        {
+          "title": "WIRED",
+          "url": "https://www.wired.com/story/ai-vagueposting-is-fueling-encryption-panic"
+        },
+        {
+          "title": "404 Media",
+          "url": "https://www.404media.co/r/2f49f43e?m=f198361c-d0c1-41bf-86df-5431cede6034"
+        },
+        {
+          "title": "WIRED",
+          "url": "https://www.wired.com/story/uncrustables-is-the-nvidia-of-snacks"
+        },
+        {
+          "title": "Canal Street Dreams",
+          "url": "https://basedfob.substack.com/p/rest-in-power-jie-cai-liang"
+        },
+        {
+          "title": "Farnam Street",
+          "url": "https://fs.blog/brain-food/december-6-2026/"
+        },
+        {
+          "title": "404 Media",
+          "url": "https://www.404media.co/r/ae62d5f0?m=f198361c-d0c1-41bf-86df-5431cede6034"
+        },
+        {
+          "title": "404 Media",
+          "url": "https://www.404media.co/r/efd62556?m=f198361c-d0c1-41bf-86df-5431cede6034"
+        },
+        {
+          "title": "404 Media",
+          "url": "https://www.404media.co/r/3abfa013?m=f198361c-d0c1-41bf-86df-5431cede6034"
+        },
+        {
+          "title": "WIRED",
+          "url": "https://www.wired.com/"
+        }
+      ],
+      "versions": {
+        "morning": {
+          "body": "Sunday, December 6, 2026 - Morning Edition\n\nToday's Numbers\n\n• 1,000: years a tardigrade could survive in suspended animation on Mars, shielded from ultraviolet radiation, according to a new study in Astrobiology.\n\n• 29 million: AI-generated tracks Tidal plans to delete starting December 9, and it will reject an estimated 80,000 to 85,000 new AI songs every day after that.\n\n• $300 billion: what a new government report says the lunar economy could generate by 2050, as the U.S. government looks to mine the Moon.\n\n• 42,000: years ago humans were already loading wallabies onto boats and ferrying them across at least 60 miles of open sea, the earliest known case of people moving animals across an ocean on purpose.\n\nQuotes of the Day\n\n• \"When it's raining gold, reach for a bucket, not a thimble.\" (Warren Buffett, on acting with conviction, in Farnam Street's tribute to Buffett and Charlie Munger)\n\n• \"It is remarkable how much long-term advantage people like us have gotten by trying to be consistently not stupid, instead of trying to be very intelligent.\" (Charlie Munger, on the power of avoiding stupidity)\n\n• \"You only learn who has been swimming naked when the tide goes out.\" (Warren Buffett, on being prepared)\n\nAI & The Machines\n\nNo, encryption is not broken. A week of vague posts from big names in tech sent the internet into a panic that AI had cracked modern encryption. It started with Anthropic's haphazard rollout of research on a theoretical, highly impractical attack against lattice-based post-quantum systems. Then Elon Musk replied \"I've heard this from a few people\" to a rumor that a frontier lab cracked 2048-bit RSA. Then Cloudflare CEO Matthew Prince warned to assume anything using RSA or elliptic curve crypto was impacted, and Bitcoin tanked. None of it was backed by evidence. The real news is quieter: governments, including the U.S., now urge a faster move to post-quantum encryption, and Google and Mozilla will stop accepting web certificates signed with one widely rumored signature algorithm. (WIRED)\n\nGovernment spyware sat on the Apple App Store for months. A little-known Italian surveillance company snuck its malware, dubbed UltraMob, onto the App Store, where it stayed for six months. The spyware could turn on a phone's mic, track its location, grab all photos and videos, and in some cases read WhatsApp chats. Apple only removed the app after researchers warned it about the problem. Malware slipping past Apple's vetting is rare, but this one shows the cracks, and those cracks are exactly what governments can use to get spyware onto people's iPhones. (404 Media)\n\nThe Culture\n\nUncrustables are the Nvidia of snacks. During Jensen Huang's brutal Senate grilling over whether Nvidia chips were diverted to China, Senator Bernie Moreno reached for a snack metaphor. \"You obviously understand you don't make Uncrustables,\" he told Huang. \"You make very important, incredibly transformational technology that can be weaponized.\" The comparison is funnier than Moreno meant. Smucker's frozen pocket sandwiches just topped $1 billion in sales, net sales jumped 15 percent last quarter, and the company is capacity constrained. JM Smucker's stock is up about 30 percent over six months while Nvidia's has slumped by the same amount, and the two now trade at close to the same price. (WIRED)\n\nEddie Huang writes about the chef killed on his way home. Jie Cai Liang, a New York City chef, was jumped by three teenagers on the train home from his shift the night before Thanksgiving. He died on December 4. Huang uses the piece to trace a lifetime of slurs and small humiliations, from a third grade lunch line to being mistaken for Jeremy Lin and Bruce Lee around the world, and to sit with what this death stirs up in the Asian-American community. His ask is discipline: the facts are still coming out, the assailants' names have not been released, and anger should stay fitted to what is known. A GoFundMe for Liang's family is linked in the piece. (Canal Street Dreams)\n\nShane Parrish says goodbye to Warren and Charlie. Both men died on a Tuesday right after Thanksgiving, and Parrish's tribute is personal. He once wrote Buffett a letter about the charity lunch auction he could never afford to bid on, offering to give the same percentage of his net worth as the winning bidder. Buffett replied that the idea was clever, but not quite clever enough, and somehow still left him smiling. From Munger he took independent thinking, patience, and building a web of deserved trust. From Buffett he took staying positioned for opportunity, saying no, and keeping your head when others lose theirs. From both he took the same two lessons: act with integrity, and write your own obituary now, then live as you want to be remembered. (Farnam Street)\n\nScience & Strange Animals\n\nA new scorpion just dropped, way up high. Scientists found a new species, Brachistosternus ascotan, living only in the high-elevation volcanic landscapes of Chile's upper Loa River basin in the Atacama Desert. It is about an inch long, and it joins a family of scorpions so intense that the study's photos include one preying on a juvenile of its own species and two others killing each other. The find cements the basin as an underrated hotspot of arthropod diversity. (404 Media)\n\nFeral goats run a disputed island. Diaoyu Island, known as Uotsuri in Japan, is a craggy rock of less than two square miles in the East China Sea, contested by both countries and virtually inaccessible to people. In practice it is ruled by hundreds of feral goats descended from a single breeding pair deliberately released in 1978. Using nearly 40 years of satellite observations, researchers tracked the goats stripping vegetation, with some recovery visible since 2014, and through multiple major typhoons the herd has held steady. (404 Media)\n\nQuick Hits & Curiosities\n\n• We are living in a golden era of stupid tech advertisements, and 404 Media is keeping score. (404 Media)\n\n• A new map reveals that the empty space between stars is far more complex than astronomers once assumed. (WIRED)\n\n• Hunter Schafer and Michelle Yeoh are sci-fi's new favorite duo in Blade Runner 2099. (WIRED)",
+          "blocks": [
+            {
+              "type": "heading_1",
+              "runs": [
+                {
+                  "text": "Sunday, December 6, 2026 - Morning Edition",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "runs": [
+                {
+                  "text": "Today's Numbers",
+                  "url": "",
+                  "bold": true,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "bulleted_list_item",
+              "runs": [
+                {
+                  "text": "1,000",
+                  "url": "https://www.404media.co/r/1c739fb8?m=f198361c-d0c1-41bf-86df-5431cede6034",
+                  "bold": true,
+                  "italic": false
+                },
+                {
+                  "text": ": years a tardigrade could survive in suspended animation on Mars, shielded from ultraviolet radiation, according to a new study in Astrobiology.",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "bulleted_list_item",
+              "runs": [
+                {
+                  "text": "29 million",
+                  "url": "https://www.wired.com/story/tidal-is-building-a-safe-haven-from-ai-music-slop",
+                  "bold": true,
+                  "italic": false
+                },
+                {
+                  "text": ": AI-generated tracks Tidal plans to delete starting December 9, and it will reject an estimated 80,000 to 85,000 new AI songs every day after that.",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "bulleted_list_item",
+              "runs": [
+                {
+                  "text": "$300 billion",
+                  "url": "https://www.404media.co/r/c630e5b8?m=f198361c-d0c1-41bf-86df-5431cede6034",
+                  "bold": true,
+                  "italic": false
+                },
+                {
+                  "text": ": what a new government report says the lunar economy could generate by 2050, as the U.S. government looks to mine the Moon.",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "bulleted_list_item",
+              "runs": [
+                {
+                  "text": "42,000",
+                  "url": "https://www.404media.co/r/6884a865?m=f198361c-d0c1-41bf-86df-5431cede6034",
+                  "bold": true,
+                  "italic": false
+                },
+                {
+                  "text": ": years ago humans were already loading wallabies onto boats and ferrying them across at least 60 miles of open sea, the earliest known case of people moving animals across an ocean on purpose.",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "runs": [
+                {
+                  "text": "Quotes of the Day",
+                  "url": "",
+                  "bold": true,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "bulleted_list_item",
+              "runs": [
+                {
+                  "text": "\"When it's raining gold, reach for a bucket, not a thimble.\" (Warren Buffett, on acting with conviction, in Farnam Street's tribute to Buffett and Charlie Munger)",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "bulleted_list_item",
+              "runs": [
+                {
+                  "text": "\"It is remarkable how much long-term advantage people like us have gotten by trying to be consistently not stupid, instead of trying to be very intelligent.\" (Charlie Munger, on the power of avoiding stupidity)",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "bulleted_list_item",
+              "runs": [
+                {
+                  "text": "\"You only learn who has been swimming naked when the tide goes out.\" (Warren Buffett, on being prepared)",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "runs": [
+                {
+                  "text": "AI & The Machines",
+                  "url": "",
+                  "bold": true,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "runs": [
+                {
+                  "text": "No, encryption is not broken.",
+                  "url": "",
+                  "bold": true,
+                  "italic": false
+                },
+                {
+                  "text": " A week of vague posts from big names in tech sent the internet into a panic that AI had cracked modern encryption. It started with Anthropic's haphazard rollout of research on a theoretical, highly impractical attack against lattice-based post-quantum systems. Then Elon Musk replied \"I've heard this from a few people\" to a rumor that a frontier lab cracked 2048-bit RSA. Then Cloudflare CEO Matthew Prince warned to assume anything using RSA or elliptic curve crypto was impacted, and Bitcoin tanked. None of it was backed by evidence. The real news is quieter: governments, including the U.S., now urge a faster move to post-quantum encryption, and Google and Mozilla will stop accepting web certificates signed with one widely rumored signature algorithm. (",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": "WIRED",
+                  "url": "https://www.wired.com/story/ai-vagueposting-is-fueling-encryption-panic",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": ")",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "runs": [
+                {
+                  "text": "Government spyware sat on the Apple App Store for months.",
+                  "url": "",
+                  "bold": true,
+                  "italic": false
+                },
+                {
+                  "text": " A little-known Italian surveillance company snuck its malware, dubbed UltraMob, onto the App Store, where it stayed for six months. The spyware could turn on a phone's mic, track its location, grab all photos and videos, and in some cases read WhatsApp chats. Apple only removed the app after researchers warned it about the problem. Malware slipping past Apple's vetting is rare, but this one shows the cracks, and those cracks are exactly what governments can use to get spyware onto people's iPhones. (",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": "404 Media",
+                  "url": "https://www.404media.co/r/2f49f43e?m=f198361c-d0c1-41bf-86df-5431cede6034",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": ")",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "runs": [
+                {
+                  "text": "The Culture",
+                  "url": "",
+                  "bold": true,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "runs": [
+                {
+                  "text": "Uncrustables are the Nvidia of snacks.",
+                  "url": "",
+                  "bold": true,
+                  "italic": false
+                },
+                {
+                  "text": " During Jensen Huang's brutal Senate grilling over whether Nvidia chips were diverted to China, Senator Bernie Moreno reached for a snack metaphor. \"You obviously understand you don't make Uncrustables,\" he told Huang. \"You make very important, incredibly transformational technology that can be weaponized.\" The comparison is funnier than Moreno meant. Smucker's frozen pocket sandwiches just topped $1 billion in sales, net sales jumped 15 percent last quarter, and the company is capacity constrained. JM Smucker's stock is up about 30 percent over six months while Nvidia's has slumped by the same amount, and the two now trade at close to the same price. (",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": "WIRED",
+                  "url": "https://www.wired.com/story/uncrustables-is-the-nvidia-of-snacks",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": ")",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "runs": [
+                {
+                  "text": "Eddie Huang writes about the chef killed on his way home.",
+                  "url": "",
+                  "bold": true,
+                  "italic": false
+                },
+                {
+                  "text": " Jie Cai Liang, a New York City chef, was jumped by three teenagers on the train home from his shift the night before Thanksgiving. He died on December 4. Huang uses the piece to trace a lifetime of slurs and small humiliations, from a third grade lunch line to being mistaken for Jeremy Lin and Bruce Lee around the world, and to sit with what this death stirs up in the Asian-American community. His ask is discipline: the facts are still coming out, the assailants' names have not been released, and anger should stay fitted to what is known. A GoFundMe for Liang's family is linked in the piece. (",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": "Canal Street Dreams",
+                  "url": "https://basedfob.substack.com/p/rest-in-power-jie-cai-liang",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": ")",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "runs": [
+                {
+                  "text": "Shane Parrish says goodbye to Warren and Charlie.",
+                  "url": "",
+                  "bold": true,
+                  "italic": false
+                },
+                {
+                  "text": " Both men died on a Tuesday right after Thanksgiving, and Parrish's tribute is personal. He once wrote Buffett a letter about the charity lunch auction he could never afford to bid on, offering to give the same percentage of his net worth as the winning bidder. Buffett replied that the idea was clever, but not quite clever enough, and somehow still left him smiling. From Munger he took independent thinking, patience, and building a web of deserved trust. From Buffett he took staying positioned for opportunity, saying no, and keeping your head when others lose theirs. From both he took the same two lessons: act with integrity, and write your own obituary now, then live as you want to be remembered. (",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": "Farnam Street",
+                  "url": "https://fs.blog/brain-food/december-6-2026/",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": ")",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "runs": [
+                {
+                  "text": "Science & Strange Animals",
+                  "url": "",
+                  "bold": true,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "runs": [
+                {
+                  "text": "A new scorpion just dropped, way up high.",
+                  "url": "",
+                  "bold": true,
+                  "italic": false
+                },
+                {
+                  "text": " Scientists found a new species, Brachistosternus ascotan, living only in the high-elevation volcanic landscapes of Chile's upper Loa River basin in the Atacama Desert. It is about an inch long, and it joins a family of scorpions so intense that the study's photos include one preying on a juvenile of its own species and two others killing each other. The find cements the basin as an underrated hotspot of arthropod diversity. (",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": "404 Media",
+                  "url": "https://www.404media.co/r/ae62d5f0?m=f198361c-d0c1-41bf-86df-5431cede6034",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": ")",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "runs": [
+                {
+                  "text": "Feral goats run a disputed island.",
+                  "url": "",
+                  "bold": true,
+                  "italic": false
+                },
+                {
+                  "text": " Diaoyu Island, known as Uotsuri in Japan, is a craggy rock of less than two square miles in the East China Sea, contested by both countries and virtually inaccessible to people. In practice it is ruled by hundreds of feral goats descended from a single breeding pair deliberately released in 1978. Using nearly 40 years of satellite observations, researchers tracked the goats stripping vegetation, with some recovery visible since 2014, and through multiple major typhoons the herd has held steady. (",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": "404 Media",
+                  "url": "https://www.404media.co/r/efd62556?m=f198361c-d0c1-41bf-86df-5431cede6034",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": ")",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "runs": [
+                {
+                  "text": "Quick Hits & Curiosities",
+                  "url": "",
+                  "bold": true,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "bulleted_list_item",
+              "runs": [
+                {
+                  "text": "We are living in a golden era of stupid tech advertisements, and 404 Media is keeping score. (",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": "404 Media",
+                  "url": "https://www.404media.co/r/3abfa013?m=f198361c-d0c1-41bf-86df-5431cede6034",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": ")",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "bulleted_list_item",
+              "runs": [
+                {
+                  "text": "A new map reveals that the empty space between stars is far more complex than astronomers once assumed. (",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": "WIRED",
+                  "url": "https://www.wired.com/",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": ")",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "bulleted_list_item",
+              "runs": [
+                {
+                  "text": "Hunter Schafer and Michelle Yeoh are sci-fi's new favorite duo in Blade Runner 2099. (",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": "WIRED",
+                  "url": "https://www.wired.com/",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": ")",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                }
+              ]
+            }
+          ],
+          "links": [
+            {
+              "title": "1,000",
+              "url": "https://www.404media.co/r/1c739fb8?m=f198361c-d0c1-41bf-86df-5431cede6034"
+            },
+            {
+              "title": "29 million",
+              "url": "https://www.wired.com/story/tidal-is-building-a-safe-haven-from-ai-music-slop"
+            },
+            {
+              "title": "$300 billion",
+              "url": "https://www.404media.co/r/c630e5b8?m=f198361c-d0c1-41bf-86df-5431cede6034"
+            },
+            {
+              "title": "42,000",
+              "url": "https://www.404media.co/r/6884a865?m=f198361c-d0c1-41bf-86df-5431cede6034"
+            },
+            {
+              "title": "WIRED",
+              "url": "https://www.wired.com/story/ai-vagueposting-is-fueling-encryption-panic"
+            },
+            {
+              "title": "404 Media",
+              "url": "https://www.404media.co/r/2f49f43e?m=f198361c-d0c1-41bf-86df-5431cede6034"
+            },
+            {
+              "title": "WIRED",
+              "url": "https://www.wired.com/story/uncrustables-is-the-nvidia-of-snacks"
+            },
+            {
+              "title": "Canal Street Dreams",
+              "url": "https://basedfob.substack.com/p/rest-in-power-jie-cai-liang"
+            },
+            {
+              "title": "Farnam Street",
+              "url": "https://fs.blog/brain-food/december-6-2026/"
+            },
+            {
+              "title": "404 Media",
+              "url": "https://www.404media.co/r/ae62d5f0?m=f198361c-d0c1-41bf-86df-5431cede6034"
+            },
+            {
+              "title": "404 Media",
+              "url": "https://www.404media.co/r/efd62556?m=f198361c-d0c1-41bf-86df-5431cede6034"
+            },
+            {
+              "title": "404 Media",
+              "url": "https://www.404media.co/r/3abfa013?m=f198361c-d0c1-41bf-86df-5431cede6034"
+            },
+            {
+              "title": "WIRED",
+              "url": "https://www.wired.com/"
+            }
+          ]
+        },
+        "full": {
+          "body": "Sunday, December 6, 2026 - Morning Edition\n\nToday's Numbers\n\n• 1,000: years a tardigrade could survive in suspended animation on Mars, shielded from ultraviolet radiation, according to a new study in Astrobiology.\n\n• 29 million: AI-generated tracks Tidal plans to delete starting December 9, and it will reject an estimated 80,000 to 85,000 new AI songs every day after that.\n\n• $300 billion: what a new government report says the lunar economy could generate by 2050, as the U.S. government looks to mine the Moon.\n\n• 42,000: years ago humans were already loading wallabies onto boats and ferrying them across at least 60 miles of open sea, the earliest known case of people moving animals across an ocean on purpose.\n\nQuotes of the Day\n\n• \"When it's raining gold, reach for a bucket, not a thimble.\" (Warren Buffett, on acting with conviction, in Farnam Street's tribute to Buffett and Charlie Munger)\n\n• \"It is remarkable how much long-term advantage people like us have gotten by trying to be consistently not stupid, instead of trying to be very intelligent.\" (Charlie Munger, on the power of avoiding stupidity)\n\n• \"You only learn who has been swimming naked when the tide goes out.\" (Warren Buffett, on being prepared)\n\nAI & The Machines\n\nNo, encryption is not broken. A week of vague posts from big names in tech sent the internet into a panic that AI had cracked modern encryption. It started with Anthropic's haphazard rollout of research on a theoretical, highly impractical attack against lattice-based post-quantum systems. Then Elon Musk replied \"I've heard this from a few people\" to a rumor that a frontier lab cracked 2048-bit RSA. Then Cloudflare CEO Matthew Prince warned to assume anything using RSA or elliptic curve crypto was impacted, and Bitcoin tanked. None of it was backed by evidence. The real news is quieter: governments, including the U.S., now urge a faster move to post-quantum encryption, and Google and Mozilla will stop accepting web certificates signed with one widely rumored signature algorithm. (WIRED)\n\nGovernment spyware sat on the Apple App Store for months. A little-known Italian surveillance company snuck its malware, dubbed UltraMob, onto the App Store, where it stayed for six months. The spyware could turn on a phone's mic, track its location, grab all photos and videos, and in some cases read WhatsApp chats. Apple only removed the app after researchers warned it about the problem. Malware slipping past Apple's vetting is rare, but this one shows the cracks, and those cracks are exactly what governments can use to get spyware onto people's iPhones. (404 Media)\n\nThe Culture\n\nUncrustables are the Nvidia of snacks. During Jensen Huang's brutal Senate grilling over whether Nvidia chips were diverted to China, Senator Bernie Moreno reached for a snack metaphor. \"You obviously understand you don't make Uncrustables,\" he told Huang. \"You make very important, incredibly transformational technology that can be weaponized.\" The comparison is funnier than Moreno meant. Smucker's frozen pocket sandwiches just topped $1 billion in sales, net sales jumped 15 percent last quarter, and the company is capacity constrained. JM Smucker's stock is up about 30 percent over six months while Nvidia's has slumped by the same amount, and the two now trade at close to the same price. (WIRED)\n\nEddie Huang writes about the chef killed on his way home. Jie Cai Liang, a New York City chef, was jumped by three teenagers on the train home from his shift the night before Thanksgiving. He died on December 4. Huang uses the piece to trace a lifetime of slurs and small humiliations, from a third grade lunch line to being mistaken for Jeremy Lin and Bruce Lee around the world, and to sit with what this death stirs up in the Asian-American community. His ask is discipline: the facts are still coming out, the assailants' names have not been released, and anger should stay fitted to what is known. A GoFundMe for Liang's family is linked in the piece. (Canal Street Dreams)\n\nShane Parrish says goodbye to Warren and Charlie. Both men died on a Tuesday right after Thanksgiving, and Parrish's tribute is personal. He once wrote Buffett a letter about the charity lunch auction he could never afford to bid on, offering to give the same percentage of his net worth as the winning bidder. Buffett replied that the idea was clever, but not quite clever enough, and somehow still left him smiling. From Munger he took independent thinking, patience, and building a web of deserved trust. From Buffett he took staying positioned for opportunity, saying no, and keeping your head when others lose theirs. From both he took the same two lessons: act with integrity, and write your own obituary now, then live as you want to be remembered. (Farnam Street)\n\nScience & Strange Animals\n\nA new scorpion just dropped, way up high. Scientists found a new species, Brachistosternus ascotan, living only in the high-elevation volcanic landscapes of Chile's upper Loa River basin in the Atacama Desert. It is about an inch long, and it joins a family of scorpions so intense that the study's photos include one preying on a juvenile of its own species and two others killing each other. The find cements the basin as an underrated hotspot of arthropod diversity. (404 Media)\n\nFeral goats run a disputed island. Diaoyu Island, known as Uotsuri in Japan, is a craggy rock of less than two square miles in the East China Sea, contested by both countries and virtually inaccessible to people. In practice it is ruled by hundreds of feral goats descended from a single breeding pair deliberately released in 1978. Using nearly 40 years of satellite observations, researchers tracked the goats stripping vegetation, with some recovery visible since 2014, and through multiple major typhoons the herd has held steady. (404 Media)\n\nQuick Hits & Curiosities\n\n• We are living in a golden era of stupid tech advertisements, and 404 Media is keeping score. (404 Media)\n\n• A new map reveals that the empty space between stars is far more complex than astronomers once assumed. (WIRED)\n\n• Hunter Schafer and Michelle Yeoh are sci-fi's new favorite duo in Blade Runner 2099. (WIRED)",
+          "blocks": [
+            {
+              "type": "heading_1",
+              "runs": [
+                {
+                  "text": "Sunday, December 6, 2026 - Morning Edition",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "runs": [
+                {
+                  "text": "Today's Numbers",
+                  "url": "",
+                  "bold": true,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "bulleted_list_item",
+              "runs": [
+                {
+                  "text": "1,000",
+                  "url": "https://www.404media.co/r/1c739fb8?m=f198361c-d0c1-41bf-86df-5431cede6034",
+                  "bold": true,
+                  "italic": false
+                },
+                {
+                  "text": ": years a tardigrade could survive in suspended animation on Mars, shielded from ultraviolet radiation, according to a new study in Astrobiology.",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "bulleted_list_item",
+              "runs": [
+                {
+                  "text": "29 million",
+                  "url": "https://www.wired.com/story/tidal-is-building-a-safe-haven-from-ai-music-slop",
+                  "bold": true,
+                  "italic": false
+                },
+                {
+                  "text": ": AI-generated tracks Tidal plans to delete starting December 9, and it will reject an estimated 80,000 to 85,000 new AI songs every day after that.",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "bulleted_list_item",
+              "runs": [
+                {
+                  "text": "$300 billion",
+                  "url": "https://www.404media.co/r/c630e5b8?m=f198361c-d0c1-41bf-86df-5431cede6034",
+                  "bold": true,
+                  "italic": false
+                },
+                {
+                  "text": ": what a new government report says the lunar economy could generate by 2050, as the U.S. government looks to mine the Moon.",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "bulleted_list_item",
+              "runs": [
+                {
+                  "text": "42,000",
+                  "url": "https://www.404media.co/r/6884a865?m=f198361c-d0c1-41bf-86df-5431cede6034",
+                  "bold": true,
+                  "italic": false
+                },
+                {
+                  "text": ": years ago humans were already loading wallabies onto boats and ferrying them across at least 60 miles of open sea, the earliest known case of people moving animals across an ocean on purpose.",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "runs": [
+                {
+                  "text": "Quotes of the Day",
+                  "url": "",
+                  "bold": true,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "bulleted_list_item",
+              "runs": [
+                {
+                  "text": "\"When it's raining gold, reach for a bucket, not a thimble.\" (Warren Buffett, on acting with conviction, in Farnam Street's tribute to Buffett and Charlie Munger)",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "bulleted_list_item",
+              "runs": [
+                {
+                  "text": "\"It is remarkable how much long-term advantage people like us have gotten by trying to be consistently not stupid, instead of trying to be very intelligent.\" (Charlie Munger, on the power of avoiding stupidity)",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "bulleted_list_item",
+              "runs": [
+                {
+                  "text": "\"You only learn who has been swimming naked when the tide goes out.\" (Warren Buffett, on being prepared)",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "runs": [
+                {
+                  "text": "AI & The Machines",
+                  "url": "",
+                  "bold": true,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "runs": [
+                {
+                  "text": "No, encryption is not broken.",
+                  "url": "",
+                  "bold": true,
+                  "italic": false
+                },
+                {
+                  "text": " A week of vague posts from big names in tech sent the internet into a panic that AI had cracked modern encryption. It started with Anthropic's haphazard rollout of research on a theoretical, highly impractical attack against lattice-based post-quantum systems. Then Elon Musk replied \"I've heard this from a few people\" to a rumor that a frontier lab cracked 2048-bit RSA. Then Cloudflare CEO Matthew Prince warned to assume anything using RSA or elliptic curve crypto was impacted, and Bitcoin tanked. None of it was backed by evidence. The real news is quieter: governments, including the U.S., now urge a faster move to post-quantum encryption, and Google and Mozilla will stop accepting web certificates signed with one widely rumored signature algorithm. (",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": "WIRED",
+                  "url": "https://www.wired.com/story/ai-vagueposting-is-fueling-encryption-panic",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": ")",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "runs": [
+                {
+                  "text": "Government spyware sat on the Apple App Store for months.",
+                  "url": "",
+                  "bold": true,
+                  "italic": false
+                },
+                {
+                  "text": " A little-known Italian surveillance company snuck its malware, dubbed UltraMob, onto the App Store, where it stayed for six months. The spyware could turn on a phone's mic, track its location, grab all photos and videos, and in some cases read WhatsApp chats. Apple only removed the app after researchers warned it about the problem. Malware slipping past Apple's vetting is rare, but this one shows the cracks, and those cracks are exactly what governments can use to get spyware onto people's iPhones. (",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": "404 Media",
+                  "url": "https://www.404media.co/r/2f49f43e?m=f198361c-d0c1-41bf-86df-5431cede6034",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": ")",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "runs": [
+                {
+                  "text": "The Culture",
+                  "url": "",
+                  "bold": true,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "runs": [
+                {
+                  "text": "Uncrustables are the Nvidia of snacks.",
+                  "url": "",
+                  "bold": true,
+                  "italic": false
+                },
+                {
+                  "text": " During Jensen Huang's brutal Senate grilling over whether Nvidia chips were diverted to China, Senator Bernie Moreno reached for a snack metaphor. \"You obviously understand you don't make Uncrustables,\" he told Huang. \"You make very important, incredibly transformational technology that can be weaponized.\" The comparison is funnier than Moreno meant. Smucker's frozen pocket sandwiches just topped $1 billion in sales, net sales jumped 15 percent last quarter, and the company is capacity constrained. JM Smucker's stock is up about 30 percent over six months while Nvidia's has slumped by the same amount, and the two now trade at close to the same price. (",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": "WIRED",
+                  "url": "https://www.wired.com/story/uncrustables-is-the-nvidia-of-snacks",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": ")",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "runs": [
+                {
+                  "text": "Eddie Huang writes about the chef killed on his way home.",
+                  "url": "",
+                  "bold": true,
+                  "italic": false
+                },
+                {
+                  "text": " Jie Cai Liang, a New York City chef, was jumped by three teenagers on the train home from his shift the night before Thanksgiving. He died on December 4. Huang uses the piece to trace a lifetime of slurs and small humiliations, from a third grade lunch line to being mistaken for Jeremy Lin and Bruce Lee around the world, and to sit with what this death stirs up in the Asian-American community. His ask is discipline: the facts are still coming out, the assailants' names have not been released, and anger should stay fitted to what is known. A GoFundMe for Liang's family is linked in the piece. (",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": "Canal Street Dreams",
+                  "url": "https://basedfob.substack.com/p/rest-in-power-jie-cai-liang",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": ")",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "runs": [
+                {
+                  "text": "Shane Parrish says goodbye to Warren and Charlie.",
+                  "url": "",
+                  "bold": true,
+                  "italic": false
+                },
+                {
+                  "text": " Both men died on a Tuesday right after Thanksgiving, and Parrish's tribute is personal. He once wrote Buffett a letter about the charity lunch auction he could never afford to bid on, offering to give the same percentage of his net worth as the winning bidder. Buffett replied that the idea was clever, but not quite clever enough, and somehow still left him smiling. From Munger he took independent thinking, patience, and building a web of deserved trust. From Buffett he took staying positioned for opportunity, saying no, and keeping your head when others lose theirs. From both he took the same two lessons: act with integrity, and write your own obituary now, then live as you want to be remembered. (",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": "Farnam Street",
+                  "url": "https://fs.blog/brain-food/december-6-2026/",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": ")",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "runs": [
+                {
+                  "text": "Science & Strange Animals",
+                  "url": "",
+                  "bold": true,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "runs": [
+                {
+                  "text": "A new scorpion just dropped, way up high.",
+                  "url": "",
+                  "bold": true,
+                  "italic": false
+                },
+                {
+                  "text": " Scientists found a new species, Brachistosternus ascotan, living only in the high-elevation volcanic landscapes of Chile's upper Loa River basin in the Atacama Desert. It is about an inch long, and it joins a family of scorpions so intense that the study's photos include one preying on a juvenile of its own species and two others killing each other. The find cements the basin as an underrated hotspot of arthropod diversity. (",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": "404 Media",
+                  "url": "https://www.404media.co/r/ae62d5f0?m=f198361c-d0c1-41bf-86df-5431cede6034",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": ")",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "runs": [
+                {
+                  "text": "Feral goats run a disputed island.",
+                  "url": "",
+                  "bold": true,
+                  "italic": false
+                },
+                {
+                  "text": " Diaoyu Island, known as Uotsuri in Japan, is a craggy rock of less than two square miles in the East China Sea, contested by both countries and virtually inaccessible to people. In practice it is ruled by hundreds of feral goats descended from a single breeding pair deliberately released in 1978. Using nearly 40 years of satellite observations, researchers tracked the goats stripping vegetation, with some recovery visible since 2014, and through multiple major typhoons the herd has held steady. (",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": "404 Media",
+                  "url": "https://www.404media.co/r/efd62556?m=f198361c-d0c1-41bf-86df-5431cede6034",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": ")",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "runs": [
+                {
+                  "text": "Quick Hits & Curiosities",
+                  "url": "",
+                  "bold": true,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "bulleted_list_item",
+              "runs": [
+                {
+                  "text": "We are living in a golden era of stupid tech advertisements, and 404 Media is keeping score. (",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": "404 Media",
+                  "url": "https://www.404media.co/r/3abfa013?m=f198361c-d0c1-41bf-86df-5431cede6034",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": ")",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "bulleted_list_item",
+              "runs": [
+                {
+                  "text": "A new map reveals that the empty space between stars is far more complex than astronomers once assumed. (",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": "WIRED",
+                  "url": "https://www.wired.com/",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": ")",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "bulleted_list_item",
+              "runs": [
+                {
+                  "text": "Hunter Schafer and Michelle Yeoh are sci-fi's new favorite duo in Blade Runner 2099. (",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": "WIRED",
+                  "url": "https://www.wired.com/",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": ")",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                }
+              ]
+            }
+          ],
+          "links": [
+            {
+              "title": "1,000",
+              "url": "https://www.404media.co/r/1c739fb8?m=f198361c-d0c1-41bf-86df-5431cede6034"
+            },
+            {
+              "title": "29 million",
+              "url": "https://www.wired.com/story/tidal-is-building-a-safe-haven-from-ai-music-slop"
+            },
+            {
+              "title": "$300 billion",
+              "url": "https://www.404media.co/r/c630e5b8?m=f198361c-d0c1-41bf-86df-5431cede6034"
+            },
+            {
+              "title": "42,000",
+              "url": "https://www.404media.co/r/6884a865?m=f198361c-d0c1-41bf-86df-5431cede6034"
+            },
+            {
+              "title": "WIRED",
+              "url": "https://www.wired.com/story/ai-vagueposting-is-fueling-encryption-panic"
+            },
+            {
+              "title": "404 Media",
+              "url": "https://www.404media.co/r/2f49f43e?m=f198361c-d0c1-41bf-86df-5431cede6034"
+            },
+            {
+              "title": "WIRED",
+              "url": "https://www.wired.com/story/uncrustables-is-the-nvidia-of-snacks"
+            },
+            {
+              "title": "Canal Street Dreams",
+              "url": "https://basedfob.substack.com/p/rest-in-power-jie-cai-liang"
+            },
+            {
+              "title": "Farnam Street",
+              "url": "https://fs.blog/brain-food/december-6-2026/"
+            },
+            {
+              "title": "404 Media",
+              "url": "https://www.404media.co/r/ae62d5f0?m=f198361c-d0c1-41bf-86df-5431cede6034"
+            },
+            {
+              "title": "404 Media",
+              "url": "https://www.404media.co/r/efd62556?m=f198361c-d0c1-41bf-86df-5431cede6034"
+            },
+            {
+              "title": "404 Media",
+              "url": "https://www.404media.co/r/3abfa013?m=f198361c-d0c1-41bf-86df-5431cede6034"
+            },
+            {
+              "title": "WIRED",
+              "url": "https://www.wired.com/"
+            }
+          ]
+        }
+      }
     }
   ]
 }
