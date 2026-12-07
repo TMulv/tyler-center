@@ -1168,6 +1168,16 @@
       "domain": "www.noemamag.com",
       "checkedAt": "2026-12-04T01:22:34.051708+00:00",
       "available": true
+    },
+    "https://www.newyorker.com/culture/infinite-scroll/the-flattening-of-culture-enters-the-ai-era": {
+      "title": "AirSpace in the Age of A.I.",
+      "description": "A decade ago, Kyle Chayka coined the term “AirSpace.” Here’s what’s changed since then.",
+      "site": "The New Yorker",
+      "image": "https://media.newyorker.com/photos/6b136e0d39c9540c08a53bda/16:9/w_1280,c_limit/NewYorker_Airspace_final.jpg",
+      "icon": "https://www.newyorker.com/verso/static/thenewyorker-us/assets/favicon.ico",
+      "domain": "www.newyorker.com",
+      "checkedAt": "2026-12-07T17:04:01.606002+00:00",
+      "available": true
     }
   }
 }
