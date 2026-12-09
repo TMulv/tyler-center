@@ -405236,6 +405236,1601 @@
       ],
       "publishedAt": "2026-12-08T22:08:00Z",
       "links": []
+    },
+    {
+      "id": "digest-4318153c-8a3e-8140-ae22-f2b8bde9b1fc",
+      "channel": "newsletters",
+      "source": "notion",
+      "kind": "Agent-written digest",
+      "domain": "Daily newsletter digest",
+      "title": "Nvidia's memory test, AOC runs for Senate, ICE expansion rider - Wednesday, December 9, 2026",
+      "url": "",
+      "description": "Wednesday, December 9, 2026 - Morning Edition",
+      "body": "Wednesday, December 9, 2026 - Morning Edition\n\nToday's Numbers\n\n• 28,000: messages the Wall Street Journal analyzed in a case where OpenAI's chatbot missed red flags as a young woman planned a mass shooting in Tumbler Ridge.\n\n• 1838: the year the first photograph of a human was taken, in Paris, where a long exposure of a busy street caught a man getting his shoes shined.\n\nQuotes of the Day\n\n• \"That Elon guy is really difficult to deal with\" (Elon Musk, joking on X after the Tesla-SpaceX merger talks collapsed)\n\n• \"if it's warm and fuzzy, make it cool\" (Plum Sykes, on how to nail the Christmas sweater)\n\nMoney & Power\n\nNvidia's top lawyer just contradicted the CEO in front of Congress. Tim Teter told the House Foreign Affairs Committee he informed Jensen Huang \"right away\" after blocking chip sales to Megaspeed in October 2025, while Huang told lawmakers he did not know until much later. On Tuesday the DOJ charged three men with diverting US chips to China, including on behalf of Megaspeed, whose former CEO Alice Huang is believed by US intelligence to be a Chinese intelligence asset. A shareholder has also sued over Huang's rehiring, banks have cut their outlooks, and Nvidia says it found \"material weaknesses\" in its internal controls. (Bloomberg)\n\nCongress has two days to fund the government, and two senators want to spend them expanding ICE. Chuck Grassley and Dick Durbin are pushing to attach the Combating Organized Retail Crime Act to the year-end spending package. The bill would create a national retail theft center inside Homeland Security Investigations, ICE's investigative arm, with a director hand-picked by the director of ICE. That director could share normally protected confidential information whenever he deems it \"operationally necessary.\" (Migrant Insider)\n\nPolitics & The Courts\n\nAlexandria Ocasio-Cortez is running for Senate, not president. She announced a Senate run in New York for 2028 instead of a presidential bid, with Chuck Schumer set to retire. The race will test whether her left-flank politics can win statewide, and it comes with a wrinkle: the DSA officially calls for abolishing the Senate she wants to join. (Pirate Wires)\n\nThe government is prosecuting an alleged left-wing terror group almost nobody has heard of. WIRED's Jennifer Swann reports on the Turtle Island Liberation Front, a case that sits somewhere between an Antifa cell and a Trump administration psyop depending on who you ask. Whatever it turns out to be, the prosecution looks like a preview of how domestic extremism cases will be fought next. (WIRED)\n\nAI & The Machines\n\nNew York used AI to cut through its own red tape. Governor Kathy Hochul says the state's effort to clean up \"policy sludge\" took fewer than six months with AI, work she says might have taken seven years if done by humans. It is one of the clearest examples yet of a state government treating AI as a bureaucratic shortcut rather than a science project. (WIRED)\n\nThe Culture\n\nDenmark's prime minister says her country is an \"indigenous tribe\" and she wants zero asylum seekers. Mette Frederiksen, leader of the center-left Social Democrats, has rejected multiculturalism outright and warned of \"large-scale population replacement.\" Writer Maibritt Henkel pushes back with a Danish word, \"myndiggørelse,\" the process of becoming your own guardian, and argues it is learned, not inherited, which means anyone can become Danish. (The Argument)\n\nMedia & The Message\n\nNBC News has been running on backup systems for days after a suspected cyberattack. A critical video production system went down last week, forcing the network to scramble to keep broadcasts on air, and the outage still has not been resolved. NBCU's cybersecurity chief has briefed staffers on a \"sophisticated\" attack, and senior leaders suspect outside hackers. (Status)\n\nQuick Hits & Curiosities\n\n• A man in Canada tried to steal Meta smart glasses from an eyewear store, checked himself out in the mirror, and did not notice the recording was on. Police now have a clear image of his face. (The Guardian)\n\n• Mohammad Muzahir, who leaked a crypto scam compound's secrets to WIRED, has won the Blueprint for Free Speech Whistleblower Prize and is co-developing a video game about the experience. (WIRED)\n\n• Prediction markets now put Jensen Huang's odds of leaving Nvidia (again) by the end of 2027 at roughly a coin flip. (Yahoo Finance)\n\n• Microsoft president Brad Smith says governments must put legal limits \"on the development and use of the most dangerous AI capabilities.\" (Microsoft)\n\n• Hunter Harris's November watches roundup leads with The Body (2026), plus The Only Living Pickpocket in New York and Paper Tiger. (Hung Up)",
+      "blocks": [
+        {
+          "type": "heading_1",
+          "runs": [
+            {
+              "text": "Wednesday, December 9, 2026 - Morning Edition",
+              "url": "",
+              "bold": false,
+              "italic": false
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "runs": [
+            {
+              "text": "Today's Numbers",
+              "url": "",
+              "bold": true,
+              "italic": false
+            }
+          ]
+        },
+        {
+          "type": "bulleted_list_item",
+          "runs": [
+            {
+              "text": "28,000",
+              "url": "https://www.wsj.com/tech/ai/openai-mass-school-shooting-tumbler-ridge-chatgpt-1410b91f",
+              "bold": true,
+              "italic": false
+            },
+            {
+              "text": ": messages the Wall Street Journal analyzed in a case where OpenAI's chatbot missed red flags as a young woman planned a mass shooting in Tumbler Ridge.",
+              "url": "",
+              "bold": false,
+              "italic": false
+            }
+          ]
+        },
+        {
+          "type": "bulleted_list_item",
+          "runs": [
+            {
+              "text": "1838",
+              "url": "https://snacks.robinhood.com/",
+              "bold": true,
+              "italic": false
+            },
+            {
+              "text": ": the year the first photograph of a human was taken, in Paris, where a long exposure of a busy street caught a man getting his shoes shined.",
+              "url": "",
+              "bold": false,
+              "italic": false
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "runs": [
+            {
+              "text": "Quotes of the Day",
+              "url": "",
+              "bold": true,
+              "italic": false
+            }
+          ]
+        },
+        {
+          "type": "bulleted_list_item",
+          "runs": [
+            {
+              "text": "\"That Elon guy is really difficult to deal with\" (Elon Musk, joking on X after the Tesla-SpaceX merger talks collapsed)",
+              "url": "",
+              "bold": false,
+              "italic": false
+            }
+          ]
+        },
+        {
+          "type": "bulleted_list_item",
+          "runs": [
+            {
+              "text": "\"if it's warm and fuzzy, make it cool\" (Plum Sykes, on how to nail the Christmas sweater)",
+              "url": "",
+              "bold": false,
+              "italic": false
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "runs": [
+            {
+              "text": "Money & Power",
+              "url": "",
+              "bold": true,
+              "italic": false
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "runs": [
+            {
+              "text": "Nvidia's top lawyer just contradicted the CEO in front of Congress.",
+              "url": "",
+              "bold": true,
+              "italic": false
+            },
+            {
+              "text": " Tim Teter told the House Foreign Affairs Committee he informed Jensen Huang \"right away\" after blocking chip sales to Megaspeed in October 2025, while Huang told lawmakers he did not know until much later. On Tuesday the DOJ charged three men with diverting US chips to China, including on behalf of Megaspeed, whose former CEO Alice Huang is believed by US intelligence to be a Chinese intelligence asset. A shareholder has also sued over Huang's rehiring, banks have cut their outlooks, and Nvidia says it found \"material weaknesses\" in its internal controls. (",
+              "url": "",
+              "bold": false,
+              "italic": false
+            },
+            {
+              "text": "Bloomberg",
+              "url": "https://www.bloomberg.com/graphics/2026-jensen-huang-tim-teter-annotated-testimony/",
+              "bold": false,
+              "italic": false
+            },
+            {
+              "text": ")",
+              "url": "",
+              "bold": false,
+              "italic": false
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "runs": [
+            {
+              "text": "Congress has two days to fund the government, and two senators want to spend them expanding ICE.",
+              "url": "",
+              "bold": true,
+              "italic": false
+            },
+            {
+              "text": " Chuck Grassley and Dick Durbin are pushing to attach the Combating Organized Retail Crime Act to the year-end spending package. The bill would create a national retail theft center inside Homeland Security Investigations, ICE's investigative arm, with a director hand-picked by the director of ICE. That director could share normally protected confidential information whenever he deems it \"operationally necessary.\" (",
+              "url": "",
+              "bold": false,
+              "italic": false
+            },
+            {
+              "text": "Migrant Insider",
+              "url": "https://migrantinsider.com/p/scoop-grassley-and-durbin-try-to",
+              "bold": false,
+              "italic": false
+            },
+            {
+              "text": ")",
+              "url": "",
+              "bold": false,
+              "italic": false
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "runs": [
+            {
+              "text": "Politics & The Courts",
+              "url": "",
+              "bold": true,
+              "italic": false
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "runs": [
+            {
+              "text": "Alexandria Ocasio-Cortez is running for Senate, not president.",
+              "url": "",
+              "bold": true,
+              "italic": false
+            },
+            {
+              "text": " She announced a Senate run in New York for 2028 instead of a presidential bid, with Chuck Schumer set to retire. The race will test whether her left-flank politics can win statewide, and it comes with a wrinkle: the DSA officially calls for abolishing the Senate she wants to join. (",
+              "url": "",
+              "bold": false,
+              "italic": false
+            },
+            {
+              "text": "Pirate Wires",
+              "url": "https://www.piratewires.com/",
+              "bold": false,
+              "italic": false
+            },
+            {
+              "text": ")",
+              "url": "",
+              "bold": false,
+              "italic": false
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "runs": [
+            {
+              "text": "The government is prosecuting an alleged left-wing terror group almost nobody has heard of.",
+              "url": "",
+              "bold": true,
+              "italic": false
+            },
+            {
+              "text": " WIRED's Jennifer Swann reports on the Turtle Island Liberation Front, a case that sits somewhere between an Antifa cell and a Trump administration psyop depending on who you ask. Whatever it turns out to be, the prosecution looks like a preview of how domestic extremism cases will be fought next. (",
+              "url": "",
+              "bold": false,
+              "italic": false
+            },
+            {
+              "text": "WIRED",
+              "url": "https://www.wired.com/",
+              "bold": false,
+              "italic": false
+            },
+            {
+              "text": ")",
+              "url": "",
+              "bold": false,
+              "italic": false
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "runs": [
+            {
+              "text": "AI & The Machines",
+              "url": "",
+              "bold": true,
+              "italic": false
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "runs": [
+            {
+              "text": "New York used AI to cut through its own red tape.",
+              "url": "",
+              "bold": true,
+              "italic": false
+            },
+            {
+              "text": " Governor Kathy Hochul says the state's effort to clean up \"policy sludge\" took fewer than six months with AI, work she says might have taken seven years if done by humans. It is one of the clearest examples yet of a state government treating AI as a bureaucratic shortcut rather than a science project. (",
+              "url": "",
+              "bold": false,
+              "italic": false
+            },
+            {
+              "text": "WIRED",
+              "url": "https://www.wired.com/",
+              "bold": false,
+              "italic": false
+            },
+            {
+              "text": ")",
+              "url": "",
+              "bold": false,
+              "italic": false
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "runs": [
+            {
+              "text": "The Culture",
+              "url": "",
+              "bold": true,
+              "italic": false
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "runs": [
+            {
+              "text": "Denmark's prime minister says her country is an \"indigenous tribe\" and she wants zero asylum seekers.",
+              "url": "",
+              "bold": true,
+              "italic": false
+            },
+            {
+              "text": " Mette Frederiksen, leader of the center-left Social Democrats, has rejected multiculturalism outright and warned of \"large-scale population replacement.\" Writer Maibritt Henkel pushes back with a Danish word, \"myndiggørelse,\" the process of becoming your own guardian, and argues it is learned, not inherited, which means anyone can become Danish. (",
+              "url": "",
+              "bold": false,
+              "italic": false
+            },
+            {
+              "text": "The Argument",
+              "url": "https://www.theargumentmag.com/p/something-is-rotten-in-the-state",
+              "bold": false,
+              "italic": false
+            },
+            {
+              "text": ")",
+              "url": "",
+              "bold": false,
+              "italic": false
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "runs": [
+            {
+              "text": "Media & The Message",
+              "url": "",
+              "bold": true,
+              "italic": false
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "runs": [
+            {
+              "text": "NBC News has been running on backup systems for days after a suspected cyberattack.",
+              "url": "",
+              "bold": true,
+              "italic": false
+            },
+            {
+              "text": " A critical video production system went down last week, forcing the network to scramble to keep broadcasts on air, and the outage still has not been resolved. NBCU's cybersecurity chief has briefed staffers on a \"sophisticated\" attack, and senior leaders suspect outside hackers. (",
+              "url": "",
+              "bold": false,
+              "italic": false
+            },
+            {
+              "text": "Status",
+              "url": "https://www.status.news/",
+              "bold": false,
+              "italic": false
+            },
+            {
+              "text": ")",
+              "url": "",
+              "bold": false,
+              "italic": false
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "runs": [
+            {
+              "text": "Quick Hits & Curiosities",
+              "url": "",
+              "bold": true,
+              "italic": false
+            }
+          ]
+        },
+        {
+          "type": "bulleted_list_item",
+          "runs": [
+            {
+              "text": "A man in Canada tried to steal Meta smart glasses from an eyewear store, checked himself out in the mirror, and did not notice the recording was on. Police now have a clear image of his face. (",
+              "url": "",
+              "bold": false,
+              "italic": false
+            },
+            {
+              "text": "The Guardian",
+              "url": "https://www.theguardian.com/world/2026/nov/30/meta-smart-glasses-theft-canada",
+              "bold": false,
+              "italic": false
+            },
+            {
+              "text": ")",
+              "url": "",
+              "bold": false,
+              "italic": false
+            }
+          ]
+        },
+        {
+          "type": "bulleted_list_item",
+          "runs": [
+            {
+              "text": "Mohammad Muzahir, who leaked a crypto scam compound's secrets to WIRED, has won the Blueprint for Free Speech Whistleblower Prize and is co-developing a video game about the experience. (",
+              "url": "",
+              "bold": false,
+              "italic": false
+            },
+            {
+              "text": "WIRED",
+              "url": "https://www.wired.com/",
+              "bold": false,
+              "italic": false
+            },
+            {
+              "text": ")",
+              "url": "",
+              "bold": false,
+              "italic": false
+            }
+          ]
+        },
+        {
+          "type": "bulleted_list_item",
+          "runs": [
+            {
+              "text": "Prediction markets now put Jensen Huang's odds of leaving Nvidia (again) by the end of 2027 at roughly a coin flip. (",
+              "url": "",
+              "bold": false,
+              "italic": false
+            },
+            {
+              "text": "Yahoo Finance",
+              "url": "https://finance.yahoo.com/markets/article/jensen-huangs-odds-of-exiting-nvidia-again-are-nearly-a-coin-flip-as-a-key-nvidia-filing-deadline-looms-175647763.html",
+              "bold": false,
+              "italic": false
+            },
+            {
+              "text": ")",
+              "url": "",
+              "bold": false,
+              "italic": false
+            }
+          ]
+        },
+        {
+          "type": "bulleted_list_item",
+          "runs": [
+            {
+              "text": "Microsoft president Brad Smith says governments must put legal limits \"on the development and use of the most dangerous AI capabilities.\" (",
+              "url": "",
+              "bold": false,
+              "italic": false
+            },
+            {
+              "text": "Microsoft",
+              "url": "https://blogs.microsoft.com/blog/2026/12/08/ai-safety-cant-wait/",
+              "bold": false,
+              "italic": false
+            },
+            {
+              "text": ")",
+              "url": "",
+              "bold": false,
+              "italic": false
+            }
+          ]
+        },
+        {
+          "type": "bulleted_list_item",
+          "runs": [
+            {
+              "text": "Hunter Harris's November watches roundup leads with The Body (2026), plus The Only Living Pickpocket in New York and Paper Tiger. (",
+              "url": "",
+              "bold": false,
+              "italic": false
+            },
+            {
+              "text": "Hung Up",
+              "url": "https://hunterharris.substack.com/p/the-body-netflix-paper-tiger-review",
+              "bold": false,
+              "italic": false
+            },
+            {
+              "text": ")",
+              "url": "",
+              "bold": false,
+              "italic": false
+            }
+          ]
+        }
+      ],
+      "publishedAt": "2026-12-09T13:01:00Z",
+      "links": [
+        {
+          "title": "28,000",
+          "url": "https://www.wsj.com/tech/ai/openai-mass-school-shooting-tumbler-ridge-chatgpt-1410b91f"
+        },
+        {
+          "title": "1838",
+          "url": "https://snacks.robinhood.com/"
+        },
+        {
+          "title": "Bloomberg",
+          "url": "https://www.bloomberg.com/graphics/2026-jensen-huang-tim-teter-annotated-testimony/"
+        },
+        {
+          "title": "Migrant Insider",
+          "url": "https://migrantinsider.com/p/scoop-grassley-and-durbin-try-to"
+        },
+        {
+          "title": "Pirate Wires",
+          "url": "https://www.piratewires.com/"
+        },
+        {
+          "title": "WIRED",
+          "url": "https://www.wired.com/"
+        },
+        {
+          "title": "The Argument",
+          "url": "https://www.theargumentmag.com/p/something-is-rotten-in-the-state"
+        },
+        {
+          "title": "Status",
+          "url": "https://www.status.news/"
+        },
+        {
+          "title": "The Guardian",
+          "url": "https://www.theguardian.com/world/2026/nov/30/meta-smart-glasses-theft-canada"
+        },
+        {
+          "title": "Yahoo Finance",
+          "url": "https://finance.yahoo.com/markets/article/jensen-huangs-odds-of-exiting-nvidia-again-are-nearly-a-coin-flip-as-a-key-nvidia-filing-deadline-looms-175647763.html"
+        },
+        {
+          "title": "Microsoft",
+          "url": "https://blogs.microsoft.com/blog/2026/12/08/ai-safety-cant-wait/"
+        },
+        {
+          "title": "Hung Up",
+          "url": "https://hunterharris.substack.com/p/the-body-netflix-paper-tiger-review"
+        }
+      ],
+      "versions": {
+        "morning": {
+          "body": "Wednesday, December 9, 2026 - Morning Edition\n\nToday's Numbers\n\n• 28,000: messages the Wall Street Journal analyzed in a case where OpenAI's chatbot missed red flags as a young woman planned a mass shooting in Tumbler Ridge.\n\n• 1838: the year the first photograph of a human was taken, in Paris, where a long exposure of a busy street caught a man getting his shoes shined.\n\nQuotes of the Day\n\n• \"That Elon guy is really difficult to deal with\" (Elon Musk, joking on X after the Tesla-SpaceX merger talks collapsed)\n\n• \"if it's warm and fuzzy, make it cool\" (Plum Sykes, on how to nail the Christmas sweater)\n\nMoney & Power\n\nNvidia's top lawyer just contradicted the CEO in front of Congress. Tim Teter told the House Foreign Affairs Committee he informed Jensen Huang \"right away\" after blocking chip sales to Megaspeed in October 2025, while Huang told lawmakers he did not know until much later. On Tuesday the DOJ charged three men with diverting US chips to China, including on behalf of Megaspeed, whose former CEO Alice Huang is believed by US intelligence to be a Chinese intelligence asset. A shareholder has also sued over Huang's rehiring, banks have cut their outlooks, and Nvidia says it found \"material weaknesses\" in its internal controls. (Bloomberg)\n\nCongress has two days to fund the government, and two senators want to spend them expanding ICE. Chuck Grassley and Dick Durbin are pushing to attach the Combating Organized Retail Crime Act to the year-end spending package. The bill would create a national retail theft center inside Homeland Security Investigations, ICE's investigative arm, with a director hand-picked by the director of ICE. That director could share normally protected confidential information whenever he deems it \"operationally necessary.\" (Migrant Insider)\n\nPolitics & The Courts\n\nAlexandria Ocasio-Cortez is running for Senate, not president. She announced a Senate run in New York for 2028 instead of a presidential bid, with Chuck Schumer set to retire. The race will test whether her left-flank politics can win statewide, and it comes with a wrinkle: the DSA officially calls for abolishing the Senate she wants to join. (Pirate Wires)\n\nThe government is prosecuting an alleged left-wing terror group almost nobody has heard of. WIRED's Jennifer Swann reports on the Turtle Island Liberation Front, a case that sits somewhere between an Antifa cell and a Trump administration psyop depending on who you ask. Whatever it turns out to be, the prosecution looks like a preview of how domestic extremism cases will be fought next. (WIRED)\n\nAI & The Machines\n\nNew York used AI to cut through its own red tape. Governor Kathy Hochul says the state's effort to clean up \"policy sludge\" took fewer than six months with AI, work she says might have taken seven years if done by humans. It is one of the clearest examples yet of a state government treating AI as a bureaucratic shortcut rather than a science project. (WIRED)\n\nThe Culture\n\nDenmark's prime minister says her country is an \"indigenous tribe\" and she wants zero asylum seekers. Mette Frederiksen, leader of the center-left Social Democrats, has rejected multiculturalism outright and warned of \"large-scale population replacement.\" Writer Maibritt Henkel pushes back with a Danish word, \"myndiggørelse,\" the process of becoming your own guardian, and argues it is learned, not inherited, which means anyone can become Danish. (The Argument)\n\nMedia & The Message\n\nNBC News has been running on backup systems for days after a suspected cyberattack. A critical video production system went down last week, forcing the network to scramble to keep broadcasts on air, and the outage still has not been resolved. NBCU's cybersecurity chief has briefed staffers on a \"sophisticated\" attack, and senior leaders suspect outside hackers. (Status)\n\nQuick Hits & Curiosities\n\n• A man in Canada tried to steal Meta smart glasses from an eyewear store, checked himself out in the mirror, and did not notice the recording was on. Police now have a clear image of his face. (The Guardian)\n\n• Mohammad Muzahir, who leaked a crypto scam compound's secrets to WIRED, has won the Blueprint for Free Speech Whistleblower Prize and is co-developing a video game about the experience. (WIRED)\n\n• Prediction markets now put Jensen Huang's odds of leaving Nvidia (again) by the end of 2027 at roughly a coin flip. (Yahoo Finance)\n\n• Microsoft president Brad Smith says governments must put legal limits \"on the development and use of the most dangerous AI capabilities.\" (Microsoft)\n\n• Hunter Harris's November watches roundup leads with The Body (2026), plus The Only Living Pickpocket in New York and Paper Tiger. (Hung Up)",
+          "blocks": [
+            {
+              "type": "heading_1",
+              "runs": [
+                {
+                  "text": "Wednesday, December 9, 2026 - Morning Edition",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "runs": [
+                {
+                  "text": "Today's Numbers",
+                  "url": "",
+                  "bold": true,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "bulleted_list_item",
+              "runs": [
+                {
+                  "text": "28,000",
+                  "url": "https://www.wsj.com/tech/ai/openai-mass-school-shooting-tumbler-ridge-chatgpt-1410b91f",
+                  "bold": true,
+                  "italic": false
+                },
+                {
+                  "text": ": messages the Wall Street Journal analyzed in a case where OpenAI's chatbot missed red flags as a young woman planned a mass shooting in Tumbler Ridge.",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "bulleted_list_item",
+              "runs": [
+                {
+                  "text": "1838",
+                  "url": "https://snacks.robinhood.com/",
+                  "bold": true,
+                  "italic": false
+                },
+                {
+                  "text": ": the year the first photograph of a human was taken, in Paris, where a long exposure of a busy street caught a man getting his shoes shined.",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "runs": [
+                {
+                  "text": "Quotes of the Day",
+                  "url": "",
+                  "bold": true,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "bulleted_list_item",
+              "runs": [
+                {
+                  "text": "\"That Elon guy is really difficult to deal with\" (Elon Musk, joking on X after the Tesla-SpaceX merger talks collapsed)",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "bulleted_list_item",
+              "runs": [
+                {
+                  "text": "\"if it's warm and fuzzy, make it cool\" (Plum Sykes, on how to nail the Christmas sweater)",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "runs": [
+                {
+                  "text": "Money & Power",
+                  "url": "",
+                  "bold": true,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "runs": [
+                {
+                  "text": "Nvidia's top lawyer just contradicted the CEO in front of Congress.",
+                  "url": "",
+                  "bold": true,
+                  "italic": false
+                },
+                {
+                  "text": " Tim Teter told the House Foreign Affairs Committee he informed Jensen Huang \"right away\" after blocking chip sales to Megaspeed in October 2025, while Huang told lawmakers he did not know until much later. On Tuesday the DOJ charged three men with diverting US chips to China, including on behalf of Megaspeed, whose former CEO Alice Huang is believed by US intelligence to be a Chinese intelligence asset. A shareholder has also sued over Huang's rehiring, banks have cut their outlooks, and Nvidia says it found \"material weaknesses\" in its internal controls. (",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": "Bloomberg",
+                  "url": "https://www.bloomberg.com/graphics/2026-jensen-huang-tim-teter-annotated-testimony/",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": ")",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "runs": [
+                {
+                  "text": "Congress has two days to fund the government, and two senators want to spend them expanding ICE.",
+                  "url": "",
+                  "bold": true,
+                  "italic": false
+                },
+                {
+                  "text": " Chuck Grassley and Dick Durbin are pushing to attach the Combating Organized Retail Crime Act to the year-end spending package. The bill would create a national retail theft center inside Homeland Security Investigations, ICE's investigative arm, with a director hand-picked by the director of ICE. That director could share normally protected confidential information whenever he deems it \"operationally necessary.\" (",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": "Migrant Insider",
+                  "url": "https://migrantinsider.com/p/scoop-grassley-and-durbin-try-to",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": ")",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "runs": [
+                {
+                  "text": "Politics & The Courts",
+                  "url": "",
+                  "bold": true,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "runs": [
+                {
+                  "text": "Alexandria Ocasio-Cortez is running for Senate, not president.",
+                  "url": "",
+                  "bold": true,
+                  "italic": false
+                },
+                {
+                  "text": " She announced a Senate run in New York for 2028 instead of a presidential bid, with Chuck Schumer set to retire. The race will test whether her left-flank politics can win statewide, and it comes with a wrinkle: the DSA officially calls for abolishing the Senate she wants to join. (",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": "Pirate Wires",
+                  "url": "https://www.piratewires.com/",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": ")",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "runs": [
+                {
+                  "text": "The government is prosecuting an alleged left-wing terror group almost nobody has heard of.",
+                  "url": "",
+                  "bold": true,
+                  "italic": false
+                },
+                {
+                  "text": " WIRED's Jennifer Swann reports on the Turtle Island Liberation Front, a case that sits somewhere between an Antifa cell and a Trump administration psyop depending on who you ask. Whatever it turns out to be, the prosecution looks like a preview of how domestic extremism cases will be fought next. (",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": "WIRED",
+                  "url": "https://www.wired.com/",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": ")",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "runs": [
+                {
+                  "text": "AI & The Machines",
+                  "url": "",
+                  "bold": true,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "runs": [
+                {
+                  "text": "New York used AI to cut through its own red tape.",
+                  "url": "",
+                  "bold": true,
+                  "italic": false
+                },
+                {
+                  "text": " Governor Kathy Hochul says the state's effort to clean up \"policy sludge\" took fewer than six months with AI, work she says might have taken seven years if done by humans. It is one of the clearest examples yet of a state government treating AI as a bureaucratic shortcut rather than a science project. (",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": "WIRED",
+                  "url": "https://www.wired.com/",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": ")",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "runs": [
+                {
+                  "text": "The Culture",
+                  "url": "",
+                  "bold": true,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "runs": [
+                {
+                  "text": "Denmark's prime minister says her country is an \"indigenous tribe\" and she wants zero asylum seekers.",
+                  "url": "",
+                  "bold": true,
+                  "italic": false
+                },
+                {
+                  "text": " Mette Frederiksen, leader of the center-left Social Democrats, has rejected multiculturalism outright and warned of \"large-scale population replacement.\" Writer Maibritt Henkel pushes back with a Danish word, \"myndiggørelse,\" the process of becoming your own guardian, and argues it is learned, not inherited, which means anyone can become Danish. (",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": "The Argument",
+                  "url": "https://www.theargumentmag.com/p/something-is-rotten-in-the-state",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": ")",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "runs": [
+                {
+                  "text": "Media & The Message",
+                  "url": "",
+                  "bold": true,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "runs": [
+                {
+                  "text": "NBC News has been running on backup systems for days after a suspected cyberattack.",
+                  "url": "",
+                  "bold": true,
+                  "italic": false
+                },
+                {
+                  "text": " A critical video production system went down last week, forcing the network to scramble to keep broadcasts on air, and the outage still has not been resolved. NBCU's cybersecurity chief has briefed staffers on a \"sophisticated\" attack, and senior leaders suspect outside hackers. (",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": "Status",
+                  "url": "https://www.status.news/",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": ")",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "runs": [
+                {
+                  "text": "Quick Hits & Curiosities",
+                  "url": "",
+                  "bold": true,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "bulleted_list_item",
+              "runs": [
+                {
+                  "text": "A man in Canada tried to steal Meta smart glasses from an eyewear store, checked himself out in the mirror, and did not notice the recording was on. Police now have a clear image of his face. (",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": "The Guardian",
+                  "url": "https://www.theguardian.com/world/2026/nov/30/meta-smart-glasses-theft-canada",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": ")",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "bulleted_list_item",
+              "runs": [
+                {
+                  "text": "Mohammad Muzahir, who leaked a crypto scam compound's secrets to WIRED, has won the Blueprint for Free Speech Whistleblower Prize and is co-developing a video game about the experience. (",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": "WIRED",
+                  "url": "https://www.wired.com/",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": ")",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "bulleted_list_item",
+              "runs": [
+                {
+                  "text": "Prediction markets now put Jensen Huang's odds of leaving Nvidia (again) by the end of 2027 at roughly a coin flip. (",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": "Yahoo Finance",
+                  "url": "https://finance.yahoo.com/markets/article/jensen-huangs-odds-of-exiting-nvidia-again-are-nearly-a-coin-flip-as-a-key-nvidia-filing-deadline-looms-175647763.html",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": ")",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "bulleted_list_item",
+              "runs": [
+                {
+                  "text": "Microsoft president Brad Smith says governments must put legal limits \"on the development and use of the most dangerous AI capabilities.\" (",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": "Microsoft",
+                  "url": "https://blogs.microsoft.com/blog/2026/12/08/ai-safety-cant-wait/",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": ")",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "bulleted_list_item",
+              "runs": [
+                {
+                  "text": "Hunter Harris's November watches roundup leads with The Body (2026), plus The Only Living Pickpocket in New York and Paper Tiger. (",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": "Hung Up",
+                  "url": "https://hunterharris.substack.com/p/the-body-netflix-paper-tiger-review",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": ")",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                }
+              ]
+            }
+          ],
+          "links": [
+            {
+              "title": "28,000",
+              "url": "https://www.wsj.com/tech/ai/openai-mass-school-shooting-tumbler-ridge-chatgpt-1410b91f"
+            },
+            {
+              "title": "1838",
+              "url": "https://snacks.robinhood.com/"
+            },
+            {
+              "title": "Bloomberg",
+              "url": "https://www.bloomberg.com/graphics/2026-jensen-huang-tim-teter-annotated-testimony/"
+            },
+            {
+              "title": "Migrant Insider",
+              "url": "https://migrantinsider.com/p/scoop-grassley-and-durbin-try-to"
+            },
+            {
+              "title": "Pirate Wires",
+              "url": "https://www.piratewires.com/"
+            },
+            {
+              "title": "WIRED",
+              "url": "https://www.wired.com/"
+            },
+            {
+              "title": "The Argument",
+              "url": "https://www.theargumentmag.com/p/something-is-rotten-in-the-state"
+            },
+            {
+              "title": "Status",
+              "url": "https://www.status.news/"
+            },
+            {
+              "title": "The Guardian",
+              "url": "https://www.theguardian.com/world/2026/nov/30/meta-smart-glasses-theft-canada"
+            },
+            {
+              "title": "Yahoo Finance",
+              "url": "https://finance.yahoo.com/markets/article/jensen-huangs-odds-of-exiting-nvidia-again-are-nearly-a-coin-flip-as-a-key-nvidia-filing-deadline-looms-175647763.html"
+            },
+            {
+              "title": "Microsoft",
+              "url": "https://blogs.microsoft.com/blog/2026/12/08/ai-safety-cant-wait/"
+            },
+            {
+              "title": "Hung Up",
+              "url": "https://hunterharris.substack.com/p/the-body-netflix-paper-tiger-review"
+            }
+          ]
+        },
+        "full": {
+          "body": "Wednesday, December 9, 2026 - Morning Edition\n\nToday's Numbers\n\n• 28,000: messages the Wall Street Journal analyzed in a case where OpenAI's chatbot missed red flags as a young woman planned a mass shooting in Tumbler Ridge.\n\n• 1838: the year the first photograph of a human was taken, in Paris, where a long exposure of a busy street caught a man getting his shoes shined.\n\nQuotes of the Day\n\n• \"That Elon guy is really difficult to deal with\" (Elon Musk, joking on X after the Tesla-SpaceX merger talks collapsed)\n\n• \"if it's warm and fuzzy, make it cool\" (Plum Sykes, on how to nail the Christmas sweater)\n\nMoney & Power\n\nNvidia's top lawyer just contradicted the CEO in front of Congress. Tim Teter told the House Foreign Affairs Committee he informed Jensen Huang \"right away\" after blocking chip sales to Megaspeed in October 2025, while Huang told lawmakers he did not know until much later. On Tuesday the DOJ charged three men with diverting US chips to China, including on behalf of Megaspeed, whose former CEO Alice Huang is believed by US intelligence to be a Chinese intelligence asset. A shareholder has also sued over Huang's rehiring, banks have cut their outlooks, and Nvidia says it found \"material weaknesses\" in its internal controls. (Bloomberg)\n\nCongress has two days to fund the government, and two senators want to spend them expanding ICE. Chuck Grassley and Dick Durbin are pushing to attach the Combating Organized Retail Crime Act to the year-end spending package. The bill would create a national retail theft center inside Homeland Security Investigations, ICE's investigative arm, with a director hand-picked by the director of ICE. That director could share normally protected confidential information whenever he deems it \"operationally necessary.\" (Migrant Insider)\n\nPolitics & The Courts\n\nAlexandria Ocasio-Cortez is running for Senate, not president. She announced a Senate run in New York for 2028 instead of a presidential bid, with Chuck Schumer set to retire. The race will test whether her left-flank politics can win statewide, and it comes with a wrinkle: the DSA officially calls for abolishing the Senate she wants to join. (Pirate Wires)\n\nThe government is prosecuting an alleged left-wing terror group almost nobody has heard of. WIRED's Jennifer Swann reports on the Turtle Island Liberation Front, a case that sits somewhere between an Antifa cell and a Trump administration psyop depending on who you ask. Whatever it turns out to be, the prosecution looks like a preview of how domestic extremism cases will be fought next. (WIRED)\n\nAI & The Machines\n\nNew York used AI to cut through its own red tape. Governor Kathy Hochul says the state's effort to clean up \"policy sludge\" took fewer than six months with AI, work she says might have taken seven years if done by humans. It is one of the clearest examples yet of a state government treating AI as a bureaucratic shortcut rather than a science project. (WIRED)\n\nThe Culture\n\nDenmark's prime minister says her country is an \"indigenous tribe\" and she wants zero asylum seekers. Mette Frederiksen, leader of the center-left Social Democrats, has rejected multiculturalism outright and warned of \"large-scale population replacement.\" Writer Maibritt Henkel pushes back with a Danish word, \"myndiggørelse,\" the process of becoming your own guardian, and argues it is learned, not inherited, which means anyone can become Danish. (The Argument)\n\nMedia & The Message\n\nNBC News has been running on backup systems for days after a suspected cyberattack. A critical video production system went down last week, forcing the network to scramble to keep broadcasts on air, and the outage still has not been resolved. NBCU's cybersecurity chief has briefed staffers on a \"sophisticated\" attack, and senior leaders suspect outside hackers. (Status)\n\nQuick Hits & Curiosities\n\n• A man in Canada tried to steal Meta smart glasses from an eyewear store, checked himself out in the mirror, and did not notice the recording was on. Police now have a clear image of his face. (The Guardian)\n\n• Mohammad Muzahir, who leaked a crypto scam compound's secrets to WIRED, has won the Blueprint for Free Speech Whistleblower Prize and is co-developing a video game about the experience. (WIRED)\n\n• Prediction markets now put Jensen Huang's odds of leaving Nvidia (again) by the end of 2027 at roughly a coin flip. (Yahoo Finance)\n\n• Microsoft president Brad Smith says governments must put legal limits \"on the development and use of the most dangerous AI capabilities.\" (Microsoft)\n\n• Hunter Harris's November watches roundup leads with The Body (2026), plus The Only Living Pickpocket in New York and Paper Tiger. (Hung Up)",
+          "blocks": [
+            {
+              "type": "heading_1",
+              "runs": [
+                {
+                  "text": "Wednesday, December 9, 2026 - Morning Edition",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "runs": [
+                {
+                  "text": "Today's Numbers",
+                  "url": "",
+                  "bold": true,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "bulleted_list_item",
+              "runs": [
+                {
+                  "text": "28,000",
+                  "url": "https://www.wsj.com/tech/ai/openai-mass-school-shooting-tumbler-ridge-chatgpt-1410b91f",
+                  "bold": true,
+                  "italic": false
+                },
+                {
+                  "text": ": messages the Wall Street Journal analyzed in a case where OpenAI's chatbot missed red flags as a young woman planned a mass shooting in Tumbler Ridge.",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "bulleted_list_item",
+              "runs": [
+                {
+                  "text": "1838",
+                  "url": "https://snacks.robinhood.com/",
+                  "bold": true,
+                  "italic": false
+                },
+                {
+                  "text": ": the year the first photograph of a human was taken, in Paris, where a long exposure of a busy street caught a man getting his shoes shined.",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "runs": [
+                {
+                  "text": "Quotes of the Day",
+                  "url": "",
+                  "bold": true,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "bulleted_list_item",
+              "runs": [
+                {
+                  "text": "\"That Elon guy is really difficult to deal with\" (Elon Musk, joking on X after the Tesla-SpaceX merger talks collapsed)",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "bulleted_list_item",
+              "runs": [
+                {
+                  "text": "\"if it's warm and fuzzy, make it cool\" (Plum Sykes, on how to nail the Christmas sweater)",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "runs": [
+                {
+                  "text": "Money & Power",
+                  "url": "",
+                  "bold": true,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "runs": [
+                {
+                  "text": "Nvidia's top lawyer just contradicted the CEO in front of Congress.",
+                  "url": "",
+                  "bold": true,
+                  "italic": false
+                },
+                {
+                  "text": " Tim Teter told the House Foreign Affairs Committee he informed Jensen Huang \"right away\" after blocking chip sales to Megaspeed in October 2025, while Huang told lawmakers he did not know until much later. On Tuesday the DOJ charged three men with diverting US chips to China, including on behalf of Megaspeed, whose former CEO Alice Huang is believed by US intelligence to be a Chinese intelligence asset. A shareholder has also sued over Huang's rehiring, banks have cut their outlooks, and Nvidia says it found \"material weaknesses\" in its internal controls. (",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": "Bloomberg",
+                  "url": "https://www.bloomberg.com/graphics/2026-jensen-huang-tim-teter-annotated-testimony/",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": ")",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "runs": [
+                {
+                  "text": "Congress has two days to fund the government, and two senators want to spend them expanding ICE.",
+                  "url": "",
+                  "bold": true,
+                  "italic": false
+                },
+                {
+                  "text": " Chuck Grassley and Dick Durbin are pushing to attach the Combating Organized Retail Crime Act to the year-end spending package. The bill would create a national retail theft center inside Homeland Security Investigations, ICE's investigative arm, with a director hand-picked by the director of ICE. That director could share normally protected confidential information whenever he deems it \"operationally necessary.\" (",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": "Migrant Insider",
+                  "url": "https://migrantinsider.com/p/scoop-grassley-and-durbin-try-to",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": ")",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "runs": [
+                {
+                  "text": "Politics & The Courts",
+                  "url": "",
+                  "bold": true,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "runs": [
+                {
+                  "text": "Alexandria Ocasio-Cortez is running for Senate, not president.",
+                  "url": "",
+                  "bold": true,
+                  "italic": false
+                },
+                {
+                  "text": " She announced a Senate run in New York for 2028 instead of a presidential bid, with Chuck Schumer set to retire. The race will test whether her left-flank politics can win statewide, and it comes with a wrinkle: the DSA officially calls for abolishing the Senate she wants to join. (",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": "Pirate Wires",
+                  "url": "https://www.piratewires.com/",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": ")",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "runs": [
+                {
+                  "text": "The government is prosecuting an alleged left-wing terror group almost nobody has heard of.",
+                  "url": "",
+                  "bold": true,
+                  "italic": false
+                },
+                {
+                  "text": " WIRED's Jennifer Swann reports on the Turtle Island Liberation Front, a case that sits somewhere between an Antifa cell and a Trump administration psyop depending on who you ask. Whatever it turns out to be, the prosecution looks like a preview of how domestic extremism cases will be fought next. (",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": "WIRED",
+                  "url": "https://www.wired.com/",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": ")",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "runs": [
+                {
+                  "text": "AI & The Machines",
+                  "url": "",
+                  "bold": true,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "runs": [
+                {
+                  "text": "New York used AI to cut through its own red tape.",
+                  "url": "",
+                  "bold": true,
+                  "italic": false
+                },
+                {
+                  "text": " Governor Kathy Hochul says the state's effort to clean up \"policy sludge\" took fewer than six months with AI, work she says might have taken seven years if done by humans. It is one of the clearest examples yet of a state government treating AI as a bureaucratic shortcut rather than a science project. (",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": "WIRED",
+                  "url": "https://www.wired.com/",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": ")",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "runs": [
+                {
+                  "text": "The Culture",
+                  "url": "",
+                  "bold": true,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "runs": [
+                {
+                  "text": "Denmark's prime minister says her country is an \"indigenous tribe\" and she wants zero asylum seekers.",
+                  "url": "",
+                  "bold": true,
+                  "italic": false
+                },
+                {
+                  "text": " Mette Frederiksen, leader of the center-left Social Democrats, has rejected multiculturalism outright and warned of \"large-scale population replacement.\" Writer Maibritt Henkel pushes back with a Danish word, \"myndiggørelse,\" the process of becoming your own guardian, and argues it is learned, not inherited, which means anyone can become Danish. (",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": "The Argument",
+                  "url": "https://www.theargumentmag.com/p/something-is-rotten-in-the-state",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": ")",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "runs": [
+                {
+                  "text": "Media & The Message",
+                  "url": "",
+                  "bold": true,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "runs": [
+                {
+                  "text": "NBC News has been running on backup systems for days after a suspected cyberattack.",
+                  "url": "",
+                  "bold": true,
+                  "italic": false
+                },
+                {
+                  "text": " A critical video production system went down last week, forcing the network to scramble to keep broadcasts on air, and the outage still has not been resolved. NBCU's cybersecurity chief has briefed staffers on a \"sophisticated\" attack, and senior leaders suspect outside hackers. (",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": "Status",
+                  "url": "https://www.status.news/",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": ")",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "runs": [
+                {
+                  "text": "Quick Hits & Curiosities",
+                  "url": "",
+                  "bold": true,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "bulleted_list_item",
+              "runs": [
+                {
+                  "text": "A man in Canada tried to steal Meta smart glasses from an eyewear store, checked himself out in the mirror, and did not notice the recording was on. Police now have a clear image of his face. (",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": "The Guardian",
+                  "url": "https://www.theguardian.com/world/2026/nov/30/meta-smart-glasses-theft-canada",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": ")",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "bulleted_list_item",
+              "runs": [
+                {
+                  "text": "Mohammad Muzahir, who leaked a crypto scam compound's secrets to WIRED, has won the Blueprint for Free Speech Whistleblower Prize and is co-developing a video game about the experience. (",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": "WIRED",
+                  "url": "https://www.wired.com/",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": ")",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "bulleted_list_item",
+              "runs": [
+                {
+                  "text": "Prediction markets now put Jensen Huang's odds of leaving Nvidia (again) by the end of 2027 at roughly a coin flip. (",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": "Yahoo Finance",
+                  "url": "https://finance.yahoo.com/markets/article/jensen-huangs-odds-of-exiting-nvidia-again-are-nearly-a-coin-flip-as-a-key-nvidia-filing-deadline-looms-175647763.html",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": ")",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "bulleted_list_item",
+              "runs": [
+                {
+                  "text": "Microsoft president Brad Smith says governments must put legal limits \"on the development and use of the most dangerous AI capabilities.\" (",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": "Microsoft",
+                  "url": "https://blogs.microsoft.com/blog/2026/12/08/ai-safety-cant-wait/",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": ")",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "bulleted_list_item",
+              "runs": [
+                {
+                  "text": "Hunter Harris's November watches roundup leads with The Body (2026), plus The Only Living Pickpocket in New York and Paper Tiger. (",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": "Hung Up",
+                  "url": "https://hunterharris.substack.com/p/the-body-netflix-paper-tiger-review",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": ")",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                }
+              ]
+            }
+          ],
+          "links": [
+            {
+              "title": "28,000",
+              "url": "https://www.wsj.com/tech/ai/openai-mass-school-shooting-tumbler-ridge-chatgpt-1410b91f"
+            },
+            {
+              "title": "1838",
+              "url": "https://snacks.robinhood.com/"
+            },
+            {
+              "title": "Bloomberg",
+              "url": "https://www.bloomberg.com/graphics/2026-jensen-huang-tim-teter-annotated-testimony/"
+            },
+            {
+              "title": "Migrant Insider",
+              "url": "https://migrantinsider.com/p/scoop-grassley-and-durbin-try-to"
+            },
+            {
+              "title": "Pirate Wires",
+              "url": "https://www.piratewires.com/"
+            },
+            {
+              "title": "WIRED",
+              "url": "https://www.wired.com/"
+            },
+            {
+              "title": "The Argument",
+              "url": "https://www.theargumentmag.com/p/something-is-rotten-in-the-state"
+            },
+            {
+              "title": "Status",
+              "url": "https://www.status.news/"
+            },
+            {
+              "title": "The Guardian",
+              "url": "https://www.theguardian.com/world/2026/nov/30/meta-smart-glasses-theft-canada"
+            },
+            {
+              "title": "Yahoo Finance",
+              "url": "https://finance.yahoo.com/markets/article/jensen-huangs-odds-of-exiting-nvidia-again-are-nearly-a-coin-flip-as-a-key-nvidia-filing-deadline-looms-175647763.html"
+            },
+            {
+              "title": "Microsoft",
+              "url": "https://blogs.microsoft.com/blog/2026/12/08/ai-safety-cant-wait/"
+            },
+            {
+              "title": "Hung Up",
+              "url": "https://hunterharris.substack.com/p/the-body-netflix-paper-tiger-review"
+            }
+          ]
+        }
+      }
     }
   ]
 }
