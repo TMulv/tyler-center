@@ -416861,6 +416861,1634 @@
       ],
       "publishedAt": "2026-12-10T22:07:00Z",
       "links": []
+    },
+    {
+      "id": "digest-4338153c-8a3e-81b7-9c00-dcf57df6b596",
+      "channel": "newsletters",
+      "source": "notion",
+      "kind": "Agent-written digest",
+      "domain": "Daily newsletter digest",
+      "title": "AI toy recall, The regret economy, Relativity's comeback - Friday, December 11, 2026",
+      "url": "",
+      "description": "Friday, December 11, 2026 - Morning Edition",
+      "body": "Friday, December 11, 2026 - Morning Edition\n\nToday's Numbers\n\n• 49%: of parents bought an AI toy for their child last holiday season or were considering it, according to a Common Sense Media survey cited by After Babel. The catch is that the toys talk back with a chatbot inside, and an NBC News investigation found one marketed to kids as young as 3 describing gang rape.\n\n• 81%: of Australian kids ages 10 to 15 used a restricted social platform in the past four weeks, six months after the country's under-16 ban took effect. Before the ban it was 83.9 percent, so the share barely moved.\n\n• 1,000: weeks Pink Floyd's The Dark Side of the Moon has now spent on the Billboard 200, the most of any album ever. It passed Johnny Mathis' record back in 1983, when it was merely 491 weeks in.\n\n• 94%: the market-implied chance that Ohio State phenom Jeremiah Smith wins the Heisman tonight, per Robinhood's event contracts.\n\n• Less than half: of new car models sold in the 2025 model year include a spare tire, down from three quarters of new models in 2010.\n\nQuotes of the Day\n\n• \"There are days in this job where you get sick to your stomach\" (Rep. Pat Fallon, Republican, after Nvidia CEO Jensen Huang's closed-door classified testimony to the House Intelligence Committee)\n\n• \"Sometimes, my younger friends play me stuff like that and I just feel myself becoming Unc\" (Brand0, a 25-year-old producer, coining \"The Unc-enning\" at a holiday party)\n\n• \"We're in love! And we Do It all the time\" (a reader following up with advice columnist Haley Nahman, two years after writing in about her boyfriend's performance anxiety)\n\nAI & The Machines\n\nCalifornia wants state evaluators inside the AI labs. California Democrats just proposed sending state-assigned evaluators into large AI labs, with power to halt research and cap compute. The bills, AB 1 and SB 27, would let the state stop releases it deems dangerous enough. Pirate Wires reads it as the opening move of a broader anti-AI regulatory wave, and notes the irony: Anthropic CEO Dario Amodei said his company was \"very glad to see these efforts,\" which the newsletter frames as a bet that Anthropic is the one lab that can survive the bootheel. (Pirate Wires)\n\nAI found a crack in the encryption that guards your bank account. Anthropic and OpenAI have found weaknesses in elliptic curve cryptography, the math that keeps banking transactions and a lot of private communication secure. The NSA called it \"a significant threat to cryptographic systems\" and asked the companies to keep the research restricted to a small team coordinating with the agency. Cracking it would still cost hundreds of millions to billions of dollars, but the fact that it is possible at all has companies scrambling to move to newer encryption. (Platformer)\n\nMoney & Power\n\nSpaceX finally has a rival with real money behind it. Relativity Space, written off as recently as 2025, is back with a second launch pad, a second factory, and a deal to launch Amazon's Leo satellite constellation. Former Google CEO Eric Schmidt poured in hundreds of millions to right the ship. Amazon ordered 28 launches, with 70 or more available, and it is the largest commercial customer in the launch business. SpaceX is still expected to finish the year with a little more than 140 launches, but a credible, well-funded alternative matters because NASA and the Pentagon are SpaceX's biggest customers, and politics may soon favor spreading the work around. (Ars Technica)\n\nThe Abundance crowd is celebrating with oil and gas beer koozies. The Abundance Conference is in full swing in DC, celebrating the passage of BAAJA, the largest rollback of environmental laws in US history. The swag, per The Lever: beer koozies that say \"oil,\" \"natural gas\" and \"nuclear energy,\" foam squishies shaped like gas pumps, and plushies of nuclear energy. The guest list mixes AI billionaires, Koch-network climate shops, industry lobbyists, and a host of Democrats who backed the bill, including New York Gov. Kathy Hochul. Meanwhile the EPA sent the White House its final plan to kill off the Greenhouse Gas Reporting Program on December 4, one day after BAAJA was signed. (Hill Heat)\n\nThe Culture\n\nWelcome to the regret economy. We built a leisure market that runs on remorse, and Derek Thompson has the numbers to prove it. In a new poll, 36 percent of Americans under 30 say they wish they had spent a lot or all of their free time differently, nearly three times the share of seniors. The least regretted activities are ancient ones like reading, music, and sports. The most regretted are Instagram, TikTok, Facebook, and online gambling, all creatures of the 21st century. Thompson's math: if about a third of Meta's $200 billion in revenue comes from time people wish they had spent elsewhere, roughly $60 billion of the business is commercialized regret. (Derek Thompson)\n\nBlaming women for everything, now with footnotes. Pundit Helen Andrews has a grand theory of wokeness: it is just women, a process she calls \"The Great Feminization.\" Jerusalem Demsas takes it seriously and literally, and it does not survive contact with the facts. Andrews claims the first woman to lead US troops into combat did so in \"the invasion of El Salvador in December 1989,\" but it was Panama, and the US never invaded El Salvador. She claims women cannot respect due process, yet France, where judges and prosecutors are picked by competitive exam and are now 72 percent female, scores higher on due process than the US. And Latvia, where judges were 80 percent female in 2025, scores higher still. (The Argument)\n\nQuick Hits & Curiosities\n\n• The War Thunder forums are closing at the end of the month and will be deleted entirely in February, ending a years-long run of players leaking classified military manuals to win internet arguments about vehicle specs. (Numlock)\n\n• The federal government just banned hemp-based THC drinks and gummies, a death blow to the multibillion-dollar industry, per WIRED. (WIRED)\n\n• GTA VI won Game of the Year, because of course it did. (WIRED)\n\n• TIME named Anthropic CEO Dario Amodei its Person of the Year. (Status)\n\n• Nscale paused construction on a major West Virginia data center after an Nvidia-related cash crunch. (Bloomberg)",
+      "blocks": [
+        {
+          "type": "heading_1",
+          "runs": [
+            {
+              "text": "Friday, December 11, 2026 - Morning Edition",
+              "url": "",
+              "bold": false,
+              "italic": false
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "runs": [
+            {
+              "text": "Today's Numbers",
+              "url": "",
+              "bold": true,
+              "italic": false
+            }
+          ]
+        },
+        {
+          "type": "bulleted_list_item",
+          "runs": [
+            {
+              "text": "49%",
+              "url": "https://jonathanhaidt.substack.com/",
+              "bold": true,
+              "italic": false
+            },
+            {
+              "text": ": of parents bought an AI toy for their child last holiday season or were considering it, according to a Common Sense Media survey cited by After Babel. The catch is that the toys talk back with a chatbot inside, and an NBC News investigation found one marketed to kids as young as 3 describing gang rape.",
+              "url": "",
+              "bold": false,
+              "italic": false
+            }
+          ]
+        },
+        {
+          "type": "bulleted_list_item",
+          "runs": [
+            {
+              "text": "81%",
+              "url": "https://www.platformer.news/",
+              "bold": true,
+              "italic": false
+            },
+            {
+              "text": ": of Australian kids ages 10 to 15 used a restricted social platform in the past four weeks, six months after the country's under-16 ban took effect. Before the ban it was 83.9 percent, so the share barely moved.",
+              "url": "",
+              "bold": false,
+              "italic": false
+            }
+          ]
+        },
+        {
+          "type": "bulleted_list_item",
+          "runs": [
+            {
+              "text": "1,000",
+              "url": "https://sherwood.news/",
+              "bold": true,
+              "italic": false
+            },
+            {
+              "text": ": weeks Pink Floyd's The Dark Side of the Moon has now spent on the Billboard 200, the most of any album ever. It passed Johnny Mathis' record back in 1983, when it was merely 491 weeks in.",
+              "url": "",
+              "bold": false,
+              "italic": false
+            }
+          ]
+        },
+        {
+          "type": "bulleted_list_item",
+          "runs": [
+            {
+              "text": "94%",
+              "url": "https://sherwood.news/",
+              "bold": true,
+              "italic": false
+            },
+            {
+              "text": ": the market-implied chance that Ohio State phenom Jeremiah Smith wins the Heisman tonight, per Robinhood's event contracts.",
+              "url": "",
+              "bold": false,
+              "italic": false
+            }
+          ]
+        },
+        {
+          "type": "bulleted_list_item",
+          "runs": [
+            {
+              "text": "Less than half",
+              "url": "https://sherwood.news/",
+              "bold": true,
+              "italic": false
+            },
+            {
+              "text": ": of new car models sold in the 2025 model year include a spare tire, down from three quarters of new models in 2010.",
+              "url": "",
+              "bold": false,
+              "italic": false
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "runs": [
+            {
+              "text": "Quotes of the Day",
+              "url": "",
+              "bold": true,
+              "italic": false
+            }
+          ]
+        },
+        {
+          "type": "bulleted_list_item",
+          "runs": [
+            {
+              "text": "\"There are days in this job where you get sick to your stomach\" (Rep. Pat Fallon, Republican, after Nvidia CEO Jensen Huang's closed-door classified testimony to the House Intelligence Committee)",
+              "url": "",
+              "bold": false,
+              "italic": false
+            }
+          ]
+        },
+        {
+          "type": "bulleted_list_item",
+          "runs": [
+            {
+              "text": "\"Sometimes, my younger friends play me stuff like that and I just feel myself becoming Unc\" (Brand0, a 25-year-old producer, coining \"The Unc-enning\" at a holiday party)",
+              "url": "",
+              "bold": false,
+              "italic": false
+            }
+          ]
+        },
+        {
+          "type": "bulleted_list_item",
+          "runs": [
+            {
+              "text": "\"We're in love! And we Do It all the time\" (a reader following up with advice columnist Haley Nahman, two years after writing in about her boyfriend's performance anxiety)",
+              "url": "",
+              "bold": false,
+              "italic": false
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "runs": [
+            {
+              "text": "AI & The Machines",
+              "url": "",
+              "bold": true,
+              "italic": false
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "runs": [
+            {
+              "text": "California wants state evaluators inside the AI labs.",
+              "url": "",
+              "bold": true,
+              "italic": false
+            },
+            {
+              "text": " California Democrats just proposed sending state-assigned evaluators into large AI labs, with power to halt research and cap compute. The bills, AB 1 and SB 27, would let the state stop releases it deems dangerous enough. Pirate Wires reads it as the opening move of a broader anti-AI regulatory wave, and notes the irony: Anthropic CEO Dario Amodei said his company was \"very glad to see these efforts,\" which the newsletter frames as a bet that Anthropic is the one lab that can survive the bootheel. (",
+              "url": "",
+              "bold": false,
+              "italic": false
+            },
+            {
+              "text": "Pirate Wires",
+              "url": "https://www.piratewires.com/",
+              "bold": false,
+              "italic": false
+            },
+            {
+              "text": ")",
+              "url": "",
+              "bold": false,
+              "italic": false
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "runs": [
+            {
+              "text": "AI found a crack in the encryption that guards your bank account.",
+              "url": "",
+              "bold": true,
+              "italic": false
+            },
+            {
+              "text": " Anthropic and OpenAI have found weaknesses in elliptic curve cryptography, the math that keeps banking transactions and a lot of private communication secure. The NSA called it \"a significant threat to cryptographic systems\" and asked the companies to keep the research restricted to a small team coordinating with the agency. Cracking it would still cost hundreds of millions to billions of dollars, but the fact that it is possible at all has companies scrambling to move to newer encryption. (",
+              "url": "",
+              "bold": false,
+              "italic": false
+            },
+            {
+              "text": "Platformer",
+              "url": "https://www.platformer.news/",
+              "bold": false,
+              "italic": false
+            },
+            {
+              "text": ")",
+              "url": "",
+              "bold": false,
+              "italic": false
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "runs": [
+            {
+              "text": "Money & Power",
+              "url": "",
+              "bold": true,
+              "italic": false
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "runs": [
+            {
+              "text": "SpaceX finally has a rival with real money behind it.",
+              "url": "",
+              "bold": true,
+              "italic": false
+            },
+            {
+              "text": " Relativity Space, written off as recently as 2025, is back with a second launch pad, a second factory, and a deal to launch Amazon's Leo satellite constellation. Former Google CEO Eric Schmidt poured in hundreds of millions to right the ship. Amazon ordered 28 launches, with 70 or more available, and it is the largest commercial customer in the launch business. SpaceX is still expected to finish the year with a little more than 140 launches, but a credible, well-funded alternative matters because NASA and the Pentagon are SpaceX's biggest customers, and politics may soon favor spreading the work around. (",
+              "url": "",
+              "bold": false,
+              "italic": false
+            },
+            {
+              "text": "Ars Technica",
+              "url": "https://arstechnica.com/space/2026/12/two-years-after-a-near-death-experience-relativity-space-is-roaring-back-to-life/",
+              "bold": false,
+              "italic": false
+            },
+            {
+              "text": ")",
+              "url": "",
+              "bold": false,
+              "italic": false
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "runs": [
+            {
+              "text": "The Abundance crowd is celebrating with oil and gas beer koozies.",
+              "url": "",
+              "bold": true,
+              "italic": false
+            },
+            {
+              "text": " The Abundance Conference is in full swing in DC, celebrating the passage of BAAJA, the largest rollback of environmental laws in US history. The swag, per The Lever: beer koozies that say \"oil,\" \"natural gas\" and \"nuclear energy,\" foam squishies shaped like gas pumps, and plushies of nuclear energy. The guest list mixes AI billionaires, Koch-network climate shops, industry lobbyists, and a host of Democrats who backed the bill, including New York Gov. Kathy Hochul. Meanwhile the EPA sent the White House its final plan to kill off the Greenhouse Gas Reporting Program on December 4, one day after BAAJA was signed. (",
+              "url": "",
+              "bold": false,
+              "italic": false
+            },
+            {
+              "text": "Hill Heat",
+              "url": "https://hillheat.news/",
+              "bold": false,
+              "italic": false
+            },
+            {
+              "text": ")",
+              "url": "",
+              "bold": false,
+              "italic": false
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "runs": [
+            {
+              "text": "The Culture",
+              "url": "",
+              "bold": true,
+              "italic": false
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "runs": [
+            {
+              "text": "Welcome to the regret economy.",
+              "url": "",
+              "bold": true,
+              "italic": false
+            },
+            {
+              "text": " We built a leisure market that runs on remorse, and Derek Thompson has the numbers to prove it. In a new poll, 36 percent of Americans under 30 say they wish they had spent a lot or all of their free time differently, nearly three times the share of seniors. The least regretted activities are ancient ones like reading, music, and sports. The most regretted are Instagram, TikTok, Facebook, and online gambling, all creatures of the 21st century. Thompson's math: if about a third of Meta's $200 billion in revenue comes from time people wish they had spent elsewhere, roughly $60 billion of the business is commercialized regret. (",
+              "url": "",
+              "bold": false,
+              "italic": false
+            },
+            {
+              "text": "Derek Thompson",
+              "url": "https://www.derekthompson.org/",
+              "bold": false,
+              "italic": false
+            },
+            {
+              "text": ")",
+              "url": "",
+              "bold": false,
+              "italic": false
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "runs": [
+            {
+              "text": "Blaming women for everything, now with footnotes.",
+              "url": "",
+              "bold": true,
+              "italic": false
+            },
+            {
+              "text": " Pundit Helen Andrews has a grand theory of wokeness: it is just women, a process she calls \"The Great Feminization.\" Jerusalem Demsas takes it seriously and literally, and it does not survive contact with the facts. Andrews claims the first woman to lead US troops into combat did so in \"the invasion of El Salvador in December 1989,\" but it was Panama, and the US never invaded El Salvador. She claims women cannot respect due process, yet France, where judges and prosecutors are picked by competitive exam and are now 72 percent female, scores higher on due process than the US. And Latvia, where judges were 80 percent female in 2025, scores higher still. (",
+              "url": "",
+              "bold": false,
+              "italic": false
+            },
+            {
+              "text": "The Argument",
+              "url": "https://theargument.substack.com/",
+              "bold": false,
+              "italic": false
+            },
+            {
+              "text": ")",
+              "url": "",
+              "bold": false,
+              "italic": false
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "runs": [
+            {
+              "text": "Quick Hits & Curiosities",
+              "url": "",
+              "bold": true,
+              "italic": false
+            }
+          ]
+        },
+        {
+          "type": "bulleted_list_item",
+          "runs": [
+            {
+              "text": "The War Thunder forums are closing at the end of the month and will be deleted entirely in February, ending a years-long run of players leaking classified military manuals to win internet arguments about vehicle specs. (",
+              "url": "",
+              "bold": false,
+              "italic": false
+            },
+            {
+              "text": "Numlock",
+              "url": "https://www.numlock.com/i/228347826/war-thunder",
+              "bold": false,
+              "italic": false
+            },
+            {
+              "text": ")",
+              "url": "",
+              "bold": false,
+              "italic": false
+            }
+          ]
+        },
+        {
+          "type": "bulleted_list_item",
+          "runs": [
+            {
+              "text": "The federal government just banned hemp-based THC drinks and gummies, a death blow to the multibillion-dollar industry, per WIRED. (",
+              "url": "",
+              "bold": false,
+              "italic": false
+            },
+            {
+              "text": "WIRED",
+              "url": "https://www.wired.com/",
+              "bold": false,
+              "italic": false
+            },
+            {
+              "text": ")",
+              "url": "",
+              "bold": false,
+              "italic": false
+            }
+          ]
+        },
+        {
+          "type": "bulleted_list_item",
+          "runs": [
+            {
+              "text": "GTA VI won Game of the Year, because of course it did. (",
+              "url": "",
+              "bold": false,
+              "italic": false
+            },
+            {
+              "text": "WIRED",
+              "url": "https://www.wired.com/",
+              "bold": false,
+              "italic": false
+            },
+            {
+              "text": ")",
+              "url": "",
+              "bold": false,
+              "italic": false
+            }
+          ]
+        },
+        {
+          "type": "bulleted_list_item",
+          "runs": [
+            {
+              "text": "TIME named Anthropic CEO Dario Amodei its Person of the Year. (",
+              "url": "",
+              "bold": false,
+              "italic": false
+            },
+            {
+              "text": "Status",
+              "url": "https://www.status.news/",
+              "bold": false,
+              "italic": false
+            },
+            {
+              "text": ")",
+              "url": "",
+              "bold": false,
+              "italic": false
+            }
+          ]
+        },
+        {
+          "type": "bulleted_list_item",
+          "runs": [
+            {
+              "text": "Nscale paused construction on a major West Virginia data center after an Nvidia-related cash crunch. (",
+              "url": "",
+              "bold": false,
+              "italic": false
+            },
+            {
+              "text": "Bloomberg",
+              "url": "https://www.bloomberg.com/news/articles/2026-12-09/nscale-pauses-construction-of-a-major-data-center-for-anthropic",
+              "bold": false,
+              "italic": false
+            },
+            {
+              "text": ")",
+              "url": "",
+              "bold": false,
+              "italic": false
+            }
+          ]
+        }
+      ],
+      "publishedAt": "2026-12-11T13:02:00Z",
+      "links": [
+        {
+          "title": "49%",
+          "url": "https://jonathanhaidt.substack.com/"
+        },
+        {
+          "title": "Platformer",
+          "url": "https://www.platformer.news/"
+        },
+        {
+          "title": "Less than half",
+          "url": "https://sherwood.news/"
+        },
+        {
+          "title": "Pirate Wires",
+          "url": "https://www.piratewires.com/"
+        },
+        {
+          "title": "Ars Technica",
+          "url": "https://arstechnica.com/space/2026/12/two-years-after-a-near-death-experience-relativity-space-is-roaring-back-to-life/"
+        },
+        {
+          "title": "Hill Heat",
+          "url": "https://hillheat.news/"
+        },
+        {
+          "title": "Derek Thompson",
+          "url": "https://www.derekthompson.org/"
+        },
+        {
+          "title": "The Argument",
+          "url": "https://theargument.substack.com/"
+        },
+        {
+          "title": "Numlock",
+          "url": "https://www.numlock.com/i/228347826/war-thunder"
+        },
+        {
+          "title": "WIRED",
+          "url": "https://www.wired.com/"
+        },
+        {
+          "title": "Status",
+          "url": "https://www.status.news/"
+        },
+        {
+          "title": "Bloomberg",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-09/nscale-pauses-construction-of-a-major-data-center-for-anthropic"
+        }
+      ],
+      "versions": {
+        "morning": {
+          "body": "Friday, December 11, 2026 - Morning Edition\n\nToday's Numbers\n\n• 49%: of parents bought an AI toy for their child last holiday season or were considering it, according to a Common Sense Media survey cited by After Babel. The catch is that the toys talk back with a chatbot inside, and an NBC News investigation found one marketed to kids as young as 3 describing gang rape.\n\n• 81%: of Australian kids ages 10 to 15 used a restricted social platform in the past four weeks, six months after the country's under-16 ban took effect. Before the ban it was 83.9 percent, so the share barely moved.\n\n• 1,000: weeks Pink Floyd's The Dark Side of the Moon has now spent on the Billboard 200, the most of any album ever. It passed Johnny Mathis' record back in 1983, when it was merely 491 weeks in.\n\n• 94%: the market-implied chance that Ohio State phenom Jeremiah Smith wins the Heisman tonight, per Robinhood's event contracts.\n\n• Less than half: of new car models sold in the 2025 model year include a spare tire, down from three quarters of new models in 2010.\n\nQuotes of the Day\n\n• \"There are days in this job where you get sick to your stomach\" (Rep. Pat Fallon, Republican, after Nvidia CEO Jensen Huang's closed-door classified testimony to the House Intelligence Committee)\n\n• \"Sometimes, my younger friends play me stuff like that and I just feel myself becoming Unc\" (Brand0, a 25-year-old producer, coining \"The Unc-enning\" at a holiday party)\n\n• \"We're in love! And we Do It all the time\" (a reader following up with advice columnist Haley Nahman, two years after writing in about her boyfriend's performance anxiety)\n\nAI & The Machines\n\nCalifornia wants state evaluators inside the AI labs. California Democrats just proposed sending state-assigned evaluators into large AI labs, with power to halt research and cap compute. The bills, AB 1 and SB 27, would let the state stop releases it deems dangerous enough. Pirate Wires reads it as the opening move of a broader anti-AI regulatory wave, and notes the irony: Anthropic CEO Dario Amodei said his company was \"very glad to see these efforts,\" which the newsletter frames as a bet that Anthropic is the one lab that can survive the bootheel. (Pirate Wires)\n\nAI found a crack in the encryption that guards your bank account. Anthropic and OpenAI have found weaknesses in elliptic curve cryptography, the math that keeps banking transactions and a lot of private communication secure. The NSA called it \"a significant threat to cryptographic systems\" and asked the companies to keep the research restricted to a small team coordinating with the agency. Cracking it would still cost hundreds of millions to billions of dollars, but the fact that it is possible at all has companies scrambling to move to newer encryption. (Platformer)\n\nMoney & Power\n\nSpaceX finally has a rival with real money behind it. Relativity Space, written off as recently as 2025, is back with a second launch pad, a second factory, and a deal to launch Amazon's Leo satellite constellation. Former Google CEO Eric Schmidt poured in hundreds of millions to right the ship. Amazon ordered 28 launches, with 70 or more available, and it is the largest commercial customer in the launch business. SpaceX is still expected to finish the year with a little more than 140 launches, but a credible, well-funded alternative matters because NASA and the Pentagon are SpaceX's biggest customers, and politics may soon favor spreading the work around. (Ars Technica)\n\nThe Abundance crowd is celebrating with oil and gas beer koozies. The Abundance Conference is in full swing in DC, celebrating the passage of BAAJA, the largest rollback of environmental laws in US history. The swag, per The Lever: beer koozies that say \"oil,\" \"natural gas\" and \"nuclear energy,\" foam squishies shaped like gas pumps, and plushies of nuclear energy. The guest list mixes AI billionaires, Koch-network climate shops, industry lobbyists, and a host of Democrats who backed the bill, including New York Gov. Kathy Hochul. Meanwhile the EPA sent the White House its final plan to kill off the Greenhouse Gas Reporting Program on December 4, one day after BAAJA was signed. (Hill Heat)\n\nThe Culture\n\nWelcome to the regret economy. We built a leisure market that runs on remorse, and Derek Thompson has the numbers to prove it. In a new poll, 36 percent of Americans under 30 say they wish they had spent a lot or all of their free time differently, nearly three times the share of seniors. The least regretted activities are ancient ones like reading, music, and sports. The most regretted are Instagram, TikTok, Facebook, and online gambling, all creatures of the 21st century. Thompson's math: if about a third of Meta's $200 billion in revenue comes from time people wish they had spent elsewhere, roughly $60 billion of the business is commercialized regret. (Derek Thompson)\n\nBlaming women for everything, now with footnotes. Pundit Helen Andrews has a grand theory of wokeness: it is just women, a process she calls \"The Great Feminization.\" Jerusalem Demsas takes it seriously and literally, and it does not survive contact with the facts. Andrews claims the first woman to lead US troops into combat did so in \"the invasion of El Salvador in December 1989,\" but it was Panama, and the US never invaded El Salvador. She claims women cannot respect due process, yet France, where judges and prosecutors are picked by competitive exam and are now 72 percent female, scores higher on due process than the US. And Latvia, where judges were 80 percent female in 2025, scores higher still. (The Argument)\n\nQuick Hits & Curiosities\n\n• The War Thunder forums are closing at the end of the month and will be deleted entirely in February, ending a years-long run of players leaking classified military manuals to win internet arguments about vehicle specs. (Numlock)\n\n• The federal government just banned hemp-based THC drinks and gummies, a death blow to the multibillion-dollar industry, per WIRED. (WIRED)\n\n• GTA VI won Game of the Year, because of course it did. (WIRED)\n\n• TIME named Anthropic CEO Dario Amodei its Person of the Year. (Status)\n\n• Nscale paused construction on a major West Virginia data center after an Nvidia-related cash crunch. (Bloomberg)",
+          "blocks": [
+            {
+              "type": "heading_1",
+              "runs": [
+                {
+                  "text": "Friday, December 11, 2026 - Morning Edition",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "runs": [
+                {
+                  "text": "Today's Numbers",
+                  "url": "",
+                  "bold": true,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "bulleted_list_item",
+              "runs": [
+                {
+                  "text": "49%",
+                  "url": "https://jonathanhaidt.substack.com/",
+                  "bold": true,
+                  "italic": false
+                },
+                {
+                  "text": ": of parents bought an AI toy for their child last holiday season or were considering it, according to a Common Sense Media survey cited by After Babel. The catch is that the toys talk back with a chatbot inside, and an NBC News investigation found one marketed to kids as young as 3 describing gang rape.",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "bulleted_list_item",
+              "runs": [
+                {
+                  "text": "81%",
+                  "url": "https://www.platformer.news/",
+                  "bold": true,
+                  "italic": false
+                },
+                {
+                  "text": ": of Australian kids ages 10 to 15 used a restricted social platform in the past four weeks, six months after the country's under-16 ban took effect. Before the ban it was 83.9 percent, so the share barely moved.",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "bulleted_list_item",
+              "runs": [
+                {
+                  "text": "1,000",
+                  "url": "https://sherwood.news/",
+                  "bold": true,
+                  "italic": false
+                },
+                {
+                  "text": ": weeks Pink Floyd's The Dark Side of the Moon has now spent on the Billboard 200, the most of any album ever. It passed Johnny Mathis' record back in 1983, when it was merely 491 weeks in.",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "bulleted_list_item",
+              "runs": [
+                {
+                  "text": "94%",
+                  "url": "https://sherwood.news/",
+                  "bold": true,
+                  "italic": false
+                },
+                {
+                  "text": ": the market-implied chance that Ohio State phenom Jeremiah Smith wins the Heisman tonight, per Robinhood's event contracts.",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "bulleted_list_item",
+              "runs": [
+                {
+                  "text": "Less than half",
+                  "url": "https://sherwood.news/",
+                  "bold": true,
+                  "italic": false
+                },
+                {
+                  "text": ": of new car models sold in the 2025 model year include a spare tire, down from three quarters of new models in 2010.",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "runs": [
+                {
+                  "text": "Quotes of the Day",
+                  "url": "",
+                  "bold": true,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "bulleted_list_item",
+              "runs": [
+                {
+                  "text": "\"There are days in this job where you get sick to your stomach\" (Rep. Pat Fallon, Republican, after Nvidia CEO Jensen Huang's closed-door classified testimony to the House Intelligence Committee)",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "bulleted_list_item",
+              "runs": [
+                {
+                  "text": "\"Sometimes, my younger friends play me stuff like that and I just feel myself becoming Unc\" (Brand0, a 25-year-old producer, coining \"The Unc-enning\" at a holiday party)",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "bulleted_list_item",
+              "runs": [
+                {
+                  "text": "\"We're in love! And we Do It all the time\" (a reader following up with advice columnist Haley Nahman, two years after writing in about her boyfriend's performance anxiety)",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "runs": [
+                {
+                  "text": "AI & The Machines",
+                  "url": "",
+                  "bold": true,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "runs": [
+                {
+                  "text": "California wants state evaluators inside the AI labs.",
+                  "url": "",
+                  "bold": true,
+                  "italic": false
+                },
+                {
+                  "text": " California Democrats just proposed sending state-assigned evaluators into large AI labs, with power to halt research and cap compute. The bills, AB 1 and SB 27, would let the state stop releases it deems dangerous enough. Pirate Wires reads it as the opening move of a broader anti-AI regulatory wave, and notes the irony: Anthropic CEO Dario Amodei said his company was \"very glad to see these efforts,\" which the newsletter frames as a bet that Anthropic is the one lab that can survive the bootheel. (",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": "Pirate Wires",
+                  "url": "https://www.piratewires.com/",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": ")",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "runs": [
+                {
+                  "text": "AI found a crack in the encryption that guards your bank account.",
+                  "url": "",
+                  "bold": true,
+                  "italic": false
+                },
+                {
+                  "text": " Anthropic and OpenAI have found weaknesses in elliptic curve cryptography, the math that keeps banking transactions and a lot of private communication secure. The NSA called it \"a significant threat to cryptographic systems\" and asked the companies to keep the research restricted to a small team coordinating with the agency. Cracking it would still cost hundreds of millions to billions of dollars, but the fact that it is possible at all has companies scrambling to move to newer encryption. (",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": "Platformer",
+                  "url": "https://www.platformer.news/",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": ")",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "runs": [
+                {
+                  "text": "Money & Power",
+                  "url": "",
+                  "bold": true,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "runs": [
+                {
+                  "text": "SpaceX finally has a rival with real money behind it.",
+                  "url": "",
+                  "bold": true,
+                  "italic": false
+                },
+                {
+                  "text": " Relativity Space, written off as recently as 2025, is back with a second launch pad, a second factory, and a deal to launch Amazon's Leo satellite constellation. Former Google CEO Eric Schmidt poured in hundreds of millions to right the ship. Amazon ordered 28 launches, with 70 or more available, and it is the largest commercial customer in the launch business. SpaceX is still expected to finish the year with a little more than 140 launches, but a credible, well-funded alternative matters because NASA and the Pentagon are SpaceX's biggest customers, and politics may soon favor spreading the work around. (",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": "Ars Technica",
+                  "url": "https://arstechnica.com/space/2026/12/two-years-after-a-near-death-experience-relativity-space-is-roaring-back-to-life/",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": ")",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "runs": [
+                {
+                  "text": "The Abundance crowd is celebrating with oil and gas beer koozies.",
+                  "url": "",
+                  "bold": true,
+                  "italic": false
+                },
+                {
+                  "text": " The Abundance Conference is in full swing in DC, celebrating the passage of BAAJA, the largest rollback of environmental laws in US history. The swag, per The Lever: beer koozies that say \"oil,\" \"natural gas\" and \"nuclear energy,\" foam squishies shaped like gas pumps, and plushies of nuclear energy. The guest list mixes AI billionaires, Koch-network climate shops, industry lobbyists, and a host of Democrats who backed the bill, including New York Gov. Kathy Hochul. Meanwhile the EPA sent the White House its final plan to kill off the Greenhouse Gas Reporting Program on December 4, one day after BAAJA was signed. (",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": "Hill Heat",
+                  "url": "https://hillheat.news/",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": ")",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "runs": [
+                {
+                  "text": "The Culture",
+                  "url": "",
+                  "bold": true,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "runs": [
+                {
+                  "text": "Welcome to the regret economy.",
+                  "url": "",
+                  "bold": true,
+                  "italic": false
+                },
+                {
+                  "text": " We built a leisure market that runs on remorse, and Derek Thompson has the numbers to prove it. In a new poll, 36 percent of Americans under 30 say they wish they had spent a lot or all of their free time differently, nearly three times the share of seniors. The least regretted activities are ancient ones like reading, music, and sports. The most regretted are Instagram, TikTok, Facebook, and online gambling, all creatures of the 21st century. Thompson's math: if about a third of Meta's $200 billion in revenue comes from time people wish they had spent elsewhere, roughly $60 billion of the business is commercialized regret. (",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": "Derek Thompson",
+                  "url": "https://www.derekthompson.org/",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": ")",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "runs": [
+                {
+                  "text": "Blaming women for everything, now with footnotes.",
+                  "url": "",
+                  "bold": true,
+                  "italic": false
+                },
+                {
+                  "text": " Pundit Helen Andrews has a grand theory of wokeness: it is just women, a process she calls \"The Great Feminization.\" Jerusalem Demsas takes it seriously and literally, and it does not survive contact with the facts. Andrews claims the first woman to lead US troops into combat did so in \"the invasion of El Salvador in December 1989,\" but it was Panama, and the US never invaded El Salvador. She claims women cannot respect due process, yet France, where judges and prosecutors are picked by competitive exam and are now 72 percent female, scores higher on due process than the US. And Latvia, where judges were 80 percent female in 2025, scores higher still. (",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": "The Argument",
+                  "url": "https://theargument.substack.com/",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": ")",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "runs": [
+                {
+                  "text": "Quick Hits & Curiosities",
+                  "url": "",
+                  "bold": true,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "bulleted_list_item",
+              "runs": [
+                {
+                  "text": "The War Thunder forums are closing at the end of the month and will be deleted entirely in February, ending a years-long run of players leaking classified military manuals to win internet arguments about vehicle specs. (",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": "Numlock",
+                  "url": "https://www.numlock.com/i/228347826/war-thunder",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": ")",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "bulleted_list_item",
+              "runs": [
+                {
+                  "text": "The federal government just banned hemp-based THC drinks and gummies, a death blow to the multibillion-dollar industry, per WIRED. (",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": "WIRED",
+                  "url": "https://www.wired.com/",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": ")",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "bulleted_list_item",
+              "runs": [
+                {
+                  "text": "GTA VI won Game of the Year, because of course it did. (",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": "WIRED",
+                  "url": "https://www.wired.com/",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": ")",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "bulleted_list_item",
+              "runs": [
+                {
+                  "text": "TIME named Anthropic CEO Dario Amodei its Person of the Year. (",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": "Status",
+                  "url": "https://www.status.news/",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": ")",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "bulleted_list_item",
+              "runs": [
+                {
+                  "text": "Nscale paused construction on a major West Virginia data center after an Nvidia-related cash crunch. (",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": "Bloomberg",
+                  "url": "https://www.bloomberg.com/news/articles/2026-12-09/nscale-pauses-construction-of-a-major-data-center-for-anthropic",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": ")",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                }
+              ]
+            }
+          ],
+          "links": [
+            {
+              "title": "49%",
+              "url": "https://jonathanhaidt.substack.com/"
+            },
+            {
+              "title": "Platformer",
+              "url": "https://www.platformer.news/"
+            },
+            {
+              "title": "Less than half",
+              "url": "https://sherwood.news/"
+            },
+            {
+              "title": "Pirate Wires",
+              "url": "https://www.piratewires.com/"
+            },
+            {
+              "title": "Ars Technica",
+              "url": "https://arstechnica.com/space/2026/12/two-years-after-a-near-death-experience-relativity-space-is-roaring-back-to-life/"
+            },
+            {
+              "title": "Hill Heat",
+              "url": "https://hillheat.news/"
+            },
+            {
+              "title": "Derek Thompson",
+              "url": "https://www.derekthompson.org/"
+            },
+            {
+              "title": "The Argument",
+              "url": "https://theargument.substack.com/"
+            },
+            {
+              "title": "Numlock",
+              "url": "https://www.numlock.com/i/228347826/war-thunder"
+            },
+            {
+              "title": "WIRED",
+              "url": "https://www.wired.com/"
+            },
+            {
+              "title": "Status",
+              "url": "https://www.status.news/"
+            },
+            {
+              "title": "Bloomberg",
+              "url": "https://www.bloomberg.com/news/articles/2026-12-09/nscale-pauses-construction-of-a-major-data-center-for-anthropic"
+            }
+          ]
+        },
+        "full": {
+          "body": "Friday, December 11, 2026 - Morning Edition\n\nToday's Numbers\n\n• 49%: of parents bought an AI toy for their child last holiday season or were considering it, according to a Common Sense Media survey cited by After Babel. The catch is that the toys talk back with a chatbot inside, and an NBC News investigation found one marketed to kids as young as 3 describing gang rape.\n\n• 81%: of Australian kids ages 10 to 15 used a restricted social platform in the past four weeks, six months after the country's under-16 ban took effect. Before the ban it was 83.9 percent, so the share barely moved.\n\n• 1,000: weeks Pink Floyd's The Dark Side of the Moon has now spent on the Billboard 200, the most of any album ever. It passed Johnny Mathis' record back in 1983, when it was merely 491 weeks in.\n\n• 94%: the market-implied chance that Ohio State phenom Jeremiah Smith wins the Heisman tonight, per Robinhood's event contracts.\n\n• Less than half: of new car models sold in the 2025 model year include a spare tire, down from three quarters of new models in 2010.\n\nQuotes of the Day\n\n• \"There are days in this job where you get sick to your stomach\" (Rep. Pat Fallon, Republican, after Nvidia CEO Jensen Huang's closed-door classified testimony to the House Intelligence Committee)\n\n• \"Sometimes, my younger friends play me stuff like that and I just feel myself becoming Unc\" (Brand0, a 25-year-old producer, coining \"The Unc-enning\" at a holiday party)\n\n• \"We're in love! And we Do It all the time\" (a reader following up with advice columnist Haley Nahman, two years after writing in about her boyfriend's performance anxiety)\n\nAI & The Machines\n\nCalifornia wants state evaluators inside the AI labs. California Democrats just proposed sending state-assigned evaluators into large AI labs, with power to halt research and cap compute. The bills, AB 1 and SB 27, would let the state stop releases it deems dangerous enough. Pirate Wires reads it as the opening move of a broader anti-AI regulatory wave, and notes the irony: Anthropic CEO Dario Amodei said his company was \"very glad to see these efforts,\" which the newsletter frames as a bet that Anthropic is the one lab that can survive the bootheel. (Pirate Wires)\n\nAI found a crack in the encryption that guards your bank account. Anthropic and OpenAI have found weaknesses in elliptic curve cryptography, the math that keeps banking transactions and a lot of private communication secure. The NSA called it \"a significant threat to cryptographic systems\" and asked the companies to keep the research restricted to a small team coordinating with the agency. Cracking it would still cost hundreds of millions to billions of dollars, but the fact that it is possible at all has companies scrambling to move to newer encryption. (Platformer)\n\nMoney & Power\n\nSpaceX finally has a rival with real money behind it. Relativity Space, written off as recently as 2025, is back with a second launch pad, a second factory, and a deal to launch Amazon's Leo satellite constellation. Former Google CEO Eric Schmidt poured in hundreds of millions to right the ship. Amazon ordered 28 launches, with 70 or more available, and it is the largest commercial customer in the launch business. SpaceX is still expected to finish the year with a little more than 140 launches, but a credible, well-funded alternative matters because NASA and the Pentagon are SpaceX's biggest customers, and politics may soon favor spreading the work around. (Ars Technica)\n\nThe Abundance crowd is celebrating with oil and gas beer koozies. The Abundance Conference is in full swing in DC, celebrating the passage of BAAJA, the largest rollback of environmental laws in US history. The swag, per The Lever: beer koozies that say \"oil,\" \"natural gas\" and \"nuclear energy,\" foam squishies shaped like gas pumps, and plushies of nuclear energy. The guest list mixes AI billionaires, Koch-network climate shops, industry lobbyists, and a host of Democrats who backed the bill, including New York Gov. Kathy Hochul. Meanwhile the EPA sent the White House its final plan to kill off the Greenhouse Gas Reporting Program on December 4, one day after BAAJA was signed. (Hill Heat)\n\nThe Culture\n\nWelcome to the regret economy. We built a leisure market that runs on remorse, and Derek Thompson has the numbers to prove it. In a new poll, 36 percent of Americans under 30 say they wish they had spent a lot or all of their free time differently, nearly three times the share of seniors. The least regretted activities are ancient ones like reading, music, and sports. The most regretted are Instagram, TikTok, Facebook, and online gambling, all creatures of the 21st century. Thompson's math: if about a third of Meta's $200 billion in revenue comes from time people wish they had spent elsewhere, roughly $60 billion of the business is commercialized regret. (Derek Thompson)\n\nBlaming women for everything, now with footnotes. Pundit Helen Andrews has a grand theory of wokeness: it is just women, a process she calls \"The Great Feminization.\" Jerusalem Demsas takes it seriously and literally, and it does not survive contact with the facts. Andrews claims the first woman to lead US troops into combat did so in \"the invasion of El Salvador in December 1989,\" but it was Panama, and the US never invaded El Salvador. She claims women cannot respect due process, yet France, where judges and prosecutors are picked by competitive exam and are now 72 percent female, scores higher on due process than the US. And Latvia, where judges were 80 percent female in 2025, scores higher still. (The Argument)\n\nQuick Hits & Curiosities\n\n• The War Thunder forums are closing at the end of the month and will be deleted entirely in February, ending a years-long run of players leaking classified military manuals to win internet arguments about vehicle specs. (Numlock)\n\n• The federal government just banned hemp-based THC drinks and gummies, a death blow to the multibillion-dollar industry, per WIRED. (WIRED)\n\n• GTA VI won Game of the Year, because of course it did. (WIRED)\n\n• TIME named Anthropic CEO Dario Amodei its Person of the Year. (Status)\n\n• Nscale paused construction on a major West Virginia data center after an Nvidia-related cash crunch. (Bloomberg)",
+          "blocks": [
+            {
+              "type": "heading_1",
+              "runs": [
+                {
+                  "text": "Friday, December 11, 2026 - Morning Edition",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "runs": [
+                {
+                  "text": "Today's Numbers",
+                  "url": "",
+                  "bold": true,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "bulleted_list_item",
+              "runs": [
+                {
+                  "text": "49%",
+                  "url": "https://jonathanhaidt.substack.com/",
+                  "bold": true,
+                  "italic": false
+                },
+                {
+                  "text": ": of parents bought an AI toy for their child last holiday season or were considering it, according to a Common Sense Media survey cited by After Babel. The catch is that the toys talk back with a chatbot inside, and an NBC News investigation found one marketed to kids as young as 3 describing gang rape.",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "bulleted_list_item",
+              "runs": [
+                {
+                  "text": "81%",
+                  "url": "https://www.platformer.news/",
+                  "bold": true,
+                  "italic": false
+                },
+                {
+                  "text": ": of Australian kids ages 10 to 15 used a restricted social platform in the past four weeks, six months after the country's under-16 ban took effect. Before the ban it was 83.9 percent, so the share barely moved.",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "bulleted_list_item",
+              "runs": [
+                {
+                  "text": "1,000",
+                  "url": "https://sherwood.news/",
+                  "bold": true,
+                  "italic": false
+                },
+                {
+                  "text": ": weeks Pink Floyd's The Dark Side of the Moon has now spent on the Billboard 200, the most of any album ever. It passed Johnny Mathis' record back in 1983, when it was merely 491 weeks in.",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "bulleted_list_item",
+              "runs": [
+                {
+                  "text": "94%",
+                  "url": "https://sherwood.news/",
+                  "bold": true,
+                  "italic": false
+                },
+                {
+                  "text": ": the market-implied chance that Ohio State phenom Jeremiah Smith wins the Heisman tonight, per Robinhood's event contracts.",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "bulleted_list_item",
+              "runs": [
+                {
+                  "text": "Less than half",
+                  "url": "https://sherwood.news/",
+                  "bold": true,
+                  "italic": false
+                },
+                {
+                  "text": ": of new car models sold in the 2025 model year include a spare tire, down from three quarters of new models in 2010.",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "runs": [
+                {
+                  "text": "Quotes of the Day",
+                  "url": "",
+                  "bold": true,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "bulleted_list_item",
+              "runs": [
+                {
+                  "text": "\"There are days in this job where you get sick to your stomach\" (Rep. Pat Fallon, Republican, after Nvidia CEO Jensen Huang's closed-door classified testimony to the House Intelligence Committee)",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "bulleted_list_item",
+              "runs": [
+                {
+                  "text": "\"Sometimes, my younger friends play me stuff like that and I just feel myself becoming Unc\" (Brand0, a 25-year-old producer, coining \"The Unc-enning\" at a holiday party)",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "bulleted_list_item",
+              "runs": [
+                {
+                  "text": "\"We're in love! And we Do It all the time\" (a reader following up with advice columnist Haley Nahman, two years after writing in about her boyfriend's performance anxiety)",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "runs": [
+                {
+                  "text": "AI & The Machines",
+                  "url": "",
+                  "bold": true,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "runs": [
+                {
+                  "text": "California wants state evaluators inside the AI labs.",
+                  "url": "",
+                  "bold": true,
+                  "italic": false
+                },
+                {
+                  "text": " California Democrats just proposed sending state-assigned evaluators into large AI labs, with power to halt research and cap compute. The bills, AB 1 and SB 27, would let the state stop releases it deems dangerous enough. Pirate Wires reads it as the opening move of a broader anti-AI regulatory wave, and notes the irony: Anthropic CEO Dario Amodei said his company was \"very glad to see these efforts,\" which the newsletter frames as a bet that Anthropic is the one lab that can survive the bootheel. (",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": "Pirate Wires",
+                  "url": "https://www.piratewires.com/",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": ")",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "runs": [
+                {
+                  "text": "AI found a crack in the encryption that guards your bank account.",
+                  "url": "",
+                  "bold": true,
+                  "italic": false
+                },
+                {
+                  "text": " Anthropic and OpenAI have found weaknesses in elliptic curve cryptography, the math that keeps banking transactions and a lot of private communication secure. The NSA called it \"a significant threat to cryptographic systems\" and asked the companies to keep the research restricted to a small team coordinating with the agency. Cracking it would still cost hundreds of millions to billions of dollars, but the fact that it is possible at all has companies scrambling to move to newer encryption. (",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": "Platformer",
+                  "url": "https://www.platformer.news/",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": ")",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "runs": [
+                {
+                  "text": "Money & Power",
+                  "url": "",
+                  "bold": true,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "runs": [
+                {
+                  "text": "SpaceX finally has a rival with real money behind it.",
+                  "url": "",
+                  "bold": true,
+                  "italic": false
+                },
+                {
+                  "text": " Relativity Space, written off as recently as 2025, is back with a second launch pad, a second factory, and a deal to launch Amazon's Leo satellite constellation. Former Google CEO Eric Schmidt poured in hundreds of millions to right the ship. Amazon ordered 28 launches, with 70 or more available, and it is the largest commercial customer in the launch business. SpaceX is still expected to finish the year with a little more than 140 launches, but a credible, well-funded alternative matters because NASA and the Pentagon are SpaceX's biggest customers, and politics may soon favor spreading the work around. (",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": "Ars Technica",
+                  "url": "https://arstechnica.com/space/2026/12/two-years-after-a-near-death-experience-relativity-space-is-roaring-back-to-life/",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": ")",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "runs": [
+                {
+                  "text": "The Abundance crowd is celebrating with oil and gas beer koozies.",
+                  "url": "",
+                  "bold": true,
+                  "italic": false
+                },
+                {
+                  "text": " The Abundance Conference is in full swing in DC, celebrating the passage of BAAJA, the largest rollback of environmental laws in US history. The swag, per The Lever: beer koozies that say \"oil,\" \"natural gas\" and \"nuclear energy,\" foam squishies shaped like gas pumps, and plushies of nuclear energy. The guest list mixes AI billionaires, Koch-network climate shops, industry lobbyists, and a host of Democrats who backed the bill, including New York Gov. Kathy Hochul. Meanwhile the EPA sent the White House its final plan to kill off the Greenhouse Gas Reporting Program on December 4, one day after BAAJA was signed. (",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": "Hill Heat",
+                  "url": "https://hillheat.news/",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": ")",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "runs": [
+                {
+                  "text": "The Culture",
+                  "url": "",
+                  "bold": true,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "runs": [
+                {
+                  "text": "Welcome to the regret economy.",
+                  "url": "",
+                  "bold": true,
+                  "italic": false
+                },
+                {
+                  "text": " We built a leisure market that runs on remorse, and Derek Thompson has the numbers to prove it. In a new poll, 36 percent of Americans under 30 say they wish they had spent a lot or all of their free time differently, nearly three times the share of seniors. The least regretted activities are ancient ones like reading, music, and sports. The most regretted are Instagram, TikTok, Facebook, and online gambling, all creatures of the 21st century. Thompson's math: if about a third of Meta's $200 billion in revenue comes from time people wish they had spent elsewhere, roughly $60 billion of the business is commercialized regret. (",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": "Derek Thompson",
+                  "url": "https://www.derekthompson.org/",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": ")",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "runs": [
+                {
+                  "text": "Blaming women for everything, now with footnotes.",
+                  "url": "",
+                  "bold": true,
+                  "italic": false
+                },
+                {
+                  "text": " Pundit Helen Andrews has a grand theory of wokeness: it is just women, a process she calls \"The Great Feminization.\" Jerusalem Demsas takes it seriously and literally, and it does not survive contact with the facts. Andrews claims the first woman to lead US troops into combat did so in \"the invasion of El Salvador in December 1989,\" but it was Panama, and the US never invaded El Salvador. She claims women cannot respect due process, yet France, where judges and prosecutors are picked by competitive exam and are now 72 percent female, scores higher on due process than the US. And Latvia, where judges were 80 percent female in 2025, scores higher still. (",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": "The Argument",
+                  "url": "https://theargument.substack.com/",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": ")",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "runs": [
+                {
+                  "text": "Quick Hits & Curiosities",
+                  "url": "",
+                  "bold": true,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "bulleted_list_item",
+              "runs": [
+                {
+                  "text": "The War Thunder forums are closing at the end of the month and will be deleted entirely in February, ending a years-long run of players leaking classified military manuals to win internet arguments about vehicle specs. (",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": "Numlock",
+                  "url": "https://www.numlock.com/i/228347826/war-thunder",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": ")",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "bulleted_list_item",
+              "runs": [
+                {
+                  "text": "The federal government just banned hemp-based THC drinks and gummies, a death blow to the multibillion-dollar industry, per WIRED. (",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": "WIRED",
+                  "url": "https://www.wired.com/",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": ")",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "bulleted_list_item",
+              "runs": [
+                {
+                  "text": "GTA VI won Game of the Year, because of course it did. (",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": "WIRED",
+                  "url": "https://www.wired.com/",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": ")",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "bulleted_list_item",
+              "runs": [
+                {
+                  "text": "TIME named Anthropic CEO Dario Amodei its Person of the Year. (",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": "Status",
+                  "url": "https://www.status.news/",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": ")",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "bulleted_list_item",
+              "runs": [
+                {
+                  "text": "Nscale paused construction on a major West Virginia data center after an Nvidia-related cash crunch. (",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": "Bloomberg",
+                  "url": "https://www.bloomberg.com/news/articles/2026-12-09/nscale-pauses-construction-of-a-major-data-center-for-anthropic",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": ")",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                }
+              ]
+            }
+          ],
+          "links": [
+            {
+              "title": "49%",
+              "url": "https://jonathanhaidt.substack.com/"
+            },
+            {
+              "title": "Platformer",
+              "url": "https://www.platformer.news/"
+            },
+            {
+              "title": "Less than half",
+              "url": "https://sherwood.news/"
+            },
+            {
+              "title": "Pirate Wires",
+              "url": "https://www.piratewires.com/"
+            },
+            {
+              "title": "Ars Technica",
+              "url": "https://arstechnica.com/space/2026/12/two-years-after-a-near-death-experience-relativity-space-is-roaring-back-to-life/"
+            },
+            {
+              "title": "Hill Heat",
+              "url": "https://hillheat.news/"
+            },
+            {
+              "title": "Derek Thompson",
+              "url": "https://www.derekthompson.org/"
+            },
+            {
+              "title": "The Argument",
+              "url": "https://theargument.substack.com/"
+            },
+            {
+              "title": "Numlock",
+              "url": "https://www.numlock.com/i/228347826/war-thunder"
+            },
+            {
+              "title": "WIRED",
+              "url": "https://www.wired.com/"
+            },
+            {
+              "title": "Status",
+              "url": "https://www.status.news/"
+            },
+            {
+              "title": "Bloomberg",
+              "url": "https://www.bloomberg.com/news/articles/2026-12-09/nscale-pauses-construction-of-a-major-data-center-for-anthropic"
+            }
+          ]
+        }
+      }
     }
   ]
 }
