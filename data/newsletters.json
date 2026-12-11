@@ -416870,14 +416870,14 @@
       "domain": "Daily newsletter digest",
       "title": "AI toy recall, The regret economy, Relativity's comeback - Friday, December 11, 2026",
       "url": "",
-      "description": "Friday, December 11, 2026 - Midday Edition",
-      "body": "Friday, December 11, 2026 - Midday Edition\n\nToday's Numbers\n\n• $30 billion: the annual quantum computing revenue IBM now says it will reach by 2036, the first time the company has put a number on the business. A US government warning that AI machines could break today's encryption sooner than expected has sped up the move to post-quantum encryption, and big banks are leading the switch.\n\n• $16 billion: the deal KKR joined with Blackstone and Brookfield to buy a 49% stake in Kuwait's oil pipeline network, part of a run of Gulf deals that flips the old Wall Street dynamic on its head.\n\n• 42% to 72%: a restaurant guest's likelihood of coming back rises from 42% after the first visit to 72% after the third, per a Founder Fridays breakdown of a playbook built on free food and handwritten offers.\n\n• 24 months: the federal prison sentence for Dana Williamson, Gavin Newsom's former chief of staff, who pleaded guilty to a fraud scheme that diverted $225,000 from a dormant campaign account and claimed $1.7 million in bogus business deductions.\n\n• 10%: the top 10% of venture funds are returning heaps more capital than everyone else, new Carta data shows, while the rest of the industry keeps raising and spending.\n\nQuotes of the Day\n\n• \"I watched it on a plane, mouth agape.\" (Maiya Blaney, singer-songwriter, on Sirat, her favorite film of the year)\n\n• \"Making a prediction forces you to decide what you actually think about something.\" (Mia Silverio, head of research at Prof G Media, on the value of the annual predictions exercise)\n\n• \"If you don't do anything to mark the occasion, it's just another day.\" (Alexis deBoschnek's mother, on why Christmas traditions matter)\n\nMoney & Power\n\nSarah Guo called out the megafunds, and venture Twitter picked sides. Early stage investor Sarah Guo, fresh off a big win with Instinct and a glowing Wall Street Journal profile, accused multi-stage firms raising $15 billion or more per fund of propping up their own companies with money and false PR while harvesting fees. She called it the \"fat startup\" strategy, and said the feedback loop can be fudged for a decade. A16z's David George defended the model, saying founders actively choose big funds, while others argued that catering only to founder preference still harms the wider ecosystem. (Newcomer)\n\nThe Gulf stopped being Wall Street's ATM. For the first time, KKR is putting more money into deals in the Gulf than it raises from the region's sovereign wealth funds. In June it partnered with the Kuwait Investment Authority on a $10 billion AI infrastructure venture, and a month later it joined a $16 billion deal for a stake in Kuwait's oil pipeline network. Gulf states spent decades writing checks to Wall Street firms and getting little back home. Now they drive harder bargains and demand investments that build their own economies, and even at a moment of geopolitical weakness they are getting what they ask for. (Semafor)\n\nCorporate America goes under oath. Democrats took power promising to go after corporate executives, and they are not wasting time. Senators plan to call big health insurer CEOs to testify about skyrocketing care denials and prior authorizations, and the incoming chair of the Senate investigations subcommittee floated subpoenas for prediction market CEOs. Nvidia CEO Jensen Huang's third congressional appearance showed a Congress with renewed teeth after two years as a thin foil for the White House. (Semafor)\n\nAI & The Machines\n\nWashington is governing AI with a blunt instrument. Semafor's take: tech policy calls for surgical precision, and Washington keeps reaching for a hammer. A new bill would force Hugging Face to collect IDs from anyone downloading open-weight models from adversarial countries, even though the people misusing those models mostly are not in the US and anyone here can copy software freely. Replit's Amjad Masad printed an open-weight model on a T-shirt to make the point. Meanwhile Sen. Elizabeth Warren said export controls should slow the AI race down, which Semafor notes would also slow the US down while China builds its own chips. (Semafor)\n\nNvidia promised to play nice, in writing. Jensen Huang told lawmakers Nvidia will limit sales of its most advanced Vera Rubin chips in coordination with the US government. The company also vowed to track every chip that travels overseas, keep ownership of its processors, and make non-US cloud providers disclose who their customers are. The pledge is part of a wider effort to stop chip smuggling to China, and it was Huang's most conciliatory statement yet after a marathon of Capitol Hill grillings. Next up: Commerce Secretary Howard Lutnick gets hauled in to testify about what he knew. (Semafor)\n\nMeta wants small businesses to live inside Muse. Meta announced that Muse can now plug into seven more workplace tools including Adobe and HubSpot, on top of the 15 it launched with in September. The pitch is an AI agent that handles a small business owner's daily operations. Subscriptions are the only way Meta makes money on Muse so far, and merchant fees and in-chat ads are on the table. Semafor is skeptical: Meta tried business software before with Workplace and it flopped, large companies will block their systems from connecting, and the revenue is likely to be tiny next to the consumer ad business. (Semafor)\n\nThe Culture\n\nThe most addictive app ever, launched at the worst possible time. Perfect, an AI shopping app that is basically QVC for the TikTok era, launched with a video of a user mindlessly scrolling. The pile-on was instant. Its founder raised a $70 million seed round from Index, Sequoia, and OpenAI, then a post calling it \"the most addictive app ever\" made things worse. Commentator Will Manidis wrote that tech's unwillingness to police its worst actors has wrecked the industry's reputation, and the launch became a case study in Silicon Valley tone-deafness. (Newcomer)\n\nPioneer Works booked a Palantir party and the art world revolted. The Red Hook arts center hosted Palantir's holiday party earlier this month, and the blowback has been huge. Employees resigned, artists pulled their work, and the Press Play festival scheduled for Saturday is boycotting the space and moving elsewhere. Cofounder Dustin Yellin gave a bewildering Washington Post interview claiming he had no idea how Palantir got booked. Some online pointed out that Pioneer Works board members are invested in the defense space, which might explain how it happened in the first place. (InsideHook)\n\nCloudflare protected its weirdest innovator and got Workers out of it. When Dane Knecht's appetite for new projects started alienating engineers and pulling resources from the roadmap, CEO Matthew Prince gave him a separate team in Austin with permission to take long-term bets. The lab was supposed to fail 90 percent of the time. Instead, more than half its ideas became major products, including Workers, 1.1.1.1, and Zero Trust. After two major outages, Knecht led a four-month pause in feature work to fix reliability, and the hands-on problem solver had to learn to coordinate hundreds of engineers instead. (Founder Fridays)\n\nQuick Hits & Curiosities\n\n• Kodak is resuming microfilm production and Fujifilm is boosting magnetic tape output, as companies look for offline storage to guard against cyberattacks and shifting file formats. (Semafor)\n\n• The New York Times bought Letterboxd, and InsideHook asks the obvious question: is the film diary app about to be paywalled? (InsideHook)\n\n• Nearly a third of 200 companies surveyed have reported an AI-related problem in the past year, and nobody agrees on who owns the risk when an AI agent goes rogue. (Semafor)\n\n• Trump signed an order creating a \"National Compact to Defeat Violent Crime\" and said he will extend the China trade truce before meeting Xi in Miami on Monday. (NLDR Media)\n\n• DHS ended Temporary Protected Status for Lebanon, effective February 12, 2027, saying the conflict there has eased. (NLDR Media)\n\n• This weekend in New York: Fran Lebowitz has a residency at Town Hall, Marina Abramovic's Balkan Erotic Epic is at the Armory, and Virgil Abloh: The Codes is open at the Shed. (What's Up in NY)\n\n• Deez Links threw a holiday party for freelance media workers, with margaritas named \"The 1099,\" \"Net 30,\" and \"S-Corp.\" (Deez Links)",
+      "description": "Friday, December 11, 2026 - Afternoon Edition",
+      "body": "Friday, December 11, 2026 - Afternoon Edition\n\nToday's Numbers\n\n• $3 trillion: Nvidia's rough market value, and the chipmaker still runs like a big startup with messy and outdated internal processes, according to current and former employees who spoke to WIRED.\n\n• $5.5 million: the private jet tax bill Visa is facing, one of the stranger line items in Rich People Shit's weekly rolodex.\n\n• $2,100: the Balenciaga Le City Bag Mini, the bag of the moment for New York City high school girls, per New York magazine's survey of wealthy mom friends. Also on the list: a $6,630 Cartier LOVE bangle and the $1,999 iPhone Duo.\n\n• 160: the books Booker Prize judges read in a seven month period, per Patricia Lockwood's London Review of Books essay on the grueling gig. She grew a rat-tail for the duration and snipped it off when her duty ended.\n\n• 50 gigawatts: the power generation West Virginia wants to build by 2050 under Governor Morrisey's 50 by 50 plan, roughly tripling the state's current output as data centers move in.\n\nQuotes of the Day\n\n• \"As a matter of policy, does the government want to risk losing? And does the public want to risk the government winning? Neither outcome is appealing.\" (a law expert writing in Lawfare, quoted by Semafor, on the prospect of the US restricting open-weight AI models)\n\n• \"I love the way the Irish speak, not just the accent.\" (Maiya Blaney, singer-songwriter, on Ireland, where she stayed two extra weeks after shooting a music video there)\n\n• \"My Christmas tree is dead. It died. In early December.\" (J Lee, Feed Me's restaurant critic, on losing his tree three weeks before Christmas)\n\nPolitics & Power\n\nNetanyahu is out, and the pressure question starts now. Just after 10:30 pm local time on Thursday, the seventh night of Hanukkah, the Knesset replaced Benjamin Netanyahu with former military chief of staff Gadi Eisenkot, likely ending a run that kept Netanyahu in the prime minister's office for most of the past 17 years. Jonathan M. Katz writes that the change means little on its own: Eisenkot's government will do nothing substantively different unless it is forced to, especially for the roughly 5.5 million Palestinians living under Israeli military rule in Gaza and the West Bank. Democrats in Washington welcomed the news, with Pennsylvania Governor Josh Shapiro calling it a moment of real possibility, while Representative Dan Goldman urged lawmakers to give the new government a little space. Katz thinks both have it backward: now is the moment to increase pressure, not lessen it. (The Racket)\n\nWashington is governing tech with a sledgehammer. Semafor's tech team argues Washington is falling down on tech policy because it keeps reaching for blunt instruments where the problems call for surgical precision. This week, Reps. Josh Gottheimer and John Moolenaar floated a bill requiring companies like Hugging Face to collect the identities of anyone downloading open weight AI models built by companies from adversarial countries, mostly China. The catch is that the people misusing those models for illicit hacking mostly are not in the US, and anyone here can copy open software easily. Senator Elizabeth Warren struck a similar note on export controls, arguing they would slow AI development at home as well as in China. If the race slows and China builds its own chips, Semafor warns, it comes back to bite the US, which lost the ability to build the most advanced chips long ago. (Semafor)\n\nTech & AI\n\nNvidia promises to keep its best chips on a leash. CEO Jensen Huang told a House panel on Thursday that Nvidia will limit sales of its most advanced Vera Rubin chips in coordination with the US government, track chips that travel overseas, keep ownership of its processors, and make non-US cloud providers disclose who their customers are. The pledge came as the company faces expanding investigations in Washington and scrutiny from investors, and it was Huang's most explicit and conciliatory statement since a marathon of Capitol Hill grillings began last week. Next up: Commerce Secretary Howard Lutnick gets hauled before Congress to testify about export controls and what he knew about Nvidia's possible infractions. (Semafor)\n\nA new app lets you direct AI salespeople in real time. The startup Intelligent Media launched Perfect, a product that fuses recommendation algorithms with generative video to create live, interactive shopping streams. A finger flicks past videos that look like a mix of TikTok Live and TV infomercials, except the person hawking the toothpaste is AI generated, and the viewer types what they want them to say next. Until now, generative video was too slow for consumer products, taking minutes to make seconds of video. With Perfect, every frame is generated on the fly and every interaction shapes what comes next. The venture world piled on immediately, with a Will Manidis essay calling out tech and VC leaders for reckless behavior. (404 Media)\n\nYour Apple Watch may be listening, and states are asking questions. At least one state attorney general is looking into Apple's new Watch features, Live Rewind and Siri Recap, which let the Watch constantly listen to people nearby and generate transcripts or AI summaries. The features may run afoul of state laws on consent and recording. In 404 Media's tests last week, the Watch captured conversations in a cafe the tester was not part of, plus parts of a phone call happening in another room. The problem is structural: the features record ambiently by design, which makes it hard to get consent from everyone recorded, legally or ethically. (404 Media)\n\nMoney & Business\n\nThe $3.65 billion startup making engineering hot again. Amca designs and manufactures critical components for commercial aircraft, fighter jets, naval vessels, and other military equipment, and it just raised $960 million at a $3.65 billion valuation. The haul was $660 million in equity led by a16z plus $300 million in debt arranged by JPMorgan and Erebor, Palmer Luckey's bank. Founders Jai Malik and Eli Giovanetti argue American industrial decay goes deeper than offshoring: even the physical objects made here are worse than they used to be, with parts that have not improved in 50 years. Inside Amca's El Segundo headquarters, they think they are piloting the fix. (Pirate Wires)\n\nMaison Estelle is coming for America, and Brookfield is paying for it. The London private members club is planning an ambitious US expansion, starting with a New York club called Saint Estelle, announced to members this week and on Instagram on Friday morning. Rich People Shit reports the group has serious backing: Brookfield Asset Management invested 160 million pounds in March for roughly a 40 percent stake in Estelle Community, implying a 400 million pound valuation, with founders Sharan Pasricha and Eiesha Bharti Pasricha keeping majority control. The final slide of the club's announcement hints at the scope: the best stories rarely end in Manhattan. (Rich People Shit)\n\nA star investor just called out the megafunds, and VC Twitter exploded. Sarah Guo, riding a hot streak after a big win with Instinct and a glowing Wall Street Journal profile, accused unnamed multi-stage firms of harvesting fees while returns languish. Her argument: funds raising $15 billion or more per cycle prop up their own companies with money and false PR for years, even when losing, because the more they raise and spend, the more fees they make. She calls it the fat startup strategy, a rerun of 2021's zero interest rate excess. A16z pushed back, with growth lead David George arguing founders actively choose megafunds, and head of global partnerships Jen Kha taking the post as a slight. Guo's reply, when asked who she meant: anyone who did not invest in Rippling, a category that includes both General Catalyst and a16z. (Newcomer)\n\nCulture & the Internet\n\nKai Cenat just became a TV star without leaving Twitch. On Tuesday, Twitch's biggest streamer signed an exclusive deal with Amazon, Twitch's parent company, that could be the most lucrative deal for a streamer in history. It covers streaming plus basically every slice of entertainment he could touch, from movies to sports, and his streams will be syndicated on Amazon Prime Video. Wondery will handle sponsorships and ads, and MGM will produce any movies or TV he is in. The biggest change is exclusivity: he will only be live on Twitch and Prime Video, with other platforms waiting a week for hyped events like next year's third season of Streamer University. If it works, Garbage Day asks, what even is Twitch anymore: Amazon's social video channel, or just a fast channel for Amazon? (Garbage Day)\n\nThe forever-45 face is real, and it is getting younger. A New York City plastic surgeon told The Atlantic that 10 years ago, people in their 40s and younger made up only 5 percent of his facelift practice. Now they make up 20 percent. The shift is showing up in the numbers: eyelid surgery among 26 to 35 year olds rose 34 percent year over year, and facial fat grafting in that age group more than doubled, up 111 percent. Feed Me's Emily Sundberg writes that this used to be something she witnessed as the 6 train crept uptown, but now her peers openly share detailed breakdowns of their blephs, and 30-somethings trade doctor names and procedure notes like restaurant tips. (Feed Me)\n\nScott Galloway graded a decade of predictions, and the markets graded him. Galloway has made predictions for 10 years, 132 calls in all, and this year he graded the grader. In November, a listener matched 37 of his predictions and 18 of Ed Elson's to prediction market contracts from 2024 to 2026, then asked what $100 on each would have returned. Ed's calls were up $595. Galloway's were down $16 on $3,700 wagered. His own lesson: bet on Ed, and markets keep score. His favorite example of a call that came true slowly is WeWork: in 2017 he predicted it would lose 75 percent of its value, looked wrong a year later, and was vindicated when the company filed for bankruptcy six years after the call. Gradually and then suddenly, as Hemingway put it. (Prof G Media)\n\nQuick Hits & Curiosities\n\n• Amanda Thomas makes clothes for puppets, and it can take her two weeks to construct a single garment. She stitched the buttonholes on Geppetto's coat in Guillermo del Toro's Pinocchio with a magnifying glass, and she based Fantastic Mr. Fox's corduroy suit on Wes Anderson's own, which he FedExed her. Her latest job: four tiny outfits in a week for a Rimowa stop-motion ad, including a knit jumper cut from wool socks and jeans tailored low-rise on request. (Emilia Petrarca)\n\n• Affiliate shopping platform ShopMy is hosting its first physical retail pop-up this weekend at Annie Leibovitz's former studio in Chelsea, with $40 entry and brands like Flamingo Estate, Sofie Pavitt, and Comme Si. (Feed Me)\n\n• Thomas Meaney is leaving as editor of Granta after just three and a half years to focus on his own writing. (Feed Me)\n\n• In 1975, a woman named Peggy rescued two turtles from becoming soup at Citarella. They still live with her, and she still lives in the same apartment. (Feed Me)\n\n• The water in the pools, hammams, and showers at Bathhouse is warmed by Bitcoin mining computers. And the daughter of Nicolai Tangen, who manages Norway's $2.3 trillion sovereign wealth fund, runs the cocktail bar KABIN on Spring Street. (Feed Me)\n\n• Meta is plugging its Muse AI agent into seven more workplace tools, including Adobe and HubSpot, on top of the 15 it launched with in September, as it hunts for ways to monetize the agent beyond subscriptions. (Semafor)\n\n• Also in Rich People Shit's rolodex this week: the Peltzes' litigious rescue dog, Goyard overtakes Hermes, Biden rides Amtrak, and a Brooklyn parenting club costs $11,000. (Rich People Shit)\n\n• Young women are reclaiming the word weird, but now self-proclaimed weird girls are accusing each other of not being really, truly, spiritually weird, a discourse about performative weirdness playing out across TikTok wishlists and watchlists. (After School)\n\n• SK Group chairman Chey Tae-won sat down with Bank of Korea Governor Hyun Song Shin to talk about the AI era, and his message was simple: memory demand will stay robust. (Fireside Alpha)",
       "blocks": [
         {
           "type": "heading_1",
           "runs": [
             {
-              "text": "Friday, December 11, 2026 - Midday Edition",
+              "text": "Friday, December 11, 2026 - Afternoon Edition",
               "url": "",
               "bold": false,
               "italic": false
@@ -416899,13 +416899,13 @@
           "type": "bulleted_list_item",
           "runs": [
             {
-              "text": "$30 billion",
-              "url": "https://semafor.com/s/nka608rbw3",
+              "text": "$3 trillion",
+              "url": "https://www.wired.com/",
               "bold": true,
               "italic": false
             },
             {
-              "text": ": the annual quantum computing revenue IBM now says it will reach by 2036, the first time the company has put a number on the business. A US government warning that AI machines could break today's encryption sooner than expected has sped up the move to post-quantum encryption, and big banks are leading the switch.",
+              "text": ": Nvidia's rough market value, and the chipmaker still runs like a big startup with messy and outdated internal processes, according to current and former employees who spoke to WIRED.",
               "url": "",
               "bold": false,
               "italic": false
@@ -416916,13 +416916,13 @@
           "type": "bulleted_list_item",
           "runs": [
             {
-              "text": "$16 billion",
-              "url": "https://semafor.com/s/ttc76z4nem",
+              "text": "$5.5 million",
+              "url": "https://www.readrps.com/p/inside-maison-estelles-ambitious",
               "bold": true,
               "italic": false
             },
             {
-              "text": ": the deal KKR joined with Blackstone and Brookfield to buy a 49% stake in Kuwait's oil pipeline network, part of a run of Gulf deals that flips the old Wall Street dynamic on its head.",
+              "text": ": the private jet tax bill Visa is facing, one of the stranger line items in Rich People Shit's weekly rolodex.",
               "url": "",
               "bold": false,
               "italic": false
@@ -416933,13 +416933,13 @@
           "type": "bulleted_list_item",
           "runs": [
             {
-              "text": "42% to 72%",
-              "url": "https://www.founderfridays.co/",
+              "text": "$2,100",
+              "url": "https://afterschool.substack.com/p/weird-girls-and-rich-kids",
               "bold": true,
               "italic": false
             },
             {
-              "text": ": a restaurant guest's likelihood of coming back rises from 42% after the first visit to 72% after the third, per a Founder Fridays breakdown of a playbook built on free food and handwritten offers.",
+              "text": ": the Balenciaga Le City Bag Mini, the bag of the moment for New York City high school girls, per New York magazine's survey of wealthy mom friends. Also on the list: a $6,630 Cartier LOVE bangle and the $1,999 iPhone Duo.",
               "url": "",
               "bold": false,
               "italic": false
@@ -416950,13 +416950,13 @@
           "type": "bulleted_list_item",
           "runs": [
             {
-              "text": "24 months",
-              "url": "https://thejefferymead.substack.com/",
+              "text": "160",
+              "url": "https://www.readfeedme.com/",
               "bold": true,
               "italic": false
             },
             {
-              "text": ": the federal prison sentence for Dana Williamson, Gavin Newsom's former chief of staff, who pleaded guilty to a fraud scheme that diverted $225,000 from a dormant campaign account and claimed $1.7 million in bogus business deductions.",
+              "text": ": the books Booker Prize judges read in a seven month period, per Patricia Lockwood's London Review of Books essay on the grueling gig. She grew a rat-tail for the duration and snipped it off when her duty ended.",
               "url": "",
               "bold": false,
               "italic": false
@@ -416967,13 +416967,13 @@
           "type": "bulleted_list_item",
           "runs": [
             {
-              "text": "10%",
-              "url": "https://www.newcomer.co/",
+              "text": "50 gigawatts",
+              "url": "https://www.404media.co/",
               "bold": true,
               "italic": false
             },
             {
-              "text": ": the top 10% of venture funds are returning heaps more capital than everyone else, new Carta data shows, while the rest of the industry keeps raising and spending.",
+              "text": ": the power generation West Virginia wants to build by 2050 under Governor Morrisey's 50 by 50 plan, roughly tripling the state's current output as data centers move in.",
               "url": "",
               "bold": false,
               "italic": false
@@ -416995,7 +416995,7 @@
           "type": "bulleted_list_item",
           "runs": [
             {
-              "text": "\"I watched it on a plane, mouth agape.\" (Maiya Blaney, singer-songwriter, on Sirat, her favorite film of the year)",
+              "text": "\"As a matter of policy, does the government want to risk losing? And does the public want to risk the government winning? Neither outcome is appealing.\" (a law expert writing in Lawfare, quoted by Semafor, on the prospect of the US restricting open-weight AI models)",
               "url": "",
               "bold": false,
               "italic": false
@@ -417006,7 +417006,7 @@
           "type": "bulleted_list_item",
           "runs": [
             {
-              "text": "\"Making a prediction forces you to decide what you actually think about something.\" (Mia Silverio, head of research at Prof G Media, on the value of the annual predictions exercise)",
+              "text": "\"I love the way the Irish speak, not just the accent.\" (Maiya Blaney, singer-songwriter, on Ireland, where she stayed two extra weeks after shooting a music video there)",
               "url": "",
               "bold": false,
               "italic": false
@@ -417017,7 +417017,7 @@
           "type": "bulleted_list_item",
           "runs": [
             {
-              "text": "\"If you don't do anything to mark the occasion, it's just another day.\" (Alexis deBoschnek's mother, on why Christmas traditions matter)",
+              "text": "\"My Christmas tree is dead. It died. In early December.\" (J Lee, Feed Me's restaurant critic, on losing his tree three weeks before Christmas)",
               "url": "",
               "bold": false,
               "italic": false
@@ -417028,7 +417028,7 @@
           "type": "paragraph",
           "runs": [
             {
-              "text": "Money & Power",
+              "text": "Politics & Power",
               "url": "",
               "bold": true,
               "italic": false
@@ -417039,20 +417039,20 @@
           "type": "paragraph",
           "runs": [
             {
-              "text": "Sarah Guo called out the megafunds, and venture Twitter picked sides.",
+              "text": "Netanyahu is out, and the pressure question starts now.",
               "url": "",
               "bold": true,
               "italic": false
             },
             {
-              "text": " Early stage investor Sarah Guo, fresh off a big win with Instinct and a glowing Wall Street Journal profile, accused multi-stage firms raising $15 billion or more per fund of propping up their own companies with money and false PR while harvesting fees. She called it the \"fat startup\" strategy, and said the feedback loop can be fudged for a decade. A16z's David George defended the model, saying founders actively choose big funds, while others argued that catering only to founder preference still harms the wider ecosystem. (",
+              "text": " Just after 10:30 pm local time on Thursday, the seventh night of Hanukkah, the Knesset replaced Benjamin Netanyahu with former military chief of staff Gadi Eisenkot, likely ending a run that kept Netanyahu in the prime minister's office for most of the past 17 years. Jonathan M. Katz writes that the change means little on its own: Eisenkot's government will do nothing substantively different unless it is forced to, especially for the roughly 5.5 million Palestinians living under Israeli military rule in Gaza and the West Bank. Democrats in Washington welcomed the news, with Pennsylvania Governor Josh Shapiro calling it a moment of real possibility, while Representative Dan Goldman urged lawmakers to give the new government a little space. Katz thinks both have it backward: now is the moment to increase pressure, not lessen it. (",
               "url": "",
               "bold": false,
               "italic": false
             },
             {
-              "text": "Newcomer",
-              "url": "https://www.newcomer.co/",
+              "text": "The Racket",
+              "url": "https://www.theracket.news/",
               "bold": false,
               "italic": false
             },
@@ -417068,82 +417068,13 @@
           "type": "paragraph",
           "runs": [
             {
-              "text": "The Gulf stopped being Wall Street's ATM.",
+              "text": "Washington is governing tech with a sledgehammer.",
               "url": "",
               "bold": true,
               "italic": false
             },
             {
-              "text": " For the first time, KKR is putting more money into deals in the Gulf than it raises from the region's sovereign wealth funds. In June it partnered with the Kuwait Investment Authority on a $10 billion AI infrastructure venture, and a month later it joined a $16 billion deal for a stake in Kuwait's oil pipeline network. Gulf states spent decades writing checks to Wall Street firms and getting little back home. Now they drive harder bargains and demand investments that build their own economies, and even at a moment of geopolitical weakness they are getting what they ask for. (",
-              "url": "",
-              "bold": false,
-              "italic": false
-            },
-            {
-              "text": "Semafor",
-              "url": "https://semafor.com/s/24ij6g5z81",
-              "bold": false,
-              "italic": false
-            },
-            {
-              "text": ")",
-              "url": "",
-              "bold": false,
-              "italic": false
-            }
-          ]
-        },
-        {
-          "type": "paragraph",
-          "runs": [
-            {
-              "text": "Corporate America goes under oath.",
-              "url": "",
-              "bold": true,
-              "italic": false
-            },
-            {
-              "text": " Democrats took power promising to go after corporate executives, and they are not wasting time. Senators plan to call big health insurer CEOs to testify about skyrocketing care denials and prior authorizations, and the incoming chair of the Senate investigations subcommittee floated subpoenas for prediction market CEOs. Nvidia CEO Jensen Huang's third congressional appearance showed a Congress with renewed teeth after two years as a thin foil for the White House. (",
-              "url": "",
-              "bold": false,
-              "italic": false
-            },
-            {
-              "text": "Semafor",
-              "url": "https://semafor.com/s/k5ndvfxitm",
-              "bold": false,
-              "italic": false
-            },
-            {
-              "text": ")",
-              "url": "",
-              "bold": false,
-              "italic": false
-            }
-          ]
-        },
-        {
-          "type": "paragraph",
-          "runs": [
-            {
-              "text": "AI & The Machines",
-              "url": "",
-              "bold": true,
-              "italic": false
-            }
-          ]
-        },
-        {
-          "type": "paragraph",
-          "runs": [
-            {
-              "text": "Washington is governing AI with a blunt instrument.",
-              "url": "",
-              "bold": true,
-              "italic": false
-            },
-            {
-              "text": " Semafor's take: tech policy calls for surgical precision, and Washington keeps reaching for a hammer. A new bill would force Hugging Face to collect IDs from anyone downloading open-weight models from adversarial countries, even though the people misusing those models mostly are not in the US and anyone here can copy software freely. Replit's Amjad Masad printed an open-weight model on a T-shirt to make the point. Meanwhile Sen. Elizabeth Warren said export controls should slow the AI race down, which Semafor notes would also slow the US down while China builds its own chips. (",
+              "text": " Semafor's tech team argues Washington is falling down on tech policy because it keeps reaching for blunt instruments where the problems call for surgical precision. This week, Reps. Josh Gottheimer and John Moolenaar floated a bill requiring companies like Hugging Face to collect the identities of anyone downloading open weight AI models built by companies from adversarial countries, mostly China. The catch is that the people misusing those models for illicit hacking mostly are not in the US, and anyone here can copy open software easily. Senator Elizabeth Warren struck a similar note on export controls, arguing they would slow AI development at home as well as in China. If the race slows and China builds its own chips, Semafor warns, it comes back to bite the US, which lost the ability to build the most advanced chips long ago. (",
               "url": "",
               "bold": false,
               "italic": false
@@ -417166,20 +417097,31 @@
           "type": "paragraph",
           "runs": [
             {
-              "text": "Nvidia promised to play nice, in writing.",
+              "text": "Tech & AI",
+              "url": "",
+              "bold": true,
+              "italic": false
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "runs": [
+            {
+              "text": "Nvidia promises to keep its best chips on a leash.",
               "url": "",
               "bold": true,
               "italic": false
             },
             {
-              "text": " Jensen Huang told lawmakers Nvidia will limit sales of its most advanced Vera Rubin chips in coordination with the US government. The company also vowed to track every chip that travels overseas, keep ownership of its processors, and make non-US cloud providers disclose who their customers are. The pledge is part of a wider effort to stop chip smuggling to China, and it was Huang's most conciliatory statement yet after a marathon of Capitol Hill grillings. Next up: Commerce Secretary Howard Lutnick gets hauled in to testify about what he knew. (",
+              "text": " CEO Jensen Huang told a House panel on Thursday that Nvidia will limit sales of its most advanced Vera Rubin chips in coordination with the US government, track chips that travel overseas, keep ownership of its processors, and make non-US cloud providers disclose who their customers are. The pledge came as the company faces expanding investigations in Washington and scrutiny from investors, and it was Huang's most explicit and conciliatory statement since a marathon of Capitol Hill grillings began last week. Next up: Commerce Secretary Howard Lutnick gets hauled before Congress to testify about export controls and what he knew about Nvidia's possible infractions. (",
               "url": "",
               "bold": false,
               "italic": false
             },
             {
               "text": "Semafor",
-              "url": "https://semafor.com/s/jd5ev8v9z2",
+              "url": "https://www.semafor.com/",
               "bold": false,
               "italic": false
             },
@@ -417195,20 +417137,20 @@
           "type": "paragraph",
           "runs": [
             {
-              "text": "Meta wants small businesses to live inside Muse.",
+              "text": "A new app lets you direct AI salespeople in real time.",
               "url": "",
               "bold": true,
               "italic": false
             },
             {
-              "text": " Meta announced that Muse can now plug into seven more workplace tools including Adobe and HubSpot, on top of the 15 it launched with in September. The pitch is an AI agent that handles a small business owner's daily operations. Subscriptions are the only way Meta makes money on Muse so far, and merchant fees and in-chat ads are on the table. Semafor is skeptical: Meta tried business software before with Workplace and it flopped, large companies will block their systems from connecting, and the revenue is likely to be tiny next to the consumer ad business. (",
+              "text": " The startup Intelligent Media launched Perfect, a product that fuses recommendation algorithms with generative video to create live, interactive shopping streams. A finger flicks past videos that look like a mix of TikTok Live and TV infomercials, except the person hawking the toothpaste is AI generated, and the viewer types what they want them to say next. Until now, generative video was too slow for consumer products, taking minutes to make seconds of video. With Perfect, every frame is generated on the fly and every interaction shapes what comes next. The venture world piled on immediately, with a Will Manidis essay calling out tech and VC leaders for reckless behavior. (",
               "url": "",
               "bold": false,
               "italic": false
             },
             {
-              "text": "Semafor",
-              "url": "https://semafor.com/s/u1rqyx7zue",
+              "text": "404 Media",
+              "url": "https://www.404media.co/",
               "bold": false,
               "italic": false
             },
@@ -417224,7 +417166,36 @@
           "type": "paragraph",
           "runs": [
             {
-              "text": "The Culture",
+              "text": "Your Apple Watch may be listening, and states are asking questions.",
+              "url": "",
+              "bold": true,
+              "italic": false
+            },
+            {
+              "text": " At least one state attorney general is looking into Apple's new Watch features, Live Rewind and Siri Recap, which let the Watch constantly listen to people nearby and generate transcripts or AI summaries. The features may run afoul of state laws on consent and recording. In 404 Media's tests last week, the Watch captured conversations in a cafe the tester was not part of, plus parts of a phone call happening in another room. The problem is structural: the features record ambiently by design, which makes it hard to get consent from everyone recorded, legally or ethically. (",
+              "url": "",
+              "bold": false,
+              "italic": false
+            },
+            {
+              "text": "404 Media",
+              "url": "https://www.404media.co/",
+              "bold": false,
+              "italic": false
+            },
+            {
+              "text": ")",
+              "url": "",
+              "bold": false,
+              "italic": false
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "runs": [
+            {
+              "text": "Money & Business",
               "url": "",
               "bold": true,
               "italic": false
@@ -417235,13 +417206,71 @@
           "type": "paragraph",
           "runs": [
             {
-              "text": "The most addictive app ever, launched at the worst possible time.",
+              "text": "The $3.65 billion startup making engineering hot again.",
               "url": "",
               "bold": true,
               "italic": false
             },
             {
-              "text": " Perfect, an AI shopping app that is basically QVC for the TikTok era, launched with a video of a user mindlessly scrolling. The pile-on was instant. Its founder raised a $70 million seed round from Index, Sequoia, and OpenAI, then a post calling it \"the most addictive app ever\" made things worse. Commentator Will Manidis wrote that tech's unwillingness to police its worst actors has wrecked the industry's reputation, and the launch became a case study in Silicon Valley tone-deafness. (",
+              "text": " Amca designs and manufactures critical components for commercial aircraft, fighter jets, naval vessels, and other military equipment, and it just raised $960 million at a $3.65 billion valuation. The haul was $660 million in equity led by a16z plus $300 million in debt arranged by JPMorgan and Erebor, Palmer Luckey's bank. Founders Jai Malik and Eli Giovanetti argue American industrial decay goes deeper than offshoring: even the physical objects made here are worse than they used to be, with parts that have not improved in 50 years. Inside Amca's El Segundo headquarters, they think they are piloting the fix. (",
+              "url": "",
+              "bold": false,
+              "italic": false
+            },
+            {
+              "text": "Pirate Wires",
+              "url": "https://piratewires.substack.com/p/what-is-amca-fundraise-960-million",
+              "bold": false,
+              "italic": false
+            },
+            {
+              "text": ")",
+              "url": "",
+              "bold": false,
+              "italic": false
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "runs": [
+            {
+              "text": "Maison Estelle is coming for America, and Brookfield is paying for it.",
+              "url": "",
+              "bold": true,
+              "italic": false
+            },
+            {
+              "text": " The London private members club is planning an ambitious US expansion, starting with a New York club called Saint Estelle, announced to members this week and on Instagram on Friday morning. Rich People Shit reports the group has serious backing: Brookfield Asset Management invested 160 million pounds in March for roughly a 40 percent stake in Estelle Community, implying a 400 million pound valuation, with founders Sharan Pasricha and Eiesha Bharti Pasricha keeping majority control. The final slide of the club's announcement hints at the scope: the best stories rarely end in Manhattan. (",
+              "url": "",
+              "bold": false,
+              "italic": false
+            },
+            {
+              "text": "Rich People Shit",
+              "url": "https://www.readrps.com/p/inside-maison-estelles-ambitious",
+              "bold": false,
+              "italic": false
+            },
+            {
+              "text": ")",
+              "url": "",
+              "bold": false,
+              "italic": false
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "runs": [
+            {
+              "text": "A star investor just called out the megafunds, and VC Twitter exploded.",
+              "url": "",
+              "bold": true,
+              "italic": false
+            },
+            {
+              "text": " Sarah Guo, riding a hot streak after a big win with Instinct and a glowing Wall Street Journal profile, accused unnamed multi-stage firms of harvesting fees while returns languish. Her argument: funds raising $15 billion or more per cycle prop up their own companies with money and false PR for years, even when losing, because the more they raise and spend, the more fees they make. She calls it the fat startup strategy, a rerun of 2021's zero interest rate excess. A16z pushed back, with growth lead David George arguing founders actively choose megafunds, and head of global partnerships Jen Kha taking the post as a slight. Guo's reply, when asked who she meant: anyone who did not invest in Rippling, a category that includes both General Catalyst and a16z. (",
               "url": "",
               "bold": false,
               "italic": false
@@ -417264,20 +417293,31 @@
           "type": "paragraph",
           "runs": [
             {
-              "text": "Pioneer Works booked a Palantir party and the art world revolted.",
+              "text": "Culture & the Internet",
+              "url": "",
+              "bold": true,
+              "italic": false
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "runs": [
+            {
+              "text": "Kai Cenat just became a TV star without leaving Twitch.",
               "url": "",
               "bold": true,
               "italic": false
             },
             {
-              "text": " The Red Hook arts center hosted Palantir's holiday party earlier this month, and the blowback has been huge. Employees resigned, artists pulled their work, and the Press Play festival scheduled for Saturday is boycotting the space and moving elsewhere. Cofounder Dustin Yellin gave a bewildering Washington Post interview claiming he had no idea how Palantir got booked. Some online pointed out that Pioneer Works board members are invested in the defense space, which might explain how it happened in the first place. (",
+              "text": " On Tuesday, Twitch's biggest streamer signed an exclusive deal with Amazon, Twitch's parent company, that could be the most lucrative deal for a streamer in history. It covers streaming plus basically every slice of entertainment he could touch, from movies to sports, and his streams will be syndicated on Amazon Prime Video. Wondery will handle sponsorships and ads, and MGM will produce any movies or TV he is in. The biggest change is exclusivity: he will only be live on Twitch and Prime Video, with other platforms waiting a week for hyped events like next year's third season of Streamer University. If it works, Garbage Day asks, what even is Twitch anymore: Amazon's social video channel, or just a fast channel for Amazon? (",
               "url": "",
               "bold": false,
               "italic": false
             },
             {
-              "text": "InsideHook",
-              "url": "https://www.insidehook.com/",
+              "text": "Garbage Day",
+              "url": "https://www.garbageday.email/",
               "bold": false,
               "italic": false
             },
@@ -417293,20 +417333,49 @@
           "type": "paragraph",
           "runs": [
             {
-              "text": "Cloudflare protected its weirdest innovator and got Workers out of it.",
+              "text": "The forever-45 face is real, and it is getting younger.",
               "url": "",
               "bold": true,
               "italic": false
             },
             {
-              "text": " When Dane Knecht's appetite for new projects started alienating engineers and pulling resources from the roadmap, CEO Matthew Prince gave him a separate team in Austin with permission to take long-term bets. The lab was supposed to fail 90 percent of the time. Instead, more than half its ideas became major products, including Workers, 1.1.1.1, and Zero Trust. After two major outages, Knecht led a four-month pause in feature work to fix reliability, and the hands-on problem solver had to learn to coordinate hundreds of engineers instead. (",
+              "text": " A New York City plastic surgeon told The Atlantic that 10 years ago, people in their 40s and younger made up only 5 percent of his facelift practice. Now they make up 20 percent. The shift is showing up in the numbers: eyelid surgery among 26 to 35 year olds rose 34 percent year over year, and facial fat grafting in that age group more than doubled, up 111 percent. Feed Me's Emily Sundberg writes that this used to be something she witnessed as the 6 train crept uptown, but now her peers openly share detailed breakdowns of their blephs, and 30-somethings trade doctor names and procedure notes like restaurant tips. (",
               "url": "",
               "bold": false,
               "italic": false
             },
             {
-              "text": "Founder Fridays",
-              "url": "https://www.founderfridays.co/",
+              "text": "Feed Me",
+              "url": "https://www.readfeedme.com/",
+              "bold": false,
+              "italic": false
+            },
+            {
+              "text": ")",
+              "url": "",
+              "bold": false,
+              "italic": false
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "runs": [
+            {
+              "text": "Scott Galloway graded a decade of predictions, and the markets graded him.",
+              "url": "",
+              "bold": true,
+              "italic": false
+            },
+            {
+              "text": " Galloway has made predictions for 10 years, 132 calls in all, and this year he graded the grader. In November, a listener matched 37 of his predictions and 18 of Ed Elson's to prediction market contracts from 2024 to 2026, then asked what $100 on each would have returned. Ed's calls were up $595. Galloway's were down $16 on $3,700 wagered. His own lesson: bet on Ed, and markets keep score. His favorite example of a call that came true slowly is WeWork: in 2017 he predicted it would lose 75 percent of its value, looked wrong a year later, and was vindicated when the company filed for bankruptcy six years after the call. Gradually and then suddenly, as Hemingway put it. (",
+              "url": "",
+              "bold": false,
+              "italic": false
+            },
+            {
+              "text": "Prof G Media",
+              "url": "https://profgmedia.substack.com/",
               "bold": false,
               "italic": false
             },
@@ -417333,37 +417402,14 @@
           "type": "bulleted_list_item",
           "runs": [
             {
-              "text": "Kodak is resuming microfilm production and Fujifilm is boosting magnetic tape output, as companies look for offline storage to guard against cyberattacks and shifting file formats. (",
+              "text": "Amanda Thomas makes clothes for puppets, and it can take her two weeks to construct a single garment. She stitched the buttonholes on Geppetto's coat in Guillermo del Toro's Pinocchio with a magnifying glass, and she based Fantastic Mr. Fox's corduroy suit on Wes Anderson's own, which he FedExed her. Her latest job: four tiny outfits in a week for a Rimowa stop-motion ad, including a knit jumper cut from wool socks and jeans tailored low-rise on request. (",
               "url": "",
               "bold": false,
               "italic": false
             },
             {
-              "text": "Semafor",
-              "url": "https://semafor.com/s/p3ztgvechw",
-              "bold": false,
-              "italic": false
-            },
-            {
-              "text": ")",
-              "url": "",
-              "bold": false,
-              "italic": false
-            }
-          ]
-        },
-        {
-          "type": "bulleted_list_item",
-          "runs": [
-            {
-              "text": "The New York Times bought Letterboxd, and InsideHook asks the obvious question: is the film diary app about to be paywalled? (",
-              "url": "",
-              "bold": false,
-              "italic": false
-            },
-            {
-              "text": "InsideHook",
-              "url": "https://www.insidehook.com/",
+              "text": "Emilia Petrarca",
+              "url": "https://emiliapetrarca.substack.com/",
               "bold": false,
               "italic": false
             },
@@ -417379,7 +417425,99 @@
           "type": "bulleted_list_item",
           "runs": [
             {
-              "text": "Nearly a third of 200 companies surveyed have reported an AI-related problem in the past year, and nobody agrees on who owns the risk when an AI agent goes rogue. (",
+              "text": "Affiliate shopping platform ShopMy is hosting its first physical retail pop-up this weekend at Annie Leibovitz's former studio in Chelsea, with $40 entry and brands like Flamingo Estate, Sofie Pavitt, and Comme Si. (",
+              "url": "",
+              "bold": false,
+              "italic": false
+            },
+            {
+              "text": "Feed Me",
+              "url": "https://www.readfeedme.com/",
+              "bold": false,
+              "italic": false
+            },
+            {
+              "text": ")",
+              "url": "",
+              "bold": false,
+              "italic": false
+            }
+          ]
+        },
+        {
+          "type": "bulleted_list_item",
+          "runs": [
+            {
+              "text": "Thomas Meaney is leaving as editor of Granta after just three and a half years to focus on his own writing. (",
+              "url": "",
+              "bold": false,
+              "italic": false
+            },
+            {
+              "text": "Feed Me",
+              "url": "https://www.readfeedme.com/",
+              "bold": false,
+              "italic": false
+            },
+            {
+              "text": ")",
+              "url": "",
+              "bold": false,
+              "italic": false
+            }
+          ]
+        },
+        {
+          "type": "bulleted_list_item",
+          "runs": [
+            {
+              "text": "In 1975, a woman named Peggy rescued two turtles from becoming soup at Citarella. They still live with her, and she still lives in the same apartment. (",
+              "url": "",
+              "bold": false,
+              "italic": false
+            },
+            {
+              "text": "Feed Me",
+              "url": "https://www.readfeedme.com/",
+              "bold": false,
+              "italic": false
+            },
+            {
+              "text": ")",
+              "url": "",
+              "bold": false,
+              "italic": false
+            }
+          ]
+        },
+        {
+          "type": "bulleted_list_item",
+          "runs": [
+            {
+              "text": "The water in the pools, hammams, and showers at Bathhouse is warmed by Bitcoin mining computers. And the daughter of Nicolai Tangen, who manages Norway's $2.3 trillion sovereign wealth fund, runs the cocktail bar KABIN on Spring Street. (",
+              "url": "",
+              "bold": false,
+              "italic": false
+            },
+            {
+              "text": "Feed Me",
+              "url": "https://www.readfeedme.com/",
+              "bold": false,
+              "italic": false
+            },
+            {
+              "text": ")",
+              "url": "",
+              "bold": false,
+              "italic": false
+            }
+          ]
+        },
+        {
+          "type": "bulleted_list_item",
+          "runs": [
+            {
+              "text": "Meta is plugging its Muse AI agent into seven more workplace tools, including Adobe and HubSpot, on top of the 15 it launched with in September, as it hunts for ways to monetize the agent beyond subscriptions. (",
               "url": "",
               "bold": false,
               "italic": false
@@ -417402,37 +417540,14 @@
           "type": "bulleted_list_item",
           "runs": [
             {
-              "text": "Trump signed an order creating a \"National Compact to Defeat Violent Crime\" and said he will extend the China trade truce before meeting Xi in Miami on Monday. (",
+              "text": "Also in Rich People Shit's rolodex this week: the Peltzes' litigious rescue dog, Goyard overtakes Hermes, Biden rides Amtrak, and a Brooklyn parenting club costs $11,000. (",
               "url": "",
               "bold": false,
               "italic": false
             },
             {
-              "text": "NLDR Media",
-              "url": "https://thejefferymead.substack.com/",
-              "bold": false,
-              "italic": false
-            },
-            {
-              "text": ")",
-              "url": "",
-              "bold": false,
-              "italic": false
-            }
-          ]
-        },
-        {
-          "type": "bulleted_list_item",
-          "runs": [
-            {
-              "text": "DHS ended Temporary Protected Status for Lebanon, effective February 12, 2027, saying the conflict there has eased. (",
-              "url": "",
-              "bold": false,
-              "italic": false
-            },
-            {
-              "text": "NLDR Media",
-              "url": "https://thejefferymead.substack.com/",
+              "text": "Rich People Shit",
+              "url": "https://www.readrps.com/p/inside-maison-estelles-ambitious",
               "bold": false,
               "italic": false
             },
@@ -417448,14 +417563,14 @@
           "type": "bulleted_list_item",
           "runs": [
             {
-              "text": "This weekend in New York: Fran Lebowitz has a residency at Town Hall, Marina Abramovic's Balkan Erotic Epic is at the Armory, and Virgil Abloh: The Codes is open at the Shed. (",
+              "text": "Young women are reclaiming the word weird, but now self-proclaimed weird girls are accusing each other of not being really, truly, spiritually weird, a discourse about performative weirdness playing out across TikTok wishlists and watchlists. (",
               "url": "",
               "bold": false,
               "italic": false
             },
             {
-              "text": "What's Up in NY",
-              "url": "https://whatsupinnyc.substack.com/",
+              "text": "After School",
+              "url": "https://afterschool.substack.com/p/weird-girls-and-rich-kids",
               "bold": false,
               "italic": false
             },
@@ -417471,14 +417586,14 @@
           "type": "bulleted_list_item",
           "runs": [
             {
-              "text": "Deez Links threw a holiday party for freelance media workers, with margaritas named \"The 1099,\" \"Net 30,\" and \"S-Corp.\" (",
+              "text": "SK Group chairman Chey Tae-won sat down with Bank of Korea Governor Hyun Song Shin to talk about the AI era, and his message was simple: memory demand will stay robust. (",
               "url": "",
               "bold": false,
               "italic": false
             },
             {
-              "text": "Deez Links",
-              "url": "https://www.deezlinks.com/",
+              "text": "Fireside Alpha",
+              "url": "https://firesidealpha.substack.com/p/sk-hynixs-chey-tae-won-memory-demand",
               "bold": false,
               "italic": false
             },
@@ -417494,60 +417609,56 @@
       "publishedAt": "2026-12-11T13:02:00Z",
       "links": [
         {
-          "title": "$30 billion",
-          "url": "https://semafor.com/s/nka608rbw3"
+          "title": "$3 trillion",
+          "url": "https://www.wired.com/"
         },
         {
-          "title": "$16 billion",
-          "url": "https://semafor.com/s/ttc76z4nem"
+          "title": "Rich People Shit",
+          "url": "https://www.readrps.com/p/inside-maison-estelles-ambitious"
         },
         {
-          "title": "Founder Fridays",
-          "url": "https://www.founderfridays.co/"
+          "title": "After School",
+          "url": "https://afterschool.substack.com/p/weird-girls-and-rich-kids"
         },
         {
-          "title": "NLDR Media",
-          "url": "https://thejefferymead.substack.com/"
+          "title": "Feed Me",
+          "url": "https://www.readfeedme.com/"
         },
         {
-          "title": "Newcomer",
-          "url": "https://www.newcomer.co/"
+          "title": "404 Media",
+          "url": "https://www.404media.co/"
         },
         {
-          "title": "Semafor",
-          "url": "https://semafor.com/s/24ij6g5z81"
-        },
-        {
-          "title": "Semafor",
-          "url": "https://semafor.com/s/k5ndvfxitm"
+          "title": "The Racket",
+          "url": "https://www.theracket.news/"
         },
         {
           "title": "Semafor",
           "url": "https://www.semafor.com/"
         },
         {
-          "title": "Semafor",
-          "url": "https://semafor.com/s/jd5ev8v9z2"
+          "title": "Pirate Wires",
+          "url": "https://piratewires.substack.com/p/what-is-amca-fundraise-960-million"
         },
         {
-          "title": "Semafor",
-          "url": "https://semafor.com/s/u1rqyx7zue"
+          "title": "Newcomer",
+          "url": "https://www.newcomer.co/"
         },
         {
-          "title": "InsideHook",
-          "url": "https://www.insidehook.com/"
+          "title": "Garbage Day",
+          "url": "https://www.garbageday.email/"
         },
         {
-          "title": "Semafor",
-          "url": "https://semafor.com/s/p3ztgvechw"
+          "title": "Prof G Media",
+          "url": "https://profgmedia.substack.com/"
         },
         {
-          "title": "What's Up in NY",
-          "url": "https://whatsupinnyc.substack.com/"
+          "title": "Emilia Petrarca",
+          "url": "https://emiliapetrarca.substack.com/"
         },
         {
-          "title": "Deez Links",
-          "url": "https://www.deezlinks.com/"
+          "title": "Fireside Alpha",
+          "url": "https://firesidealpha.substack.com/p/sk-hynixs-chey-tae-won-memory-demand"
         }
       ],
       "versions": {
@@ -418770,8 +418881,799 @@
             }
           ]
         },
+        "afternoon": {
+          "body": "Friday, December 11, 2026 - Afternoon Edition\n\nToday's Numbers\n\n• $3 trillion: Nvidia's rough market value, and the chipmaker still runs like a big startup with messy and outdated internal processes, according to current and former employees who spoke to WIRED.\n\n• $5.5 million: the private jet tax bill Visa is facing, one of the stranger line items in Rich People Shit's weekly rolodex.\n\n• $2,100: the Balenciaga Le City Bag Mini, the bag of the moment for New York City high school girls, per New York magazine's survey of wealthy mom friends. Also on the list: a $6,630 Cartier LOVE bangle and the $1,999 iPhone Duo.\n\n• 160: the books Booker Prize judges read in a seven month period, per Patricia Lockwood's London Review of Books essay on the grueling gig. She grew a rat-tail for the duration and snipped it off when her duty ended.\n\n• 50 gigawatts: the power generation West Virginia wants to build by 2050 under Governor Morrisey's 50 by 50 plan, roughly tripling the state's current output as data centers move in.\n\nQuotes of the Day\n\n• \"As a matter of policy, does the government want to risk losing? And does the public want to risk the government winning? Neither outcome is appealing.\" (a law expert writing in Lawfare, quoted by Semafor, on the prospect of the US restricting open-weight AI models)\n\n• \"I love the way the Irish speak, not just the accent.\" (Maiya Blaney, singer-songwriter, on Ireland, where she stayed two extra weeks after shooting a music video there)\n\n• \"My Christmas tree is dead. It died. In early December.\" (J Lee, Feed Me's restaurant critic, on losing his tree three weeks before Christmas)\n\nPolitics & Power\n\nNetanyahu is out, and the pressure question starts now. Just after 10:30 pm local time on Thursday, the seventh night of Hanukkah, the Knesset replaced Benjamin Netanyahu with former military chief of staff Gadi Eisenkot, likely ending a run that kept Netanyahu in the prime minister's office for most of the past 17 years. Jonathan M. Katz writes that the change means little on its own: Eisenkot's government will do nothing substantively different unless it is forced to, especially for the roughly 5.5 million Palestinians living under Israeli military rule in Gaza and the West Bank. Democrats in Washington welcomed the news, with Pennsylvania Governor Josh Shapiro calling it a moment of real possibility, while Representative Dan Goldman urged lawmakers to give the new government a little space. Katz thinks both have it backward: now is the moment to increase pressure, not lessen it. (The Racket)\n\nWashington is governing tech with a sledgehammer. Semafor's tech team argues Washington is falling down on tech policy because it keeps reaching for blunt instruments where the problems call for surgical precision. This week, Reps. Josh Gottheimer and John Moolenaar floated a bill requiring companies like Hugging Face to collect the identities of anyone downloading open weight AI models built by companies from adversarial countries, mostly China. The catch is that the people misusing those models for illicit hacking mostly are not in the US, and anyone here can copy open software easily. Senator Elizabeth Warren struck a similar note on export controls, arguing they would slow AI development at home as well as in China. If the race slows and China builds its own chips, Semafor warns, it comes back to bite the US, which lost the ability to build the most advanced chips long ago. (Semafor)\n\nTech & AI\n\nNvidia promises to keep its best chips on a leash. CEO Jensen Huang told a House panel on Thursday that Nvidia will limit sales of its most advanced Vera Rubin chips in coordination with the US government, track chips that travel overseas, keep ownership of its processors, and make non-US cloud providers disclose who their customers are. The pledge came as the company faces expanding investigations in Washington and scrutiny from investors, and it was Huang's most explicit and conciliatory statement since a marathon of Capitol Hill grillings began last week. Next up: Commerce Secretary Howard Lutnick gets hauled before Congress to testify about export controls and what he knew about Nvidia's possible infractions. (Semafor)\n\nA new app lets you direct AI salespeople in real time. The startup Intelligent Media launched Perfect, a product that fuses recommendation algorithms with generative video to create live, interactive shopping streams. A finger flicks past videos that look like a mix of TikTok Live and TV infomercials, except the person hawking the toothpaste is AI generated, and the viewer types what they want them to say next. Until now, generative video was too slow for consumer products, taking minutes to make seconds of video. With Perfect, every frame is generated on the fly and every interaction shapes what comes next. The venture world piled on immediately, with a Will Manidis essay calling out tech and VC leaders for reckless behavior. (404 Media)\n\nYour Apple Watch may be listening, and states are asking questions. At least one state attorney general is looking into Apple's new Watch features, Live Rewind and Siri Recap, which let the Watch constantly listen to people nearby and generate transcripts or AI summaries. The features may run afoul of state laws on consent and recording. In 404 Media's tests last week, the Watch captured conversations in a cafe the tester was not part of, plus parts of a phone call happening in another room. The problem is structural: the features record ambiently by design, which makes it hard to get consent from everyone recorded, legally or ethically. (404 Media)\n\nMoney & Business\n\nThe $3.65 billion startup making engineering hot again. Amca designs and manufactures critical components for commercial aircraft, fighter jets, naval vessels, and other military equipment, and it just raised $960 million at a $3.65 billion valuation. The haul was $660 million in equity led by a16z plus $300 million in debt arranged by JPMorgan and Erebor, Palmer Luckey's bank. Founders Jai Malik and Eli Giovanetti argue American industrial decay goes deeper than offshoring: even the physical objects made here are worse than they used to be, with parts that have not improved in 50 years. Inside Amca's El Segundo headquarters, they think they are piloting the fix. (Pirate Wires)\n\nMaison Estelle is coming for America, and Brookfield is paying for it. The London private members club is planning an ambitious US expansion, starting with a New York club called Saint Estelle, announced to members this week and on Instagram on Friday morning. Rich People Shit reports the group has serious backing: Brookfield Asset Management invested 160 million pounds in March for roughly a 40 percent stake in Estelle Community, implying a 400 million pound valuation, with founders Sharan Pasricha and Eiesha Bharti Pasricha keeping majority control. The final slide of the club's announcement hints at the scope: the best stories rarely end in Manhattan. (Rich People Shit)\n\nA star investor just called out the megafunds, and VC Twitter exploded. Sarah Guo, riding a hot streak after a big win with Instinct and a glowing Wall Street Journal profile, accused unnamed multi-stage firms of harvesting fees while returns languish. Her argument: funds raising $15 billion or more per cycle prop up their own companies with money and false PR for years, even when losing, because the more they raise and spend, the more fees they make. She calls it the fat startup strategy, a rerun of 2021's zero interest rate excess. A16z pushed back, with growth lead David George arguing founders actively choose megafunds, and head of global partnerships Jen Kha taking the post as a slight. Guo's reply, when asked who she meant: anyone who did not invest in Rippling, a category that includes both General Catalyst and a16z. (Newcomer)\n\nCulture & the Internet\n\nKai Cenat just became a TV star without leaving Twitch. On Tuesday, Twitch's biggest streamer signed an exclusive deal with Amazon, Twitch's parent company, that could be the most lucrative deal for a streamer in history. It covers streaming plus basically every slice of entertainment he could touch, from movies to sports, and his streams will be syndicated on Amazon Prime Video. Wondery will handle sponsorships and ads, and MGM will produce any movies or TV he is in. The biggest change is exclusivity: he will only be live on Twitch and Prime Video, with other platforms waiting a week for hyped events like next year's third season of Streamer University. If it works, Garbage Day asks, what even is Twitch anymore: Amazon's social video channel, or just a fast channel for Amazon? (Garbage Day)\n\nThe forever-45 face is real, and it is getting younger. A New York City plastic surgeon told The Atlantic that 10 years ago, people in their 40s and younger made up only 5 percent of his facelift practice. Now they make up 20 percent. The shift is showing up in the numbers: eyelid surgery among 26 to 35 year olds rose 34 percent year over year, and facial fat grafting in that age group more than doubled, up 111 percent. Feed Me's Emily Sundberg writes that this used to be something she witnessed as the 6 train crept uptown, but now her peers openly share detailed breakdowns of their blephs, and 30-somethings trade doctor names and procedure notes like restaurant tips. (Feed Me)\n\nScott Galloway graded a decade of predictions, and the markets graded him. Galloway has made predictions for 10 years, 132 calls in all, and this year he graded the grader. In November, a listener matched 37 of his predictions and 18 of Ed Elson's to prediction market contracts from 2024 to 2026, then asked what $100 on each would have returned. Ed's calls were up $595. Galloway's were down $16 on $3,700 wagered. His own lesson: bet on Ed, and markets keep score. His favorite example of a call that came true slowly is WeWork: in 2017 he predicted it would lose 75 percent of its value, looked wrong a year later, and was vindicated when the company filed for bankruptcy six years after the call. Gradually and then suddenly, as Hemingway put it. (Prof G Media)\n\nQuick Hits & Curiosities\n\n• Amanda Thomas makes clothes for puppets, and it can take her two weeks to construct a single garment. She stitched the buttonholes on Geppetto's coat in Guillermo del Toro's Pinocchio with a magnifying glass, and she based Fantastic Mr. Fox's corduroy suit on Wes Anderson's own, which he FedExed her. Her latest job: four tiny outfits in a week for a Rimowa stop-motion ad, including a knit jumper cut from wool socks and jeans tailored low-rise on request. (Emilia Petrarca)\n\n• Affiliate shopping platform ShopMy is hosting its first physical retail pop-up this weekend at Annie Leibovitz's former studio in Chelsea, with $40 entry and brands like Flamingo Estate, Sofie Pavitt, and Comme Si. (Feed Me)\n\n• Thomas Meaney is leaving as editor of Granta after just three and a half years to focus on his own writing. (Feed Me)\n\n• In 1975, a woman named Peggy rescued two turtles from becoming soup at Citarella. They still live with her, and she still lives in the same apartment. (Feed Me)\n\n• The water in the pools, hammams, and showers at Bathhouse is warmed by Bitcoin mining computers. And the daughter of Nicolai Tangen, who manages Norway's $2.3 trillion sovereign wealth fund, runs the cocktail bar KABIN on Spring Street. (Feed Me)\n\n• Meta is plugging its Muse AI agent into seven more workplace tools, including Adobe and HubSpot, on top of the 15 it launched with in September, as it hunts for ways to monetize the agent beyond subscriptions. (Semafor)\n\n• Also in Rich People Shit's rolodex this week: the Peltzes' litigious rescue dog, Goyard overtakes Hermes, Biden rides Amtrak, and a Brooklyn parenting club costs $11,000. (Rich People Shit)\n\n• Young women are reclaiming the word weird, but now self-proclaimed weird girls are accusing each other of not being really, truly, spiritually weird, a discourse about performative weirdness playing out across TikTok wishlists and watchlists. (After School)\n\n• SK Group chairman Chey Tae-won sat down with Bank of Korea Governor Hyun Song Shin to talk about the AI era, and his message was simple: memory demand will stay robust. (Fireside Alpha)",
+          "blocks": [
+            {
+              "type": "heading_1",
+              "runs": [
+                {
+                  "text": "Friday, December 11, 2026 - Afternoon Edition",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "runs": [
+                {
+                  "text": "Today's Numbers",
+                  "url": "",
+                  "bold": true,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "bulleted_list_item",
+              "runs": [
+                {
+                  "text": "$3 trillion",
+                  "url": "https://www.wired.com/",
+                  "bold": true,
+                  "italic": false
+                },
+                {
+                  "text": ": Nvidia's rough market value, and the chipmaker still runs like a big startup with messy and outdated internal processes, according to current and former employees who spoke to WIRED.",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "bulleted_list_item",
+              "runs": [
+                {
+                  "text": "$5.5 million",
+                  "url": "https://www.readrps.com/p/inside-maison-estelles-ambitious",
+                  "bold": true,
+                  "italic": false
+                },
+                {
+                  "text": ": the private jet tax bill Visa is facing, one of the stranger line items in Rich People Shit's weekly rolodex.",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "bulleted_list_item",
+              "runs": [
+                {
+                  "text": "$2,100",
+                  "url": "https://afterschool.substack.com/p/weird-girls-and-rich-kids",
+                  "bold": true,
+                  "italic": false
+                },
+                {
+                  "text": ": the Balenciaga Le City Bag Mini, the bag of the moment for New York City high school girls, per New York magazine's survey of wealthy mom friends. Also on the list: a $6,630 Cartier LOVE bangle and the $1,999 iPhone Duo.",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "bulleted_list_item",
+              "runs": [
+                {
+                  "text": "160",
+                  "url": "https://www.readfeedme.com/",
+                  "bold": true,
+                  "italic": false
+                },
+                {
+                  "text": ": the books Booker Prize judges read in a seven month period, per Patricia Lockwood's London Review of Books essay on the grueling gig. She grew a rat-tail for the duration and snipped it off when her duty ended.",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "bulleted_list_item",
+              "runs": [
+                {
+                  "text": "50 gigawatts",
+                  "url": "https://www.404media.co/",
+                  "bold": true,
+                  "italic": false
+                },
+                {
+                  "text": ": the power generation West Virginia wants to build by 2050 under Governor Morrisey's 50 by 50 plan, roughly tripling the state's current output as data centers move in.",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "runs": [
+                {
+                  "text": "Quotes of the Day",
+                  "url": "",
+                  "bold": true,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "bulleted_list_item",
+              "runs": [
+                {
+                  "text": "\"As a matter of policy, does the government want to risk losing? And does the public want to risk the government winning? Neither outcome is appealing.\" (a law expert writing in Lawfare, quoted by Semafor, on the prospect of the US restricting open-weight AI models)",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "bulleted_list_item",
+              "runs": [
+                {
+                  "text": "\"I love the way the Irish speak, not just the accent.\" (Maiya Blaney, singer-songwriter, on Ireland, where she stayed two extra weeks after shooting a music video there)",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "bulleted_list_item",
+              "runs": [
+                {
+                  "text": "\"My Christmas tree is dead. It died. In early December.\" (J Lee, Feed Me's restaurant critic, on losing his tree three weeks before Christmas)",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "runs": [
+                {
+                  "text": "Politics & Power",
+                  "url": "",
+                  "bold": true,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "runs": [
+                {
+                  "text": "Netanyahu is out, and the pressure question starts now.",
+                  "url": "",
+                  "bold": true,
+                  "italic": false
+                },
+                {
+                  "text": " Just after 10:30 pm local time on Thursday, the seventh night of Hanukkah, the Knesset replaced Benjamin Netanyahu with former military chief of staff Gadi Eisenkot, likely ending a run that kept Netanyahu in the prime minister's office for most of the past 17 years. Jonathan M. Katz writes that the change means little on its own: Eisenkot's government will do nothing substantively different unless it is forced to, especially for the roughly 5.5 million Palestinians living under Israeli military rule in Gaza and the West Bank. Democrats in Washington welcomed the news, with Pennsylvania Governor Josh Shapiro calling it a moment of real possibility, while Representative Dan Goldman urged lawmakers to give the new government a little space. Katz thinks both have it backward: now is the moment to increase pressure, not lessen it. (",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": "The Racket",
+                  "url": "https://www.theracket.news/",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": ")",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "runs": [
+                {
+                  "text": "Washington is governing tech with a sledgehammer.",
+                  "url": "",
+                  "bold": true,
+                  "italic": false
+                },
+                {
+                  "text": " Semafor's tech team argues Washington is falling down on tech policy because it keeps reaching for blunt instruments where the problems call for surgical precision. This week, Reps. Josh Gottheimer and John Moolenaar floated a bill requiring companies like Hugging Face to collect the identities of anyone downloading open weight AI models built by companies from adversarial countries, mostly China. The catch is that the people misusing those models for illicit hacking mostly are not in the US, and anyone here can copy open software easily. Senator Elizabeth Warren struck a similar note on export controls, arguing they would slow AI development at home as well as in China. If the race slows and China builds its own chips, Semafor warns, it comes back to bite the US, which lost the ability to build the most advanced chips long ago. (",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": "Semafor",
+                  "url": "https://www.semafor.com/",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": ")",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "runs": [
+                {
+                  "text": "Tech & AI",
+                  "url": "",
+                  "bold": true,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "runs": [
+                {
+                  "text": "Nvidia promises to keep its best chips on a leash.",
+                  "url": "",
+                  "bold": true,
+                  "italic": false
+                },
+                {
+                  "text": " CEO Jensen Huang told a House panel on Thursday that Nvidia will limit sales of its most advanced Vera Rubin chips in coordination with the US government, track chips that travel overseas, keep ownership of its processors, and make non-US cloud providers disclose who their customers are. The pledge came as the company faces expanding investigations in Washington and scrutiny from investors, and it was Huang's most explicit and conciliatory statement since a marathon of Capitol Hill grillings began last week. Next up: Commerce Secretary Howard Lutnick gets hauled before Congress to testify about export controls and what he knew about Nvidia's possible infractions. (",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": "Semafor",
+                  "url": "https://www.semafor.com/",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": ")",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "runs": [
+                {
+                  "text": "A new app lets you direct AI salespeople in real time.",
+                  "url": "",
+                  "bold": true,
+                  "italic": false
+                },
+                {
+                  "text": " The startup Intelligent Media launched Perfect, a product that fuses recommendation algorithms with generative video to create live, interactive shopping streams. A finger flicks past videos that look like a mix of TikTok Live and TV infomercials, except the person hawking the toothpaste is AI generated, and the viewer types what they want them to say next. Until now, generative video was too slow for consumer products, taking minutes to make seconds of video. With Perfect, every frame is generated on the fly and every interaction shapes what comes next. The venture world piled on immediately, with a Will Manidis essay calling out tech and VC leaders for reckless behavior. (",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": "404 Media",
+                  "url": "https://www.404media.co/",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": ")",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "runs": [
+                {
+                  "text": "Your Apple Watch may be listening, and states are asking questions.",
+                  "url": "",
+                  "bold": true,
+                  "italic": false
+                },
+                {
+                  "text": " At least one state attorney general is looking into Apple's new Watch features, Live Rewind and Siri Recap, which let the Watch constantly listen to people nearby and generate transcripts or AI summaries. The features may run afoul of state laws on consent and recording. In 404 Media's tests last week, the Watch captured conversations in a cafe the tester was not part of, plus parts of a phone call happening in another room. The problem is structural: the features record ambiently by design, which makes it hard to get consent from everyone recorded, legally or ethically. (",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": "404 Media",
+                  "url": "https://www.404media.co/",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": ")",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "runs": [
+                {
+                  "text": "Money & Business",
+                  "url": "",
+                  "bold": true,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "runs": [
+                {
+                  "text": "The $3.65 billion startup making engineering hot again.",
+                  "url": "",
+                  "bold": true,
+                  "italic": false
+                },
+                {
+                  "text": " Amca designs and manufactures critical components for commercial aircraft, fighter jets, naval vessels, and other military equipment, and it just raised $960 million at a $3.65 billion valuation. The haul was $660 million in equity led by a16z plus $300 million in debt arranged by JPMorgan and Erebor, Palmer Luckey's bank. Founders Jai Malik and Eli Giovanetti argue American industrial decay goes deeper than offshoring: even the physical objects made here are worse than they used to be, with parts that have not improved in 50 years. Inside Amca's El Segundo headquarters, they think they are piloting the fix. (",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": "Pirate Wires",
+                  "url": "https://piratewires.substack.com/p/what-is-amca-fundraise-960-million",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": ")",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "runs": [
+                {
+                  "text": "Maison Estelle is coming for America, and Brookfield is paying for it.",
+                  "url": "",
+                  "bold": true,
+                  "italic": false
+                },
+                {
+                  "text": " The London private members club is planning an ambitious US expansion, starting with a New York club called Saint Estelle, announced to members this week and on Instagram on Friday morning. Rich People Shit reports the group has serious backing: Brookfield Asset Management invested 160 million pounds in March for roughly a 40 percent stake in Estelle Community, implying a 400 million pound valuation, with founders Sharan Pasricha and Eiesha Bharti Pasricha keeping majority control. The final slide of the club's announcement hints at the scope: the best stories rarely end in Manhattan. (",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": "Rich People Shit",
+                  "url": "https://www.readrps.com/p/inside-maison-estelles-ambitious",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": ")",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "runs": [
+                {
+                  "text": "A star investor just called out the megafunds, and VC Twitter exploded.",
+                  "url": "",
+                  "bold": true,
+                  "italic": false
+                },
+                {
+                  "text": " Sarah Guo, riding a hot streak after a big win with Instinct and a glowing Wall Street Journal profile, accused unnamed multi-stage firms of harvesting fees while returns languish. Her argument: funds raising $15 billion or more per cycle prop up their own companies with money and false PR for years, even when losing, because the more they raise and spend, the more fees they make. She calls it the fat startup strategy, a rerun of 2021's zero interest rate excess. A16z pushed back, with growth lead David George arguing founders actively choose megafunds, and head of global partnerships Jen Kha taking the post as a slight. Guo's reply, when asked who she meant: anyone who did not invest in Rippling, a category that includes both General Catalyst and a16z. (",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": "Newcomer",
+                  "url": "https://www.newcomer.co/",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": ")",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "runs": [
+                {
+                  "text": "Culture & the Internet",
+                  "url": "",
+                  "bold": true,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "runs": [
+                {
+                  "text": "Kai Cenat just became a TV star without leaving Twitch.",
+                  "url": "",
+                  "bold": true,
+                  "italic": false
+                },
+                {
+                  "text": " On Tuesday, Twitch's biggest streamer signed an exclusive deal with Amazon, Twitch's parent company, that could be the most lucrative deal for a streamer in history. It covers streaming plus basically every slice of entertainment he could touch, from movies to sports, and his streams will be syndicated on Amazon Prime Video. Wondery will handle sponsorships and ads, and MGM will produce any movies or TV he is in. The biggest change is exclusivity: he will only be live on Twitch and Prime Video, with other platforms waiting a week for hyped events like next year's third season of Streamer University. If it works, Garbage Day asks, what even is Twitch anymore: Amazon's social video channel, or just a fast channel for Amazon? (",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": "Garbage Day",
+                  "url": "https://www.garbageday.email/",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": ")",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "runs": [
+                {
+                  "text": "The forever-45 face is real, and it is getting younger.",
+                  "url": "",
+                  "bold": true,
+                  "italic": false
+                },
+                {
+                  "text": " A New York City plastic surgeon told The Atlantic that 10 years ago, people in their 40s and younger made up only 5 percent of his facelift practice. Now they make up 20 percent. The shift is showing up in the numbers: eyelid surgery among 26 to 35 year olds rose 34 percent year over year, and facial fat grafting in that age group more than doubled, up 111 percent. Feed Me's Emily Sundberg writes that this used to be something she witnessed as the 6 train crept uptown, but now her peers openly share detailed breakdowns of their blephs, and 30-somethings trade doctor names and procedure notes like restaurant tips. (",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": "Feed Me",
+                  "url": "https://www.readfeedme.com/",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": ")",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "runs": [
+                {
+                  "text": "Scott Galloway graded a decade of predictions, and the markets graded him.",
+                  "url": "",
+                  "bold": true,
+                  "italic": false
+                },
+                {
+                  "text": " Galloway has made predictions for 10 years, 132 calls in all, and this year he graded the grader. In November, a listener matched 37 of his predictions and 18 of Ed Elson's to prediction market contracts from 2024 to 2026, then asked what $100 on each would have returned. Ed's calls were up $595. Galloway's were down $16 on $3,700 wagered. His own lesson: bet on Ed, and markets keep score. His favorite example of a call that came true slowly is WeWork: in 2017 he predicted it would lose 75 percent of its value, looked wrong a year later, and was vindicated when the company filed for bankruptcy six years after the call. Gradually and then suddenly, as Hemingway put it. (",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": "Prof G Media",
+                  "url": "https://profgmedia.substack.com/",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": ")",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "runs": [
+                {
+                  "text": "Quick Hits & Curiosities",
+                  "url": "",
+                  "bold": true,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "bulleted_list_item",
+              "runs": [
+                {
+                  "text": "Amanda Thomas makes clothes for puppets, and it can take her two weeks to construct a single garment. She stitched the buttonholes on Geppetto's coat in Guillermo del Toro's Pinocchio with a magnifying glass, and she based Fantastic Mr. Fox's corduroy suit on Wes Anderson's own, which he FedExed her. Her latest job: four tiny outfits in a week for a Rimowa stop-motion ad, including a knit jumper cut from wool socks and jeans tailored low-rise on request. (",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": "Emilia Petrarca",
+                  "url": "https://emiliapetrarca.substack.com/",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": ")",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "bulleted_list_item",
+              "runs": [
+                {
+                  "text": "Affiliate shopping platform ShopMy is hosting its first physical retail pop-up this weekend at Annie Leibovitz's former studio in Chelsea, with $40 entry and brands like Flamingo Estate, Sofie Pavitt, and Comme Si. (",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": "Feed Me",
+                  "url": "https://www.readfeedme.com/",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": ")",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "bulleted_list_item",
+              "runs": [
+                {
+                  "text": "Thomas Meaney is leaving as editor of Granta after just three and a half years to focus on his own writing. (",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": "Feed Me",
+                  "url": "https://www.readfeedme.com/",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": ")",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "bulleted_list_item",
+              "runs": [
+                {
+                  "text": "In 1975, a woman named Peggy rescued two turtles from becoming soup at Citarella. They still live with her, and she still lives in the same apartment. (",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": "Feed Me",
+                  "url": "https://www.readfeedme.com/",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": ")",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "bulleted_list_item",
+              "runs": [
+                {
+                  "text": "The water in the pools, hammams, and showers at Bathhouse is warmed by Bitcoin mining computers. And the daughter of Nicolai Tangen, who manages Norway's $2.3 trillion sovereign wealth fund, runs the cocktail bar KABIN on Spring Street. (",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": "Feed Me",
+                  "url": "https://www.readfeedme.com/",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": ")",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "bulleted_list_item",
+              "runs": [
+                {
+                  "text": "Meta is plugging its Muse AI agent into seven more workplace tools, including Adobe and HubSpot, on top of the 15 it launched with in September, as it hunts for ways to monetize the agent beyond subscriptions. (",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": "Semafor",
+                  "url": "https://www.semafor.com/",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": ")",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "bulleted_list_item",
+              "runs": [
+                {
+                  "text": "Also in Rich People Shit's rolodex this week: the Peltzes' litigious rescue dog, Goyard overtakes Hermes, Biden rides Amtrak, and a Brooklyn parenting club costs $11,000. (",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": "Rich People Shit",
+                  "url": "https://www.readrps.com/p/inside-maison-estelles-ambitious",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": ")",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "bulleted_list_item",
+              "runs": [
+                {
+                  "text": "Young women are reclaiming the word weird, but now self-proclaimed weird girls are accusing each other of not being really, truly, spiritually weird, a discourse about performative weirdness playing out across TikTok wishlists and watchlists. (",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": "After School",
+                  "url": "https://afterschool.substack.com/p/weird-girls-and-rich-kids",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": ")",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "bulleted_list_item",
+              "runs": [
+                {
+                  "text": "SK Group chairman Chey Tae-won sat down with Bank of Korea Governor Hyun Song Shin to talk about the AI era, and his message was simple: memory demand will stay robust. (",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": "Fireside Alpha",
+                  "url": "https://firesidealpha.substack.com/p/sk-hynixs-chey-tae-won-memory-demand",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": ")",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                }
+              ]
+            }
+          ],
+          "links": [
+            {
+              "title": "$3 trillion",
+              "url": "https://www.wired.com/"
+            },
+            {
+              "title": "Rich People Shit",
+              "url": "https://www.readrps.com/p/inside-maison-estelles-ambitious"
+            },
+            {
+              "title": "After School",
+              "url": "https://afterschool.substack.com/p/weird-girls-and-rich-kids"
+            },
+            {
+              "title": "Feed Me",
+              "url": "https://www.readfeedme.com/"
+            },
+            {
+              "title": "404 Media",
+              "url": "https://www.404media.co/"
+            },
+            {
+              "title": "The Racket",
+              "url": "https://www.theracket.news/"
+            },
+            {
+              "title": "Semafor",
+              "url": "https://www.semafor.com/"
+            },
+            {
+              "title": "Pirate Wires",
+              "url": "https://piratewires.substack.com/p/what-is-amca-fundraise-960-million"
+            },
+            {
+              "title": "Newcomer",
+              "url": "https://www.newcomer.co/"
+            },
+            {
+              "title": "Garbage Day",
+              "url": "https://www.garbageday.email/"
+            },
+            {
+              "title": "Prof G Media",
+              "url": "https://profgmedia.substack.com/"
+            },
+            {
+              "title": "Emilia Petrarca",
+              "url": "https://emiliapetrarca.substack.com/"
+            },
+            {
+              "title": "Fireside Alpha",
+              "url": "https://firesidealpha.substack.com/p/sk-hynixs-chey-tae-won-memory-demand"
+            }
+          ]
+        },
         "full": {
-          "body": "Friday, December 11, 2026 - Morning Edition\n\nToday's Numbers\n\n• 49%: of parents bought an AI toy for their child last holiday season or were considering it, according to a Common Sense Media survey cited by After Babel. The catch is that the toys talk back with a chatbot inside, and an NBC News investigation found one marketed to kids as young as 3 describing gang rape.\n\n• 81%: of Australian kids ages 10 to 15 used a restricted social platform in the past four weeks, six months after the country's under-16 ban took effect. Before the ban it was 83.9 percent, so the share barely moved.\n\n• 1,000: weeks Pink Floyd's The Dark Side of the Moon has now spent on the Billboard 200, the most of any album ever. It passed Johnny Mathis' record back in 1983, when it was merely 491 weeks in.\n\n• 94%: the market-implied chance that Ohio State phenom Jeremiah Smith wins the Heisman tonight, per Robinhood's event contracts.\n\n• Less than half: of new car models sold in the 2025 model year include a spare tire, down from three quarters of new models in 2010.\n\nQuotes of the Day\n\n• \"There are days in this job where you get sick to your stomach\" (Rep. Pat Fallon, Republican, after Nvidia CEO Jensen Huang's closed-door classified testimony to the House Intelligence Committee)\n\n• \"Sometimes, my younger friends play me stuff like that and I just feel myself becoming Unc\" (Brand0, a 25-year-old producer, coining \"The Unc-enning\" at a holiday party)\n\n• \"We're in love! And we Do It all the time\" (a reader following up with advice columnist Haley Nahman, two years after writing in about her boyfriend's performance anxiety)\n\nAI & The Machines\n\nCalifornia wants state evaluators inside the AI labs. California Democrats just proposed sending state-assigned evaluators into large AI labs, with power to halt research and cap compute. The bills, AB 1 and SB 27, would let the state stop releases it deems dangerous enough. Pirate Wires reads it as the opening move of a broader anti-AI regulatory wave, and notes the irony: Anthropic CEO Dario Amodei said his company was \"very glad to see these efforts,\" which the newsletter frames as a bet that Anthropic is the one lab that can survive the bootheel. (Pirate Wires)\n\nAI found a crack in the encryption that guards your bank account. Anthropic and OpenAI have found weaknesses in elliptic curve cryptography, the math that keeps banking transactions and a lot of private communication secure. The NSA called it \"a significant threat to cryptographic systems\" and asked the companies to keep the research restricted to a small team coordinating with the agency. Cracking it would still cost hundreds of millions to billions of dollars, but the fact that it is possible at all has companies scrambling to move to newer encryption. (Platformer)\n\nMoney & Power\n\nSpaceX finally has a rival with real money behind it. Relativity Space, written off as recently as 2025, is back with a second launch pad, a second factory, and a deal to launch Amazon's Leo satellite constellation. Former Google CEO Eric Schmidt poured in hundreds of millions to right the ship. Amazon ordered 28 launches, with 70 or more available, and it is the largest commercial customer in the launch business. SpaceX is still expected to finish the year with a little more than 140 launches, but a credible, well-funded alternative matters because NASA and the Pentagon are SpaceX's biggest customers, and politics may soon favor spreading the work around. (Ars Technica)\n\nThe Abundance crowd is celebrating with oil and gas beer koozies. The Abundance Conference is in full swing in DC, celebrating the passage of BAAJA, the largest rollback of environmental laws in US history. The swag, per The Lever: beer koozies that say \"oil,\" \"natural gas\" and \"nuclear energy,\" foam squishies shaped like gas pumps, and plushies of nuclear energy. The guest list mixes AI billionaires, Koch-network climate shops, industry lobbyists, and a host of Democrats who backed the bill, including New York Gov. Kathy Hochul. Meanwhile the EPA sent the White House its final plan to kill off the Greenhouse Gas Reporting Program on December 4, one day after BAAJA was signed. (Hill Heat)\n\nThe Culture\n\nWelcome to the regret economy. We built a leisure market that runs on remorse, and Derek Thompson has the numbers to prove it. In a new poll, 36 percent of Americans under 30 say they wish they had spent a lot or all of their free time differently, nearly three times the share of seniors. The least regretted activities are ancient ones like reading, music, and sports. The most regretted are Instagram, TikTok, Facebook, and online gambling, all creatures of the 21st century. Thompson's math: if about a third of Meta's $200 billion in revenue comes from time people wish they had spent elsewhere, roughly $60 billion of the business is commercialized regret. (Derek Thompson)\n\nBlaming women for everything, now with footnotes. Pundit Helen Andrews has a grand theory of wokeness: it is just women, a process she calls \"The Great Feminization.\" Jerusalem Demsas takes it seriously and literally, and it does not survive contact with the facts. Andrews claims the first woman to lead US troops into combat did so in \"the invasion of El Salvador in December 1989,\" but it was Panama, and the US never invaded El Salvador. She claims women cannot respect due process, yet France, where judges and prosecutors are picked by competitive exam and are now 72 percent female, scores higher on due process than the US. And Latvia, where judges were 80 percent female in 2025, scores higher still. (The Argument)\n\nQuick Hits & Curiosities\n\n• The War Thunder forums are closing at the end of the month and will be deleted entirely in February, ending a years-long run of players leaking classified military manuals to win internet arguments about vehicle specs. (Numlock)\n\n• The federal government just banned hemp-based THC drinks and gummies, a death blow to the multibillion-dollar industry, per WIRED. (WIRED)\n\n• GTA VI won Game of the Year, because of course it did. (WIRED)\n\n• TIME named Anthropic CEO Dario Amodei its Person of the Year. (Status)\n\n• Nscale paused construction on a major West Virginia data center after an Nvidia-related cash crunch. (Bloomberg)\n\nFriday, December 11, 2026 - Midday Edition\n\nToday's Numbers\n\n• $30 billion: the annual quantum computing revenue IBM now says it will reach by 2036, the first time the company has put a number on the business. A US government warning that AI machines could break today's encryption sooner than expected has sped up the move to post-quantum encryption, and big banks are leading the switch.\n\n• $16 billion: the deal KKR joined with Blackstone and Brookfield to buy a 49% stake in Kuwait's oil pipeline network, part of a run of Gulf deals that flips the old Wall Street dynamic on its head.\n\n• 42% to 72%: a restaurant guest's likelihood of coming back rises from 42% after the first visit to 72% after the third, per a Founder Fridays breakdown of a playbook built on free food and handwritten offers.\n\n• 24 months: the federal prison sentence for Dana Williamson, Gavin Newsom's former chief of staff, who pleaded guilty to a fraud scheme that diverted $225,000 from a dormant campaign account and claimed $1.7 million in bogus business deductions.\n\n• 10%: the top 10% of venture funds are returning heaps more capital than everyone else, new Carta data shows, while the rest of the industry keeps raising and spending.\n\nQuotes of the Day\n\n• \"I watched it on a plane, mouth agape.\" (Maiya Blaney, singer-songwriter, on Sirat, her favorite film of the year)\n\n• \"Making a prediction forces you to decide what you actually think about something.\" (Mia Silverio, head of research at Prof G Media, on the value of the annual predictions exercise)\n\n• \"If you don't do anything to mark the occasion, it's just another day.\" (Alexis deBoschnek's mother, on why Christmas traditions matter)\n\nMoney & Power\n\nSarah Guo called out the megafunds, and venture Twitter picked sides. Early stage investor Sarah Guo, fresh off a big win with Instinct and a glowing Wall Street Journal profile, accused multi-stage firms raising $15 billion or more per fund of propping up their own companies with money and false PR while harvesting fees. She called it the \"fat startup\" strategy, and said the feedback loop can be fudged for a decade. A16z's David George defended the model, saying founders actively choose big funds, while others argued that catering only to founder preference still harms the wider ecosystem. (Newcomer)\n\nThe Gulf stopped being Wall Street's ATM. For the first time, KKR is putting more money into deals in the Gulf than it raises from the region's sovereign wealth funds. In June it partnered with the Kuwait Investment Authority on a $10 billion AI infrastructure venture, and a month later it joined a $16 billion deal for a stake in Kuwait's oil pipeline network. Gulf states spent decades writing checks to Wall Street firms and getting little back home. Now they drive harder bargains and demand investments that build their own economies, and even at a moment of geopolitical weakness they are getting what they ask for. (Semafor)\n\nCorporate America goes under oath. Democrats took power promising to go after corporate executives, and they are not wasting time. Senators plan to call big health insurer CEOs to testify about skyrocketing care denials and prior authorizations, and the incoming chair of the Senate investigations subcommittee floated subpoenas for prediction market CEOs. Nvidia CEO Jensen Huang's third congressional appearance showed a Congress with renewed teeth after two years as a thin foil for the White House. (Semafor)\n\nAI & The Machines\n\nWashington is governing AI with a blunt instrument. Semafor's take: tech policy calls for surgical precision, and Washington keeps reaching for a hammer. A new bill would force Hugging Face to collect IDs from anyone downloading open-weight models from adversarial countries, even though the people misusing those models mostly are not in the US and anyone here can copy software freely. Replit's Amjad Masad printed an open-weight model on a T-shirt to make the point. Meanwhile Sen. Elizabeth Warren said export controls should slow the AI race down, which Semafor notes would also slow the US down while China builds its own chips. (Semafor)\n\nNvidia promised to play nice, in writing. Jensen Huang told lawmakers Nvidia will limit sales of its most advanced Vera Rubin chips in coordination with the US government. The company also vowed to track every chip that travels overseas, keep ownership of its processors, and make non-US cloud providers disclose who their customers are. The pledge is part of a wider effort to stop chip smuggling to China, and it was Huang's most conciliatory statement yet after a marathon of Capitol Hill grillings. Next up: Commerce Secretary Howard Lutnick gets hauled in to testify about what he knew. (Semafor)\n\nMeta wants small businesses to live inside Muse. Meta announced that Muse can now plug into seven more workplace tools including Adobe and HubSpot, on top of the 15 it launched with in September. The pitch is an AI agent that handles a small business owner's daily operations. Subscriptions are the only way Meta makes money on Muse so far, and merchant fees and in-chat ads are on the table. Semafor is skeptical: Meta tried business software before with Workplace and it flopped, large companies will block their systems from connecting, and the revenue is likely to be tiny next to the consumer ad business. (Semafor)\n\nThe Culture\n\nThe most addictive app ever, launched at the worst possible time. Perfect, an AI shopping app that is basically QVC for the TikTok era, launched with a video of a user mindlessly scrolling. The pile-on was instant. Its founder raised a $70 million seed round from Index, Sequoia, and OpenAI, then a post calling it \"the most addictive app ever\" made things worse. Commentator Will Manidis wrote that tech's unwillingness to police its worst actors has wrecked the industry's reputation, and the launch became a case study in Silicon Valley tone-deafness. (Newcomer)\n\nPioneer Works booked a Palantir party and the art world revolted. The Red Hook arts center hosted Palantir's holiday party earlier this month, and the blowback has been huge. Employees resigned, artists pulled their work, and the Press Play festival scheduled for Saturday is boycotting the space and moving elsewhere. Cofounder Dustin Yellin gave a bewildering Washington Post interview claiming he had no idea how Palantir got booked. Some online pointed out that Pioneer Works board members are invested in the defense space, which might explain how it happened in the first place. (InsideHook)\n\nCloudflare protected its weirdest innovator and got Workers out of it. When Dane Knecht's appetite for new projects started alienating engineers and pulling resources from the roadmap, CEO Matthew Prince gave him a separate team in Austin with permission to take long-term bets. The lab was supposed to fail 90 percent of the time. Instead, more than half its ideas became major products, including Workers, 1.1.1.1, and Zero Trust. After two major outages, Knecht led a four-month pause in feature work to fix reliability, and the hands-on problem solver had to learn to coordinate hundreds of engineers instead. (Founder Fridays)\n\nQuick Hits & Curiosities\n\n• Kodak is resuming microfilm production and Fujifilm is boosting magnetic tape output, as companies look for offline storage to guard against cyberattacks and shifting file formats. (Semafor)\n\n• The New York Times bought Letterboxd, and InsideHook asks the obvious question: is the film diary app about to be paywalled? (InsideHook)\n\n• Nearly a third of 200 companies surveyed have reported an AI-related problem in the past year, and nobody agrees on who owns the risk when an AI agent goes rogue. (Semafor)\n\n• Trump signed an order creating a \"National Compact to Defeat Violent Crime\" and said he will extend the China trade truce before meeting Xi in Miami on Monday. (NLDR Media)\n\n• DHS ended Temporary Protected Status for Lebanon, effective February 12, 2027, saying the conflict there has eased. (NLDR Media)\n\n• This weekend in New York: Fran Lebowitz has a residency at Town Hall, Marina Abramovic's Balkan Erotic Epic is at the Armory, and Virgil Abloh: The Codes is open at the Shed. (What's Up in NY)\n\n• Deez Links threw a holiday party for freelance media workers, with margaritas named \"The 1099,\" \"Net 30,\" and \"S-Corp.\" (Deez Links)",
+          "body": "Friday, December 11, 2026 - Morning Edition\n\nToday's Numbers\n\n• 49%: of parents bought an AI toy for their child last holiday season or were considering it, according to a Common Sense Media survey cited by After Babel. The catch is that the toys talk back with a chatbot inside, and an NBC News investigation found one marketed to kids as young as 3 describing gang rape.\n\n• 81%: of Australian kids ages 10 to 15 used a restricted social platform in the past four weeks, six months after the country's under-16 ban took effect. Before the ban it was 83.9 percent, so the share barely moved.\n\n• 1,000: weeks Pink Floyd's The Dark Side of the Moon has now spent on the Billboard 200, the most of any album ever. It passed Johnny Mathis' record back in 1983, when it was merely 491 weeks in.\n\n• 94%: the market-implied chance that Ohio State phenom Jeremiah Smith wins the Heisman tonight, per Robinhood's event contracts.\n\n• Less than half: of new car models sold in the 2025 model year include a spare tire, down from three quarters of new models in 2010.\n\nQuotes of the Day\n\n• \"There are days in this job where you get sick to your stomach\" (Rep. Pat Fallon, Republican, after Nvidia CEO Jensen Huang's closed-door classified testimony to the House Intelligence Committee)\n\n• \"Sometimes, my younger friends play me stuff like that and I just feel myself becoming Unc\" (Brand0, a 25-year-old producer, coining \"The Unc-enning\" at a holiday party)\n\n• \"We're in love! And we Do It all the time\" (a reader following up with advice columnist Haley Nahman, two years after writing in about her boyfriend's performance anxiety)\n\nAI & The Machines\n\nCalifornia wants state evaluators inside the AI labs. California Democrats just proposed sending state-assigned evaluators into large AI labs, with power to halt research and cap compute. The bills, AB 1 and SB 27, would let the state stop releases it deems dangerous enough. Pirate Wires reads it as the opening move of a broader anti-AI regulatory wave, and notes the irony: Anthropic CEO Dario Amodei said his company was \"very glad to see these efforts,\" which the newsletter frames as a bet that Anthropic is the one lab that can survive the bootheel. (Pirate Wires)\n\nAI found a crack in the encryption that guards your bank account. Anthropic and OpenAI have found weaknesses in elliptic curve cryptography, the math that keeps banking transactions and a lot of private communication secure. The NSA called it \"a significant threat to cryptographic systems\" and asked the companies to keep the research restricted to a small team coordinating with the agency. Cracking it would still cost hundreds of millions to billions of dollars, but the fact that it is possible at all has companies scrambling to move to newer encryption. (Platformer)\n\nMoney & Power\n\nSpaceX finally has a rival with real money behind it. Relativity Space, written off as recently as 2025, is back with a second launch pad, a second factory, and a deal to launch Amazon's Leo satellite constellation. Former Google CEO Eric Schmidt poured in hundreds of millions to right the ship. Amazon ordered 28 launches, with 70 or more available, and it is the largest commercial customer in the launch business. SpaceX is still expected to finish the year with a little more than 140 launches, but a credible, well-funded alternative matters because NASA and the Pentagon are SpaceX's biggest customers, and politics may soon favor spreading the work around. (Ars Technica)\n\nThe Abundance crowd is celebrating with oil and gas beer koozies. The Abundance Conference is in full swing in DC, celebrating the passage of BAAJA, the largest rollback of environmental laws in US history. The swag, per The Lever: beer koozies that say \"oil,\" \"natural gas\" and \"nuclear energy,\" foam squishies shaped like gas pumps, and plushies of nuclear energy. The guest list mixes AI billionaires, Koch-network climate shops, industry lobbyists, and a host of Democrats who backed the bill, including New York Gov. Kathy Hochul. Meanwhile the EPA sent the White House its final plan to kill off the Greenhouse Gas Reporting Program on December 4, one day after BAAJA was signed. (Hill Heat)\n\nThe Culture\n\nWelcome to the regret economy. We built a leisure market that runs on remorse, and Derek Thompson has the numbers to prove it. In a new poll, 36 percent of Americans under 30 say they wish they had spent a lot or all of their free time differently, nearly three times the share of seniors. The least regretted activities are ancient ones like reading, music, and sports. The most regretted are Instagram, TikTok, Facebook, and online gambling, all creatures of the 21st century. Thompson's math: if about a third of Meta's $200 billion in revenue comes from time people wish they had spent elsewhere, roughly $60 billion of the business is commercialized regret. (Derek Thompson)\n\nBlaming women for everything, now with footnotes. Pundit Helen Andrews has a grand theory of wokeness: it is just women, a process she calls \"The Great Feminization.\" Jerusalem Demsas takes it seriously and literally, and it does not survive contact with the facts. Andrews claims the first woman to lead US troops into combat did so in \"the invasion of El Salvador in December 1989,\" but it was Panama, and the US never invaded El Salvador. She claims women cannot respect due process, yet France, where judges and prosecutors are picked by competitive exam and are now 72 percent female, scores higher on due process than the US. And Latvia, where judges were 80 percent female in 2025, scores higher still. (The Argument)\n\nQuick Hits & Curiosities\n\n• The War Thunder forums are closing at the end of the month and will be deleted entirely in February, ending a years-long run of players leaking classified military manuals to win internet arguments about vehicle specs. (Numlock)\n\n• The federal government just banned hemp-based THC drinks and gummies, a death blow to the multibillion-dollar industry, per WIRED. (WIRED)\n\n• GTA VI won Game of the Year, because of course it did. (WIRED)\n\n• TIME named Anthropic CEO Dario Amodei its Person of the Year. (Status)\n\n• Nscale paused construction on a major West Virginia data center after an Nvidia-related cash crunch. (Bloomberg)\n\nFriday, December 11, 2026 - Midday Edition\n\nToday's Numbers\n\n• $30 billion: the annual quantum computing revenue IBM now says it will reach by 2036, the first time the company has put a number on the business. A US government warning that AI machines could break today's encryption sooner than expected has sped up the move to post-quantum encryption, and big banks are leading the switch.\n\n• $16 billion: the deal KKR joined with Blackstone and Brookfield to buy a 49% stake in Kuwait's oil pipeline network, part of a run of Gulf deals that flips the old Wall Street dynamic on its head.\n\n• 42% to 72%: a restaurant guest's likelihood of coming back rises from 42% after the first visit to 72% after the third, per a Founder Fridays breakdown of a playbook built on free food and handwritten offers.\n\n• 24 months: the federal prison sentence for Dana Williamson, Gavin Newsom's former chief of staff, who pleaded guilty to a fraud scheme that diverted $225,000 from a dormant campaign account and claimed $1.7 million in bogus business deductions.\n\n• 10%: the top 10% of venture funds are returning heaps more capital than everyone else, new Carta data shows, while the rest of the industry keeps raising and spending.\n\nQuotes of the Day\n\n• \"I watched it on a plane, mouth agape.\" (Maiya Blaney, singer-songwriter, on Sirat, her favorite film of the year)\n\n• \"Making a prediction forces you to decide what you actually think about something.\" (Mia Silverio, head of research at Prof G Media, on the value of the annual predictions exercise)\n\n• \"If you don't do anything to mark the occasion, it's just another day.\" (Alexis deBoschnek's mother, on why Christmas traditions matter)\n\nMoney & Power\n\nSarah Guo called out the megafunds, and venture Twitter picked sides. Early stage investor Sarah Guo, fresh off a big win with Instinct and a glowing Wall Street Journal profile, accused multi-stage firms raising $15 billion or more per fund of propping up their own companies with money and false PR while harvesting fees. She called it the \"fat startup\" strategy, and said the feedback loop can be fudged for a decade. A16z's David George defended the model, saying founders actively choose big funds, while others argued that catering only to founder preference still harms the wider ecosystem. (Newcomer)\n\nThe Gulf stopped being Wall Street's ATM. For the first time, KKR is putting more money into deals in the Gulf than it raises from the region's sovereign wealth funds. In June it partnered with the Kuwait Investment Authority on a $10 billion AI infrastructure venture, and a month later it joined a $16 billion deal for a stake in Kuwait's oil pipeline network. Gulf states spent decades writing checks to Wall Street firms and getting little back home. Now they drive harder bargains and demand investments that build their own economies, and even at a moment of geopolitical weakness they are getting what they ask for. (Semafor)\n\nCorporate America goes under oath. Democrats took power promising to go after corporate executives, and they are not wasting time. Senators plan to call big health insurer CEOs to testify about skyrocketing care denials and prior authorizations, and the incoming chair of the Senate investigations subcommittee floated subpoenas for prediction market CEOs. Nvidia CEO Jensen Huang's third congressional appearance showed a Congress with renewed teeth after two years as a thin foil for the White House. (Semafor)\n\nAI & The Machines\n\nWashington is governing AI with a blunt instrument. Semafor's take: tech policy calls for surgical precision, and Washington keeps reaching for a hammer. A new bill would force Hugging Face to collect IDs from anyone downloading open-weight models from adversarial countries, even though the people misusing those models mostly are not in the US and anyone here can copy software freely. Replit's Amjad Masad printed an open-weight model on a T-shirt to make the point. Meanwhile Sen. Elizabeth Warren said export controls should slow the AI race down, which Semafor notes would also slow the US down while China builds its own chips. (Semafor)\n\nNvidia promised to play nice, in writing. Jensen Huang told lawmakers Nvidia will limit sales of its most advanced Vera Rubin chips in coordination with the US government. The company also vowed to track every chip that travels overseas, keep ownership of its processors, and make non-US cloud providers disclose who their customers are. The pledge is part of a wider effort to stop chip smuggling to China, and it was Huang's most conciliatory statement yet after a marathon of Capitol Hill grillings. Next up: Commerce Secretary Howard Lutnick gets hauled in to testify about what he knew. (Semafor)\n\nMeta wants small businesses to live inside Muse. Meta announced that Muse can now plug into seven more workplace tools including Adobe and HubSpot, on top of the 15 it launched with in September. The pitch is an AI agent that handles a small business owner's daily operations. Subscriptions are the only way Meta makes money on Muse so far, and merchant fees and in-chat ads are on the table. Semafor is skeptical: Meta tried business software before with Workplace and it flopped, large companies will block their systems from connecting, and the revenue is likely to be tiny next to the consumer ad business. (Semafor)\n\nThe Culture\n\nThe most addictive app ever, launched at the worst possible time. Perfect, an AI shopping app that is basically QVC for the TikTok era, launched with a video of a user mindlessly scrolling. The pile-on was instant. Its founder raised a $70 million seed round from Index, Sequoia, and OpenAI, then a post calling it \"the most addictive app ever\" made things worse. Commentator Will Manidis wrote that tech's unwillingness to police its worst actors has wrecked the industry's reputation, and the launch became a case study in Silicon Valley tone-deafness. (Newcomer)\n\nPioneer Works booked a Palantir party and the art world revolted. The Red Hook arts center hosted Palantir's holiday party earlier this month, and the blowback has been huge. Employees resigned, artists pulled their work, and the Press Play festival scheduled for Saturday is boycotting the space and moving elsewhere. Cofounder Dustin Yellin gave a bewildering Washington Post interview claiming he had no idea how Palantir got booked. Some online pointed out that Pioneer Works board members are invested in the defense space, which might explain how it happened in the first place. (InsideHook)\n\nCloudflare protected its weirdest innovator and got Workers out of it. When Dane Knecht's appetite for new projects started alienating engineers and pulling resources from the roadmap, CEO Matthew Prince gave him a separate team in Austin with permission to take long-term bets. The lab was supposed to fail 90 percent of the time. Instead, more than half its ideas became major products, including Workers, 1.1.1.1, and Zero Trust. After two major outages, Knecht led a four-month pause in feature work to fix reliability, and the hands-on problem solver had to learn to coordinate hundreds of engineers instead. (Founder Fridays)\n\nQuick Hits & Curiosities\n\n• Kodak is resuming microfilm production and Fujifilm is boosting magnetic tape output, as companies look for offline storage to guard against cyberattacks and shifting file formats. (Semafor)\n\n• The New York Times bought Letterboxd, and InsideHook asks the obvious question: is the film diary app about to be paywalled? (InsideHook)\n\n• Nearly a third of 200 companies surveyed have reported an AI-related problem in the past year, and nobody agrees on who owns the risk when an AI agent goes rogue. (Semafor)\n\n• Trump signed an order creating a \"National Compact to Defeat Violent Crime\" and said he will extend the China trade truce before meeting Xi in Miami on Monday. (NLDR Media)\n\n• DHS ended Temporary Protected Status for Lebanon, effective February 12, 2027, saying the conflict there has eased. (NLDR Media)\n\n• This weekend in New York: Fran Lebowitz has a residency at Town Hall, Marina Abramovic's Balkan Erotic Epic is at the Armory, and Virgil Abloh: The Codes is open at the Shed. (What's Up in NY)\n\n• Deez Links threw a holiday party for freelance media workers, with margaritas named \"The 1099,\" \"Net 30,\" and \"S-Corp.\" (Deez Links)\n\nFriday, December 11, 2026 - Afternoon Edition\n\nToday's Numbers\n\n• $3 trillion: Nvidia's rough market value, and the chipmaker still runs like a big startup with messy and outdated internal processes, according to current and former employees who spoke to WIRED.\n\n• $5.5 million: the private jet tax bill Visa is facing, one of the stranger line items in Rich People Shit's weekly rolodex.\n\n• $2,100: the Balenciaga Le City Bag Mini, the bag of the moment for New York City high school girls, per New York magazine's survey of wealthy mom friends. Also on the list: a $6,630 Cartier LOVE bangle and the $1,999 iPhone Duo.\n\n• 160: the books Booker Prize judges read in a seven month period, per Patricia Lockwood's London Review of Books essay on the grueling gig. She grew a rat-tail for the duration and snipped it off when her duty ended.\n\n• 50 gigawatts: the power generation West Virginia wants to build by 2050 under Governor Morrisey's 50 by 50 plan, roughly tripling the state's current output as data centers move in.\n\nQuotes of the Day\n\n• \"As a matter of policy, does the government want to risk losing? And does the public want to risk the government winning? Neither outcome is appealing.\" (a law expert writing in Lawfare, quoted by Semafor, on the prospect of the US restricting open-weight AI models)\n\n• \"I love the way the Irish speak, not just the accent.\" (Maiya Blaney, singer-songwriter, on Ireland, where she stayed two extra weeks after shooting a music video there)\n\n• \"My Christmas tree is dead. It died. In early December.\" (J Lee, Feed Me's restaurant critic, on losing his tree three weeks before Christmas)\n\nPolitics & Power\n\nNetanyahu is out, and the pressure question starts now. Just after 10:30 pm local time on Thursday, the seventh night of Hanukkah, the Knesset replaced Benjamin Netanyahu with former military chief of staff Gadi Eisenkot, likely ending a run that kept Netanyahu in the prime minister's office for most of the past 17 years. Jonathan M. Katz writes that the change means little on its own: Eisenkot's government will do nothing substantively different unless it is forced to, especially for the roughly 5.5 million Palestinians living under Israeli military rule in Gaza and the West Bank. Democrats in Washington welcomed the news, with Pennsylvania Governor Josh Shapiro calling it a moment of real possibility, while Representative Dan Goldman urged lawmakers to give the new government a little space. Katz thinks both have it backward: now is the moment to increase pressure, not lessen it. (The Racket)\n\nWashington is governing tech with a sledgehammer. Semafor's tech team argues Washington is falling down on tech policy because it keeps reaching for blunt instruments where the problems call for surgical precision. This week, Reps. Josh Gottheimer and John Moolenaar floated a bill requiring companies like Hugging Face to collect the identities of anyone downloading open weight AI models built by companies from adversarial countries, mostly China. The catch is that the people misusing those models for illicit hacking mostly are not in the US, and anyone here can copy open software easily. Senator Elizabeth Warren struck a similar note on export controls, arguing they would slow AI development at home as well as in China. If the race slows and China builds its own chips, Semafor warns, it comes back to bite the US, which lost the ability to build the most advanced chips long ago. (Semafor)\n\nTech & AI\n\nNvidia promises to keep its best chips on a leash. CEO Jensen Huang told a House panel on Thursday that Nvidia will limit sales of its most advanced Vera Rubin chips in coordination with the US government, track chips that travel overseas, keep ownership of its processors, and make non-US cloud providers disclose who their customers are. The pledge came as the company faces expanding investigations in Washington and scrutiny from investors, and it was Huang's most explicit and conciliatory statement since a marathon of Capitol Hill grillings began last week. Next up: Commerce Secretary Howard Lutnick gets hauled before Congress to testify about export controls and what he knew about Nvidia's possible infractions. (Semafor)\n\nA new app lets you direct AI salespeople in real time. The startup Intelligent Media launched Perfect, a product that fuses recommendation algorithms with generative video to create live, interactive shopping streams. A finger flicks past videos that look like a mix of TikTok Live and TV infomercials, except the person hawking the toothpaste is AI generated, and the viewer types what they want them to say next. Until now, generative video was too slow for consumer products, taking minutes to make seconds of video. With Perfect, every frame is generated on the fly and every interaction shapes what comes next. The venture world piled on immediately, with a Will Manidis essay calling out tech and VC leaders for reckless behavior. (404 Media)\n\nYour Apple Watch may be listening, and states are asking questions. At least one state attorney general is looking into Apple's new Watch features, Live Rewind and Siri Recap, which let the Watch constantly listen to people nearby and generate transcripts or AI summaries. The features may run afoul of state laws on consent and recording. In 404 Media's tests last week, the Watch captured conversations in a cafe the tester was not part of, plus parts of a phone call happening in another room. The problem is structural: the features record ambiently by design, which makes it hard to get consent from everyone recorded, legally or ethically. (404 Media)\n\nMoney & Business\n\nThe $3.65 billion startup making engineering hot again. Amca designs and manufactures critical components for commercial aircraft, fighter jets, naval vessels, and other military equipment, and it just raised $960 million at a $3.65 billion valuation. The haul was $660 million in equity led by a16z plus $300 million in debt arranged by JPMorgan and Erebor, Palmer Luckey's bank. Founders Jai Malik and Eli Giovanetti argue American industrial decay goes deeper than offshoring: even the physical objects made here are worse than they used to be, with parts that have not improved in 50 years. Inside Amca's El Segundo headquarters, they think they are piloting the fix. (Pirate Wires)\n\nMaison Estelle is coming for America, and Brookfield is paying for it. The London private members club is planning an ambitious US expansion, starting with a New York club called Saint Estelle, announced to members this week and on Instagram on Friday morning. Rich People Shit reports the group has serious backing: Brookfield Asset Management invested 160 million pounds in March for roughly a 40 percent stake in Estelle Community, implying a 400 million pound valuation, with founders Sharan Pasricha and Eiesha Bharti Pasricha keeping majority control. The final slide of the club's announcement hints at the scope: the best stories rarely end in Manhattan. (Rich People Shit)\n\nA star investor just called out the megafunds, and VC Twitter exploded. Sarah Guo, riding a hot streak after a big win with Instinct and a glowing Wall Street Journal profile, accused unnamed multi-stage firms of harvesting fees while returns languish. Her argument: funds raising $15 billion or more per cycle prop up their own companies with money and false PR for years, even when losing, because the more they raise and spend, the more fees they make. She calls it the fat startup strategy, a rerun of 2021's zero interest rate excess. A16z pushed back, with growth lead David George arguing founders actively choose megafunds, and head of global partnerships Jen Kha taking the post as a slight. Guo's reply, when asked who she meant: anyone who did not invest in Rippling, a category that includes both General Catalyst and a16z. (Newcomer)\n\nCulture & the Internet\n\nKai Cenat just became a TV star without leaving Twitch. On Tuesday, Twitch's biggest streamer signed an exclusive deal with Amazon, Twitch's parent company, that could be the most lucrative deal for a streamer in history. It covers streaming plus basically every slice of entertainment he could touch, from movies to sports, and his streams will be syndicated on Amazon Prime Video. Wondery will handle sponsorships and ads, and MGM will produce any movies or TV he is in. The biggest change is exclusivity: he will only be live on Twitch and Prime Video, with other platforms waiting a week for hyped events like next year's third season of Streamer University. If it works, Garbage Day asks, what even is Twitch anymore: Amazon's social video channel, or just a fast channel for Amazon? (Garbage Day)\n\nThe forever-45 face is real, and it is getting younger. A New York City plastic surgeon told The Atlantic that 10 years ago, people in their 40s and younger made up only 5 percent of his facelift practice. Now they make up 20 percent. The shift is showing up in the numbers: eyelid surgery among 26 to 35 year olds rose 34 percent year over year, and facial fat grafting in that age group more than doubled, up 111 percent. Feed Me's Emily Sundberg writes that this used to be something she witnessed as the 6 train crept uptown, but now her peers openly share detailed breakdowns of their blephs, and 30-somethings trade doctor names and procedure notes like restaurant tips. (Feed Me)\n\nScott Galloway graded a decade of predictions, and the markets graded him. Galloway has made predictions for 10 years, 132 calls in all, and this year he graded the grader. In November, a listener matched 37 of his predictions and 18 of Ed Elson's to prediction market contracts from 2024 to 2026, then asked what $100 on each would have returned. Ed's calls were up $595. Galloway's were down $16 on $3,700 wagered. His own lesson: bet on Ed, and markets keep score. His favorite example of a call that came true slowly is WeWork: in 2017 he predicted it would lose 75 percent of its value, looked wrong a year later, and was vindicated when the company filed for bankruptcy six years after the call. Gradually and then suddenly, as Hemingway put it. (Prof G Media)\n\nQuick Hits & Curiosities\n\n• Amanda Thomas makes clothes for puppets, and it can take her two weeks to construct a single garment. She stitched the buttonholes on Geppetto's coat in Guillermo del Toro's Pinocchio with a magnifying glass, and she based Fantastic Mr. Fox's corduroy suit on Wes Anderson's own, which he FedExed her. Her latest job: four tiny outfits in a week for a Rimowa stop-motion ad, including a knit jumper cut from wool socks and jeans tailored low-rise on request. (Emilia Petrarca)\n\n• Affiliate shopping platform ShopMy is hosting its first physical retail pop-up this weekend at Annie Leibovitz's former studio in Chelsea, with $40 entry and brands like Flamingo Estate, Sofie Pavitt, and Comme Si. (Feed Me)\n\n• Thomas Meaney is leaving as editor of Granta after just three and a half years to focus on his own writing. (Feed Me)\n\n• In 1975, a woman named Peggy rescued two turtles from becoming soup at Citarella. They still live with her, and she still lives in the same apartment. (Feed Me)\n\n• The water in the pools, hammams, and showers at Bathhouse is warmed by Bitcoin mining computers. And the daughter of Nicolai Tangen, who manages Norway's $2.3 trillion sovereign wealth fund, runs the cocktail bar KABIN on Spring Street. (Feed Me)\n\n• Meta is plugging its Muse AI agent into seven more workplace tools, including Adobe and HubSpot, on top of the 15 it launched with in September, as it hunts for ways to monetize the agent beyond subscriptions. (Semafor)\n\n• Also in Rich People Shit's rolodex this week: the Peltzes' litigious rescue dog, Goyard overtakes Hermes, Biden rides Amtrak, and a Brooklyn parenting club costs $11,000. (Rich People Shit)\n\n• Young women are reclaiming the word weird, but now self-proclaimed weird girls are accusing each other of not being really, truly, spiritually weird, a discourse about performative weirdness playing out across TikTok wishlists and watchlists. (After School)\n\n• SK Group chairman Chey Tae-won sat down with Bank of Korea Governor Hyun Song Shin to talk about the AI era, and his message was simple: memory demand will stay robust. (Fireside Alpha)",
           "blocks": [
             {
               "type": "heading_1",
@@ -419873,6 +420775,738 @@
                   "italic": false
                 }
               ]
+            },
+            {
+              "type": "heading_1",
+              "runs": [
+                {
+                  "text": "Friday, December 11, 2026 - Afternoon Edition",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "runs": [
+                {
+                  "text": "Today's Numbers",
+                  "url": "",
+                  "bold": true,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "bulleted_list_item",
+              "runs": [
+                {
+                  "text": "$3 trillion",
+                  "url": "https://www.wired.com/",
+                  "bold": true,
+                  "italic": false
+                },
+                {
+                  "text": ": Nvidia's rough market value, and the chipmaker still runs like a big startup with messy and outdated internal processes, according to current and former employees who spoke to WIRED.",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "bulleted_list_item",
+              "runs": [
+                {
+                  "text": "$5.5 million",
+                  "url": "https://www.readrps.com/p/inside-maison-estelles-ambitious",
+                  "bold": true,
+                  "italic": false
+                },
+                {
+                  "text": ": the private jet tax bill Visa is facing, one of the stranger line items in Rich People Shit's weekly rolodex.",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "bulleted_list_item",
+              "runs": [
+                {
+                  "text": "$2,100",
+                  "url": "https://afterschool.substack.com/p/weird-girls-and-rich-kids",
+                  "bold": true,
+                  "italic": false
+                },
+                {
+                  "text": ": the Balenciaga Le City Bag Mini, the bag of the moment for New York City high school girls, per New York magazine's survey of wealthy mom friends. Also on the list: a $6,630 Cartier LOVE bangle and the $1,999 iPhone Duo.",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "bulleted_list_item",
+              "runs": [
+                {
+                  "text": "160",
+                  "url": "https://www.readfeedme.com/",
+                  "bold": true,
+                  "italic": false
+                },
+                {
+                  "text": ": the books Booker Prize judges read in a seven month period, per Patricia Lockwood's London Review of Books essay on the grueling gig. She grew a rat-tail for the duration and snipped it off when her duty ended.",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "bulleted_list_item",
+              "runs": [
+                {
+                  "text": "50 gigawatts",
+                  "url": "https://www.404media.co/",
+                  "bold": true,
+                  "italic": false
+                },
+                {
+                  "text": ": the power generation West Virginia wants to build by 2050 under Governor Morrisey's 50 by 50 plan, roughly tripling the state's current output as data centers move in.",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "runs": [
+                {
+                  "text": "Quotes of the Day",
+                  "url": "",
+                  "bold": true,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "bulleted_list_item",
+              "runs": [
+                {
+                  "text": "\"As a matter of policy, does the government want to risk losing? And does the public want to risk the government winning? Neither outcome is appealing.\" (a law expert writing in Lawfare, quoted by Semafor, on the prospect of the US restricting open-weight AI models)",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "bulleted_list_item",
+              "runs": [
+                {
+                  "text": "\"I love the way the Irish speak, not just the accent.\" (Maiya Blaney, singer-songwriter, on Ireland, where she stayed two extra weeks after shooting a music video there)",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "bulleted_list_item",
+              "runs": [
+                {
+                  "text": "\"My Christmas tree is dead. It died. In early December.\" (J Lee, Feed Me's restaurant critic, on losing his tree three weeks before Christmas)",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "runs": [
+                {
+                  "text": "Politics & Power",
+                  "url": "",
+                  "bold": true,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "runs": [
+                {
+                  "text": "Netanyahu is out, and the pressure question starts now.",
+                  "url": "",
+                  "bold": true,
+                  "italic": false
+                },
+                {
+                  "text": " Just after 10:30 pm local time on Thursday, the seventh night of Hanukkah, the Knesset replaced Benjamin Netanyahu with former military chief of staff Gadi Eisenkot, likely ending a run that kept Netanyahu in the prime minister's office for most of the past 17 years. Jonathan M. Katz writes that the change means little on its own: Eisenkot's government will do nothing substantively different unless it is forced to, especially for the roughly 5.5 million Palestinians living under Israeli military rule in Gaza and the West Bank. Democrats in Washington welcomed the news, with Pennsylvania Governor Josh Shapiro calling it a moment of real possibility, while Representative Dan Goldman urged lawmakers to give the new government a little space. Katz thinks both have it backward: now is the moment to increase pressure, not lessen it. (",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": "The Racket",
+                  "url": "https://www.theracket.news/",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": ")",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "runs": [
+                {
+                  "text": "Washington is governing tech with a sledgehammer.",
+                  "url": "",
+                  "bold": true,
+                  "italic": false
+                },
+                {
+                  "text": " Semafor's tech team argues Washington is falling down on tech policy because it keeps reaching for blunt instruments where the problems call for surgical precision. This week, Reps. Josh Gottheimer and John Moolenaar floated a bill requiring companies like Hugging Face to collect the identities of anyone downloading open weight AI models built by companies from adversarial countries, mostly China. The catch is that the people misusing those models for illicit hacking mostly are not in the US, and anyone here can copy open software easily. Senator Elizabeth Warren struck a similar note on export controls, arguing they would slow AI development at home as well as in China. If the race slows and China builds its own chips, Semafor warns, it comes back to bite the US, which lost the ability to build the most advanced chips long ago. (",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": "Semafor",
+                  "url": "https://www.semafor.com/",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": ")",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "runs": [
+                {
+                  "text": "Tech & AI",
+                  "url": "",
+                  "bold": true,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "runs": [
+                {
+                  "text": "Nvidia promises to keep its best chips on a leash.",
+                  "url": "",
+                  "bold": true,
+                  "italic": false
+                },
+                {
+                  "text": " CEO Jensen Huang told a House panel on Thursday that Nvidia will limit sales of its most advanced Vera Rubin chips in coordination with the US government, track chips that travel overseas, keep ownership of its processors, and make non-US cloud providers disclose who their customers are. The pledge came as the company faces expanding investigations in Washington and scrutiny from investors, and it was Huang's most explicit and conciliatory statement since a marathon of Capitol Hill grillings began last week. Next up: Commerce Secretary Howard Lutnick gets hauled before Congress to testify about export controls and what he knew about Nvidia's possible infractions. (",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": "Semafor",
+                  "url": "https://www.semafor.com/",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": ")",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "runs": [
+                {
+                  "text": "A new app lets you direct AI salespeople in real time.",
+                  "url": "",
+                  "bold": true,
+                  "italic": false
+                },
+                {
+                  "text": " The startup Intelligent Media launched Perfect, a product that fuses recommendation algorithms with generative video to create live, interactive shopping streams. A finger flicks past videos that look like a mix of TikTok Live and TV infomercials, except the person hawking the toothpaste is AI generated, and the viewer types what they want them to say next. Until now, generative video was too slow for consumer products, taking minutes to make seconds of video. With Perfect, every frame is generated on the fly and every interaction shapes what comes next. The venture world piled on immediately, with a Will Manidis essay calling out tech and VC leaders for reckless behavior. (",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": "404 Media",
+                  "url": "https://www.404media.co/",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": ")",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "runs": [
+                {
+                  "text": "Your Apple Watch may be listening, and states are asking questions.",
+                  "url": "",
+                  "bold": true,
+                  "italic": false
+                },
+                {
+                  "text": " At least one state attorney general is looking into Apple's new Watch features, Live Rewind and Siri Recap, which let the Watch constantly listen to people nearby and generate transcripts or AI summaries. The features may run afoul of state laws on consent and recording. In 404 Media's tests last week, the Watch captured conversations in a cafe the tester was not part of, plus parts of a phone call happening in another room. The problem is structural: the features record ambiently by design, which makes it hard to get consent from everyone recorded, legally or ethically. (",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": "404 Media",
+                  "url": "https://www.404media.co/",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": ")",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "runs": [
+                {
+                  "text": "Money & Business",
+                  "url": "",
+                  "bold": true,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "runs": [
+                {
+                  "text": "The $3.65 billion startup making engineering hot again.",
+                  "url": "",
+                  "bold": true,
+                  "italic": false
+                },
+                {
+                  "text": " Amca designs and manufactures critical components for commercial aircraft, fighter jets, naval vessels, and other military equipment, and it just raised $960 million at a $3.65 billion valuation. The haul was $660 million in equity led by a16z plus $300 million in debt arranged by JPMorgan and Erebor, Palmer Luckey's bank. Founders Jai Malik and Eli Giovanetti argue American industrial decay goes deeper than offshoring: even the physical objects made here are worse than they used to be, with parts that have not improved in 50 years. Inside Amca's El Segundo headquarters, they think they are piloting the fix. (",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": "Pirate Wires",
+                  "url": "https://piratewires.substack.com/p/what-is-amca-fundraise-960-million",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": ")",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "runs": [
+                {
+                  "text": "Maison Estelle is coming for America, and Brookfield is paying for it.",
+                  "url": "",
+                  "bold": true,
+                  "italic": false
+                },
+                {
+                  "text": " The London private members club is planning an ambitious US expansion, starting with a New York club called Saint Estelle, announced to members this week and on Instagram on Friday morning. Rich People Shit reports the group has serious backing: Brookfield Asset Management invested 160 million pounds in March for roughly a 40 percent stake in Estelle Community, implying a 400 million pound valuation, with founders Sharan Pasricha and Eiesha Bharti Pasricha keeping majority control. The final slide of the club's announcement hints at the scope: the best stories rarely end in Manhattan. (",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": "Rich People Shit",
+                  "url": "https://www.readrps.com/p/inside-maison-estelles-ambitious",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": ")",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "runs": [
+                {
+                  "text": "A star investor just called out the megafunds, and VC Twitter exploded.",
+                  "url": "",
+                  "bold": true,
+                  "italic": false
+                },
+                {
+                  "text": " Sarah Guo, riding a hot streak after a big win with Instinct and a glowing Wall Street Journal profile, accused unnamed multi-stage firms of harvesting fees while returns languish. Her argument: funds raising $15 billion or more per cycle prop up their own companies with money and false PR for years, even when losing, because the more they raise and spend, the more fees they make. She calls it the fat startup strategy, a rerun of 2021's zero interest rate excess. A16z pushed back, with growth lead David George arguing founders actively choose megafunds, and head of global partnerships Jen Kha taking the post as a slight. Guo's reply, when asked who she meant: anyone who did not invest in Rippling, a category that includes both General Catalyst and a16z. (",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": "Newcomer",
+                  "url": "https://www.newcomer.co/",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": ")",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "runs": [
+                {
+                  "text": "Culture & the Internet",
+                  "url": "",
+                  "bold": true,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "runs": [
+                {
+                  "text": "Kai Cenat just became a TV star without leaving Twitch.",
+                  "url": "",
+                  "bold": true,
+                  "italic": false
+                },
+                {
+                  "text": " On Tuesday, Twitch's biggest streamer signed an exclusive deal with Amazon, Twitch's parent company, that could be the most lucrative deal for a streamer in history. It covers streaming plus basically every slice of entertainment he could touch, from movies to sports, and his streams will be syndicated on Amazon Prime Video. Wondery will handle sponsorships and ads, and MGM will produce any movies or TV he is in. The biggest change is exclusivity: he will only be live on Twitch and Prime Video, with other platforms waiting a week for hyped events like next year's third season of Streamer University. If it works, Garbage Day asks, what even is Twitch anymore: Amazon's social video channel, or just a fast channel for Amazon? (",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": "Garbage Day",
+                  "url": "https://www.garbageday.email/",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": ")",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "runs": [
+                {
+                  "text": "The forever-45 face is real, and it is getting younger.",
+                  "url": "",
+                  "bold": true,
+                  "italic": false
+                },
+                {
+                  "text": " A New York City plastic surgeon told The Atlantic that 10 years ago, people in their 40s and younger made up only 5 percent of his facelift practice. Now they make up 20 percent. The shift is showing up in the numbers: eyelid surgery among 26 to 35 year olds rose 34 percent year over year, and facial fat grafting in that age group more than doubled, up 111 percent. Feed Me's Emily Sundberg writes that this used to be something she witnessed as the 6 train crept uptown, but now her peers openly share detailed breakdowns of their blephs, and 30-somethings trade doctor names and procedure notes like restaurant tips. (",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": "Feed Me",
+                  "url": "https://www.readfeedme.com/",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": ")",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "runs": [
+                {
+                  "text": "Scott Galloway graded a decade of predictions, and the markets graded him.",
+                  "url": "",
+                  "bold": true,
+                  "italic": false
+                },
+                {
+                  "text": " Galloway has made predictions for 10 years, 132 calls in all, and this year he graded the grader. In November, a listener matched 37 of his predictions and 18 of Ed Elson's to prediction market contracts from 2024 to 2026, then asked what $100 on each would have returned. Ed's calls were up $595. Galloway's were down $16 on $3,700 wagered. His own lesson: bet on Ed, and markets keep score. His favorite example of a call that came true slowly is WeWork: in 2017 he predicted it would lose 75 percent of its value, looked wrong a year later, and was vindicated when the company filed for bankruptcy six years after the call. Gradually and then suddenly, as Hemingway put it. (",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": "Prof G Media",
+                  "url": "https://profgmedia.substack.com/",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": ")",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "runs": [
+                {
+                  "text": "Quick Hits & Curiosities",
+                  "url": "",
+                  "bold": true,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "bulleted_list_item",
+              "runs": [
+                {
+                  "text": "Amanda Thomas makes clothes for puppets, and it can take her two weeks to construct a single garment. She stitched the buttonholes on Geppetto's coat in Guillermo del Toro's Pinocchio with a magnifying glass, and she based Fantastic Mr. Fox's corduroy suit on Wes Anderson's own, which he FedExed her. Her latest job: four tiny outfits in a week for a Rimowa stop-motion ad, including a knit jumper cut from wool socks and jeans tailored low-rise on request. (",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": "Emilia Petrarca",
+                  "url": "https://emiliapetrarca.substack.com/",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": ")",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "bulleted_list_item",
+              "runs": [
+                {
+                  "text": "Affiliate shopping platform ShopMy is hosting its first physical retail pop-up this weekend at Annie Leibovitz's former studio in Chelsea, with $40 entry and brands like Flamingo Estate, Sofie Pavitt, and Comme Si. (",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": "Feed Me",
+                  "url": "https://www.readfeedme.com/",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": ")",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "bulleted_list_item",
+              "runs": [
+                {
+                  "text": "Thomas Meaney is leaving as editor of Granta after just three and a half years to focus on his own writing. (",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": "Feed Me",
+                  "url": "https://www.readfeedme.com/",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": ")",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "bulleted_list_item",
+              "runs": [
+                {
+                  "text": "In 1975, a woman named Peggy rescued two turtles from becoming soup at Citarella. They still live with her, and she still lives in the same apartment. (",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": "Feed Me",
+                  "url": "https://www.readfeedme.com/",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": ")",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "bulleted_list_item",
+              "runs": [
+                {
+                  "text": "The water in the pools, hammams, and showers at Bathhouse is warmed by Bitcoin mining computers. And the daughter of Nicolai Tangen, who manages Norway's $2.3 trillion sovereign wealth fund, runs the cocktail bar KABIN on Spring Street. (",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": "Feed Me",
+                  "url": "https://www.readfeedme.com/",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": ")",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "bulleted_list_item",
+              "runs": [
+                {
+                  "text": "Meta is plugging its Muse AI agent into seven more workplace tools, including Adobe and HubSpot, on top of the 15 it launched with in September, as it hunts for ways to monetize the agent beyond subscriptions. (",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": "Semafor",
+                  "url": "https://www.semafor.com/",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": ")",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "bulleted_list_item",
+              "runs": [
+                {
+                  "text": "Also in Rich People Shit's rolodex this week: the Peltzes' litigious rescue dog, Goyard overtakes Hermes, Biden rides Amtrak, and a Brooklyn parenting club costs $11,000. (",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": "Rich People Shit",
+                  "url": "https://www.readrps.com/p/inside-maison-estelles-ambitious",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": ")",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "bulleted_list_item",
+              "runs": [
+                {
+                  "text": "Young women are reclaiming the word weird, but now self-proclaimed weird girls are accusing each other of not being really, truly, spiritually weird, a discourse about performative weirdness playing out across TikTok wishlists and watchlists. (",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": "After School",
+                  "url": "https://afterschool.substack.com/p/weird-girls-and-rich-kids",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": ")",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "bulleted_list_item",
+              "runs": [
+                {
+                  "text": "SK Group chairman Chey Tae-won sat down with Bank of Korea Governor Hyun Song Shin to talk about the AI era, and his message was simple: memory demand will stay robust. (",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": "Fireside Alpha",
+                  "url": "https://firesidealpha.substack.com/p/sk-hynixs-chey-tae-won-memory-demand",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": ")",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                }
+              ]
             }
           ],
           "links": [
@@ -419979,6 +421613,46 @@
             {
               "title": "Deez Links",
               "url": "https://www.deezlinks.com/"
+            },
+            {
+              "title": "Rich People Shit",
+              "url": "https://www.readrps.com/p/inside-maison-estelles-ambitious"
+            },
+            {
+              "title": "After School",
+              "url": "https://afterschool.substack.com/p/weird-girls-and-rich-kids"
+            },
+            {
+              "title": "Feed Me",
+              "url": "https://www.readfeedme.com/"
+            },
+            {
+              "title": "404 Media",
+              "url": "https://www.404media.co/"
+            },
+            {
+              "title": "The Racket",
+              "url": "https://www.theracket.news/"
+            },
+            {
+              "title": "Pirate Wires",
+              "url": "https://piratewires.substack.com/p/what-is-amca-fundraise-960-million"
+            },
+            {
+              "title": "Garbage Day",
+              "url": "https://www.garbageday.email/"
+            },
+            {
+              "title": "Prof G Media",
+              "url": "https://profgmedia.substack.com/"
+            },
+            {
+              "title": "Emilia Petrarca",
+              "url": "https://emiliapetrarca.substack.com/"
+            },
+            {
+              "title": "Fireside Alpha",
+              "url": "https://firesidealpha.substack.com/p/sk-hynixs-chey-tae-won-memory-demand"
             }
           ]
         }
