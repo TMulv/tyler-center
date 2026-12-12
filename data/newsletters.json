@@ -422643,6 +422643,1346 @@
           "url": "http://coolstuff.nyc/"
         }
       ]
+    },
+    {
+      "id": "digest-4348153c-8a3e-81d7-a746-f5e30a8c6b33",
+      "channel": "newsletters",
+      "source": "notion",
+      "kind": "Agent-written digest",
+      "domain": "Daily newsletter digest",
+      "title": "Baboons learn for fun, 7,000-year-old incense, Half a million is not rich - Saturday, December 12, 2026",
+      "url": "",
+      "description": "Saturday, December 12, 2026 - Morning Edition",
+      "body": "Saturday, December 12, 2026 - Morning Edition\n\nToday's Numbers\n\n• 7,000 years: the age of the oldest known incense, found inside a small stone monument in Saudi Arabia. Neolithic people gathered at the ritual site, called a mustatil, to burn aromatic resins from Pistacia trees and other conifers. The find pushes the global record for incense back by more than a millennium, thousands of years before frankincense and myrrh became famous trade goods.\n\n• $45 billion: the size of the offtake contract Nscale had lined up with Anthropic, and it still paused construction on a huge data center campus in West Virginia until it can nail down financing. Investor Sadek Wahba's lesson is blunt: a signed customer is not a funded building, and lenders are now asking much tougher questions.\n\n• 419-4: the House vote for the latest Epstein files transparency bill, which then passed the Senate unanimously. President Trump is still reluctant to sign it and insists Congress has better things to do, per Counterpoint's cartoonists.\n\nQuotes of the Day\n\n• \"We demonstrate that xenophorids are selective decorators\" (Yu Kai Tan and Thomas F. Duda Jr., University of Michigan researchers, on deep sea carrier snails that glue bivalve shells and other objects to their own shells for life)\n\n• \"chutzpah is not a crime\" (Counterpoint, on Donald Trump adding an honorary FBI special agent credential from Kash Patel to a resume that includes 34 felony convictions)\n\n• \"We're approaching a Y2K moment for software\" (Amjad Masad, Replit CEO, warning in Semafor that AI enabled hackers can now find and exploit weaknesses faster than humans can fix them)\n\nAI & The Machines\n\nAn image model company wants to rebuild European industry with robots. Black Forest Labs made its name building AI models that generate images. Now it is betting that same technology can power robots, break China's grip on manufacturing, and return Europe to its former industrial glory. It is a big claim from a company whose core skill is pictures, which is exactly why it is worth watching. (WIRED)\n\nThe chatbot box is getting replaced by a whiteboard. Flora's new AI agent, Ivy, ditches the prompt box for a digital whiteboard that connects to Photoshop and Figma. WIRED calls this a race to build a harness for creative apps, meaning AI that sits across the tools you already use instead of living in its own chat window. (WIRED)\n\nSelling your data to AI labs is the new forced technology transfer. Antithesis CEO Will Wilson writes in Semafor that data brokers keep offering to buy his company's data for model training, and he will not sell. His analogy is the 1990s outsourcing wave, when Western companies handed IP to Chinese joint ventures and incubated their own competitors. He says the same fear explains the enthusiasm for open weight models: companies want the productivity without handing their crown jewels to labs that have declared war on their customers. (Semafor)\n\nScience & Health\n\nTwo baboons would rather learn than snack. Scientists at a primate station in France gave Guinea baboons touchscreen games where pressing the right icon earned food, with harder trials adding distractor icons. Most baboons picked the easy trials for more rewards, but two females, Mako and Lome, kept choosing the hardest tasks. Researchers say it is the first direct evidence in a non-human of learning for the sake of learning, a trait previously only directly observed in people. (404 Media)\n\nWhat counts as a measles death is now a political fight. After RFK Jr. claimed two measles deaths may have been fabricated, the CDC changed the way it counts them. State level experts are pushing back, per WIRED. The argument sounds technical, but how deaths get counted decides how serious an outbreak looks on paper. (WIRED)\n\nMoney & The Culture\n\nHalf a million a year is the new not rich. David Roberts retells Edith Wharton's The Custom of the Country as a modern sketch: a poet living on $500,000 a year from a family trust marries a spectacular beauty who expects a $15 million apartment and a $50,000 monthly budget, and the math destroys him. The piece is fiction, but the setup is real enough, and a film version starring Sydney Sweeney as Undine is scheduled for next year. Roberts's point is that old money allowances now look small next to the billionaire boom, and trust terms that hide all information from beneficiaries infantilize the people they support. (Sparks from Culture)\n\nQuick Hits & Curiosities\n\n• Astronomers may have spotted the first exomoons, three candidate moons around STORM 58, a free floating object eight times as massive as Jupiter in the Orion Nebula. More than 6,000 exoplanets are known, but no moon of an exoplanet has been confirmed yet, and four transit like events in 36 hours of Webb telescope time could change that. (404 Media)\n\n• Commodore's retro flip phone nails 90s nostalgia and runs essential Android apps, but clunky software and poor battery life test your patience, per WIRED's review. (WIRED)\n\n• Chuck Schumer finally announced his retirement, having apparently concluded that passing the torch is preferable to being cremated with it, per Counterpoint. (Counterpoint)",
+      "blocks": [
+        {
+          "type": "heading_1",
+          "runs": [
+            {
+              "text": "Saturday, December 12, 2026 - Morning Edition",
+              "url": "",
+              "bold": false,
+              "italic": false
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "runs": [
+            {
+              "text": "Today's Numbers",
+              "url": "",
+              "bold": true,
+              "italic": false
+            }
+          ]
+        },
+        {
+          "type": "bulleted_list_item",
+          "runs": [
+            {
+              "text": "7,000 years",
+              "url": "https://www.404media.co/r/8baca1b8",
+              "bold": true,
+              "italic": false
+            },
+            {
+              "text": ": the age of the oldest known incense, found inside a small stone monument in Saudi Arabia. Neolithic people gathered at the ritual site, called a mustatil, to burn aromatic resins from Pistacia trees and other conifers. The find pushes the global record for incense back by more than a millennium, thousands of years before frankincense and myrrh became famous trade goods.",
+              "url": "",
+              "bold": false,
+              "italic": false
+            }
+          ]
+        },
+        {
+          "type": "bulleted_list_item",
+          "runs": [
+            {
+              "text": "$45 billion",
+              "url": "https://semafor.com/s/k640ylohiu",
+              "bold": true,
+              "italic": false
+            },
+            {
+              "text": ": the size of the offtake contract Nscale had lined up with Anthropic, and it still paused construction on a huge data center campus in West Virginia until it can nail down financing. Investor Sadek Wahba's lesson is blunt: a signed customer is not a funded building, and lenders are now asking much tougher questions.",
+              "url": "",
+              "bold": false,
+              "italic": false
+            }
+          ]
+        },
+        {
+          "type": "bulleted_list_item",
+          "runs": [
+            {
+              "text": "419-4",
+              "url": "https://counterpoint.substack.com/p/saturday-bonus-cartoons-63b",
+              "bold": true,
+              "italic": false
+            },
+            {
+              "text": ": the House vote for the latest Epstein files transparency bill, which then passed the Senate unanimously. President Trump is still reluctant to sign it and insists Congress has better things to do, per Counterpoint's cartoonists.",
+              "url": "",
+              "bold": false,
+              "italic": false
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "runs": [
+            {
+              "text": "Quotes of the Day",
+              "url": "",
+              "bold": true,
+              "italic": false
+            }
+          ]
+        },
+        {
+          "type": "bulleted_list_item",
+          "runs": [
+            {
+              "text": "\"We demonstrate that xenophorids are selective decorators\" (Yu Kai Tan and Thomas F. Duda Jr., University of Michigan researchers, on deep sea carrier snails that glue bivalve shells and other objects to their own shells for life)",
+              "url": "",
+              "bold": false,
+              "italic": false
+            }
+          ]
+        },
+        {
+          "type": "bulleted_list_item",
+          "runs": [
+            {
+              "text": "\"chutzpah is not a crime\" (Counterpoint, on Donald Trump adding an honorary FBI special agent credential from Kash Patel to a resume that includes 34 felony convictions)",
+              "url": "",
+              "bold": false,
+              "italic": false
+            }
+          ]
+        },
+        {
+          "type": "bulleted_list_item",
+          "runs": [
+            {
+              "text": "\"We're approaching a Y2K moment for software\" (Amjad Masad, Replit CEO, warning in Semafor that AI enabled hackers can now find and exploit weaknesses faster than humans can fix them)",
+              "url": "",
+              "bold": false,
+              "italic": false
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "runs": [
+            {
+              "text": "AI & The Machines",
+              "url": "",
+              "bold": true,
+              "italic": false
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "runs": [
+            {
+              "text": "An image model company wants to rebuild European industry with robots.",
+              "url": "",
+              "bold": true,
+              "italic": false
+            },
+            {
+              "text": " Black Forest Labs made its name building AI models that generate images. Now it is betting that same technology can power robots, break China's grip on manufacturing, and return Europe to its former industrial glory. It is a big claim from a company whose core skill is pictures, which is exactly why it is worth watching. (",
+              "url": "",
+              "bold": false,
+              "italic": false
+            },
+            {
+              "text": "WIRED",
+              "url": "https://www.wired.com/",
+              "bold": false,
+              "italic": false
+            },
+            {
+              "text": ")",
+              "url": "",
+              "bold": false,
+              "italic": false
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "runs": [
+            {
+              "text": "The chatbot box is getting replaced by a whiteboard.",
+              "url": "",
+              "bold": true,
+              "italic": false
+            },
+            {
+              "text": " Flora's new AI agent, Ivy, ditches the prompt box for a digital whiteboard that connects to Photoshop and Figma. WIRED calls this a race to build a harness for creative apps, meaning AI that sits across the tools you already use instead of living in its own chat window. (",
+              "url": "",
+              "bold": false,
+              "italic": false
+            },
+            {
+              "text": "WIRED",
+              "url": "https://www.wired.com/",
+              "bold": false,
+              "italic": false
+            },
+            {
+              "text": ")",
+              "url": "",
+              "bold": false,
+              "italic": false
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "runs": [
+            {
+              "text": "Selling your data to AI labs is the new forced technology transfer.",
+              "url": "",
+              "bold": true,
+              "italic": false
+            },
+            {
+              "text": " Antithesis CEO Will Wilson writes in Semafor that data brokers keep offering to buy his company's data for model training, and he will not sell. His analogy is the 1990s outsourcing wave, when Western companies handed IP to Chinese joint ventures and incubated their own competitors. He says the same fear explains the enthusiasm for open weight models: companies want the productivity without handing their crown jewels to labs that have declared war on their customers. (",
+              "url": "",
+              "bold": false,
+              "italic": false
+            },
+            {
+              "text": "Semafor",
+              "url": "https://www.semafor.com/",
+              "bold": false,
+              "italic": false
+            },
+            {
+              "text": ")",
+              "url": "",
+              "bold": false,
+              "italic": false
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "runs": [
+            {
+              "text": "Science & Health",
+              "url": "",
+              "bold": true,
+              "italic": false
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "runs": [
+            {
+              "text": "Two baboons would rather learn than snack.",
+              "url": "",
+              "bold": true,
+              "italic": false
+            },
+            {
+              "text": " Scientists at a primate station in France gave Guinea baboons touchscreen games where pressing the right icon earned food, with harder trials adding distractor icons. Most baboons picked the easy trials for more rewards, but two females, Mako and Lome, kept choosing the hardest tasks. Researchers say it is the first direct evidence in a non-human of learning for the sake of learning, a trait previously only directly observed in people. (",
+              "url": "",
+              "bold": false,
+              "italic": false
+            },
+            {
+              "text": "404 Media",
+              "url": "https://www.404media.co/r/410daa8d",
+              "bold": false,
+              "italic": false
+            },
+            {
+              "text": ")",
+              "url": "",
+              "bold": false,
+              "italic": false
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "runs": [
+            {
+              "text": "What counts as a measles death is now a political fight.",
+              "url": "",
+              "bold": true,
+              "italic": false
+            },
+            {
+              "text": " After RFK Jr. claimed two measles deaths may have been fabricated, the CDC changed the way it counts them. State level experts are pushing back, per WIRED. The argument sounds technical, but how deaths get counted decides how serious an outbreak looks on paper. (",
+              "url": "",
+              "bold": false,
+              "italic": false
+            },
+            {
+              "text": "WIRED",
+              "url": "https://www.wired.com/",
+              "bold": false,
+              "italic": false
+            },
+            {
+              "text": ")",
+              "url": "",
+              "bold": false,
+              "italic": false
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "runs": [
+            {
+              "text": "Money & The Culture",
+              "url": "",
+              "bold": true,
+              "italic": false
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "runs": [
+            {
+              "text": "Half a million a year is the new not rich.",
+              "url": "",
+              "bold": true,
+              "italic": false
+            },
+            {
+              "text": " David Roberts retells Edith Wharton's The Custom of the Country as a modern sketch: a poet living on $500,000 a year from a family trust marries a spectacular beauty who expects a $15 million apartment and a $50,000 monthly budget, and the math destroys him. The piece is fiction, but the setup is real enough, and a film version starring Sydney Sweeney as Undine is scheduled for next year. Roberts's point is that old money allowances now look small next to the billionaire boom, and trust terms that hide all information from beneficiaries infantilize the people they support. (",
+              "url": "",
+              "bold": false,
+              "italic": false
+            },
+            {
+              "text": "Sparks from Culture",
+              "url": "https://www.davidnroberts.com/p/the-poet-and-the-beauty",
+              "bold": false,
+              "italic": false
+            },
+            {
+              "text": ")",
+              "url": "",
+              "bold": false,
+              "italic": false
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "runs": [
+            {
+              "text": "Quick Hits & Curiosities",
+              "url": "",
+              "bold": true,
+              "italic": false
+            }
+          ]
+        },
+        {
+          "type": "bulleted_list_item",
+          "runs": [
+            {
+              "text": "Astronomers may have spotted the first exomoons, three candidate moons around STORM 58, a free floating object eight times as massive as Jupiter in the Orion Nebula. More than 6,000 exoplanets are known, but no moon of an exoplanet has been confirmed yet, and four transit like events in 36 hours of Webb telescope time could change that. (",
+              "url": "",
+              "bold": false,
+              "italic": false
+            },
+            {
+              "text": "404 Media",
+              "url": "https://www.404media.co/r/3d9a5642",
+              "bold": false,
+              "italic": false
+            },
+            {
+              "text": ")",
+              "url": "",
+              "bold": false,
+              "italic": false
+            }
+          ]
+        },
+        {
+          "type": "bulleted_list_item",
+          "runs": [
+            {
+              "text": "Commodore's retro flip phone nails 90s nostalgia and runs essential Android apps, but clunky software and poor battery life test your patience, per WIRED's review. (",
+              "url": "",
+              "bold": false,
+              "italic": false
+            },
+            {
+              "text": "WIRED",
+              "url": "https://www.wired.com/",
+              "bold": false,
+              "italic": false
+            },
+            {
+              "text": ")",
+              "url": "",
+              "bold": false,
+              "italic": false
+            }
+          ]
+        },
+        {
+          "type": "bulleted_list_item",
+          "runs": [
+            {
+              "text": "Chuck Schumer finally announced his retirement, having apparently concluded that passing the torch is preferable to being cremated with it, per Counterpoint. (",
+              "url": "",
+              "bold": false,
+              "italic": false
+            },
+            {
+              "text": "Counterpoint",
+              "url": "https://counterpoint.substack.com/p/saturday-bonus-cartoons-63b",
+              "bold": false,
+              "italic": false
+            },
+            {
+              "text": ")",
+              "url": "",
+              "bold": false,
+              "italic": false
+            }
+          ]
+        }
+      ],
+      "publishedAt": "2026-12-12T12:58:00Z",
+      "links": [
+        {
+          "title": "7,000 years",
+          "url": "https://www.404media.co/r/8baca1b8"
+        },
+        {
+          "title": "$45 billion",
+          "url": "https://semafor.com/s/k640ylohiu"
+        },
+        {
+          "title": "Counterpoint",
+          "url": "https://counterpoint.substack.com/p/saturday-bonus-cartoons-63b"
+        },
+        {
+          "title": "WIRED",
+          "url": "https://www.wired.com/"
+        },
+        {
+          "title": "Semafor",
+          "url": "https://www.semafor.com/"
+        },
+        {
+          "title": "404 Media",
+          "url": "https://www.404media.co/r/410daa8d"
+        },
+        {
+          "title": "Sparks from Culture",
+          "url": "https://www.davidnroberts.com/p/the-poet-and-the-beauty"
+        },
+        {
+          "title": "404 Media",
+          "url": "https://www.404media.co/r/3d9a5642"
+        }
+      ],
+      "versions": {
+        "morning": {
+          "body": "Saturday, December 12, 2026 - Morning Edition\n\nToday's Numbers\n\n• 7,000 years: the age of the oldest known incense, found inside a small stone monument in Saudi Arabia. Neolithic people gathered at the ritual site, called a mustatil, to burn aromatic resins from Pistacia trees and other conifers. The find pushes the global record for incense back by more than a millennium, thousands of years before frankincense and myrrh became famous trade goods.\n\n• $45 billion: the size of the offtake contract Nscale had lined up with Anthropic, and it still paused construction on a huge data center campus in West Virginia until it can nail down financing. Investor Sadek Wahba's lesson is blunt: a signed customer is not a funded building, and lenders are now asking much tougher questions.\n\n• 419-4: the House vote for the latest Epstein files transparency bill, which then passed the Senate unanimously. President Trump is still reluctant to sign it and insists Congress has better things to do, per Counterpoint's cartoonists.\n\nQuotes of the Day\n\n• \"We demonstrate that xenophorids are selective decorators\" (Yu Kai Tan and Thomas F. Duda Jr., University of Michigan researchers, on deep sea carrier snails that glue bivalve shells and other objects to their own shells for life)\n\n• \"chutzpah is not a crime\" (Counterpoint, on Donald Trump adding an honorary FBI special agent credential from Kash Patel to a resume that includes 34 felony convictions)\n\n• \"We're approaching a Y2K moment for software\" (Amjad Masad, Replit CEO, warning in Semafor that AI enabled hackers can now find and exploit weaknesses faster than humans can fix them)\n\nAI & The Machines\n\nAn image model company wants to rebuild European industry with robots. Black Forest Labs made its name building AI models that generate images. Now it is betting that same technology can power robots, break China's grip on manufacturing, and return Europe to its former industrial glory. It is a big claim from a company whose core skill is pictures, which is exactly why it is worth watching. (WIRED)\n\nThe chatbot box is getting replaced by a whiteboard. Flora's new AI agent, Ivy, ditches the prompt box for a digital whiteboard that connects to Photoshop and Figma. WIRED calls this a race to build a harness for creative apps, meaning AI that sits across the tools you already use instead of living in its own chat window. (WIRED)\n\nSelling your data to AI labs is the new forced technology transfer. Antithesis CEO Will Wilson writes in Semafor that data brokers keep offering to buy his company's data for model training, and he will not sell. His analogy is the 1990s outsourcing wave, when Western companies handed IP to Chinese joint ventures and incubated their own competitors. He says the same fear explains the enthusiasm for open weight models: companies want the productivity without handing their crown jewels to labs that have declared war on their customers. (Semafor)\n\nScience & Health\n\nTwo baboons would rather learn than snack. Scientists at a primate station in France gave Guinea baboons touchscreen games where pressing the right icon earned food, with harder trials adding distractor icons. Most baboons picked the easy trials for more rewards, but two females, Mako and Lome, kept choosing the hardest tasks. Researchers say it is the first direct evidence in a non-human of learning for the sake of learning, a trait previously only directly observed in people. (404 Media)\n\nWhat counts as a measles death is now a political fight. After RFK Jr. claimed two measles deaths may have been fabricated, the CDC changed the way it counts them. State level experts are pushing back, per WIRED. The argument sounds technical, but how deaths get counted decides how serious an outbreak looks on paper. (WIRED)\n\nMoney & The Culture\n\nHalf a million a year is the new not rich. David Roberts retells Edith Wharton's The Custom of the Country as a modern sketch: a poet living on $500,000 a year from a family trust marries a spectacular beauty who expects a $15 million apartment and a $50,000 monthly budget, and the math destroys him. The piece is fiction, but the setup is real enough, and a film version starring Sydney Sweeney as Undine is scheduled for next year. Roberts's point is that old money allowances now look small next to the billionaire boom, and trust terms that hide all information from beneficiaries infantilize the people they support. (Sparks from Culture)\n\nQuick Hits & Curiosities\n\n• Astronomers may have spotted the first exomoons, three candidate moons around STORM 58, a free floating object eight times as massive as Jupiter in the Orion Nebula. More than 6,000 exoplanets are known, but no moon of an exoplanet has been confirmed yet, and four transit like events in 36 hours of Webb telescope time could change that. (404 Media)\n\n• Commodore's retro flip phone nails 90s nostalgia and runs essential Android apps, but clunky software and poor battery life test your patience, per WIRED's review. (WIRED)\n\n• Chuck Schumer finally announced his retirement, having apparently concluded that passing the torch is preferable to being cremated with it, per Counterpoint. (Counterpoint)",
+          "blocks": [
+            {
+              "type": "heading_1",
+              "runs": [
+                {
+                  "text": "Saturday, December 12, 2026 - Morning Edition",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "runs": [
+                {
+                  "text": "Today's Numbers",
+                  "url": "",
+                  "bold": true,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "bulleted_list_item",
+              "runs": [
+                {
+                  "text": "7,000 years",
+                  "url": "https://www.404media.co/r/8baca1b8",
+                  "bold": true,
+                  "italic": false
+                },
+                {
+                  "text": ": the age of the oldest known incense, found inside a small stone monument in Saudi Arabia. Neolithic people gathered at the ritual site, called a mustatil, to burn aromatic resins from Pistacia trees and other conifers. The find pushes the global record for incense back by more than a millennium, thousands of years before frankincense and myrrh became famous trade goods.",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "bulleted_list_item",
+              "runs": [
+                {
+                  "text": "$45 billion",
+                  "url": "https://semafor.com/s/k640ylohiu",
+                  "bold": true,
+                  "italic": false
+                },
+                {
+                  "text": ": the size of the offtake contract Nscale had lined up with Anthropic, and it still paused construction on a huge data center campus in West Virginia until it can nail down financing. Investor Sadek Wahba's lesson is blunt: a signed customer is not a funded building, and lenders are now asking much tougher questions.",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "bulleted_list_item",
+              "runs": [
+                {
+                  "text": "419-4",
+                  "url": "https://counterpoint.substack.com/p/saturday-bonus-cartoons-63b",
+                  "bold": true,
+                  "italic": false
+                },
+                {
+                  "text": ": the House vote for the latest Epstein files transparency bill, which then passed the Senate unanimously. President Trump is still reluctant to sign it and insists Congress has better things to do, per Counterpoint's cartoonists.",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "runs": [
+                {
+                  "text": "Quotes of the Day",
+                  "url": "",
+                  "bold": true,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "bulleted_list_item",
+              "runs": [
+                {
+                  "text": "\"We demonstrate that xenophorids are selective decorators\" (Yu Kai Tan and Thomas F. Duda Jr., University of Michigan researchers, on deep sea carrier snails that glue bivalve shells and other objects to their own shells for life)",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "bulleted_list_item",
+              "runs": [
+                {
+                  "text": "\"chutzpah is not a crime\" (Counterpoint, on Donald Trump adding an honorary FBI special agent credential from Kash Patel to a resume that includes 34 felony convictions)",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "bulleted_list_item",
+              "runs": [
+                {
+                  "text": "\"We're approaching a Y2K moment for software\" (Amjad Masad, Replit CEO, warning in Semafor that AI enabled hackers can now find and exploit weaknesses faster than humans can fix them)",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "runs": [
+                {
+                  "text": "AI & The Machines",
+                  "url": "",
+                  "bold": true,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "runs": [
+                {
+                  "text": "An image model company wants to rebuild European industry with robots.",
+                  "url": "",
+                  "bold": true,
+                  "italic": false
+                },
+                {
+                  "text": " Black Forest Labs made its name building AI models that generate images. Now it is betting that same technology can power robots, break China's grip on manufacturing, and return Europe to its former industrial glory. It is a big claim from a company whose core skill is pictures, which is exactly why it is worth watching. (",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": "WIRED",
+                  "url": "https://www.wired.com/",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": ")",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "runs": [
+                {
+                  "text": "The chatbot box is getting replaced by a whiteboard.",
+                  "url": "",
+                  "bold": true,
+                  "italic": false
+                },
+                {
+                  "text": " Flora's new AI agent, Ivy, ditches the prompt box for a digital whiteboard that connects to Photoshop and Figma. WIRED calls this a race to build a harness for creative apps, meaning AI that sits across the tools you already use instead of living in its own chat window. (",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": "WIRED",
+                  "url": "https://www.wired.com/",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": ")",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "runs": [
+                {
+                  "text": "Selling your data to AI labs is the new forced technology transfer.",
+                  "url": "",
+                  "bold": true,
+                  "italic": false
+                },
+                {
+                  "text": " Antithesis CEO Will Wilson writes in Semafor that data brokers keep offering to buy his company's data for model training, and he will not sell. His analogy is the 1990s outsourcing wave, when Western companies handed IP to Chinese joint ventures and incubated their own competitors. He says the same fear explains the enthusiasm for open weight models: companies want the productivity without handing their crown jewels to labs that have declared war on their customers. (",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": "Semafor",
+                  "url": "https://www.semafor.com/",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": ")",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "runs": [
+                {
+                  "text": "Science & Health",
+                  "url": "",
+                  "bold": true,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "runs": [
+                {
+                  "text": "Two baboons would rather learn than snack.",
+                  "url": "",
+                  "bold": true,
+                  "italic": false
+                },
+                {
+                  "text": " Scientists at a primate station in France gave Guinea baboons touchscreen games where pressing the right icon earned food, with harder trials adding distractor icons. Most baboons picked the easy trials for more rewards, but two females, Mako and Lome, kept choosing the hardest tasks. Researchers say it is the first direct evidence in a non-human of learning for the sake of learning, a trait previously only directly observed in people. (",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": "404 Media",
+                  "url": "https://www.404media.co/r/410daa8d",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": ")",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "runs": [
+                {
+                  "text": "What counts as a measles death is now a political fight.",
+                  "url": "",
+                  "bold": true,
+                  "italic": false
+                },
+                {
+                  "text": " After RFK Jr. claimed two measles deaths may have been fabricated, the CDC changed the way it counts them. State level experts are pushing back, per WIRED. The argument sounds technical, but how deaths get counted decides how serious an outbreak looks on paper. (",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": "WIRED",
+                  "url": "https://www.wired.com/",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": ")",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "runs": [
+                {
+                  "text": "Money & The Culture",
+                  "url": "",
+                  "bold": true,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "runs": [
+                {
+                  "text": "Half a million a year is the new not rich.",
+                  "url": "",
+                  "bold": true,
+                  "italic": false
+                },
+                {
+                  "text": " David Roberts retells Edith Wharton's The Custom of the Country as a modern sketch: a poet living on $500,000 a year from a family trust marries a spectacular beauty who expects a $15 million apartment and a $50,000 monthly budget, and the math destroys him. The piece is fiction, but the setup is real enough, and a film version starring Sydney Sweeney as Undine is scheduled for next year. Roberts's point is that old money allowances now look small next to the billionaire boom, and trust terms that hide all information from beneficiaries infantilize the people they support. (",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": "Sparks from Culture",
+                  "url": "https://www.davidnroberts.com/p/the-poet-and-the-beauty",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": ")",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "runs": [
+                {
+                  "text": "Quick Hits & Curiosities",
+                  "url": "",
+                  "bold": true,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "bulleted_list_item",
+              "runs": [
+                {
+                  "text": "Astronomers may have spotted the first exomoons, three candidate moons around STORM 58, a free floating object eight times as massive as Jupiter in the Orion Nebula. More than 6,000 exoplanets are known, but no moon of an exoplanet has been confirmed yet, and four transit like events in 36 hours of Webb telescope time could change that. (",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": "404 Media",
+                  "url": "https://www.404media.co/r/3d9a5642",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": ")",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "bulleted_list_item",
+              "runs": [
+                {
+                  "text": "Commodore's retro flip phone nails 90s nostalgia and runs essential Android apps, but clunky software and poor battery life test your patience, per WIRED's review. (",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": "WIRED",
+                  "url": "https://www.wired.com/",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": ")",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "bulleted_list_item",
+              "runs": [
+                {
+                  "text": "Chuck Schumer finally announced his retirement, having apparently concluded that passing the torch is preferable to being cremated with it, per Counterpoint. (",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": "Counterpoint",
+                  "url": "https://counterpoint.substack.com/p/saturday-bonus-cartoons-63b",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": ")",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                }
+              ]
+            }
+          ],
+          "links": [
+            {
+              "title": "7,000 years",
+              "url": "https://www.404media.co/r/8baca1b8"
+            },
+            {
+              "title": "$45 billion",
+              "url": "https://semafor.com/s/k640ylohiu"
+            },
+            {
+              "title": "Counterpoint",
+              "url": "https://counterpoint.substack.com/p/saturday-bonus-cartoons-63b"
+            },
+            {
+              "title": "WIRED",
+              "url": "https://www.wired.com/"
+            },
+            {
+              "title": "Semafor",
+              "url": "https://www.semafor.com/"
+            },
+            {
+              "title": "404 Media",
+              "url": "https://www.404media.co/r/410daa8d"
+            },
+            {
+              "title": "Sparks from Culture",
+              "url": "https://www.davidnroberts.com/p/the-poet-and-the-beauty"
+            },
+            {
+              "title": "404 Media",
+              "url": "https://www.404media.co/r/3d9a5642"
+            }
+          ]
+        },
+        "full": {
+          "body": "Saturday, December 12, 2026 - Morning Edition\n\nToday's Numbers\n\n• 7,000 years: the age of the oldest known incense, found inside a small stone monument in Saudi Arabia. Neolithic people gathered at the ritual site, called a mustatil, to burn aromatic resins from Pistacia trees and other conifers. The find pushes the global record for incense back by more than a millennium, thousands of years before frankincense and myrrh became famous trade goods.\n\n• $45 billion: the size of the offtake contract Nscale had lined up with Anthropic, and it still paused construction on a huge data center campus in West Virginia until it can nail down financing. Investor Sadek Wahba's lesson is blunt: a signed customer is not a funded building, and lenders are now asking much tougher questions.\n\n• 419-4: the House vote for the latest Epstein files transparency bill, which then passed the Senate unanimously. President Trump is still reluctant to sign it and insists Congress has better things to do, per Counterpoint's cartoonists.\n\nQuotes of the Day\n\n• \"We demonstrate that xenophorids are selective decorators\" (Yu Kai Tan and Thomas F. Duda Jr., University of Michigan researchers, on deep sea carrier snails that glue bivalve shells and other objects to their own shells for life)\n\n• \"chutzpah is not a crime\" (Counterpoint, on Donald Trump adding an honorary FBI special agent credential from Kash Patel to a resume that includes 34 felony convictions)\n\n• \"We're approaching a Y2K moment for software\" (Amjad Masad, Replit CEO, warning in Semafor that AI enabled hackers can now find and exploit weaknesses faster than humans can fix them)\n\nAI & The Machines\n\nAn image model company wants to rebuild European industry with robots. Black Forest Labs made its name building AI models that generate images. Now it is betting that same technology can power robots, break China's grip on manufacturing, and return Europe to its former industrial glory. It is a big claim from a company whose core skill is pictures, which is exactly why it is worth watching. (WIRED)\n\nThe chatbot box is getting replaced by a whiteboard. Flora's new AI agent, Ivy, ditches the prompt box for a digital whiteboard that connects to Photoshop and Figma. WIRED calls this a race to build a harness for creative apps, meaning AI that sits across the tools you already use instead of living in its own chat window. (WIRED)\n\nSelling your data to AI labs is the new forced technology transfer. Antithesis CEO Will Wilson writes in Semafor that data brokers keep offering to buy his company's data for model training, and he will not sell. His analogy is the 1990s outsourcing wave, when Western companies handed IP to Chinese joint ventures and incubated their own competitors. He says the same fear explains the enthusiasm for open weight models: companies want the productivity without handing their crown jewels to labs that have declared war on their customers. (Semafor)\n\nScience & Health\n\nTwo baboons would rather learn than snack. Scientists at a primate station in France gave Guinea baboons touchscreen games where pressing the right icon earned food, with harder trials adding distractor icons. Most baboons picked the easy trials for more rewards, but two females, Mako and Lome, kept choosing the hardest tasks. Researchers say it is the first direct evidence in a non-human of learning for the sake of learning, a trait previously only directly observed in people. (404 Media)\n\nWhat counts as a measles death is now a political fight. After RFK Jr. claimed two measles deaths may have been fabricated, the CDC changed the way it counts them. State level experts are pushing back, per WIRED. The argument sounds technical, but how deaths get counted decides how serious an outbreak looks on paper. (WIRED)\n\nMoney & The Culture\n\nHalf a million a year is the new not rich. David Roberts retells Edith Wharton's The Custom of the Country as a modern sketch: a poet living on $500,000 a year from a family trust marries a spectacular beauty who expects a $15 million apartment and a $50,000 monthly budget, and the math destroys him. The piece is fiction, but the setup is real enough, and a film version starring Sydney Sweeney as Undine is scheduled for next year. Roberts's point is that old money allowances now look small next to the billionaire boom, and trust terms that hide all information from beneficiaries infantilize the people they support. (Sparks from Culture)\n\nQuick Hits & Curiosities\n\n• Astronomers may have spotted the first exomoons, three candidate moons around STORM 58, a free floating object eight times as massive as Jupiter in the Orion Nebula. More than 6,000 exoplanets are known, but no moon of an exoplanet has been confirmed yet, and four transit like events in 36 hours of Webb telescope time could change that. (404 Media)\n\n• Commodore's retro flip phone nails 90s nostalgia and runs essential Android apps, but clunky software and poor battery life test your patience, per WIRED's review. (WIRED)\n\n• Chuck Schumer finally announced his retirement, having apparently concluded that passing the torch is preferable to being cremated with it, per Counterpoint. (Counterpoint)",
+          "blocks": [
+            {
+              "type": "heading_1",
+              "runs": [
+                {
+                  "text": "Saturday, December 12, 2026 - Morning Edition",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "runs": [
+                {
+                  "text": "Today's Numbers",
+                  "url": "",
+                  "bold": true,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "bulleted_list_item",
+              "runs": [
+                {
+                  "text": "7,000 years",
+                  "url": "https://www.404media.co/r/8baca1b8",
+                  "bold": true,
+                  "italic": false
+                },
+                {
+                  "text": ": the age of the oldest known incense, found inside a small stone monument in Saudi Arabia. Neolithic people gathered at the ritual site, called a mustatil, to burn aromatic resins from Pistacia trees and other conifers. The find pushes the global record for incense back by more than a millennium, thousands of years before frankincense and myrrh became famous trade goods.",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "bulleted_list_item",
+              "runs": [
+                {
+                  "text": "$45 billion",
+                  "url": "https://semafor.com/s/k640ylohiu",
+                  "bold": true,
+                  "italic": false
+                },
+                {
+                  "text": ": the size of the offtake contract Nscale had lined up with Anthropic, and it still paused construction on a huge data center campus in West Virginia until it can nail down financing. Investor Sadek Wahba's lesson is blunt: a signed customer is not a funded building, and lenders are now asking much tougher questions.",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "bulleted_list_item",
+              "runs": [
+                {
+                  "text": "419-4",
+                  "url": "https://counterpoint.substack.com/p/saturday-bonus-cartoons-63b",
+                  "bold": true,
+                  "italic": false
+                },
+                {
+                  "text": ": the House vote for the latest Epstein files transparency bill, which then passed the Senate unanimously. President Trump is still reluctant to sign it and insists Congress has better things to do, per Counterpoint's cartoonists.",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "runs": [
+                {
+                  "text": "Quotes of the Day",
+                  "url": "",
+                  "bold": true,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "bulleted_list_item",
+              "runs": [
+                {
+                  "text": "\"We demonstrate that xenophorids are selective decorators\" (Yu Kai Tan and Thomas F. Duda Jr., University of Michigan researchers, on deep sea carrier snails that glue bivalve shells and other objects to their own shells for life)",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "bulleted_list_item",
+              "runs": [
+                {
+                  "text": "\"chutzpah is not a crime\" (Counterpoint, on Donald Trump adding an honorary FBI special agent credential from Kash Patel to a resume that includes 34 felony convictions)",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "bulleted_list_item",
+              "runs": [
+                {
+                  "text": "\"We're approaching a Y2K moment for software\" (Amjad Masad, Replit CEO, warning in Semafor that AI enabled hackers can now find and exploit weaknesses faster than humans can fix them)",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "runs": [
+                {
+                  "text": "AI & The Machines",
+                  "url": "",
+                  "bold": true,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "runs": [
+                {
+                  "text": "An image model company wants to rebuild European industry with robots.",
+                  "url": "",
+                  "bold": true,
+                  "italic": false
+                },
+                {
+                  "text": " Black Forest Labs made its name building AI models that generate images. Now it is betting that same technology can power robots, break China's grip on manufacturing, and return Europe to its former industrial glory. It is a big claim from a company whose core skill is pictures, which is exactly why it is worth watching. (",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": "WIRED",
+                  "url": "https://www.wired.com/",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": ")",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "runs": [
+                {
+                  "text": "The chatbot box is getting replaced by a whiteboard.",
+                  "url": "",
+                  "bold": true,
+                  "italic": false
+                },
+                {
+                  "text": " Flora's new AI agent, Ivy, ditches the prompt box for a digital whiteboard that connects to Photoshop and Figma. WIRED calls this a race to build a harness for creative apps, meaning AI that sits across the tools you already use instead of living in its own chat window. (",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": "WIRED",
+                  "url": "https://www.wired.com/",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": ")",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "runs": [
+                {
+                  "text": "Selling your data to AI labs is the new forced technology transfer.",
+                  "url": "",
+                  "bold": true,
+                  "italic": false
+                },
+                {
+                  "text": " Antithesis CEO Will Wilson writes in Semafor that data brokers keep offering to buy his company's data for model training, and he will not sell. His analogy is the 1990s outsourcing wave, when Western companies handed IP to Chinese joint ventures and incubated their own competitors. He says the same fear explains the enthusiasm for open weight models: companies want the productivity without handing their crown jewels to labs that have declared war on their customers. (",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": "Semafor",
+                  "url": "https://www.semafor.com/",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": ")",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "runs": [
+                {
+                  "text": "Science & Health",
+                  "url": "",
+                  "bold": true,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "runs": [
+                {
+                  "text": "Two baboons would rather learn than snack.",
+                  "url": "",
+                  "bold": true,
+                  "italic": false
+                },
+                {
+                  "text": " Scientists at a primate station in France gave Guinea baboons touchscreen games where pressing the right icon earned food, with harder trials adding distractor icons. Most baboons picked the easy trials for more rewards, but two females, Mako and Lome, kept choosing the hardest tasks. Researchers say it is the first direct evidence in a non-human of learning for the sake of learning, a trait previously only directly observed in people. (",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": "404 Media",
+                  "url": "https://www.404media.co/r/410daa8d",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": ")",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "runs": [
+                {
+                  "text": "What counts as a measles death is now a political fight.",
+                  "url": "",
+                  "bold": true,
+                  "italic": false
+                },
+                {
+                  "text": " After RFK Jr. claimed two measles deaths may have been fabricated, the CDC changed the way it counts them. State level experts are pushing back, per WIRED. The argument sounds technical, but how deaths get counted decides how serious an outbreak looks on paper. (",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": "WIRED",
+                  "url": "https://www.wired.com/",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": ")",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "runs": [
+                {
+                  "text": "Money & The Culture",
+                  "url": "",
+                  "bold": true,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "runs": [
+                {
+                  "text": "Half a million a year is the new not rich.",
+                  "url": "",
+                  "bold": true,
+                  "italic": false
+                },
+                {
+                  "text": " David Roberts retells Edith Wharton's The Custom of the Country as a modern sketch: a poet living on $500,000 a year from a family trust marries a spectacular beauty who expects a $15 million apartment and a $50,000 monthly budget, and the math destroys him. The piece is fiction, but the setup is real enough, and a film version starring Sydney Sweeney as Undine is scheduled for next year. Roberts's point is that old money allowances now look small next to the billionaire boom, and trust terms that hide all information from beneficiaries infantilize the people they support. (",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": "Sparks from Culture",
+                  "url": "https://www.davidnroberts.com/p/the-poet-and-the-beauty",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": ")",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "runs": [
+                {
+                  "text": "Quick Hits & Curiosities",
+                  "url": "",
+                  "bold": true,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "bulleted_list_item",
+              "runs": [
+                {
+                  "text": "Astronomers may have spotted the first exomoons, three candidate moons around STORM 58, a free floating object eight times as massive as Jupiter in the Orion Nebula. More than 6,000 exoplanets are known, but no moon of an exoplanet has been confirmed yet, and four transit like events in 36 hours of Webb telescope time could change that. (",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": "404 Media",
+                  "url": "https://www.404media.co/r/3d9a5642",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": ")",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "bulleted_list_item",
+              "runs": [
+                {
+                  "text": "Commodore's retro flip phone nails 90s nostalgia and runs essential Android apps, but clunky software and poor battery life test your patience, per WIRED's review. (",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": "WIRED",
+                  "url": "https://www.wired.com/",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": ")",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "bulleted_list_item",
+              "runs": [
+                {
+                  "text": "Chuck Schumer finally announced his retirement, having apparently concluded that passing the torch is preferable to being cremated with it, per Counterpoint. (",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": "Counterpoint",
+                  "url": "https://counterpoint.substack.com/p/saturday-bonus-cartoons-63b",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": ")",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                }
+              ]
+            }
+          ],
+          "links": [
+            {
+              "title": "7,000 years",
+              "url": "https://www.404media.co/r/8baca1b8"
+            },
+            {
+              "title": "$45 billion",
+              "url": "https://semafor.com/s/k640ylohiu"
+            },
+            {
+              "title": "Counterpoint",
+              "url": "https://counterpoint.substack.com/p/saturday-bonus-cartoons-63b"
+            },
+            {
+              "title": "WIRED",
+              "url": "https://www.wired.com/"
+            },
+            {
+              "title": "Semafor",
+              "url": "https://www.semafor.com/"
+            },
+            {
+              "title": "404 Media",
+              "url": "https://www.404media.co/r/410daa8d"
+            },
+            {
+              "title": "Sparks from Culture",
+              "url": "https://www.davidnroberts.com/p/the-poet-and-the-beauty"
+            },
+            {
+              "title": "404 Media",
+              "url": "https://www.404media.co/r/3d9a5642"
+            }
+          ]
+        }
+      }
     }
   ]
 }
