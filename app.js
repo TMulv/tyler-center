@@ -1,17 +1,19 @@
 const CONTACT = { email: 'mail@tyler.center', instagram: 'https://www.instagram.com/tyler_mulvey/', twitter: 'https://x.com/tyler_mulvey', linkedin: 'https://www.linkedin.com/in/tylermulvey/' };
 
 const CHANNELS = [
-  {id:'websites', group:'tyler', title:"what-i've-built", description:"Apps and websites I’ve made"},
-  {id:'writing', group:'tyler', title:'betting-antelope', shortDescription:'My NFL newsletter with Vince, since 2019.', description:'Newsletter that launched in 2019 (before AI was everywhere) and a link to sign up for our emails with me and Vince. He built a machine learning model to predict NFL games. This is our newsletter that comes out Monday, Thursday, Sundays, and Saturdays when there are games.', intro:'Newsletter that launched in 2019 (before AI was everywhere) and a link to sign up for our emails with me and Vince. He built a machine learning model to predict NFL games. This is our newsletter that comes out Monday, Thursday, Sundays, and Saturdays when there are games.', introLinks:[{text:'Vince',url:'https://dk.linkedin.com/in/vincemartin-eng'},{text:'sign up for our emails',url:'https://bettingantelope.substack.com/subscribe'}], managed:true, sourceUrl:'https://bettingantelope.substack.com/subscribe', sourceLabel:'Sign up for our emails ↗'},
+  {id:'websites', group:'tyler', title:"what-i've-built", description:"Apps, websites, and a newsletter I’ve made"},
   {id:'articles', group:'content', title:'read-later', managed:true, description:"this is a live feed of articles crossing my desk that i'm saving to read for later", intro:"this is a live feed of articles crossing my desk that i'm saving to read for later. All news is biased, but this is news that's biasing me. (Warning: you may become Tyler leaning after reading what I'm reading.)"},
-  {id:'watch', group:'content', title:'watch-or-listen-later', managed:true, description:'Videos, movies, shows and podcasts I’m saving for later', intro:'Things I want to watch or listen to. Filter by type, or see what I’ve finished.'},
-  {id:'photography', group:'content', title:'photography', description:'Photos I have taken'}
+  {id:'watch', group:'content', title:'watch-or-listen-later', managed:true, description:'Videos, movies, shows and podcasts I’m saving for later', intro:'Things I want to watch or listen to. Filter by type, or see what I’ve finished.'}
 ];
 const CHANNEL_GROUPS = [{id:'tyler',title:'Tyler Channels'},{id:'content',title:'Content Channels'}];
 const STARTER_PROJECTS = [{
   id:'tomotomo', title:'TomoTomo', category:'App · iPhone & iPad',
   description:'Read and listen without losing your place. TomoTomo keeps your ebooks and audiobooks in sync, using the files you already own.',
   url:'https://apps.apple.com/us/app/tomotomo/id6778601579', websiteUrl:'https://www.tomotomo.site/', image:'', created:'2026-09-30'
+}, {
+  id:'betting-antelope', title:'Betting Antelope', category:'Newsletter · Since 2019',
+  description:'Our NFL newsletter, going since 2019. Vince built a machine learning model to predict games; I write it up Mondays, Thursdays, Sundays, and Saturdays when there are games.',
+  url:'https://bettingantelope.substack.com/', websiteUrl:'https://bettingantelope.substack.com/subscribe', websiteLabel:'Sign up for our emails ↗', image:'assets/betting-antelope-textured.png', created:'2019-09-01'
 }, {
   id:'domain-3eb8153c8a3e80d89ceec81441ec3b55', title:'Kanye2024.com', category:'Website · Sold',
   description:'Sold the domain. Transfer confirmation below.',
@@ -234,7 +236,7 @@ async function refreshFeeds() {
     for (const result of results) if (result.status === 'fulfilled') {
       publishedEntries = [...publishedEntries.filter(e => e.channel !== result.value.channel), ...result.value.records];
     }
-    emailApp.refresh(results[1].status==='fulfilled'?'ready':'error');
+    emailApp.refresh(results.some(result=>result.status==='fulfilled'&&result.value.channel==='newsletters')?'ready':'error');
     if (JSON.stringify(publishedEntries) !== oldEntries || previewsChanged) {
       projects = ChannelFeeds.projects(STARTER_PROJECTS, publishedEntries.filter(e=>e.channel==='websites'));
       const viewport = $('#contentScroll');
@@ -242,7 +244,7 @@ async function refreshFeeds() {
       const anchor = [...document.querySelectorAll('[data-message-id]')].find(el => el.getBoundingClientRect().bottom > viewport.getBoundingClientRect().top);
       const anchorId = anchor?.dataset.messageId, anchorTop = anchor?.getBoundingClientRect().top;
       renderNav();
-      if (['writing','articles','websites','watch'].includes(activeChannel)) {
+      if (['articles','websites','watch'].includes(activeChannel)) {
         const oldTop = viewport.scrollTop;
         if (!sessionFirstUnread) sessionFirstUnread = ChannelReadState.ordered(channelRecords(activeChannel)).find(record => ChannelReadState.count([record],readState,activeChannel))?.id || null;
         $('#lastReadButton').disabled = !sessionCheckpoint && !sessionFirstUnread;
@@ -321,7 +323,7 @@ function projectCard(project) {
   const websiteUrl = safeUrl(project.websiteUrl);
   const attachment = PROJECT_ATTACHMENTS[project.id];
   if (project.projectStatus==='Sold') return `<div class="sold-project"><div class="sold-project-heading"><span class="sold-stamp">SOLD</span><span class="project-status">${esc(project.title)} - first domain purchase and sale i made</span></div>${attachment ? `<a class="preview-link transfer-preview" href="${esc(attachment.image)}" target="_blank" rel="noopener noreferrer" aria-label="Open proof of Kanye2024.com ownership transfer"><div class="link-preview source-preview"><div class="transfer-preview-image"><img src="${esc(attachment.image)}" alt="Namecheap confirms the transfer of Kanye2024.com on December 21, 2016" loading="lazy"></div><div class="link-preview-copy"><small>Namecheap · December 21, 2016</small><strong>${esc(attachment.title)}</strong><p>${esc(attachment.description)}</p><span class="source-preview-open">View proof of transfer ↗</span></div></div></a>` : ''}</div>`;
-  if (url) return `<a class="preview-link project-source-link" href="${esc(url)}" target="_blank" rel="noopener noreferrer" aria-label="Open ${esc(project.title)} on ${isAppStoreProject(project) ? 'the App Store' : esc(domainOf(url))}">${linkPreview({...project,channel:'websites',kind:project.category})}</a>${websiteUrl ? `<a class="project-companion-link" href="${esc(websiteUrl)}" target="_blank" rel="noopener noreferrer">Visit ${esc(project.title)} website ↗</a>` : ''}`;
+  if (url) return `<a class="preview-link project-source-link" href="${esc(url)}" target="_blank" rel="noopener noreferrer" aria-label="Open ${esc(project.title)} on ${isAppStoreProject(project) ? 'the App Store' : esc(domainOf(url))}">${linkPreview({...project,channel:'websites',kind:project.category})}</a>${websiteUrl ? `<a class="project-companion-link" href="${esc(websiteUrl)}" target="_blank" rel="noopener noreferrer">${esc(project.websiteLabel || `Visit ${project.title} website ↗`)}</a>` : ''}`;
   const image = safeImage(project.image);
   return `<button class="project-card" data-project="${esc(project.id)}" aria-label="View ${esc(project.title)}"><div class="project-preview">${image ? `<img src="${esc(image)}" alt="Preview of ${esc(project.title)}">` : '<div class="project-art">✦</div>'}<span class="preview-badge">${project.builtIn ? 'Original prototype' : 'Website'}</span></div><div class="project-details"><span class="project-category">${esc(project.category)}</span><h3>${esc(project.title)}</h3><p>${esc(project.description)}</p><div class="project-bottom"><span>Concept preview</span><b>Explore ↗</b></div></div></button>`;
 }
@@ -405,7 +407,7 @@ function commentSection(type,id) {
 }
 function showProject(project) {
   const image=safeImage(project.image),url=project.projectStatus==='Sold'?'':safeUrl(project.url),websiteUrl=safeUrl(project.websiteUrl);
-  $('#modalRoot').innerHTML = `<div class="modal-overlay" data-close-modal><div class="modal detail-modal" role="dialog" aria-modal="true" aria-label="${esc(project.title)}"><div class="modal-top"><span class="eyebrow">${esc(project.category)}</span><button class="close-button" data-close-modal aria-label="Close">×</button></div><div class="modal-body"><h2>${esc(project.title)}</h2><p class="modal-description">${esc(project.description)}</p>${project.projectStatus==='Sold'?projectCard(project):image ? `<div class="modal-preview"><img src="${esc(image)}" alt="Preview of ${esc(project.title)}"></div>` : ''}<div class="modal-actions">${url ? `<a class="primary-button" href="${esc(url)}" target="_blank" rel="noopener noreferrer">${isAppStoreProject(project) ? 'View on the App Store' : 'Visit website'} ↗</a>` : project.projectStatus==='Sold'?'':'<span class="empty-note">Original website prototype.</span>'}${websiteUrl ? `<a class="secondary-button" href="${esc(websiteUrl)}" target="_blank" rel="noopener noreferrer">Visit ${esc(project.title)} website ↗</a>` : ''}</div>${commentSection('project',project.id)}</div></div></div>`;
+  $('#modalRoot').innerHTML = `<div class="modal-overlay" data-close-modal><div class="modal detail-modal" role="dialog" aria-modal="true" aria-label="${esc(project.title)}"><div class="modal-top"><span class="eyebrow">${esc(project.category)}</span><button class="close-button" data-close-modal aria-label="Close">×</button></div><div class="modal-body"><h2>${esc(project.title)}</h2><p class="modal-description">${esc(project.description)}</p>${project.projectStatus==='Sold'?projectCard(project):image ? `<div class="modal-preview"><img src="${esc(image)}" alt="Preview of ${esc(project.title)}"></div>` : ''}<div class="modal-actions">${url ? `<a class="primary-button" href="${esc(url)}" target="_blank" rel="noopener noreferrer">${isAppStoreProject(project) ? 'View on the App Store' : 'Visit website'} ↗</a>` : project.projectStatus==='Sold'?'':'<span class="empty-note">Original website prototype.</span>'}${websiteUrl ? `<a class="secondary-button" href="${esc(websiteUrl)}" target="_blank" rel="noopener noreferrer">${esc(project.websiteLabel || `Visit ${project.title} website ↗`)}</a>` : ''}</div>${commentSection('project',project.id)}</div></div></div>`;
   bindCommentForm();
 }
 function showEntry(entry) {
@@ -568,8 +570,8 @@ function toast(message) {const element=$('#toast');element.textContent=message;e
 function closeSearch() {$('#searchRoot').innerHTML='';}
 function openSearch() {$('#searchRoot').innerHTML=`<div class="search-overlay" data-close-search><div class="search-panel" role="dialog" aria-modal="true" aria-label="Search the shelf"><div class="search-box"><span>⌕</span><input id="searchInput" type="search" placeholder="Search the shelf…" autocomplete="off"><button data-close-search>ESC</button></div><div class="search-results" id="searchResults"></div></div></div>`;$('#searchInput').addEventListener('input',renderSearch);$('#searchInput').focus();renderSearch();}
 function renderSearch() {
-  const query=$('#searchInput').value.trim().toLowerCase();if(!query){$('#searchResults').innerHTML='<div class="search-empty">Search apps, websites, articles, videos, writing, newsletters, and photos.</div>';return;}
-  const results=[...projects.filter(p=>`${p.title} ${p.description}`.toLowerCase().includes(query)).map(p=>`<button class="search-result" data-search-project="${esc(p.id)}"><small>${isAppStoreProject(p) ? 'App' : 'Website'}</small><strong>${esc(p.title)}</strong><span>${esc(p.description)}</span></button>`),...allEntries().filter(e=>`${e.title} ${e.description} ${e.channel}`.toLowerCase().includes(query)).map(e=>`<button class="search-result" data-search-entry="${esc(e.id)}"><small>${e.channel==='newsletters'?'Email · Daily Newsletter':'#'+esc(e.channel)}</small><strong>${esc(e.title)}</strong><span>${esc(e.description)}</span></button>`),...CHANNELS.filter(c=>`${c.title} ${c.description}`.toLowerCase().includes(query)).map(c=>`<button class="search-result" data-channel="${esc(c.id)}"><small>Channel</small><strong>#${esc(c.title)}</strong><span>${esc(c.description)}</span></button>`)];
+  const query=$('#searchInput').value.trim().toLowerCase();if(!query){$('#searchResults').innerHTML='<div class="search-empty">Search apps, websites, newsletters, articles, and videos.</div>';return;}
+  const results=[...projects.filter(p=>`${p.title} ${p.description}`.toLowerCase().includes(query)).map(p=>`<button class="search-result" data-search-project="${esc(p.id)}"><small>${isAppStoreProject(p) ? 'App' : 'Website'}</small><strong>${esc(p.title)}</strong><span>${esc(p.description)}</span></button>`),...allEntries().filter(e=>(e.channel==='newsletters'||channelMeta(e.channel))&&`${e.title} ${e.description} ${e.channel}`.toLowerCase().includes(query)).map(e=>`<button class="search-result" data-search-entry="${esc(e.id)}"><small>${e.channel==='newsletters'?'Email · Daily Newsletter':'#'+esc(e.channel)}</small><strong>${esc(e.title)}</strong><span>${esc(e.description)}</span></button>`),...CHANNELS.filter(c=>`${c.title} ${c.description}`.toLowerCase().includes(query)).map(c=>`<button class="search-result" data-channel="${esc(c.id)}"><small>Channel</small><strong>#${esc(c.title)}</strong><span>${esc(c.description)}</span></button>`)];
   $('#searchResults').innerHTML=results.length?results.join(''):'<div class="search-empty">No matches yet.</div>';
 }
 function closeSidebar() {$('#sidebar').classList.remove('open');$('#mobileScrim').hidden=true;$('#mobileMenu').setAttribute('aria-expanded','false');$('#mobileMenu').setAttribute('aria-label','Open channels');}

@@ -1,8 +1,8 @@
 # Tyler.Center
 
-A desktop-style personal site with chat channels for About me, what-i've-built, read-later, watch-or-listen-later, betting-antelope, and photography, plus a separate Email app for the Daily Newsletter archive.
+A desktop-style personal site with chat channels for About me, what-i've-built, read-later, and watch-or-listen-later, plus a separate Email app for the Daily Newsletter archive. Betting Antelope appears as a project in what-i've-built.
 
-The sidebar and home shortcuts group what-i've-built and betting-antelope under **Tyler Channels**, followed by read-later, watch-or-listen-later, and photography under **Content Channels**.
+The sidebar and home shortcuts group what-i've-built under **Tyler Channels**, followed by read-later and watch-or-listen-later under **Content Channels**.
 
 Read [AGENTS.md](AGENTS.md) before making changes. It records Tyler's standing preferences and tells future agents to keep them current as part of each task.
 
@@ -20,7 +20,7 @@ Serve locally with `python3 -m http.server 8766`, or publish this directory from
 - Locally hosted Special Elite typewriter font and original procedural print textures.
 - Search across the site's content.
 - Chat-style link previews, website cards, video recommendations, and photo attachments.
-- About me as a chat thread, a personal details toggle, and five redacted case-study file previews. Betting Antelope uses its textured logo as its posting avatar.
+- About me as a chat thread: intro, work highlights, five redacted case-study file previews, things Tyler has built, and life outside work. Betting Antelope's project card uses its textured logo.
 - Kanye2024.com shows Tyler's first domain purchase and sale with a typewriter SOLD stamp and a linked Namecheap ownership-transfer confirmation.
 - An Easter egg under View → Take a break opens playable Spider Solitaire: 1/2/4 suits, legal moves, deals, completed runs, hints, undo, and a game saved on this device.
 - Verified email-code reader accounts and private saved-item channels. Comment/thread entry points are visible, but public comments remain disabled; public built projects have no visitor edit control.

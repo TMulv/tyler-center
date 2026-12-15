@@ -16,14 +16,14 @@ Read this file before changing the site. These are Tyler's standing project pref
 - Open a channel at its latest messages. Keep scrolling up, Last read, and Latest navigation usable. Do not drag a reader back to the bottom while they are reading older messages.
 - Show a clear, readable sent/posted/saved date on every message using its source date. Re-syncing or editing content must not turn it into a newly posted message or invent a fresh date.
 - Preserve stable record/channel IDs and per-visitor read markers when renaming or refreshing content. Use rocket badges for unread/updated messages, with Mark all as read available from the rocket menu. Do not mark unseen messages as read just by opening a channel.
-- Use hyphenated visible channel names: `what-i've-built`, `read-later`, `watch-or-listen-later`, `betting-antelope`, and `photography`.
-- Group channels in this order in the sidebar and home shortcuts: Tyler Channels (`what-i've-built`, `betting-antelope`), then Content Channels (`read-later`, `watch-or-listen-later`, `photography`). Keep the channel IDs stable.
+- Use hyphenated visible channel names: `what-i've-built`, `read-later`, and `watch-or-listen-later`. There is no photography channel and no standalone Betting Antelope channel.
+- Group channels in this order in the sidebar and home shortcuts: Tyler Channels (`what-i've-built`), then Content Channels (`read-later`, `watch-or-listen-later`). Keep the channel IDs stable.
 - On mobile, make the channel menu opener obvious and easy to tap, with a clear menu label and at least a 44px touch target.
 - Keep mobile channel headers compact so long descriptions cannot push filters or reading controls into the middle of the screen. Show at most two lines in the header by default; explicitly expanded descriptions may show their full wording. Keep the full wording in the channel intro.
 - Keep channel search, filter, and reading controls compact. Offer source and date filters from real content, with additional type/status filters where relevant.
 - Each channel gets a short description under its heading and relevant filters. Keep the filtered results in chronological chat order.
-- Betting Antelope’s header starts with a short description and Read more / Show less controls. Preserve its full introduction and links in the expanded view.
-- Preserve Tyler's first-person channel descriptions in the channel header and intro. Read Later describes articles crossing his desk; Betting Antelope mentions its 2019 launch, Vince's model, publishing days, and working links on Vince's name and the email signup in both locations. Do not replace these with generic summaries.
+- Betting Antelope is a project card in `what-i've-built` (standalone entry, like TomoTomo, dated to its 2019 launch), linking to the Substack with a Sign up for our emails link. Its description mentions the 2019 launch, Vince's model, and publishing days. The writing RSS sync keeps running so visitors' saved posts still open, but those posts no longer appear as a channel or in search.
+- Preserve Tyler's first-person channel descriptions in the channel header and intro. Read Later describes articles crossing his desk. Do not replace these with generic summaries.
 - Linked items get clickable preview cards with their title, destination, useful description, and source artwork where available. Every built project needs a visual preview. If a site lacks artwork or forbids embedding, use an honest branded/domain card; do not invent screenshots or bypass framing restrictions.
 - Preserve hyperlinks to original stories in newsletter digests. Case studies appear as shared files in the chat, with company names redacted.
 
@@ -37,6 +37,7 @@ Read this file before changing the site. These are Tyler's standing project pref
 - Use Tyler's supplied portrait for his posts. Betting Antelope uses its textured antelope avatar; Daily Newsletter uses its newspaper avatar. Other posts come from Tyler.
 - The verified badge identifies the trusted site owner; a matching username or display name must never grant it.
 - Keep copy short, direct, and human. No employer name in the opening bio and no named clients in the case studies.
+- About me reads as a person first: intro, work highlights, case files, things he's built, life outside work. Mention the AI work in the work section without making it the whole story.
 - Keep Spider Solitaire as the Take a break Easter egg; label difficulty by 1, 2, or 4 suits.
 - File includes LinkedIn, Instagram, and Twitter / X. Instagram and Twitter use `tyler_mulvey`.
 - File → Email me and Send me a rec use `mail@tyler.center`, the public address that forwards to Tyler's personal inbox. Make the visitor's final Send step clear whenever recommendations open an email draft.
@@ -59,7 +60,7 @@ Read this file before changing the site. These are Tyler's standing project pref
 - Never substitute Notion row creation/edit times, sync times, or today's date for a project date.
 - Preserve date-only values as `YYYY-MM-DD` throughout import, display, ordering, and year filters. Do not convert them through UTC and shift the calendar day.
 - Empty dates display “Date not set.” Missing, renamed, ambiguous, or invalid date properties fail the sync and preserve the last good snapshot.
-- Keep the standalone TomoTomo entry separate from the Notion domains source.
+- Keep the standalone TomoTomo and Betting Antelope entries separate from the Notion domains source.
 - When changing this mapping, run the date regression tests and compare the public snapshot with the selected dates in Notion. See `FEED-SETUP.md`.
 
 ## Sidebar readability
@@ -68,7 +69,7 @@ Use bold typewriter channel labels on desktop and mobile. On mobile, keep channe
 
 ## Email app
 
-- Daily Newsletter lives in a separate desktop Email app, not in messaging channels or their home shortcuts. Keep Betting Antelope in the messaging app.
+- Daily Newsletter lives in a separate desktop Email app, not in messaging channels or their home shortcuts.
 - The inbox contains only the public Notion-synced Daily Newsletter editions, newest first. Preserve stable edition IDs, source links, and existing per-visitor newsletter read markers. Opening the inbox must not mark every edition read.
 - Let readers collapse and reopen the Email inbox sidebar to give the reading pane more room, preserving the open edition and reading position.
 - Provide a wide reading pane, independent window resizing/maximizing, and an inbox/reader flow on mobile. Do not show a separate Full screen control in the Email reading toolbar. Open newsletter search results and saved items in Email, never the narrow detail popup.
