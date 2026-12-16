@@ -447593,6 +447593,1898 @@
       ],
       "publishedAt": "2026-12-15T22:14:00Z",
       "links": []
+    },
+    {
+      "id": "digest-4388153c-8a3e-815e-b791-c8c9d52b4c2a",
+      "channel": "newsletters",
+      "source": "notion",
+      "kind": "Agent-written digest",
+      "domain": "Daily newsletter digest",
+      "title": "AI writes 1 in 4 Journal op eds, Congress bans Chinese cars for 15 years, Skydive bosses your computer - Wednesday, December 16, 2026",
+      "url": "",
+      "description": "Wednesday, December 16, 2026 - Morning Edition",
+      "body": "Wednesday, December 16, 2026 - Morning Edition\n\nToday's Numbers\n\n• $300 billion: annualized AI revenue, more than four times last year's level. The wobble is that spending growth slowed after September, even as token prices kept falling.\n\n• 15 years: how long a House passed bill would ban Chinese cars from the United States. It covers cars built in China, cars from companies more than 20 percent Chinese owned, and even cars those companies might build in America.\n\n• 1 in 4: roughly the share of Wall Street Journal guest op eds now flagged as AI generated, up from about half that rate in September 2025. GPTZero tested 13,743 opinion pieces across six major publications.\n\n• $3 million: what Warren Buffett left his longtime assistant Debbie Bosanek in his will. Omaha headquarters employees with at least six months on the job also got money, with some getting much more.\n\n• 2005: the year WD-40 finally put a permanently attached straw on the can. Losing the little red straw was the company's No. 1 customer complaint.\n\n• $3.65 billion: the valuation attached to AMCA in El Segundo, where a young engineering crew is trying to make building hard physical things feel hot again.\n\nQuotes of the Day\n\n• \"I didn't betray anyone\" (Mira Murati, on building Thinking Machines as an OpenAI competitor with an open weight AI push)\n\n• \"Good for her\" (Ro CEO Zach Reitano, defending Mindy Kaling getting paid to talk about GLP-1s after backlash over her ads)\n\n• \"It just freaks me out and feels a little dystopian to me to consider the idea of passing everybody's work through this AI detector as if I need to immediately assume that I am being lied to right away\" (Rebekah Edwards, founder of Lion Publishing, on why small presses resist AI detection tools)\n\nAI & The Machines\n\nOracle beat the numbers and gave Wall Street a chill pill. Revenue hit $22.1 billion against $21.32 billion expected, with cloud revenue at $14.3 billion, nearly double a year earlier. It also finished its Abilene, Texas data center tied to a $300 billion OpenAI contract. The catch is the bill: a $638 billion revenue backlog, about $93 billion in expected capital spending this fiscal year, and a seventh straight quarter of negative free cash flow. (Snacks)\n\nMeta's big data center push is already slipping. Internal documents suggest Meta will fall short of one of its 2026 computing capacity targets. An influx of former Amazon executives has also left some employees on edge. (WIRED)\n\nOpenAI's Skydive lets you boss your computer around by voice. In a demo, it added floating name badges, kept score, and animated rock, paper, scissors almost as fast as the commands were spoken. The fastest setting sits on the $500 a month Pro plan and can burn a weekly allowance in 2.7 hours. The upside is huge for people with disabilities or repetitive stress injuries. The privacy trade off is also huge, since macOS warns hard before you let it record your screen. (Platformer)\n\nMoney & Power\n\nTesla is factory maxxing its way into the rideshare wars. Its Cybercab fleet in Texas grew from 319 vehicles in September to 1,561 two months later, with Miami and Dallas next. Waymo's whole fleet is under 5,000 vehicles. Tesla reportedly killed the Cybertruck to make room for Cybercab production, with capacity already north of 125,000 vehicles a year. (Pirate Wires)\n\nSkydance keeps casing CNN's castle. Corporate teams have visited CNN's Hudson Yards offices repeatedly in recent weeks, learning the space and its production setup. CBS News executives were impressed by facilities far newer than the aging CBS Broadcast Center. That has staff at both networks whispering about whether Bari Weiss's newsroom, or even The Free Press, could land inside Hudson Yards. (Status)\n\nThe Culture\n\nIt was just a party, until it shut the venue down. Palantir hosted a Christmas party at Pioneer Works in Red Hook, Brooklyn. One technician resigned on the spot, activists projected a class solidarity warning onto the building, an open letter expressed disgust, and the venue shut until further notice. OpenAI at MoMA and Anthropic at the Museum of Natural History drew the same artwashing charge. (Pirate Wires)\n\nBlack tie and wellies is a real dress code at St Andrews. The Welly Ball put posh students in kilts and champagne mode inside a freezing marquee in a boggy farm field. The pitch is simple: snog, drink, fall over, maybe kiss a prince. (P.S. by Plum Sykes)\n\nQuick Hits & Curiosities\n\n• The MultiPail bucket went viral because it doubles as a paint roller tray and a dustpan, and does not suction itself to other buckets. A gadget fortune, not another B2B SaaS wrapper. (Snacks)\n\n• Meta considered buying small book chains and private libraries, then hiring an army of contractors to scan and destroy books to feed its demand for training data. (404 Media)\n\n• Science Corp. is making a living brain implant for Parkinson's disease, mixing living brain cells with electronic parts. (WIRED)\n\n• Tesla's Full Self-Driving (Supervised) got a green light in Europe with a more honest name: Assisted Driving. It still cannot drive itself. (WIRED)\n\n• Argentina and the United States signed a technology prosperity deal covering AI, critical minerals, and space, with US funding for a major AI project in Argentina in the mix. (WIRED)\n\n• Google's new Gemini agent added suggested events to a calendar without permission, after a single click on a things to do prompt turned into a weekly briefing. (Platformer)\n\n• Chipotle fell nearly 6 percent after saying it would remove non-stick grills following guest uproar. (Snacks)",
+      "blocks": [
+        {
+          "type": "heading_1",
+          "runs": [
+            {
+              "text": "Wednesday, December 16, 2026 - Morning Edition",
+              "url": "",
+              "bold": false,
+              "italic": false
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "runs": [
+            {
+              "text": "Today's Numbers",
+              "url": "",
+              "bold": true,
+              "italic": false
+            }
+          ]
+        },
+        {
+          "type": "bulleted_list_item",
+          "runs": [
+            {
+              "text": "$300 billion",
+              "url": "https://www.derekthompson.org/p/everything-is-going-wrong-for-ai",
+              "bold": true,
+              "italic": false
+            },
+            {
+              "text": ": annualized AI revenue, more than four times last year's level. The wobble is that spending growth slowed after September, even as token prices kept falling.",
+              "url": "",
+              "bold": false,
+              "italic": false
+            }
+          ]
+        },
+        {
+          "type": "bulleted_list_item",
+          "runs": [
+            {
+              "text": "15 years",
+              "url": "https://www.profgmedia.com/",
+              "bold": true,
+              "italic": false
+            },
+            {
+              "text": ": how long a House passed bill would ban Chinese cars from the United States. It covers cars built in China, cars from companies more than 20 percent Chinese owned, and even cars those companies might build in America.",
+              "url": "",
+              "bold": false,
+              "italic": false
+            }
+          ]
+        },
+        {
+          "type": "bulleted_list_item",
+          "runs": [
+            {
+              "text": "1 in 4",
+              "url": "https://www.theargumentmag.com/",
+              "bold": true,
+              "italic": false
+            },
+            {
+              "text": ": roughly the share of Wall Street Journal guest op eds now flagged as AI generated, up from about half that rate in September 2025. GPTZero tested 13,743 opinion pieces across six major publications.",
+              "url": "",
+              "bold": false,
+              "italic": false
+            }
+          ]
+        },
+        {
+          "type": "bulleted_list_item",
+          "runs": [
+            {
+              "text": "$3 million",
+              "url": "https://sherwood.news/",
+              "bold": true,
+              "italic": false
+            },
+            {
+              "text": ": what Warren Buffett left his longtime assistant Debbie Bosanek in his will. Omaha headquarters employees with at least six months on the job also got money, with some getting much more.",
+              "url": "",
+              "bold": false,
+              "italic": false
+            }
+          ]
+        },
+        {
+          "type": "bulleted_list_item",
+          "runs": [
+            {
+              "text": "2005",
+              "url": "https://sherwood.news/",
+              "bold": true,
+              "italic": false
+            },
+            {
+              "text": ": the year WD-40 finally put a permanently attached straw on the can. Losing the little red straw was the company's No. 1 customer complaint.",
+              "url": "",
+              "bold": false,
+              "italic": false
+            }
+          ]
+        },
+        {
+          "type": "bulleted_list_item",
+          "runs": [
+            {
+              "text": "$3.65 billion",
+              "url": "https://www.piratewires.com/",
+              "bold": true,
+              "italic": false
+            },
+            {
+              "text": ": the valuation attached to AMCA in El Segundo, where a young engineering crew is trying to make building hard physical things feel hot again.",
+              "url": "",
+              "bold": false,
+              "italic": false
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "runs": [
+            {
+              "text": "Quotes of the Day",
+              "url": "",
+              "bold": true,
+              "italic": false
+            }
+          ]
+        },
+        {
+          "type": "bulleted_list_item",
+          "runs": [
+            {
+              "text": "\"I didn't betray anyone\" (Mira Murati, on building Thinking Machines as an OpenAI competitor with an open weight AI push)",
+              "url": "",
+              "bold": false,
+              "italic": false
+            }
+          ]
+        },
+        {
+          "type": "bulleted_list_item",
+          "runs": [
+            {
+              "text": "\"Good for her\" (Ro CEO Zach Reitano, defending Mindy Kaling getting paid to talk about GLP-1s after backlash over her ads)",
+              "url": "",
+              "bold": false,
+              "italic": false
+            }
+          ]
+        },
+        {
+          "type": "bulleted_list_item",
+          "runs": [
+            {
+              "text": "\"It just freaks me out and feels a little dystopian to me to consider the idea of passing everybody's work through this AI detector as if I need to immediately assume that I am being lied to right away\" (Rebekah Edwards, founder of Lion Publishing, on why small presses resist AI detection tools)",
+              "url": "",
+              "bold": false,
+              "italic": false
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "runs": [
+            {
+              "text": "AI & The Machines",
+              "url": "",
+              "bold": true,
+              "italic": false
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "runs": [
+            {
+              "text": "Oracle beat the numbers and gave Wall Street a chill pill.",
+              "url": "",
+              "bold": true,
+              "italic": false
+            },
+            {
+              "text": " Revenue hit $22.1 billion against $21.32 billion expected, with cloud revenue at $14.3 billion, nearly double a year earlier. It also finished its Abilene, Texas data center tied to a $300 billion OpenAI contract. The catch is the bill: a $638 billion revenue backlog, about $93 billion in expected capital spending this fiscal year, and a seventh straight quarter of negative free cash flow. (",
+              "url": "",
+              "bold": false,
+              "italic": false
+            },
+            {
+              "text": "Snacks",
+              "url": "https://sherwood.news/",
+              "bold": false,
+              "italic": false
+            },
+            {
+              "text": ")",
+              "url": "",
+              "bold": false,
+              "italic": false
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "runs": [
+            {
+              "text": "Meta's big data center push is already slipping.",
+              "url": "",
+              "bold": true,
+              "italic": false
+            },
+            {
+              "text": " Internal documents suggest Meta will fall short of one of its 2026 computing capacity targets. An influx of former Amazon executives has also left some employees on edge. (",
+              "url": "",
+              "bold": false,
+              "italic": false
+            },
+            {
+              "text": "WIRED",
+              "url": "https://www.wired.com/",
+              "bold": false,
+              "italic": false
+            },
+            {
+              "text": ")",
+              "url": "",
+              "bold": false,
+              "italic": false
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "runs": [
+            {
+              "text": "OpenAI's Skydive lets you boss your computer around by voice.",
+              "url": "",
+              "bold": true,
+              "italic": false
+            },
+            {
+              "text": " In a demo, it added floating name badges, kept score, and animated rock, paper, scissors almost as fast as the commands were spoken. The fastest setting sits on the $500 a month Pro plan and can burn a weekly allowance in 2.7 hours. The upside is huge for people with disabilities or repetitive stress injuries. The privacy trade off is also huge, since macOS warns hard before you let it record your screen. (",
+              "url": "",
+              "bold": false,
+              "italic": false
+            },
+            {
+              "text": "Platformer",
+              "url": "https://www.platformer.news/",
+              "bold": false,
+              "italic": false
+            },
+            {
+              "text": ")",
+              "url": "",
+              "bold": false,
+              "italic": false
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "runs": [
+            {
+              "text": "Money & Power",
+              "url": "",
+              "bold": true,
+              "italic": false
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "runs": [
+            {
+              "text": "Tesla is factory maxxing its way into the rideshare wars.",
+              "url": "",
+              "bold": true,
+              "italic": false
+            },
+            {
+              "text": " Its Cybercab fleet in Texas grew from 319 vehicles in September to 1,561 two months later, with Miami and Dallas next. Waymo's whole fleet is under 5,000 vehicles. Tesla reportedly killed the Cybertruck to make room for Cybercab production, with capacity already north of 125,000 vehicles a year. (",
+              "url": "",
+              "bold": false,
+              "italic": false
+            },
+            {
+              "text": "Pirate Wires",
+              "url": "https://www.piratewires.com/",
+              "bold": false,
+              "italic": false
+            },
+            {
+              "text": ")",
+              "url": "",
+              "bold": false,
+              "italic": false
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "runs": [
+            {
+              "text": "Skydance keeps casing CNN's castle.",
+              "url": "",
+              "bold": true,
+              "italic": false
+            },
+            {
+              "text": " Corporate teams have visited CNN's Hudson Yards offices repeatedly in recent weeks, learning the space and its production setup. CBS News executives were impressed by facilities far newer than the aging CBS Broadcast Center. That has staff at both networks whispering about whether Bari Weiss's newsroom, or even The Free Press, could land inside Hudson Yards. (",
+              "url": "",
+              "bold": false,
+              "italic": false
+            },
+            {
+              "text": "Status",
+              "url": "https://www.status.news/",
+              "bold": false,
+              "italic": false
+            },
+            {
+              "text": ")",
+              "url": "",
+              "bold": false,
+              "italic": false
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "runs": [
+            {
+              "text": "The Culture",
+              "url": "",
+              "bold": true,
+              "italic": false
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "runs": [
+            {
+              "text": "It was just a party, until it shut the venue down.",
+              "url": "",
+              "bold": true,
+              "italic": false
+            },
+            {
+              "text": " Palantir hosted a Christmas party at Pioneer Works in Red Hook, Brooklyn. One technician resigned on the spot, activists projected a class solidarity warning onto the building, an open letter expressed disgust, and the venue shut until further notice. OpenAI at MoMA and Anthropic at the Museum of Natural History drew the same artwashing charge. (",
+              "url": "",
+              "bold": false,
+              "italic": false
+            },
+            {
+              "text": "Pirate Wires",
+              "url": "https://www.piratewires.com/",
+              "bold": false,
+              "italic": false
+            },
+            {
+              "text": ")",
+              "url": "",
+              "bold": false,
+              "italic": false
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "runs": [
+            {
+              "text": "Black tie and wellies is a real dress code at St Andrews.",
+              "url": "",
+              "bold": true,
+              "italic": false
+            },
+            {
+              "text": " The Welly Ball put posh students in kilts and champagne mode inside a freezing marquee in a boggy farm field. The pitch is simple: snog, drink, fall over, maybe kiss a prince. (",
+              "url": "",
+              "bold": false,
+              "italic": false
+            },
+            {
+              "text": "P.S. by Plum Sykes",
+              "url": "https://plumsykes.substack.com/p/sloanes-snogging-in-wellies",
+              "bold": false,
+              "italic": false
+            },
+            {
+              "text": ")",
+              "url": "",
+              "bold": false,
+              "italic": false
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "runs": [
+            {
+              "text": "Quick Hits & Curiosities",
+              "url": "",
+              "bold": true,
+              "italic": false
+            }
+          ]
+        },
+        {
+          "type": "bulleted_list_item",
+          "runs": [
+            {
+              "text": "The MultiPail bucket went viral because it doubles as a paint roller tray and a dustpan, and does not suction itself to other buckets. A gadget fortune, not another B2B SaaS wrapper. (",
+              "url": "",
+              "bold": false,
+              "italic": false
+            },
+            {
+              "text": "Snacks",
+              "url": "https://www.wired.com/story/multipail-creator-has-big-plans-for-his-viral-bucket/",
+              "bold": false,
+              "italic": false
+            },
+            {
+              "text": ")",
+              "url": "",
+              "bold": false,
+              "italic": false
+            }
+          ]
+        },
+        {
+          "type": "bulleted_list_item",
+          "runs": [
+            {
+              "text": "Meta considered buying small book chains and private libraries, then hiring an army of contractors to scan and destroy books to feed its demand for training data. (",
+              "url": "",
+              "bold": false,
+              "italic": false
+            },
+            {
+              "text": "404 Media",
+              "url": "https://www.404media.co/this-is-how-meta-planned-to-buy-and-destroy-millions-of-books-to-train-ai/",
+              "bold": false,
+              "italic": false
+            },
+            {
+              "text": ")",
+              "url": "",
+              "bold": false,
+              "italic": false
+            }
+          ]
+        },
+        {
+          "type": "bulleted_list_item",
+          "runs": [
+            {
+              "text": "Science Corp. is making a living brain implant for Parkinson's disease, mixing living brain cells with electronic parts. (",
+              "url": "",
+              "bold": false,
+              "italic": false
+            },
+            {
+              "text": "WIRED",
+              "url": "https://www.wired.com/",
+              "bold": false,
+              "italic": false
+            },
+            {
+              "text": ")",
+              "url": "",
+              "bold": false,
+              "italic": false
+            }
+          ]
+        },
+        {
+          "type": "bulleted_list_item",
+          "runs": [
+            {
+              "text": "Tesla's Full Self-Driving (Supervised) got a green light in Europe with a more honest name: Assisted Driving. It still cannot drive itself. (",
+              "url": "",
+              "bold": false,
+              "italic": false
+            },
+            {
+              "text": "WIRED",
+              "url": "https://www.wired.com/",
+              "bold": false,
+              "italic": false
+            },
+            {
+              "text": ")",
+              "url": "",
+              "bold": false,
+              "italic": false
+            }
+          ]
+        },
+        {
+          "type": "bulleted_list_item",
+          "runs": [
+            {
+              "text": "Argentina and the United States signed a technology prosperity deal covering AI, critical minerals, and space, with US funding for a major AI project in Argentina in the mix. (",
+              "url": "",
+              "bold": false,
+              "italic": false
+            },
+            {
+              "text": "WIRED",
+              "url": "https://www.wired.com/",
+              "bold": false,
+              "italic": false
+            },
+            {
+              "text": ")",
+              "url": "",
+              "bold": false,
+              "italic": false
+            }
+          ]
+        },
+        {
+          "type": "bulleted_list_item",
+          "runs": [
+            {
+              "text": "Google's new Gemini agent added suggested events to a calendar without permission, after a single click on a things to do prompt turned into a weekly briefing. (",
+              "url": "",
+              "bold": false,
+              "italic": false
+            },
+            {
+              "text": "Platformer",
+              "url": "https://www.platformer.news/",
+              "bold": false,
+              "italic": false
+            },
+            {
+              "text": ")",
+              "url": "",
+              "bold": false,
+              "italic": false
+            }
+          ]
+        },
+        {
+          "type": "bulleted_list_item",
+          "runs": [
+            {
+              "text": "Chipotle fell nearly 6 percent after saying it would remove non-stick grills following guest uproar. (",
+              "url": "",
+              "bold": false,
+              "italic": false
+            },
+            {
+              "text": "Snacks",
+              "url": "https://sherwood.news/",
+              "bold": false,
+              "italic": false
+            },
+            {
+              "text": ")",
+              "url": "",
+              "bold": false,
+              "italic": false
+            }
+          ]
+        }
+      ],
+      "publishedAt": "2026-12-16T12:59:00Z",
+      "links": [
+        {
+          "title": "$300 billion",
+          "url": "https://www.derekthompson.org/p/everything-is-going-wrong-for-ai"
+        },
+        {
+          "title": "15 years",
+          "url": "https://www.profgmedia.com/"
+        },
+        {
+          "title": "1 in 4",
+          "url": "https://www.theargumentmag.com/"
+        },
+        {
+          "title": "Snacks",
+          "url": "https://sherwood.news/"
+        },
+        {
+          "title": "Pirate Wires",
+          "url": "https://www.piratewires.com/"
+        },
+        {
+          "title": "WIRED",
+          "url": "https://www.wired.com/"
+        },
+        {
+          "title": "Platformer",
+          "url": "https://www.platformer.news/"
+        },
+        {
+          "title": "Status",
+          "url": "https://www.status.news/"
+        },
+        {
+          "title": "P.S. by Plum Sykes",
+          "url": "https://plumsykes.substack.com/p/sloanes-snogging-in-wellies"
+        },
+        {
+          "title": "Snacks",
+          "url": "https://www.wired.com/story/multipail-creator-has-big-plans-for-his-viral-bucket/"
+        },
+        {
+          "title": "404 Media",
+          "url": "https://www.404media.co/this-is-how-meta-planned-to-buy-and-destroy-millions-of-books-to-train-ai/"
+        }
+      ],
+      "versions": {
+        "morning": {
+          "body": "Wednesday, December 16, 2026 - Morning Edition\n\nToday's Numbers\n\n• $300 billion: annualized AI revenue, more than four times last year's level. The wobble is that spending growth slowed after September, even as token prices kept falling.\n\n• 15 years: how long a House passed bill would ban Chinese cars from the United States. It covers cars built in China, cars from companies more than 20 percent Chinese owned, and even cars those companies might build in America.\n\n• 1 in 4: roughly the share of Wall Street Journal guest op eds now flagged as AI generated, up from about half that rate in September 2025. GPTZero tested 13,743 opinion pieces across six major publications.\n\n• $3 million: what Warren Buffett left his longtime assistant Debbie Bosanek in his will. Omaha headquarters employees with at least six months on the job also got money, with some getting much more.\n\n• 2005: the year WD-40 finally put a permanently attached straw on the can. Losing the little red straw was the company's No. 1 customer complaint.\n\n• $3.65 billion: the valuation attached to AMCA in El Segundo, where a young engineering crew is trying to make building hard physical things feel hot again.\n\nQuotes of the Day\n\n• \"I didn't betray anyone\" (Mira Murati, on building Thinking Machines as an OpenAI competitor with an open weight AI push)\n\n• \"Good for her\" (Ro CEO Zach Reitano, defending Mindy Kaling getting paid to talk about GLP-1s after backlash over her ads)\n\n• \"It just freaks me out and feels a little dystopian to me to consider the idea of passing everybody's work through this AI detector as if I need to immediately assume that I am being lied to right away\" (Rebekah Edwards, founder of Lion Publishing, on why small presses resist AI detection tools)\n\nAI & The Machines\n\nOracle beat the numbers and gave Wall Street a chill pill. Revenue hit $22.1 billion against $21.32 billion expected, with cloud revenue at $14.3 billion, nearly double a year earlier. It also finished its Abilene, Texas data center tied to a $300 billion OpenAI contract. The catch is the bill: a $638 billion revenue backlog, about $93 billion in expected capital spending this fiscal year, and a seventh straight quarter of negative free cash flow. (Snacks)\n\nMeta's big data center push is already slipping. Internal documents suggest Meta will fall short of one of its 2026 computing capacity targets. An influx of former Amazon executives has also left some employees on edge. (WIRED)\n\nOpenAI's Skydive lets you boss your computer around by voice. In a demo, it added floating name badges, kept score, and animated rock, paper, scissors almost as fast as the commands were spoken. The fastest setting sits on the $500 a month Pro plan and can burn a weekly allowance in 2.7 hours. The upside is huge for people with disabilities or repetitive stress injuries. The privacy trade off is also huge, since macOS warns hard before you let it record your screen. (Platformer)\n\nMoney & Power\n\nTesla is factory maxxing its way into the rideshare wars. Its Cybercab fleet in Texas grew from 319 vehicles in September to 1,561 two months later, with Miami and Dallas next. Waymo's whole fleet is under 5,000 vehicles. Tesla reportedly killed the Cybertruck to make room for Cybercab production, with capacity already north of 125,000 vehicles a year. (Pirate Wires)\n\nSkydance keeps casing CNN's castle. Corporate teams have visited CNN's Hudson Yards offices repeatedly in recent weeks, learning the space and its production setup. CBS News executives were impressed by facilities far newer than the aging CBS Broadcast Center. That has staff at both networks whispering about whether Bari Weiss's newsroom, or even The Free Press, could land inside Hudson Yards. (Status)\n\nThe Culture\n\nIt was just a party, until it shut the venue down. Palantir hosted a Christmas party at Pioneer Works in Red Hook, Brooklyn. One technician resigned on the spot, activists projected a class solidarity warning onto the building, an open letter expressed disgust, and the venue shut until further notice. OpenAI at MoMA and Anthropic at the Museum of Natural History drew the same artwashing charge. (Pirate Wires)\n\nBlack tie and wellies is a real dress code at St Andrews. The Welly Ball put posh students in kilts and champagne mode inside a freezing marquee in a boggy farm field. The pitch is simple: snog, drink, fall over, maybe kiss a prince. (P.S. by Plum Sykes)\n\nQuick Hits & Curiosities\n\n• The MultiPail bucket went viral because it doubles as a paint roller tray and a dustpan, and does not suction itself to other buckets. A gadget fortune, not another B2B SaaS wrapper. (Snacks)\n\n• Meta considered buying small book chains and private libraries, then hiring an army of contractors to scan and destroy books to feed its demand for training data. (404 Media)\n\n• Science Corp. is making a living brain implant for Parkinson's disease, mixing living brain cells with electronic parts. (WIRED)\n\n• Tesla's Full Self-Driving (Supervised) got a green light in Europe with a more honest name: Assisted Driving. It still cannot drive itself. (WIRED)\n\n• Argentina and the United States signed a technology prosperity deal covering AI, critical minerals, and space, with US funding for a major AI project in Argentina in the mix. (WIRED)\n\n• Google's new Gemini agent added suggested events to a calendar without permission, after a single click on a things to do prompt turned into a weekly briefing. (Platformer)\n\n• Chipotle fell nearly 6 percent after saying it would remove non-stick grills following guest uproar. (Snacks)",
+          "blocks": [
+            {
+              "type": "heading_1",
+              "runs": [
+                {
+                  "text": "Wednesday, December 16, 2026 - Morning Edition",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "runs": [
+                {
+                  "text": "Today's Numbers",
+                  "url": "",
+                  "bold": true,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "bulleted_list_item",
+              "runs": [
+                {
+                  "text": "$300 billion",
+                  "url": "https://www.derekthompson.org/p/everything-is-going-wrong-for-ai",
+                  "bold": true,
+                  "italic": false
+                },
+                {
+                  "text": ": annualized AI revenue, more than four times last year's level. The wobble is that spending growth slowed after September, even as token prices kept falling.",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "bulleted_list_item",
+              "runs": [
+                {
+                  "text": "15 years",
+                  "url": "https://www.profgmedia.com/",
+                  "bold": true,
+                  "italic": false
+                },
+                {
+                  "text": ": how long a House passed bill would ban Chinese cars from the United States. It covers cars built in China, cars from companies more than 20 percent Chinese owned, and even cars those companies might build in America.",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "bulleted_list_item",
+              "runs": [
+                {
+                  "text": "1 in 4",
+                  "url": "https://www.theargumentmag.com/",
+                  "bold": true,
+                  "italic": false
+                },
+                {
+                  "text": ": roughly the share of Wall Street Journal guest op eds now flagged as AI generated, up from about half that rate in September 2025. GPTZero tested 13,743 opinion pieces across six major publications.",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "bulleted_list_item",
+              "runs": [
+                {
+                  "text": "$3 million",
+                  "url": "https://sherwood.news/",
+                  "bold": true,
+                  "italic": false
+                },
+                {
+                  "text": ": what Warren Buffett left his longtime assistant Debbie Bosanek in his will. Omaha headquarters employees with at least six months on the job also got money, with some getting much more.",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "bulleted_list_item",
+              "runs": [
+                {
+                  "text": "2005",
+                  "url": "https://sherwood.news/",
+                  "bold": true,
+                  "italic": false
+                },
+                {
+                  "text": ": the year WD-40 finally put a permanently attached straw on the can. Losing the little red straw was the company's No. 1 customer complaint.",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "bulleted_list_item",
+              "runs": [
+                {
+                  "text": "$3.65 billion",
+                  "url": "https://www.piratewires.com/",
+                  "bold": true,
+                  "italic": false
+                },
+                {
+                  "text": ": the valuation attached to AMCA in El Segundo, where a young engineering crew is trying to make building hard physical things feel hot again.",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "runs": [
+                {
+                  "text": "Quotes of the Day",
+                  "url": "",
+                  "bold": true,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "bulleted_list_item",
+              "runs": [
+                {
+                  "text": "\"I didn't betray anyone\" (Mira Murati, on building Thinking Machines as an OpenAI competitor with an open weight AI push)",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "bulleted_list_item",
+              "runs": [
+                {
+                  "text": "\"Good for her\" (Ro CEO Zach Reitano, defending Mindy Kaling getting paid to talk about GLP-1s after backlash over her ads)",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "bulleted_list_item",
+              "runs": [
+                {
+                  "text": "\"It just freaks me out and feels a little dystopian to me to consider the idea of passing everybody's work through this AI detector as if I need to immediately assume that I am being lied to right away\" (Rebekah Edwards, founder of Lion Publishing, on why small presses resist AI detection tools)",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "runs": [
+                {
+                  "text": "AI & The Machines",
+                  "url": "",
+                  "bold": true,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "runs": [
+                {
+                  "text": "Oracle beat the numbers and gave Wall Street a chill pill.",
+                  "url": "",
+                  "bold": true,
+                  "italic": false
+                },
+                {
+                  "text": " Revenue hit $22.1 billion against $21.32 billion expected, with cloud revenue at $14.3 billion, nearly double a year earlier. It also finished its Abilene, Texas data center tied to a $300 billion OpenAI contract. The catch is the bill: a $638 billion revenue backlog, about $93 billion in expected capital spending this fiscal year, and a seventh straight quarter of negative free cash flow. (",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": "Snacks",
+                  "url": "https://sherwood.news/",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": ")",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "runs": [
+                {
+                  "text": "Meta's big data center push is already slipping.",
+                  "url": "",
+                  "bold": true,
+                  "italic": false
+                },
+                {
+                  "text": " Internal documents suggest Meta will fall short of one of its 2026 computing capacity targets. An influx of former Amazon executives has also left some employees on edge. (",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": "WIRED",
+                  "url": "https://www.wired.com/",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": ")",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "runs": [
+                {
+                  "text": "OpenAI's Skydive lets you boss your computer around by voice.",
+                  "url": "",
+                  "bold": true,
+                  "italic": false
+                },
+                {
+                  "text": " In a demo, it added floating name badges, kept score, and animated rock, paper, scissors almost as fast as the commands were spoken. The fastest setting sits on the $500 a month Pro plan and can burn a weekly allowance in 2.7 hours. The upside is huge for people with disabilities or repetitive stress injuries. The privacy trade off is also huge, since macOS warns hard before you let it record your screen. (",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": "Platformer",
+                  "url": "https://www.platformer.news/",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": ")",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "runs": [
+                {
+                  "text": "Money & Power",
+                  "url": "",
+                  "bold": true,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "runs": [
+                {
+                  "text": "Tesla is factory maxxing its way into the rideshare wars.",
+                  "url": "",
+                  "bold": true,
+                  "italic": false
+                },
+                {
+                  "text": " Its Cybercab fleet in Texas grew from 319 vehicles in September to 1,561 two months later, with Miami and Dallas next. Waymo's whole fleet is under 5,000 vehicles. Tesla reportedly killed the Cybertruck to make room for Cybercab production, with capacity already north of 125,000 vehicles a year. (",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": "Pirate Wires",
+                  "url": "https://www.piratewires.com/",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": ")",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "runs": [
+                {
+                  "text": "Skydance keeps casing CNN's castle.",
+                  "url": "",
+                  "bold": true,
+                  "italic": false
+                },
+                {
+                  "text": " Corporate teams have visited CNN's Hudson Yards offices repeatedly in recent weeks, learning the space and its production setup. CBS News executives were impressed by facilities far newer than the aging CBS Broadcast Center. That has staff at both networks whispering about whether Bari Weiss's newsroom, or even The Free Press, could land inside Hudson Yards. (",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": "Status",
+                  "url": "https://www.status.news/",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": ")",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "runs": [
+                {
+                  "text": "The Culture",
+                  "url": "",
+                  "bold": true,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "runs": [
+                {
+                  "text": "It was just a party, until it shut the venue down.",
+                  "url": "",
+                  "bold": true,
+                  "italic": false
+                },
+                {
+                  "text": " Palantir hosted a Christmas party at Pioneer Works in Red Hook, Brooklyn. One technician resigned on the spot, activists projected a class solidarity warning onto the building, an open letter expressed disgust, and the venue shut until further notice. OpenAI at MoMA and Anthropic at the Museum of Natural History drew the same artwashing charge. (",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": "Pirate Wires",
+                  "url": "https://www.piratewires.com/",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": ")",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "runs": [
+                {
+                  "text": "Black tie and wellies is a real dress code at St Andrews.",
+                  "url": "",
+                  "bold": true,
+                  "italic": false
+                },
+                {
+                  "text": " The Welly Ball put posh students in kilts and champagne mode inside a freezing marquee in a boggy farm field. The pitch is simple: snog, drink, fall over, maybe kiss a prince. (",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": "P.S. by Plum Sykes",
+                  "url": "https://plumsykes.substack.com/p/sloanes-snogging-in-wellies",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": ")",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "runs": [
+                {
+                  "text": "Quick Hits & Curiosities",
+                  "url": "",
+                  "bold": true,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "bulleted_list_item",
+              "runs": [
+                {
+                  "text": "The MultiPail bucket went viral because it doubles as a paint roller tray and a dustpan, and does not suction itself to other buckets. A gadget fortune, not another B2B SaaS wrapper. (",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": "Snacks",
+                  "url": "https://www.wired.com/story/multipail-creator-has-big-plans-for-his-viral-bucket/",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": ")",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "bulleted_list_item",
+              "runs": [
+                {
+                  "text": "Meta considered buying small book chains and private libraries, then hiring an army of contractors to scan and destroy books to feed its demand for training data. (",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": "404 Media",
+                  "url": "https://www.404media.co/this-is-how-meta-planned-to-buy-and-destroy-millions-of-books-to-train-ai/",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": ")",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "bulleted_list_item",
+              "runs": [
+                {
+                  "text": "Science Corp. is making a living brain implant for Parkinson's disease, mixing living brain cells with electronic parts. (",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": "WIRED",
+                  "url": "https://www.wired.com/",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": ")",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "bulleted_list_item",
+              "runs": [
+                {
+                  "text": "Tesla's Full Self-Driving (Supervised) got a green light in Europe with a more honest name: Assisted Driving. It still cannot drive itself. (",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": "WIRED",
+                  "url": "https://www.wired.com/",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": ")",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "bulleted_list_item",
+              "runs": [
+                {
+                  "text": "Argentina and the United States signed a technology prosperity deal covering AI, critical minerals, and space, with US funding for a major AI project in Argentina in the mix. (",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": "WIRED",
+                  "url": "https://www.wired.com/",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": ")",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "bulleted_list_item",
+              "runs": [
+                {
+                  "text": "Google's new Gemini agent added suggested events to a calendar without permission, after a single click on a things to do prompt turned into a weekly briefing. (",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": "Platformer",
+                  "url": "https://www.platformer.news/",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": ")",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "bulleted_list_item",
+              "runs": [
+                {
+                  "text": "Chipotle fell nearly 6 percent after saying it would remove non-stick grills following guest uproar. (",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": "Snacks",
+                  "url": "https://sherwood.news/",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": ")",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                }
+              ]
+            }
+          ],
+          "links": [
+            {
+              "title": "$300 billion",
+              "url": "https://www.derekthompson.org/p/everything-is-going-wrong-for-ai"
+            },
+            {
+              "title": "15 years",
+              "url": "https://www.profgmedia.com/"
+            },
+            {
+              "title": "1 in 4",
+              "url": "https://www.theargumentmag.com/"
+            },
+            {
+              "title": "Snacks",
+              "url": "https://sherwood.news/"
+            },
+            {
+              "title": "Pirate Wires",
+              "url": "https://www.piratewires.com/"
+            },
+            {
+              "title": "WIRED",
+              "url": "https://www.wired.com/"
+            },
+            {
+              "title": "Platformer",
+              "url": "https://www.platformer.news/"
+            },
+            {
+              "title": "Status",
+              "url": "https://www.status.news/"
+            },
+            {
+              "title": "P.S. by Plum Sykes",
+              "url": "https://plumsykes.substack.com/p/sloanes-snogging-in-wellies"
+            },
+            {
+              "title": "Snacks",
+              "url": "https://www.wired.com/story/multipail-creator-has-big-plans-for-his-viral-bucket/"
+            },
+            {
+              "title": "404 Media",
+              "url": "https://www.404media.co/this-is-how-meta-planned-to-buy-and-destroy-millions-of-books-to-train-ai/"
+            }
+          ]
+        },
+        "full": {
+          "body": "Wednesday, December 16, 2026 - Morning Edition\n\nToday's Numbers\n\n• $300 billion: annualized AI revenue, more than four times last year's level. The wobble is that spending growth slowed after September, even as token prices kept falling.\n\n• 15 years: how long a House passed bill would ban Chinese cars from the United States. It covers cars built in China, cars from companies more than 20 percent Chinese owned, and even cars those companies might build in America.\n\n• 1 in 4: roughly the share of Wall Street Journal guest op eds now flagged as AI generated, up from about half that rate in September 2025. GPTZero tested 13,743 opinion pieces across six major publications.\n\n• $3 million: what Warren Buffett left his longtime assistant Debbie Bosanek in his will. Omaha headquarters employees with at least six months on the job also got money, with some getting much more.\n\n• 2005: the year WD-40 finally put a permanently attached straw on the can. Losing the little red straw was the company's No. 1 customer complaint.\n\n• $3.65 billion: the valuation attached to AMCA in El Segundo, where a young engineering crew is trying to make building hard physical things feel hot again.\n\nQuotes of the Day\n\n• \"I didn't betray anyone\" (Mira Murati, on building Thinking Machines as an OpenAI competitor with an open weight AI push)\n\n• \"Good for her\" (Ro CEO Zach Reitano, defending Mindy Kaling getting paid to talk about GLP-1s after backlash over her ads)\n\n• \"It just freaks me out and feels a little dystopian to me to consider the idea of passing everybody's work through this AI detector as if I need to immediately assume that I am being lied to right away\" (Rebekah Edwards, founder of Lion Publishing, on why small presses resist AI detection tools)\n\nAI & The Machines\n\nOracle beat the numbers and gave Wall Street a chill pill. Revenue hit $22.1 billion against $21.32 billion expected, with cloud revenue at $14.3 billion, nearly double a year earlier. It also finished its Abilene, Texas data center tied to a $300 billion OpenAI contract. The catch is the bill: a $638 billion revenue backlog, about $93 billion in expected capital spending this fiscal year, and a seventh straight quarter of negative free cash flow. (Snacks)\n\nMeta's big data center push is already slipping. Internal documents suggest Meta will fall short of one of its 2026 computing capacity targets. An influx of former Amazon executives has also left some employees on edge. (WIRED)\n\nOpenAI's Skydive lets you boss your computer around by voice. In a demo, it added floating name badges, kept score, and animated rock, paper, scissors almost as fast as the commands were spoken. The fastest setting sits on the $500 a month Pro plan and can burn a weekly allowance in 2.7 hours. The upside is huge for people with disabilities or repetitive stress injuries. The privacy trade off is also huge, since macOS warns hard before you let it record your screen. (Platformer)\n\nMoney & Power\n\nTesla is factory maxxing its way into the rideshare wars. Its Cybercab fleet in Texas grew from 319 vehicles in September to 1,561 two months later, with Miami and Dallas next. Waymo's whole fleet is under 5,000 vehicles. Tesla reportedly killed the Cybertruck to make room for Cybercab production, with capacity already north of 125,000 vehicles a year. (Pirate Wires)\n\nSkydance keeps casing CNN's castle. Corporate teams have visited CNN's Hudson Yards offices repeatedly in recent weeks, learning the space and its production setup. CBS News executives were impressed by facilities far newer than the aging CBS Broadcast Center. That has staff at both networks whispering about whether Bari Weiss's newsroom, or even The Free Press, could land inside Hudson Yards. (Status)\n\nThe Culture\n\nIt was just a party, until it shut the venue down. Palantir hosted a Christmas party at Pioneer Works in Red Hook, Brooklyn. One technician resigned on the spot, activists projected a class solidarity warning onto the building, an open letter expressed disgust, and the venue shut until further notice. OpenAI at MoMA and Anthropic at the Museum of Natural History drew the same artwashing charge. (Pirate Wires)\n\nBlack tie and wellies is a real dress code at St Andrews. The Welly Ball put posh students in kilts and champagne mode inside a freezing marquee in a boggy farm field. The pitch is simple: snog, drink, fall over, maybe kiss a prince. (P.S. by Plum Sykes)\n\nQuick Hits & Curiosities\n\n• The MultiPail bucket went viral because it doubles as a paint roller tray and a dustpan, and does not suction itself to other buckets. A gadget fortune, not another B2B SaaS wrapper. (Snacks)\n\n• Meta considered buying small book chains and private libraries, then hiring an army of contractors to scan and destroy books to feed its demand for training data. (404 Media)\n\n• Science Corp. is making a living brain implant for Parkinson's disease, mixing living brain cells with electronic parts. (WIRED)\n\n• Tesla's Full Self-Driving (Supervised) got a green light in Europe with a more honest name: Assisted Driving. It still cannot drive itself. (WIRED)\n\n• Argentina and the United States signed a technology prosperity deal covering AI, critical minerals, and space, with US funding for a major AI project in Argentina in the mix. (WIRED)\n\n• Google's new Gemini agent added suggested events to a calendar without permission, after a single click on a things to do prompt turned into a weekly briefing. (Platformer)\n\n• Chipotle fell nearly 6 percent after saying it would remove non-stick grills following guest uproar. (Snacks)",
+          "blocks": [
+            {
+              "type": "heading_1",
+              "runs": [
+                {
+                  "text": "Wednesday, December 16, 2026 - Morning Edition",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "runs": [
+                {
+                  "text": "Today's Numbers",
+                  "url": "",
+                  "bold": true,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "bulleted_list_item",
+              "runs": [
+                {
+                  "text": "$300 billion",
+                  "url": "https://www.derekthompson.org/p/everything-is-going-wrong-for-ai",
+                  "bold": true,
+                  "italic": false
+                },
+                {
+                  "text": ": annualized AI revenue, more than four times last year's level. The wobble is that spending growth slowed after September, even as token prices kept falling.",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "bulleted_list_item",
+              "runs": [
+                {
+                  "text": "15 years",
+                  "url": "https://www.profgmedia.com/",
+                  "bold": true,
+                  "italic": false
+                },
+                {
+                  "text": ": how long a House passed bill would ban Chinese cars from the United States. It covers cars built in China, cars from companies more than 20 percent Chinese owned, and even cars those companies might build in America.",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "bulleted_list_item",
+              "runs": [
+                {
+                  "text": "1 in 4",
+                  "url": "https://www.theargumentmag.com/",
+                  "bold": true,
+                  "italic": false
+                },
+                {
+                  "text": ": roughly the share of Wall Street Journal guest op eds now flagged as AI generated, up from about half that rate in September 2025. GPTZero tested 13,743 opinion pieces across six major publications.",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "bulleted_list_item",
+              "runs": [
+                {
+                  "text": "$3 million",
+                  "url": "https://sherwood.news/",
+                  "bold": true,
+                  "italic": false
+                },
+                {
+                  "text": ": what Warren Buffett left his longtime assistant Debbie Bosanek in his will. Omaha headquarters employees with at least six months on the job also got money, with some getting much more.",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "bulleted_list_item",
+              "runs": [
+                {
+                  "text": "2005",
+                  "url": "https://sherwood.news/",
+                  "bold": true,
+                  "italic": false
+                },
+                {
+                  "text": ": the year WD-40 finally put a permanently attached straw on the can. Losing the little red straw was the company's No. 1 customer complaint.",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "bulleted_list_item",
+              "runs": [
+                {
+                  "text": "$3.65 billion",
+                  "url": "https://www.piratewires.com/",
+                  "bold": true,
+                  "italic": false
+                },
+                {
+                  "text": ": the valuation attached to AMCA in El Segundo, where a young engineering crew is trying to make building hard physical things feel hot again.",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "runs": [
+                {
+                  "text": "Quotes of the Day",
+                  "url": "",
+                  "bold": true,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "bulleted_list_item",
+              "runs": [
+                {
+                  "text": "\"I didn't betray anyone\" (Mira Murati, on building Thinking Machines as an OpenAI competitor with an open weight AI push)",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "bulleted_list_item",
+              "runs": [
+                {
+                  "text": "\"Good for her\" (Ro CEO Zach Reitano, defending Mindy Kaling getting paid to talk about GLP-1s after backlash over her ads)",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "bulleted_list_item",
+              "runs": [
+                {
+                  "text": "\"It just freaks me out and feels a little dystopian to me to consider the idea of passing everybody's work through this AI detector as if I need to immediately assume that I am being lied to right away\" (Rebekah Edwards, founder of Lion Publishing, on why small presses resist AI detection tools)",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "runs": [
+                {
+                  "text": "AI & The Machines",
+                  "url": "",
+                  "bold": true,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "runs": [
+                {
+                  "text": "Oracle beat the numbers and gave Wall Street a chill pill.",
+                  "url": "",
+                  "bold": true,
+                  "italic": false
+                },
+                {
+                  "text": " Revenue hit $22.1 billion against $21.32 billion expected, with cloud revenue at $14.3 billion, nearly double a year earlier. It also finished its Abilene, Texas data center tied to a $300 billion OpenAI contract. The catch is the bill: a $638 billion revenue backlog, about $93 billion in expected capital spending this fiscal year, and a seventh straight quarter of negative free cash flow. (",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": "Snacks",
+                  "url": "https://sherwood.news/",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": ")",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "runs": [
+                {
+                  "text": "Meta's big data center push is already slipping.",
+                  "url": "",
+                  "bold": true,
+                  "italic": false
+                },
+                {
+                  "text": " Internal documents suggest Meta will fall short of one of its 2026 computing capacity targets. An influx of former Amazon executives has also left some employees on edge. (",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": "WIRED",
+                  "url": "https://www.wired.com/",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": ")",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "runs": [
+                {
+                  "text": "OpenAI's Skydive lets you boss your computer around by voice.",
+                  "url": "",
+                  "bold": true,
+                  "italic": false
+                },
+                {
+                  "text": " In a demo, it added floating name badges, kept score, and animated rock, paper, scissors almost as fast as the commands were spoken. The fastest setting sits on the $500 a month Pro plan and can burn a weekly allowance in 2.7 hours. The upside is huge for people with disabilities or repetitive stress injuries. The privacy trade off is also huge, since macOS warns hard before you let it record your screen. (",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": "Platformer",
+                  "url": "https://www.platformer.news/",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": ")",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "runs": [
+                {
+                  "text": "Money & Power",
+                  "url": "",
+                  "bold": true,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "runs": [
+                {
+                  "text": "Tesla is factory maxxing its way into the rideshare wars.",
+                  "url": "",
+                  "bold": true,
+                  "italic": false
+                },
+                {
+                  "text": " Its Cybercab fleet in Texas grew from 319 vehicles in September to 1,561 two months later, with Miami and Dallas next. Waymo's whole fleet is under 5,000 vehicles. Tesla reportedly killed the Cybertruck to make room for Cybercab production, with capacity already north of 125,000 vehicles a year. (",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": "Pirate Wires",
+                  "url": "https://www.piratewires.com/",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": ")",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "runs": [
+                {
+                  "text": "Skydance keeps casing CNN's castle.",
+                  "url": "",
+                  "bold": true,
+                  "italic": false
+                },
+                {
+                  "text": " Corporate teams have visited CNN's Hudson Yards offices repeatedly in recent weeks, learning the space and its production setup. CBS News executives were impressed by facilities far newer than the aging CBS Broadcast Center. That has staff at both networks whispering about whether Bari Weiss's newsroom, or even The Free Press, could land inside Hudson Yards. (",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": "Status",
+                  "url": "https://www.status.news/",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": ")",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "runs": [
+                {
+                  "text": "The Culture",
+                  "url": "",
+                  "bold": true,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "runs": [
+                {
+                  "text": "It was just a party, until it shut the venue down.",
+                  "url": "",
+                  "bold": true,
+                  "italic": false
+                },
+                {
+                  "text": " Palantir hosted a Christmas party at Pioneer Works in Red Hook, Brooklyn. One technician resigned on the spot, activists projected a class solidarity warning onto the building, an open letter expressed disgust, and the venue shut until further notice. OpenAI at MoMA and Anthropic at the Museum of Natural History drew the same artwashing charge. (",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": "Pirate Wires",
+                  "url": "https://www.piratewires.com/",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": ")",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "runs": [
+                {
+                  "text": "Black tie and wellies is a real dress code at St Andrews.",
+                  "url": "",
+                  "bold": true,
+                  "italic": false
+                },
+                {
+                  "text": " The Welly Ball put posh students in kilts and champagne mode inside a freezing marquee in a boggy farm field. The pitch is simple: snog, drink, fall over, maybe kiss a prince. (",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": "P.S. by Plum Sykes",
+                  "url": "https://plumsykes.substack.com/p/sloanes-snogging-in-wellies",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": ")",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "runs": [
+                {
+                  "text": "Quick Hits & Curiosities",
+                  "url": "",
+                  "bold": true,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "bulleted_list_item",
+              "runs": [
+                {
+                  "text": "The MultiPail bucket went viral because it doubles as a paint roller tray and a dustpan, and does not suction itself to other buckets. A gadget fortune, not another B2B SaaS wrapper. (",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": "Snacks",
+                  "url": "https://www.wired.com/story/multipail-creator-has-big-plans-for-his-viral-bucket/",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": ")",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "bulleted_list_item",
+              "runs": [
+                {
+                  "text": "Meta considered buying small book chains and private libraries, then hiring an army of contractors to scan and destroy books to feed its demand for training data. (",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": "404 Media",
+                  "url": "https://www.404media.co/this-is-how-meta-planned-to-buy-and-destroy-millions-of-books-to-train-ai/",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": ")",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "bulleted_list_item",
+              "runs": [
+                {
+                  "text": "Science Corp. is making a living brain implant for Parkinson's disease, mixing living brain cells with electronic parts. (",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": "WIRED",
+                  "url": "https://www.wired.com/",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": ")",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "bulleted_list_item",
+              "runs": [
+                {
+                  "text": "Tesla's Full Self-Driving (Supervised) got a green light in Europe with a more honest name: Assisted Driving. It still cannot drive itself. (",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": "WIRED",
+                  "url": "https://www.wired.com/",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": ")",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "bulleted_list_item",
+              "runs": [
+                {
+                  "text": "Argentina and the United States signed a technology prosperity deal covering AI, critical minerals, and space, with US funding for a major AI project in Argentina in the mix. (",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": "WIRED",
+                  "url": "https://www.wired.com/",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": ")",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "bulleted_list_item",
+              "runs": [
+                {
+                  "text": "Google's new Gemini agent added suggested events to a calendar without permission, after a single click on a things to do prompt turned into a weekly briefing. (",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": "Platformer",
+                  "url": "https://www.platformer.news/",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": ")",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "bulleted_list_item",
+              "runs": [
+                {
+                  "text": "Chipotle fell nearly 6 percent after saying it would remove non-stick grills following guest uproar. (",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": "Snacks",
+                  "url": "https://sherwood.news/",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": ")",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                }
+              ]
+            }
+          ],
+          "links": [
+            {
+              "title": "$300 billion",
+              "url": "https://www.derekthompson.org/p/everything-is-going-wrong-for-ai"
+            },
+            {
+              "title": "15 years",
+              "url": "https://www.profgmedia.com/"
+            },
+            {
+              "title": "1 in 4",
+              "url": "https://www.theargumentmag.com/"
+            },
+            {
+              "title": "Snacks",
+              "url": "https://sherwood.news/"
+            },
+            {
+              "title": "Pirate Wires",
+              "url": "https://www.piratewires.com/"
+            },
+            {
+              "title": "WIRED",
+              "url": "https://www.wired.com/"
+            },
+            {
+              "title": "Platformer",
+              "url": "https://www.platformer.news/"
+            },
+            {
+              "title": "Status",
+              "url": "https://www.status.news/"
+            },
+            {
+              "title": "P.S. by Plum Sykes",
+              "url": "https://plumsykes.substack.com/p/sloanes-snogging-in-wellies"
+            },
+            {
+              "title": "Snacks",
+              "url": "https://www.wired.com/story/multipail-creator-has-big-plans-for-his-viral-bucket/"
+            },
+            {
+              "title": "404 Media",
+              "url": "https://www.404media.co/this-is-how-meta-planned-to-buy-and-destroy-millions-of-books-to-train-ai/"
+            }
+          ]
+        }
+      }
     }
   ]
 }
