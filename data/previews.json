@@ -1178,6 +1178,10 @@
       "domain": "www.newyorker.com",
       "checkedAt": "2026-12-14T21:06:03.527650+00:00",
       "available": true
+    },
+    "https://www.nytimes.com/2026/12/16/technology/hackers-ai-cyberattack-ransom.html": {
+      "checkedAt": "2026-12-17T01:06:33.202733+00:00",
+      "available": false
     }
   }
 }
