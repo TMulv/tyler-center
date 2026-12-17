@@ -459975,6 +459975,519 @@
           ]
         }
       }
+    },
+    {
+      "id": "digest-f018153c-8a3e-82de-a693-0168f317ee02",
+      "channel": "newsletters",
+      "source": "notion",
+      "kind": "Agent-written digest",
+      "domain": "Daily newsletter digest",
+      "title": "The Toads Have Us by the Balls: AI Agents, Fanfic & Breakfast for Dinner",
+      "url": "",
+      "description": "The day’s newsletters kept circling the same question: what happens when our systems get smarter, stranger, and more optimized than we are? The answer, pleasingly, is not all doom. There are cane-toad documentaries, free art you can lie down inside, fan fiction escaping the attic, and a feta frittat",
+      "body": "The day’s newsletters kept circling the same question: what happens when our systems get smarter, stranger, and more optimized than we are? The answer, pleasingly, is not all doom. There are cane-toad documentaries, free art you can lie down inside, fan fiction escaping the attic, and a feta frittata waiting at the end of the tunnel.\n\nBest links\n\n• The documentary recommendation with the best title: Cane Toads: An Unnatural History turns an Australian biological-control fiasco into a deadpan, tender study of human hubris, adaptation, and the peculiar ways people learn to live with disasters. Read the Substack Post newsletter.\n\n• The future of attention is partly mystical: The Drift’s Daniel Yadin looks at secular practices for recovering attention in a world that has made distraction ambient. The sharpest image is a moment on the High Line when the world briefly became easy to step inside. Read The Drift.\n\n• The 400-slide deck as live entertainment: Feed Me reports on a movie-premiere-style launch for Social Signals, a massive annual read on where social media is going. The useful idea: brands are showing moodboards and sketches as a way to foreground craft in an AI-saturated culture. Read Feed Me.\n\n• Fan fiction has left the shame closet: Dazed argues that AO3-born stories, from Heated Rivalry to The Love Hypothesis, are now a mainstream pipeline—and that the community’s noncommercial, gift-economy roots are exactly what make it interesting. The AO3 blackout also showed how quickly readers can build emergency archives when a beloved infrastructure disappears. Read Dazed.\n\nWorth worrying about\n\n• AI agents are getting proactive: WIRED’s lead story frames the new anxiety well: agents are becoming capable enough to anticipate needs, which is useful right up until anticipation starts to feel like surveillance. The same issue points to zero-click spyware risks, AI-assisted cybercrime, and the strange prospect of couples therapists using AI in conflict resolution. Read WIRED Daily.\n\n• Mobility is opportunity, with an uncomfortable footnote: The Argument uses a 1973 Icelandic volcanic eruption as a natural experiment. Displaced children later earned more and completed more schooling—not because their hometown was worthless, but because moving exposed them to more possible lives. Read The Argument.\n\nFood & places\n\n• Breakfast for dinner, aggressively: NYT Cooking’s winning move is Yotam Ottolenghi’s six-ingredient feta frittata, with coconut-creamed spinach and eggs, tofu scramble tacos, a goat-cheese Dutch baby, and farinata in reserve. It is a fridge-cleanout strategy disguised as brunch. Read The Veggie.\n\n• Lie on a vibrating floor plate: New York Magazine recommends Guadalupe Maravilla’s free immersive installation Consejos de las Estrellas at St. John the Divine, on view through February 7. Gongs, stillness, and an unusually literal reason to go uptown. Read Dinner Party.\n\n• Local optimism report: The Hoboken Girl counted 100+ new businesses across Hoboken and Jersey City in 2026, including a new restaurant replacing Saku, a second Somedays Bakery, and Fat Swami’s live jazz in Guttenberg. Read the local roundup.\n\nInternet oddities\n\n• In Catalan households, children feed a wooden log, keep it warm, then beat it with sticks until it poops presents. The Tió de Nadal is a winter-solstice abundance ritual that somehow survived into the age of same-day delivery. Read Why is this interesting?.\n\n• The internet’s best current cultural signal may be that a 25-cent martini is being served in Red Hook for Lundy’s 100th anniversary—1926 prices, briefly resurrected.\n\nIdeas to steal\n\n• Show the process, not just the polished output: moodboards, sketches, drafts, and the visible hand are becoming a counterweight to synthetic perfection.\n\n• Make useful things feel like events. A deck becomes a premiere; a brand opens a café; a movie screening becomes a perk with status attached.\n\n• Keep a “future stars” list. New York Magazine’s suggestion: memorize a few rising actors now and cash in later when a tween asks who everyone is.\n\nOne-liners\n\n• “The grubs had us by the balls.” — the belated Australian verdict on cane-toad control.\n\n• The best way to make a weeknight feel festive may be to put a frittata on the table and call it a plan.\n\n• In 2026, fan fiction is no longer merely content; it is a community, a talent pipeline, and an argument for making things for love before the market finds them.",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "runs": [
+            {
+              "text": "The day’s newsletters kept circling the same question: what happens when our systems get smarter, stranger, and more optimized than we are? The answer, pleasingly, is not all doom. There are cane-toad documentaries, free art you can lie down inside, fan fiction escaping the attic, and a feta frittata waiting at the end of the tunnel.",
+              "url": "",
+              "bold": false,
+              "italic": false
+            }
+          ]
+        },
+        {
+          "type": "heading_2",
+          "runs": [
+            {
+              "text": "Best links",
+              "url": "",
+              "bold": false,
+              "italic": false
+            }
+          ]
+        },
+        {
+          "type": "bulleted_list_item",
+          "runs": [
+            {
+              "text": "The documentary recommendation with the best title:",
+              "url": "",
+              "bold": true,
+              "italic": false
+            },
+            {
+              "text": " ",
+              "url": "",
+              "bold": false,
+              "italic": false
+            },
+            {
+              "text": "Cane Toads: An Unnatural History",
+              "url": "",
+              "bold": false,
+              "italic": true
+            },
+            {
+              "text": " turns an Australian biological-control fiasco into a deadpan, tender study of human hubris, adaptation, and the peculiar ways people learn to live with disasters. ",
+              "url": "",
+              "bold": false,
+              "italic": false
+            },
+            {
+              "text": "Read the Substack Post newsletter",
+              "url": "",
+              "bold": false,
+              "italic": false
+            },
+            {
+              "text": ".",
+              "url": "",
+              "bold": false,
+              "italic": false
+            }
+          ]
+        },
+        {
+          "type": "bulleted_list_item",
+          "runs": [
+            {
+              "text": "The future of attention is partly mystical:",
+              "url": "",
+              "bold": true,
+              "italic": false
+            },
+            {
+              "text": " The Drift’s Daniel Yadin looks at secular practices for recovering attention in a world that has made distraction ambient. The sharpest image is a moment on the High Line when the world briefly became easy to step inside. ",
+              "url": "",
+              "bold": false,
+              "italic": false
+            },
+            {
+              "text": "Read The Drift",
+              "url": "",
+              "bold": false,
+              "italic": false
+            },
+            {
+              "text": ".",
+              "url": "",
+              "bold": false,
+              "italic": false
+            }
+          ]
+        },
+        {
+          "type": "bulleted_list_item",
+          "runs": [
+            {
+              "text": "The 400-slide deck as live entertainment:",
+              "url": "",
+              "bold": true,
+              "italic": false
+            },
+            {
+              "text": " ",
+              "url": "",
+              "bold": false,
+              "italic": false
+            },
+            {
+              "text": "Feed Me",
+              "url": "",
+              "bold": false,
+              "italic": true
+            },
+            {
+              "text": " reports on a movie-premiere-style launch for Social Signals, a massive annual read on where social media is going. The useful idea: brands are showing moodboards and sketches as a way to foreground craft in an AI-saturated culture. ",
+              "url": "",
+              "bold": false,
+              "italic": false
+            },
+            {
+              "text": "Read Feed Me",
+              "url": "",
+              "bold": false,
+              "italic": false
+            },
+            {
+              "text": ".",
+              "url": "",
+              "bold": false,
+              "italic": false
+            }
+          ]
+        },
+        {
+          "type": "bulleted_list_item",
+          "runs": [
+            {
+              "text": "Fan fiction has left the shame closet:",
+              "url": "",
+              "bold": true,
+              "italic": false
+            },
+            {
+              "text": " Dazed argues that AO3-born stories, from ",
+              "url": "",
+              "bold": false,
+              "italic": false
+            },
+            {
+              "text": "Heated Rivalry",
+              "url": "",
+              "bold": false,
+              "italic": true
+            },
+            {
+              "text": " to ",
+              "url": "",
+              "bold": false,
+              "italic": false
+            },
+            {
+              "text": "The Love Hypothesis",
+              "url": "",
+              "bold": false,
+              "italic": true
+            },
+            {
+              "text": ", are now a mainstream pipeline—and that the community’s noncommercial, gift-economy roots are exactly what make it interesting. The AO3 blackout also showed how quickly readers can build emergency archives when a beloved infrastructure disappears. ",
+              "url": "",
+              "bold": false,
+              "italic": false
+            },
+            {
+              "text": "Read Dazed",
+              "url": "",
+              "bold": false,
+              "italic": false
+            },
+            {
+              "text": ".",
+              "url": "",
+              "bold": false,
+              "italic": false
+            }
+          ]
+        },
+        {
+          "type": "heading_2",
+          "runs": [
+            {
+              "text": "Worth worrying about",
+              "url": "",
+              "bold": false,
+              "italic": false
+            }
+          ]
+        },
+        {
+          "type": "bulleted_list_item",
+          "runs": [
+            {
+              "text": "AI agents are getting proactive:",
+              "url": "",
+              "bold": true,
+              "italic": false
+            },
+            {
+              "text": " WIRED’s lead story frames the new anxiety well: agents are becoming capable enough to anticipate needs, which is useful right up until anticipation starts to feel like surveillance. The same issue points to zero-click spyware risks, AI-assisted cybercrime, and the strange prospect of couples therapists using AI in conflict resolution. ",
+              "url": "",
+              "bold": false,
+              "italic": false
+            },
+            {
+              "text": "Read WIRED Daily",
+              "url": "",
+              "bold": false,
+              "italic": false
+            },
+            {
+              "text": ".",
+              "url": "",
+              "bold": false,
+              "italic": false
+            }
+          ]
+        },
+        {
+          "type": "bulleted_list_item",
+          "runs": [
+            {
+              "text": "Mobility is opportunity, with an uncomfortable footnote:",
+              "url": "",
+              "bold": true,
+              "italic": false
+            },
+            {
+              "text": " The Argument uses a 1973 Icelandic volcanic eruption as a natural experiment. Displaced children later earned more and completed more schooling—not because their hometown was worthless, but because moving exposed them to more possible lives. ",
+              "url": "",
+              "bold": false,
+              "italic": false
+            },
+            {
+              "text": "Read The Argument",
+              "url": "",
+              "bold": false,
+              "italic": false
+            },
+            {
+              "text": ".",
+              "url": "",
+              "bold": false,
+              "italic": false
+            }
+          ]
+        },
+        {
+          "type": "heading_2",
+          "runs": [
+            {
+              "text": "Food & places",
+              "url": "",
+              "bold": false,
+              "italic": false
+            }
+          ]
+        },
+        {
+          "type": "bulleted_list_item",
+          "runs": [
+            {
+              "text": "Breakfast for dinner, aggressively:",
+              "url": "",
+              "bold": true,
+              "italic": false
+            },
+            {
+              "text": " NYT Cooking’s winning move is Yotam Ottolenghi’s six-ingredient feta frittata, with coconut-creamed spinach and eggs, tofu scramble tacos, a goat-cheese Dutch baby, and farinata in reserve. It is a fridge-cleanout strategy disguised as brunch. ",
+              "url": "",
+              "bold": false,
+              "italic": false
+            },
+            {
+              "text": "Read The Veggie",
+              "url": "",
+              "bold": false,
+              "italic": false
+            },
+            {
+              "text": ".",
+              "url": "",
+              "bold": false,
+              "italic": false
+            }
+          ]
+        },
+        {
+          "type": "bulleted_list_item",
+          "runs": [
+            {
+              "text": "Lie on a vibrating floor plate:",
+              "url": "",
+              "bold": true,
+              "italic": false
+            },
+            {
+              "text": " New York Magazine recommends Guadalupe Maravilla’s free immersive installation ",
+              "url": "",
+              "bold": false,
+              "italic": false
+            },
+            {
+              "text": "Consejos de las Estrellas",
+              "url": "",
+              "bold": false,
+              "italic": true
+            },
+            {
+              "text": " at St. John the Divine, on view through February 7. Gongs, stillness, and an unusually literal reason to go uptown. ",
+              "url": "",
+              "bold": false,
+              "italic": false
+            },
+            {
+              "text": "Read Dinner Party",
+              "url": "",
+              "bold": false,
+              "italic": false
+            },
+            {
+              "text": ".",
+              "url": "",
+              "bold": false,
+              "italic": false
+            }
+          ]
+        },
+        {
+          "type": "bulleted_list_item",
+          "runs": [
+            {
+              "text": "Local optimism report:",
+              "url": "",
+              "bold": true,
+              "italic": false
+            },
+            {
+              "text": " The Hoboken Girl counted 100+ new businesses across Hoboken and Jersey City in 2026, including a new restaurant replacing Saku, a second Somedays Bakery, and Fat Swami’s live jazz in Guttenberg. ",
+              "url": "",
+              "bold": false,
+              "italic": false
+            },
+            {
+              "text": "Read the local roundup",
+              "url": "",
+              "bold": false,
+              "italic": false
+            },
+            {
+              "text": ".",
+              "url": "",
+              "bold": false,
+              "italic": false
+            }
+          ]
+        },
+        {
+          "type": "heading_2",
+          "runs": [
+            {
+              "text": "Internet oddities",
+              "url": "",
+              "bold": false,
+              "italic": false
+            }
+          ]
+        },
+        {
+          "type": "bulleted_list_item",
+          "runs": [
+            {
+              "text": "In Catalan households, children feed a wooden log, keep it warm, then beat it with sticks until it poops presents. The Tió de Nadal is a winter-solstice abundance ritual that somehow survived into the age of same-day delivery. ",
+              "url": "",
+              "bold": false,
+              "italic": false
+            },
+            {
+              "text": "Read Why is this interesting?",
+              "url": "",
+              "bold": false,
+              "italic": false
+            },
+            {
+              "text": ".",
+              "url": "",
+              "bold": false,
+              "italic": false
+            }
+          ]
+        },
+        {
+          "type": "bulleted_list_item",
+          "runs": [
+            {
+              "text": "The internet’s best current cultural signal may be that a 25-cent martini is being served in Red Hook for Lundy’s 100th anniversary—1926 prices, briefly resurrected.",
+              "url": "",
+              "bold": false,
+              "italic": false
+            }
+          ]
+        },
+        {
+          "type": "heading_2",
+          "runs": [
+            {
+              "text": "Ideas to steal",
+              "url": "",
+              "bold": false,
+              "italic": false
+            }
+          ]
+        },
+        {
+          "type": "bulleted_list_item",
+          "runs": [
+            {
+              "text": "Show the process, not just the polished output: moodboards, sketches, drafts, and the visible hand are becoming a counterweight to synthetic perfection.",
+              "url": "",
+              "bold": false,
+              "italic": false
+            }
+          ]
+        },
+        {
+          "type": "bulleted_list_item",
+          "runs": [
+            {
+              "text": "Make useful things feel like events. A deck becomes a premiere; a brand opens a café; a movie screening becomes a perk with status attached.",
+              "url": "",
+              "bold": false,
+              "italic": false
+            }
+          ]
+        },
+        {
+          "type": "bulleted_list_item",
+          "runs": [
+            {
+              "text": "Keep a “future stars” list. New York Magazine’s suggestion: memorize a few rising actors now and cash in later when a tween asks who everyone is.",
+              "url": "",
+              "bold": false,
+              "italic": false
+            }
+          ]
+        },
+        {
+          "type": "heading_2",
+          "runs": [
+            {
+              "text": "One-liners",
+              "url": "",
+              "bold": false,
+              "italic": false
+            }
+          ]
+        },
+        {
+          "type": "bulleted_list_item",
+          "runs": [
+            {
+              "text": "“The grubs had us by the balls.” — the belated Australian verdict on cane-toad control.",
+              "url": "",
+              "bold": false,
+              "italic": false
+            }
+          ]
+        },
+        {
+          "type": "bulleted_list_item",
+          "runs": [
+            {
+              "text": "The best way to make a weeknight feel festive may be to put a frittata on the table and call it a plan.",
+              "url": "",
+              "bold": false,
+              "italic": false
+            }
+          ]
+        },
+        {
+          "type": "bulleted_list_item",
+          "runs": [
+            {
+              "text": "In 2026, fan fiction is no longer merely content; it is a community, a talent pipeline, and an argument for making things for love before the market finds them.",
+              "url": "",
+              "bold": false,
+              "italic": false
+            }
+          ]
+        }
+      ],
+      "publishedAt": "2026-12-17T22:11:00Z",
+      "links": []
     }
   ]
 }
