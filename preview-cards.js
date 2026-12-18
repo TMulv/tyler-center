@@ -38,6 +38,8 @@ function projectPreviewVisual(entry, metadata, image) {
   const url=safeUrl(entry.url);
   const host=url ? new URL(url).hostname : '';
   if(host==='butter.living')return `<div class="project-brand-preview butter-project-preview"><span>PUBLIC FINANCE DEMO</span><strong>Maple Money</strong><p>Good careers. Two kids.<br>Still asking, “Where did it all go?”</p><small>butter.living ↗</small></div>`;
+  // Pages under tyler.center other than the home page (like /work) use their own artwork.
+  if(host==='tyler.center' && new URL(url).pathname!=='/') return image ? '' : `<div class="project-brand-preview"><span>${esc(entry.category || 'Website')}</span><strong>${esc(entry.title)}</strong><small>${esc(host+new URL(url).pathname)} ↗</small></div>`;
   if(host==='gatorademovie.com' || host==='tyler.center') {
     const source=host==='tyler.center'?'https://tyler.center/?project-preview=1':'https://gatorademovie.com/';
     return `<div class="project-page-preview" aria-hidden="true" inert><iframe src="${source}" title="${esc(entry.title)} website preview" loading="lazy" tabindex="-1" sandbox="${host==='tyler.center'?'allow-scripts':''}" referrerpolicy="no-referrer"></iframe><span class="project-page-label">Website preview ↗</span></div>`;

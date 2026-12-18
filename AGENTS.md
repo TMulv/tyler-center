@@ -25,7 +25,7 @@ Read this file before changing the site. These are Tyler's standing project pref
 - Betting Antelope is a project card in `what-i've-built` (standalone entry, like TomoTomo, dated to its 2019 launch), linking to the Substack with a Sign up for our emails link. Its description mentions the 2019 launch, Vince's model, and publishing days. The writing RSS sync keeps running so visitors' saved posts still open, but those posts no longer appear as a channel or in search.
 - Preserve Tyler's first-person channel descriptions in the channel header and intro. Read Later describes articles crossing his desk. Do not replace these with generic summaries.
 - Linked items get clickable preview cards with their title, destination, useful description, and source artwork where available. Every built project needs a visual preview. If a site lacks artwork or forbids embedding, use an honest branded/domain card; do not invent screenshots or bypass framing restrictions.
-- Preserve hyperlinks to original stories in newsletter digests. Case studies appear as shared files in the chat, with company names redacted.
+- Preserve hyperlinks to original stories in newsletter digests. Customer case studies stay off the public site, even redacted.
 
 ## Visual style and identity
 
@@ -37,12 +37,18 @@ Read this file before changing the site. These are Tyler's standing project pref
 - Use Tyler's supplied portrait for his posts. Betting Antelope uses its textured antelope avatar; Daily Newsletter uses its newspaper avatar. Other posts come from Tyler.
 - The verified badge identifies the trusted site owner; a matching username or display name must never grant it.
 - Keep copy short, direct, and human. No employer name in the opening bio and no named clients in the case studies.
-- About me reads as a person first: intro, work highlights, case files, things he's built, life outside work. Mention the AI work in the work section without making it the whole story.
+- About me reads as a person first: intro, sales highlights, things he's built, what he reads and watches, life outside work. Mention the AI work in the work section without making it the whole story. No hiring pitch or call to action on the About thread.
+- Public sales figures come only from verified records (Career History & Numbers in Notion). Don't publish the $536K Notion figure or the 282% quarter until Tyler reconciles them.
 - Keep Spider Solitaire as the Take a break Easter egg; label difficulty by 1, 2, or 4 suits.
 - File includes LinkedIn, Instagram, and Twitter / X. Instagram and Twitter use `tyler_mulvey`.
 - File → Email me and Send me a rec use `mail@tyler.center`, the public address that forwards to Tyler's personal inbox. Make the visitor's final Send step clear whenever recommendations open an email draft.
 - Keep the broken webcam and its desktop, mobile, and menu controls removed.
 - Kanye2024.com appears as Tyler's first domain purchase and sale. Show the Namecheap transfer confirmation as proof, with a typewriter SOLD stamp. Do not link to the domain's current owner or show a sale price.
+
+## Selected work page
+
+- `/work/` hosts Tyler's selected-work portfolio (web page plus a downloadable PDF), built from the same source as the PDFs he sends with applications. It appears in `what-i've-built` as the standalone "Selected work" card.
+- The public version uses `mail@tyler.center` and "Northern New Jersey", with no phone number, customer names or customer data. Tailored, company-specific versions stay private and are never published here.
 
 ## Publishing, privacy, and verification
 
