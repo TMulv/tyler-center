@@ -15,6 +15,14 @@ const STARTER_PROJECTS = [{
   description:'Our NFL newsletter, going since 2019. Vince built a machine learning model to predict games; I write it up Mondays, Thursdays, Sundays, and Saturdays when there are games.',
   url:'https://bettingantelope.substack.com/', websiteUrl:'https://bettingantelope.substack.com/subscribe', websiteLabel:'Sign up for our emails ↗', image:'assets/betting-antelope-textured.png', created:'2019-09-01'
 }, {
+  id:'hawthorne-free-roam', title:'Hawthorne Free Roam', category:'Game · 3D browser',
+  description:'My hometown in 3D. Walk, drive or fly real streets in the browser, from Roosevelt School to the town pool. Built by directing AI coding agents, with automated tests on every change.',
+  url:'https://hawthorne.website/world.html', image:'assets/hawthorne-preview.jpg', created:'2026-12-14'
+}, {
+  id:'ai-agent-hq', title:'AI Agent HQ', category:'AI agents · Notion',
+  description:'My own team of AI agents. A Chief of Staff agent reads my mail, Slack and Notion, routes work to six specialists, and sends me a morning brief. One shared work log keeps Claude, ChatGPT and Codex in sync.',
+  url:'https://tyler.center/work/#agent-hq', image:'assets/agent-hq-preview.jpg', created:'2026-12-14'
+}, {
   id:'selected-work', title:'Selected work', category:'Portfolio · Web and PDF',
   description:'How I sell, build and roll out AI, laid out like the strategy briefs I write for customers. My own agent system, the products I’ve shipped, and ten years of sales numbers.',
   url:'https://tyler.center/work/', websiteUrl:'https://tyler.center/work/Tyler_Mulvey_Selected_Work.pdf', websiteLabel:'Download the PDF ↗', image:'assets/selected-work-preview.jpg', created:'2026-12-18'
