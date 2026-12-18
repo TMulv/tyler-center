@@ -38,7 +38,7 @@ Read this file before changing the site. These are Tyler's standing project pref
 - The verified badge identifies the trusted site owner; a matching username or display name must never grant it.
 - Keep copy short, direct, and human. No employer name in the opening bio and no named clients in the case studies.
 - About me reads as a person first: intro, sales highlights, things he's built, what he reads and watches, life outside work. Mention the AI work in the work section without making it the whole story. No hiring pitch or call to action on the About thread.
-- Public sales figures come only from verified records (Career History & Numbers in Notion). Don't publish the $536K Notion figure or the 282% quarter until Tyler reconciles them.
+- Public sales figures come only from verified records (Career History & Numbers in Notion). Don't publish the $536K Notion figure, the 282% quarter or the "23 selling days" claim until Tyler reconciles them.
 - Keep Spider Solitaire as the Take a break Easter egg; label difficulty by 1, 2, or 4 suits.
 - File includes LinkedIn, Instagram, and Twitter / X. Instagram and Twitter use `tyler_mulvey`.
 - File → Email me and Send me a rec use `mail@tyler.center`, the public address that forwards to Tyler's personal inbox. Make the visitor's final Send step clear whenever recommendations open an email draft.
@@ -48,6 +48,7 @@ Read this file before changing the site. These are Tyler's standing project pref
 ## Selected work page
 
 - `/work/` hosts Tyler's selected-work portfolio (web page plus a downloadable PDF), built from the same source as the PDFs he sends with applications. It appears in `what-i've-built` as the standalone "Selected work" card.
+- The portfolio uses Tyler's own look (navy, Special Elite typewriter labels, a Georgia-style serif body, DM Sans headings, red ✳ accents). Avoid the generic cream-and-serif look and slogan-style headlines. Hawthorne images must be real screenshots from the current game.
 - The public version uses `mail@tyler.center` and "Northern New Jersey", with no phone number, customer names or customer data. Tailored, company-specific versions stay private and are never published here.
 
 ## Publishing, privacy, and verification
