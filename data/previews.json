@@ -1182,6 +1182,20 @@
     "https://www.nytimes.com/2026/12/16/technology/hackers-ai-cyberattack-ransom.html": {
       "checkedAt": "2026-12-17T01:06:33.202733+00:00",
       "available": false
+    },
+    "https://www.theinformation.com/articles/meta-plans-enterprise-version-muse-assistant-first-half-2027": {
+      "checkedAt": "2026-12-18T21:12:15.782481+00:00",
+      "available": false
+    },
+    "https://landingliteracy.com/": {
+      "title": "Landing Literacy | Structured literacy that lands",
+      "description": "Coaching, data and curriculum support for K-5 reading instruction in NJ, NY, CT and PA.",
+      "site": "",
+      "image": "https://landingliteracy.com/assets/img/og.png?v=2",
+      "icon": "https://landingliteracy.com/favicon.ico",
+      "domain": "landingliteracy.com",
+      "checkedAt": "2026-12-18T21:12:15.782481+00:00",
+      "available": true
     }
   }
 }
