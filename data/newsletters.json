@@ -467178,6 +467178,536 @@
           ]
         }
       }
+    },
+    {
+      "id": "digest-79a8153c-8a3e-83de-879a-81b6862fbe3f",
+      "channel": "newsletters",
+      "source": "notion",
+      "kind": "Agent-written digest",
+      "domain": "Daily newsletter digest",
+      "title": "The Shrew, the Face Computer, and a Hospital Gift Shop",
+      "url": "",
+      "description": "Today’s inbox arrived as a small newspaper from a slightly stranger future: a new Colorado mammal, computers moving onto our faces, a hospital gift shop with better taste than most boutiques, and enough holiday food to make “staying in” feel like a plan.",
+      "body": "Today’s inbox arrived as a small newspaper from a slightly stranger future: a new Colorado mammal, computers moving onto our faces, a hospital gift shop with better taste than most boutiques, and enough holiday food to make “staying in” feel like a plan.\n\nBest links\n\n• A tiny new mammal, at last. Scientists found a new land-mammal species in the U.S. for the first time in more than eight decades: a nickel-sized shrew living in the narrow band between 7,600 and 8,500 feet in Colorado’s San Juan Mountains. The best reminder that the map still has surprises. — Today in Tabs\n\n• The next interface is your face. Joanna Stern spent time with Snap’s $2,195 Specs: transparent AR displays, hand-tracked interaction, a giant virtual monitor—and the unglamorous reality of heavy frames, heat, and roughly an hour of battery life. The pitch is that AI uses the computer while humans get back into the world. — Joanna Stern\n\n• AirSpace meets AI. Kyle Chayka revisits the placeless café aesthetic—white tile, blond wood, good espresso, nowhere in particular—and argues that AI has compounded the culture of sameness. The useful counter-program: prize originality over neatness. — The New Yorker\n\n• The kill switch nobody wants. WIRED’s Backchannel flags a proposed way to track AI chips: remotely brick them if they cross into blacklisted territories. The newsletter’s verdict is in the headline—security nightmare—and Nvidia and security experts are reportedly opposed. — WIRED Backchannel\n\nFood & places\n\n• The hospital gift shop as civic amenity. NYU Tisch’s shop stocks John Derian stickers, Liberty-fabric lavender pillows, French hand cream, small New York makers, and an unusually good stuffed-animal section. A persuasive case for treating places of stress as places that deserve beauty. — Emilia Petrarca\n\n• Power lunch, fully committed. Feed Me sends J. Lee to Estiatorio Milos, where $49 buys a starter, main, dessert, and a promise of lunch in under an hour—or it’s free. Grilled octopus, dorade, Greek yogurt, fresh olive oil, and the particular theater of eating on someone else’s card. — Feed Me\n\n• Small-holiday cooking. NYT Cooking’s most clicked recipe is a fast, vegan oat-milk chocolate pudding; nearby contenders include one-pan cabbage and rice, Golden Diner pancakes, Sunday gravy, and duck breast with squash, dates, and rosemary. The winning menu is “festive, but not a production.” — NYT Cooking\n\n• A very good Saturday in New York. coolstuff.nyc recommends a slow coffee pop-up in Astoria, a downtown artist sale, a Ridgewood flea with prices from $5, Yoseka’s stationery wonderland, caviar by the gram, and a natural-wine-and-Morandi painting workshop. The city’s best gift guide is still just walking around with a little purpose. — coolstuff.nyc\n\nIdeas to steal\n\n• Make a widget by asking for one. Joanna Stern’s quick experiment: ask Claude to build an iPhone widget from an RSS feed, grant the needed permission, then add it to the home screen. She also made one to count kids’ stars and another to count down to CES. — Joanna Stern\n\n• Go analog when the bots get noisy. Snacks reports that AI-written résumés and cover letters are pushing employers toward referrals, reference checks, more intensive interviews, and sometimes less hiring. In the battle of the bots, a real person who can vouch for you is suddenly a product feature. — Snacks\n\n• Design for human connection, not just throughput. The founders of Grimm Artisanal Ales describe beer as “the perfect social technology”: not strong enough to knock people out, just strong enough to lower the barrier to conversation. Their new tavern is built around that idea, with simple food and a neighborhood-scale welcome. — coolstuff.nyc\n\nInternet oddities\n\n• 404 Media’s roundup has a perfect 2026 triangle: Meta considering an “army of contractors” to scan and destroy millions of books for AI training; Apple delaying always-listening Watch features after privacy backlash; and police officers entering “because” or “just because” as the supposed reasons for searching license-plate data. — 404 Media\n\n• Today’s phrase that should be a band name: GLEMWAY, the fictional-sounding name Today in Tabs gives to a new GLP-1 drug. Runner-up: the newsletter’s imaginary breach victims, Poob and Gumpy. — Today in Tabs\n\nOne-liners\n\n• The best future gadget is still a comfortable pair of glasses.\n\n• Hospital retail therapy: surprisingly legitimate.\n\n• A $49 lunch with a one-hour guarantee is less a meal than a tiny corporate performance review.\n\n• The internet keeps making everything look the same; the shrew is having none of it.\n\n• Quote of the day: “There’s nowhere I’d rather eat lunch, with my fresh haircut, and someone else’s card.” — J. Lee, via Feed Me.",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "runs": [
+            {
+              "text": "Today’s inbox arrived as a small newspaper from a slightly stranger future: a new Colorado mammal, computers moving onto our faces, a hospital gift shop with better taste than most boutiques, and enough holiday food to make “staying in” feel like a plan.",
+              "url": "",
+              "bold": false,
+              "italic": false
+            }
+          ]
+        },
+        {
+          "type": "heading_2",
+          "runs": [
+            {
+              "text": "Best links",
+              "url": "",
+              "bold": false,
+              "italic": false
+            }
+          ]
+        },
+        {
+          "type": "bulleted_list_item",
+          "runs": [
+            {
+              "text": "A tiny new mammal, at last.",
+              "url": "",
+              "bold": true,
+              "italic": false
+            },
+            {
+              "text": " Scientists found a new land-mammal species in the U.S. for the first time in more than eight decades: a nickel-sized shrew living in the narrow band between 7,600 and 8,500 feet in Colorado’s San Juan Mountains. The best reminder that the map still has surprises. — ",
+              "url": "",
+              "bold": false,
+              "italic": false
+            },
+            {
+              "text": "Today in Tabs",
+              "url": "",
+              "bold": false,
+              "italic": false
+            },
+            {
+              "text": " ",
+              "url": "",
+              "bold": false,
+              "italic": false
+            }
+          ]
+        },
+        {
+          "type": "bulleted_list_item",
+          "runs": [
+            {
+              "text": "The next interface is your face.",
+              "url": "",
+              "bold": true,
+              "italic": false
+            },
+            {
+              "text": " Joanna Stern spent time with Snap’s $2,195 Specs: transparent AR displays, hand-tracked interaction, a giant virtual monitor—and the unglamorous reality of heavy frames, heat, and roughly an hour of battery life. The pitch is that AI uses the computer while humans get back into the world. — ",
+              "url": "",
+              "bold": false,
+              "italic": false
+            },
+            {
+              "text": "Joanna Stern",
+              "url": "",
+              "bold": false,
+              "italic": false
+            },
+            {
+              "text": " ",
+              "url": "",
+              "bold": false,
+              "italic": false
+            }
+          ]
+        },
+        {
+          "type": "bulleted_list_item",
+          "runs": [
+            {
+              "text": "AirSpace meets AI.",
+              "url": "",
+              "bold": true,
+              "italic": false
+            },
+            {
+              "text": " Kyle Chayka revisits the placeless café aesthetic—white tile, blond wood, good espresso, nowhere in particular—and argues that AI has compounded the culture of sameness. The useful counter-program: prize originality over neatness. — ",
+              "url": "",
+              "bold": false,
+              "italic": false
+            },
+            {
+              "text": "The New Yorker",
+              "url": "",
+              "bold": false,
+              "italic": false
+            },
+            {
+              "text": " ",
+              "url": "",
+              "bold": false,
+              "italic": false
+            }
+          ]
+        },
+        {
+          "type": "bulleted_list_item",
+          "runs": [
+            {
+              "text": "The kill switch nobody wants.",
+              "url": "",
+              "bold": true,
+              "italic": false
+            },
+            {
+              "text": " WIRED’s Backchannel flags a proposed way to track AI chips: remotely brick them if they cross into blacklisted territories. The newsletter’s verdict is in the headline—security nightmare—and Nvidia and security experts are reportedly opposed. — ",
+              "url": "",
+              "bold": false,
+              "italic": false
+            },
+            {
+              "text": "WIRED Backchannel",
+              "url": "",
+              "bold": false,
+              "italic": false
+            },
+            {
+              "text": " ",
+              "url": "",
+              "bold": false,
+              "italic": false
+            }
+          ]
+        },
+        {
+          "type": "heading_2",
+          "runs": [
+            {
+              "text": "Food & places",
+              "url": "",
+              "bold": false,
+              "italic": false
+            }
+          ]
+        },
+        {
+          "type": "bulleted_list_item",
+          "runs": [
+            {
+              "text": "The hospital gift shop as civic amenity.",
+              "url": "",
+              "bold": true,
+              "italic": false
+            },
+            {
+              "text": " NYU Tisch’s shop stocks John Derian stickers, Liberty-fabric lavender pillows, French hand cream, small New York makers, and an unusually good stuffed-animal section. A persuasive case for treating places of stress as places that deserve beauty. — ",
+              "url": "",
+              "bold": false,
+              "italic": false
+            },
+            {
+              "text": "Emilia Petrarca",
+              "url": "",
+              "bold": false,
+              "italic": false
+            },
+            {
+              "text": " ",
+              "url": "",
+              "bold": false,
+              "italic": false
+            }
+          ]
+        },
+        {
+          "type": "bulleted_list_item",
+          "runs": [
+            {
+              "text": "Power lunch, fully committed.",
+              "url": "",
+              "bold": true,
+              "italic": false
+            },
+            {
+              "text": " Feed Me sends J. Lee to Estiatorio Milos, where $49 buys a starter, main, dessert, and a promise of lunch in under an hour—or it’s free. Grilled octopus, dorade, Greek yogurt, fresh olive oil, and the particular theater of eating on someone else’s card. — ",
+              "url": "",
+              "bold": false,
+              "italic": false
+            },
+            {
+              "text": "Feed Me",
+              "url": "",
+              "bold": false,
+              "italic": false
+            },
+            {
+              "text": " ",
+              "url": "",
+              "bold": false,
+              "italic": false
+            }
+          ]
+        },
+        {
+          "type": "bulleted_list_item",
+          "runs": [
+            {
+              "text": "Small-holiday cooking.",
+              "url": "",
+              "bold": true,
+              "italic": false
+            },
+            {
+              "text": " NYT Cooking’s most clicked recipe is a fast, vegan oat-milk chocolate pudding; nearby contenders include one-pan cabbage and rice, Golden Diner pancakes, Sunday gravy, and duck breast with squash, dates, and rosemary. The winning menu is “festive, but not a production.” — ",
+              "url": "",
+              "bold": false,
+              "italic": false
+            },
+            {
+              "text": "NYT Cooking",
+              "url": "",
+              "bold": false,
+              "italic": false
+            },
+            {
+              "text": " ",
+              "url": "",
+              "bold": false,
+              "italic": false
+            }
+          ]
+        },
+        {
+          "type": "bulleted_list_item",
+          "runs": [
+            {
+              "text": "A very good Saturday in New York.",
+              "url": "",
+              "bold": true,
+              "italic": false
+            },
+            {
+              "text": " ",
+              "url": "",
+              "bold": false,
+              "italic": false
+            },
+            {
+              "text": "coolstuff.nyc",
+              "url": "http://coolstuff.nyc/",
+              "bold": false,
+              "italic": false
+            },
+            {
+              "text": " recommends a slow coffee pop-up in Astoria, a downtown artist sale, a Ridgewood flea with prices from $5, Yoseka’s stationery wonderland, caviar by the gram, and a natural-wine-and-Morandi painting workshop. The city’s best gift guide is still just walking around with a little purpose. — ",
+              "url": "",
+              "bold": false,
+              "italic": false
+            },
+            {
+              "text": "coolstuff.nyc",
+              "url": "",
+              "bold": false,
+              "italic": false
+            },
+            {
+              "text": " ",
+              "url": "",
+              "bold": false,
+              "italic": false
+            }
+          ]
+        },
+        {
+          "type": "heading_2",
+          "runs": [
+            {
+              "text": "Ideas to steal",
+              "url": "",
+              "bold": false,
+              "italic": false
+            }
+          ]
+        },
+        {
+          "type": "bulleted_list_item",
+          "runs": [
+            {
+              "text": "Make a widget by asking for one.",
+              "url": "",
+              "bold": true,
+              "italic": false
+            },
+            {
+              "text": " Joanna Stern’s quick experiment: ask Claude to build an iPhone widget from an RSS feed, grant the needed permission, then add it to the home screen. She also made one to count kids’ stars and another to count down to CES. — ",
+              "url": "",
+              "bold": false,
+              "italic": false
+            },
+            {
+              "text": "Joanna Stern",
+              "url": "",
+              "bold": false,
+              "italic": false
+            },
+            {
+              "text": " ",
+              "url": "",
+              "bold": false,
+              "italic": false
+            }
+          ]
+        },
+        {
+          "type": "bulleted_list_item",
+          "runs": [
+            {
+              "text": "Go analog when the bots get noisy.",
+              "url": "",
+              "bold": true,
+              "italic": false
+            },
+            {
+              "text": " Snacks reports that AI-written résumés and cover letters are pushing employers toward referrals, reference checks, more intensive interviews, and sometimes less hiring. In the battle of the bots, a real person who can vouch for you is suddenly a product feature. — ",
+              "url": "",
+              "bold": false,
+              "italic": false
+            },
+            {
+              "text": "Snacks",
+              "url": "",
+              "bold": false,
+              "italic": false
+            },
+            {
+              "text": " ",
+              "url": "",
+              "bold": false,
+              "italic": false
+            }
+          ]
+        },
+        {
+          "type": "bulleted_list_item",
+          "runs": [
+            {
+              "text": "Design for human connection, not just throughput.",
+              "url": "",
+              "bold": true,
+              "italic": false
+            },
+            {
+              "text": " The founders of Grimm Artisanal Ales describe beer as “the perfect social technology”: not strong enough to knock people out, just strong enough to lower the barrier to conversation. Their new tavern is built around that idea, with simple food and a neighborhood-scale welcome. — ",
+              "url": "",
+              "bold": false,
+              "italic": false
+            },
+            {
+              "text": "coolstuff.nyc",
+              "url": "",
+              "bold": false,
+              "italic": false
+            },
+            {
+              "text": " ",
+              "url": "",
+              "bold": false,
+              "italic": false
+            }
+          ]
+        },
+        {
+          "type": "heading_2",
+          "runs": [
+            {
+              "text": "Internet oddities",
+              "url": "",
+              "bold": false,
+              "italic": false
+            }
+          ]
+        },
+        {
+          "type": "bulleted_list_item",
+          "runs": [
+            {
+              "text": "404 Media’s roundup has a perfect 2026 triangle: Meta considering an “army of contractors” to scan and destroy millions of books for AI training; Apple delaying always-listening Watch features after privacy backlash; and police officers entering “because” or “just because” as the supposed reasons for searching license-plate data. — ",
+              "url": "",
+              "bold": false,
+              "italic": false
+            },
+            {
+              "text": "404 Media",
+              "url": "",
+              "bold": false,
+              "italic": false
+            },
+            {
+              "text": " ",
+              "url": "",
+              "bold": false,
+              "italic": false
+            }
+          ]
+        },
+        {
+          "type": "bulleted_list_item",
+          "runs": [
+            {
+              "text": "Today’s phrase that should be a band name:",
+              "url": "",
+              "bold": true,
+              "italic": false
+            },
+            {
+              "text": " GLEMWAY, the fictional-sounding name Today in Tabs gives to a new GLP-1 drug. Runner-up: the newsletter’s imaginary breach victims, Poob and Gumpy. — ",
+              "url": "",
+              "bold": false,
+              "italic": false
+            },
+            {
+              "text": "Today in Tabs",
+              "url": "",
+              "bold": false,
+              "italic": false
+            },
+            {
+              "text": " ",
+              "url": "",
+              "bold": false,
+              "italic": false
+            }
+          ]
+        },
+        {
+          "type": "heading_2",
+          "runs": [
+            {
+              "text": "One-liners",
+              "url": "",
+              "bold": false,
+              "italic": false
+            }
+          ]
+        },
+        {
+          "type": "bulleted_list_item",
+          "runs": [
+            {
+              "text": "The best future gadget is still a comfortable pair of glasses.",
+              "url": "",
+              "bold": false,
+              "italic": false
+            }
+          ]
+        },
+        {
+          "type": "bulleted_list_item",
+          "runs": [
+            {
+              "text": "Hospital retail therapy: surprisingly legitimate.",
+              "url": "",
+              "bold": false,
+              "italic": false
+            }
+          ]
+        },
+        {
+          "type": "bulleted_list_item",
+          "runs": [
+            {
+              "text": "A $49 lunch with a one-hour guarantee is less a meal than a tiny corporate performance review.",
+              "url": "",
+              "bold": false,
+              "italic": false
+            }
+          ]
+        },
+        {
+          "type": "bulleted_list_item",
+          "runs": [
+            {
+              "text": "The internet keeps making everything look the same; the shrew is having none of it.",
+              "url": "",
+              "bold": false,
+              "italic": false
+            }
+          ]
+        },
+        {
+          "type": "bulleted_list_item",
+          "runs": [
+            {
+              "text": "Quote of the day:",
+              "url": "",
+              "bold": true,
+              "italic": false
+            },
+            {
+              "text": " “There’s nowhere I’d rather eat lunch, with my fresh haircut, and someone else’s card.” — J. Lee, via Feed Me. ",
+              "url": "",
+              "bold": false,
+              "italic": false
+            }
+          ]
+        }
+      ],
+      "publishedAt": "2026-12-18T22:13:00Z",
+      "links": [
+        {
+          "title": "coolstuff.nyc",
+          "url": "http://coolstuff.nyc/"
+        }
+      ]
     }
   ]
 }
