@@ -472347,6 +472347,637 @@
           ]
         }
       }
+    },
+    {
+      "id": "digest-3548153c-8a3e-8273-b381-814e2f171882",
+      "channel": "newsletters",
+      "source": "notion",
+      "kind": "Agent-written digest",
+      "domain": "Daily newsletter digest",
+      "title": "The Up Elevator, Glowing Wood & a Soho House Tier for the Extremely Rich",
+      "url": "",
+      "description": "Front page",
+      "body": "Front page\n\nSaturday’s mail arrived with a very specific mood: the year is winding down, the light is coming back, and somewhere a fungus is quietly inventing the lamp of the future. Also, Soho House may have created a premium tier for people who find ordinary exclusivity insufficient.\n\nBest links\n\n• The dogs are not beating the allegations. A study of 1,089 retrievers found genetic links between canine traits such as boldness and sociability and human temperament-related gene sets. The future may not bring Air Bud genomics, but it is getting uncomfortably good at explaining why dogs feel like people. — 404 Media\n\n• The AI-chip kill switch is a security nightmare. WIRED reports that the U.S. government is considering chips that could be remotely bricked in blacklisted territories; security experts and Nvidia oppose the idea, arguing that a backdoor with a noble purpose is still a backdoor. — WIRED Daily\n\n• Neanderthals were not necessarily eating their neighbors. Cut marks on bones from a French site look different from the marks left while processing reindeer, suggesting that the treatment of human remains may have been ritual rather than nutritional. The party icebreaker is now: “Why deflesh Neanderthal bodies?” — 404 Media\n\n• The forest is becoming a mood lamp. Researchers colonized wood with bioluminescent fungus to create living luminous material, with Scots pine and Norway maple showing especially bright results. Move over, lava lamp; the log has entered the chat. — 404 Media\n\nWorth reading\n\n• The phone cleanse with a literary alibi. In The Weekender, a writer turns to Joan Didion after realizing the phone has damaged not just her attention but her sense of what she likes—and, worse, the conduit to her own insight. Her rules: halve screen time, read two books a month, watch one good movie a week, and walk for 30 minutes with the phone bricked. — The Weekender\n\n• The useful creative mantra: Don’t let the book beat you. The first draft’s job is not to be good; it is to exist, with a beginning and an ending. — The Weekender\n\n• The teen-magazine machine remembers everything. A former editor looks back at the early-2000s ecosystem of YM, Jane, Nylon, and Elle Girl: the beauty closet, the celebrity shoots, the shame, the speed, and the strange glamour of being inside the “teen machine.” — The Weekender\n\nFood & places\n\n• Bourguignon without the Bourgogne. For a cup of red wine, Melissa Clark suggests three-quarters cup broth, one-quarter cup unsweetened pomegranate or cranberry juice, plus a teaspoon or two of red-wine vinegar. For stout, try beef or mushroom broth with molasses and coffee; for brandy, apple cider. — NYT Cooking\n\n• A tiny-cinema / big-neighborhood dispatch. New York Magazine’s roundup spotlights Bushwick’s Shorts Movie Theater, a single-screen short-film venue in a former club, and a Fort Greene market where miso-mushroom danishes sit beside Indonesian tonics, silk-screened T-shirts, and espresso from an old Fiat. — New York Magazine\n\n• Last call, literally. The closing edition of exhibits in new york flags final-day shows including Elaine de Kooning at Berry Campbell, Claes Oldenburg at Paula Cooper, Peter Hujar at Harper’s Books, and several more across Chelsea, Tribeca, the Lower East Side, and SoHo. — exhibits in new york\n\nIdeas to steal\n\n• Start a neighborhood newsletter. New York Magazine says the city’s hyperlocal Substacks have more than tripled in a year, with Brooklyn at the center. The winning formula appears to be local newspaper + gossip blog + Nextdoor, minus the Nextdoor energy. — New York Magazine\n\n• Let the holiday standards fall apart. The Weekender’s practical Christmas strategy: lower the gift bar, make other people pour their own drinks, let the kids help in the kitchen, ignore the paper chaos, and light the expensive candles anyway. — The Weekender\n\n• Observe the up elevator. The Morning’s best seasonal idea is to track the lengthening days by looking at the sky instead of checking an app. At the beginning of winter, we begin our ascent into spring. — The New York Times\n\nInternet oddities\n\n• Soho House, but make it a concierge state. Rich People Shit reports on Soho One, a reportedly invite-only tier priced around $25,500 a year, with a dedicated concierge-style service and an 18-page calendar of 2027 invitations. Membership is now apparently a ladder, and someone has added a velvet rung. — Rich People Shit\n\n• The Gilded Age hat brief: every hat should be at least twice the width of its wearer’s head, with enough feathers to suggest that a swan exploded on Christine Baranski. — The Weekender\n\nOne-liners\n\n• “At the very beginning of winter, we begin our ascent into spring.” — The Morning\n\n• “Don’t die with the music still in you.” — The Weekender\n\n• The next lava lamp may be alive. — 404 Media",
+      "blocks": [
+        {
+          "type": "heading_2",
+          "runs": [
+            {
+              "text": "Front page",
+              "url": "",
+              "bold": false,
+              "italic": false
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "runs": [
+            {
+              "text": "Saturday’s mail arrived with a very specific mood: the year is winding down, the light is coming back, and somewhere a fungus is quietly inventing the lamp of the future. Also, Soho House may have created a premium tier for people who find ordinary exclusivity insufficient.",
+              "url": "",
+              "bold": false,
+              "italic": false
+            }
+          ]
+        },
+        {
+          "type": "heading_2",
+          "runs": [
+            {
+              "text": "Best links",
+              "url": "",
+              "bold": false,
+              "italic": false
+            }
+          ]
+        },
+        {
+          "type": "bulleted_list_item",
+          "runs": [
+            {
+              "text": "The dogs are not beating the allegations.",
+              "url": "",
+              "bold": true,
+              "italic": false
+            },
+            {
+              "text": " A study of 1,089 retrievers found genetic links between canine traits such as boldness and sociability and human temperament-related gene sets. The future may not bring Air Bud genomics, but it is getting uncomfortably good at explaining why dogs feel like people. — ",
+              "url": "",
+              "bold": false,
+              "italic": false
+            },
+            {
+              "text": "404 Media",
+              "url": "",
+              "bold": true,
+              "italic": false
+            },
+            {
+              "text": " ",
+              "url": "",
+              "bold": false,
+              "italic": false
+            }
+          ]
+        },
+        {
+          "type": "bulleted_list_item",
+          "runs": [
+            {
+              "text": "The AI-chip kill switch is a security nightmare.",
+              "url": "",
+              "bold": true,
+              "italic": false
+            },
+            {
+              "text": " WIRED reports that the U.S. government is considering chips that could be remotely bricked in blacklisted territories; security experts and Nvidia oppose the idea, arguing that a backdoor with a noble purpose is still a backdoor. — ",
+              "url": "",
+              "bold": false,
+              "italic": false
+            },
+            {
+              "text": "WIRED Daily",
+              "url": "",
+              "bold": true,
+              "italic": false
+            },
+            {
+              "text": " ",
+              "url": "",
+              "bold": false,
+              "italic": false
+            }
+          ]
+        },
+        {
+          "type": "bulleted_list_item",
+          "runs": [
+            {
+              "text": "Neanderthals were not necessarily eating their neighbors.",
+              "url": "",
+              "bold": true,
+              "italic": false
+            },
+            {
+              "text": " Cut marks on bones from a French site look different from the marks left while processing reindeer, suggesting that the treatment of human remains may have been ritual rather than nutritional. The party icebreaker is now: “Why deflesh Neanderthal bodies?” — ",
+              "url": "",
+              "bold": false,
+              "italic": false
+            },
+            {
+              "text": "404 Media",
+              "url": "",
+              "bold": true,
+              "italic": false
+            },
+            {
+              "text": " ",
+              "url": "",
+              "bold": false,
+              "italic": false
+            }
+          ]
+        },
+        {
+          "type": "bulleted_list_item",
+          "runs": [
+            {
+              "text": "The forest is becoming a mood lamp.",
+              "url": "",
+              "bold": true,
+              "italic": false
+            },
+            {
+              "text": " Researchers colonized wood with bioluminescent fungus to create living luminous material, with Scots pine and Norway maple showing especially bright results. Move over, lava lamp; the log has entered the chat. — ",
+              "url": "",
+              "bold": false,
+              "italic": false
+            },
+            {
+              "text": "404 Media",
+              "url": "",
+              "bold": true,
+              "italic": false
+            },
+            {
+              "text": " ",
+              "url": "",
+              "bold": false,
+              "italic": false
+            }
+          ]
+        },
+        {
+          "type": "heading_2",
+          "runs": [
+            {
+              "text": "Worth reading",
+              "url": "",
+              "bold": false,
+              "italic": false
+            }
+          ]
+        },
+        {
+          "type": "bulleted_list_item",
+          "runs": [
+            {
+              "text": "The phone cleanse with a literary alibi.",
+              "url": "",
+              "bold": true,
+              "italic": false
+            },
+            {
+              "text": " In The Weekender, a writer turns to Joan Didion after realizing the phone has damaged not just her attention but her sense of what she likes—and, worse, the conduit to her own insight. Her rules: halve screen time, read two books a month, watch one good movie a week, and walk for 30 minutes with the phone bricked. — ",
+              "url": "",
+              "bold": false,
+              "italic": false
+            },
+            {
+              "text": "The Weekender",
+              "url": "",
+              "bold": true,
+              "italic": false
+            },
+            {
+              "text": " ",
+              "url": "",
+              "bold": false,
+              "italic": false
+            }
+          ]
+        },
+        {
+          "type": "bulleted_list_item",
+          "runs": [
+            {
+              "text": "The useful creative mantra:",
+              "url": "",
+              "bold": true,
+              "italic": false
+            },
+            {
+              "text": " Don’t let the book beat you. The first draft’s job is not to be good; it is to exist, with a beginning and an ending. — ",
+              "url": "",
+              "bold": false,
+              "italic": false
+            },
+            {
+              "text": "The Weekender",
+              "url": "",
+              "bold": true,
+              "italic": false
+            },
+            {
+              "text": " ",
+              "url": "",
+              "bold": false,
+              "italic": false
+            }
+          ]
+        },
+        {
+          "type": "bulleted_list_item",
+          "runs": [
+            {
+              "text": "The teen-magazine machine remembers everything.",
+              "url": "",
+              "bold": true,
+              "italic": false
+            },
+            {
+              "text": " A former editor looks back at the early-2000s ecosystem of YM, Jane, Nylon, and Elle Girl: the beauty closet, the celebrity shoots, the shame, the speed, and the strange glamour of being inside the “teen machine.” — ",
+              "url": "",
+              "bold": false,
+              "italic": false
+            },
+            {
+              "text": "The Weekender",
+              "url": "",
+              "bold": true,
+              "italic": false
+            },
+            {
+              "text": " ",
+              "url": "",
+              "bold": false,
+              "italic": false
+            }
+          ]
+        },
+        {
+          "type": "heading_2",
+          "runs": [
+            {
+              "text": "Food & places",
+              "url": "",
+              "bold": false,
+              "italic": false
+            }
+          ]
+        },
+        {
+          "type": "bulleted_list_item",
+          "runs": [
+            {
+              "text": "Bourguignon without the Bourgogne.",
+              "url": "",
+              "bold": true,
+              "italic": false
+            },
+            {
+              "text": " For a cup of red wine, Melissa Clark suggests three-quarters cup broth, one-quarter cup unsweetened pomegranate or cranberry juice, plus a teaspoon or two of red-wine vinegar. For stout, try beef or mushroom broth with molasses and coffee; for brandy, apple cider. — ",
+              "url": "",
+              "bold": false,
+              "italic": false
+            },
+            {
+              "text": "NYT Cooking",
+              "url": "",
+              "bold": true,
+              "italic": false
+            },
+            {
+              "text": " ",
+              "url": "",
+              "bold": false,
+              "italic": false
+            }
+          ]
+        },
+        {
+          "type": "bulleted_list_item",
+          "runs": [
+            {
+              "text": "A tiny-cinema / big-neighborhood dispatch.",
+              "url": "",
+              "bold": true,
+              "italic": false
+            },
+            {
+              "text": " New York Magazine’s roundup spotlights Bushwick’s Shorts Movie Theater, a single-screen short-film venue in a former club, and a Fort Greene market where miso-mushroom danishes sit beside Indonesian tonics, silk-screened T-shirts, and espresso from an old Fiat. — ",
+              "url": "",
+              "bold": false,
+              "italic": false
+            },
+            {
+              "text": "New York Magazine",
+              "url": "",
+              "bold": true,
+              "italic": false
+            },
+            {
+              "text": " ",
+              "url": "",
+              "bold": false,
+              "italic": false
+            }
+          ]
+        },
+        {
+          "type": "bulleted_list_item",
+          "runs": [
+            {
+              "text": "Last call, literally.",
+              "url": "",
+              "bold": true,
+              "italic": false
+            },
+            {
+              "text": " The closing edition of ",
+              "url": "",
+              "bold": false,
+              "italic": false
+            },
+            {
+              "text": "exhibits in new york",
+              "url": "",
+              "bold": false,
+              "italic": true
+            },
+            {
+              "text": " flags final-day shows including Elaine de Kooning at Berry Campbell, Claes Oldenburg at Paula Cooper, Peter Hujar at Harper’s Books, and several more across Chelsea, Tribeca, the Lower East Side, and SoHo. — ",
+              "url": "",
+              "bold": false,
+              "italic": false
+            },
+            {
+              "text": "exhibits in new york",
+              "url": "",
+              "bold": true,
+              "italic": false
+            },
+            {
+              "text": " ",
+              "url": "",
+              "bold": false,
+              "italic": false
+            }
+          ]
+        },
+        {
+          "type": "heading_2",
+          "runs": [
+            {
+              "text": "Ideas to steal",
+              "url": "",
+              "bold": false,
+              "italic": false
+            }
+          ]
+        },
+        {
+          "type": "bulleted_list_item",
+          "runs": [
+            {
+              "text": "Start a neighborhood newsletter.",
+              "url": "",
+              "bold": true,
+              "italic": false
+            },
+            {
+              "text": " New York Magazine says the city’s hyperlocal Substacks have more than tripled in a year, with Brooklyn at the center. The winning formula appears to be local newspaper + gossip blog + Nextdoor, minus the Nextdoor energy. — ",
+              "url": "",
+              "bold": false,
+              "italic": false
+            },
+            {
+              "text": "New York Magazine",
+              "url": "",
+              "bold": true,
+              "italic": false
+            },
+            {
+              "text": " ",
+              "url": "",
+              "bold": false,
+              "italic": false
+            }
+          ]
+        },
+        {
+          "type": "bulleted_list_item",
+          "runs": [
+            {
+              "text": "Let the holiday standards fall apart.",
+              "url": "",
+              "bold": true,
+              "italic": false
+            },
+            {
+              "text": " The Weekender’s practical Christmas strategy: lower the gift bar, make other people pour their own drinks, let the kids help in the kitchen, ignore the paper chaos, and light the expensive candles anyway. — ",
+              "url": "",
+              "bold": false,
+              "italic": false
+            },
+            {
+              "text": "The Weekender",
+              "url": "",
+              "bold": true,
+              "italic": false
+            },
+            {
+              "text": " ",
+              "url": "",
+              "bold": false,
+              "italic": false
+            }
+          ]
+        },
+        {
+          "type": "bulleted_list_item",
+          "runs": [
+            {
+              "text": "Observe the up elevator.",
+              "url": "",
+              "bold": true,
+              "italic": false
+            },
+            {
+              "text": " The Morning’s best seasonal idea is to track the lengthening days by looking at the sky instead of checking an app. At the beginning of winter, we begin our ascent into spring. — ",
+              "url": "",
+              "bold": false,
+              "italic": false
+            },
+            {
+              "text": "The New York Times",
+              "url": "",
+              "bold": true,
+              "italic": false
+            },
+            {
+              "text": " ",
+              "url": "",
+              "bold": false,
+              "italic": false
+            }
+          ]
+        },
+        {
+          "type": "heading_2",
+          "runs": [
+            {
+              "text": "Internet oddities",
+              "url": "",
+              "bold": false,
+              "italic": false
+            }
+          ]
+        },
+        {
+          "type": "bulleted_list_item",
+          "runs": [
+            {
+              "text": "Soho House, but make it a concierge state.",
+              "url": "",
+              "bold": true,
+              "italic": false
+            },
+            {
+              "text": " ",
+              "url": "",
+              "bold": false,
+              "italic": false
+            },
+            {
+              "text": "Rich People Shit",
+              "url": "",
+              "bold": false,
+              "italic": true
+            },
+            {
+              "text": " reports on Soho One, a reportedly invite-only tier priced around $25,500 a year, with a dedicated concierge-style service and an 18-page calendar of 2027 invitations. Membership is now apparently a ladder, and someone has added a velvet rung. — ",
+              "url": "",
+              "bold": false,
+              "italic": false
+            },
+            {
+              "text": "Rich People Shit",
+              "url": "",
+              "bold": true,
+              "italic": false
+            },
+            {
+              "text": " ",
+              "url": "",
+              "bold": false,
+              "italic": false
+            }
+          ]
+        },
+        {
+          "type": "bulleted_list_item",
+          "runs": [
+            {
+              "text": "The Gilded Age hat brief:",
+              "url": "",
+              "bold": true,
+              "italic": false
+            },
+            {
+              "text": " every hat should be at least twice the width of its wearer’s head, with enough feathers to suggest that a swan exploded on Christine Baranski. — ",
+              "url": "",
+              "bold": false,
+              "italic": false
+            },
+            {
+              "text": "The Weekender",
+              "url": "",
+              "bold": true,
+              "italic": false
+            },
+            {
+              "text": " ",
+              "url": "",
+              "bold": false,
+              "italic": false
+            }
+          ]
+        },
+        {
+          "type": "heading_2",
+          "runs": [
+            {
+              "text": "One-liners",
+              "url": "",
+              "bold": false,
+              "italic": false
+            }
+          ]
+        },
+        {
+          "type": "bulleted_list_item",
+          "runs": [
+            {
+              "text": "“At the very beginning of winter, we begin our ascent into spring.” — ",
+              "url": "",
+              "bold": false,
+              "italic": false
+            },
+            {
+              "text": "The Morning",
+              "url": "",
+              "bold": true,
+              "italic": false
+            },
+            {
+              "text": " ",
+              "url": "",
+              "bold": false,
+              "italic": false
+            }
+          ]
+        },
+        {
+          "type": "bulleted_list_item",
+          "runs": [
+            {
+              "text": "“Don’t die with the music still in you.” — ",
+              "url": "",
+              "bold": false,
+              "italic": false
+            },
+            {
+              "text": "The Weekender",
+              "url": "",
+              "bold": true,
+              "italic": false
+            },
+            {
+              "text": " ",
+              "url": "",
+              "bold": false,
+              "italic": false
+            }
+          ]
+        },
+        {
+          "type": "bulleted_list_item",
+          "runs": [
+            {
+              "text": "The next lava lamp may be alive. — ",
+              "url": "",
+              "bold": false,
+              "italic": false
+            },
+            {
+              "text": "404 Media",
+              "url": "",
+              "bold": true,
+              "italic": false
+            },
+            {
+              "text": " ",
+              "url": "",
+              "bold": false,
+              "italic": false
+            }
+          ]
+        }
+      ],
+      "publishedAt": "2026-12-19T22:13:00Z",
+      "links": []
     }
   ]
 }
