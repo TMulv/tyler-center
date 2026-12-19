@@ -104,6 +104,10 @@ td.q{font-family:"Gelasio",serif;font-style:italic;color:var(--slate);font-size:
 .toc{font-family:"DM Sans";font-size:8.6pt;list-style:none}
 .toc li{display:grid;grid-template-columns:22pt 1fr;padding:3.5pt 0;border-top:.5pt solid var(--line)}
 .toc span{font-family:"Special Elite";color:var(--red)}
+.letter p{font-size:10.3pt;line-height:1.5;margin-top:7pt}
+.letter ul{list-style:none;margin-top:5pt}
+.letter li{font-size:9.9pt;line-height:1.45;padding:3.5pt 0 3.5pt 13pt;position:relative}
+.letter li::before{content:"✳";position:absolute;left:0;top:4.5pt;color:var(--red);font-size:7.5pt}
 .web-only{display:none}
 @media screen{
   body{padding:26px 0 60px}
@@ -134,6 +138,7 @@ td.q{font-family:"Gelasio",serif;font-style:italic;color:var(--slate);font-size:
 </head>
 <body>
 <div class="webbar web-only"><span>tyler.center ✳ work</span><a href="Tyler_Mulvey_Selected_Work.pdf">download the pdf ↓</a></div>
+
 
 <section class="page">
   <div class="band"><span>tyler.center <span class="ast">✳</span> selected work</span><span>december 2026</span></div>
@@ -167,6 +172,7 @@ td.q{font-family:"Gelasio",serif;font-style:italic;color:var(--slate);font-size:
     <div class="foot"><span>Tyler Mulvey ✳ selected work</span><span>1 of 8</span></div>
   </div>
 </section>
+
 
 <section class="page">
   <div class="band"><span>tyler.center <span class="ast">✳</span> selected work</span><span>01 the problem</span></div>
@@ -267,22 +273,20 @@ td.q{font-family:"Gelasio",serif;font-style:italic;color:var(--slate);font-size:
       <div class="strip"><img src="img/hawthorne-school.jpg" alt="Roosevelt School in Hawthorne Free Roam"><img src="img/hawthorne-pool.jpg" alt="Hawthorne Memorial Pool in Hawthorne Free Roam"><img src="img/hawthorne-flight.jpg" alt="Flying over the river in Hawthorne Free Roam"></div>
       <div class="body" style="display:grid;grid-template-columns:1fr 1.4fr;gap:14pt">
         <div><div class="meta">3d browser game ✳ hawthorne.website</div><h3>Hawthorne Free Roam</h3></div>
-        <div>My hometown in 3D. Walk, drive or fly real streets in the browser, from Roosevelt School to the town pool. Every change runs through automated tests before it ships.<div class="tech">WebGL · GitHub Pages · automated regression tests · real screenshots from the live game</div></div>
+        <div>My hometown in 3D, and a new project. Agents run in the background building the town from the plan I set, and every morning I wake up to more of the map filled in. Walk, drive or fly real streets, from Roosevelt School to the town pool.<div class="tech">WebGL · GitHub Pages · automated regression tests · real screenshots from the live game</div></div>
       </div>
     </div>
     <div class="g3" style="margin-top:12pt;gap:12pt">
       <div class="card"><div class="stamp">app store</div><img src="img/tomotomo.jpg" alt="TomoTomo app design screens" style="height:1.15in"><div class="body"><div class="meta">iphone app</div><h3>TomoTomo</h3>Keeps ebooks and audiobooks in sync, using files you already own.<div class="tech">SwiftUI · OCR · audio-to-text alignment · StoreKit · cloud sync</div></div></div>
-      <div class="card"><div class="textcard">Bank → Notion → a Claude assistant that answers spending questions<small>public demo with sample data: butter.living</small></div><div class="body"><div class="meta">data + integrations</div><h3>Mulvey Money</h3>Our household finances pulled from the bank every night and sorted on their own.<div class="tech">TypeScript · Plaid API · Notion · Claude API · Cloudflare</div></div></div>
-      <div class="card"><div class="textcard">Email-code sign-in, private reading lists, daily feeds from Notion<small>the site this came from</small></div><div class="body"><div class="meta">personal site</div><h3>tyler.center</h3>A desktop-style site with accounts, saved channels and automatic publishing.<div class="tech">Supabase · row-level security · Resend · Apps Script · GitHub Actions</div></div></div>
+      <div class="card"><div class="textcard">Bank accounts → a Claude assistant that answers spending questions<small>public demo with sample data: butter.living</small></div><div class="body"><div class="meta">data + integrations</div><h3>Mulvey Money</h3>Our household finances, pulled from the bank every night and sorted on their own. It replaces apps like Mint and Origin.<div class="tech">TypeScript · Plaid API · Claude API · Cloudflare</div></div></div>
+      <div class="card"><div class="textcard">Email-code sign-in, private reading lists and comments<small>the site this came from</small></div><div class="body"><div class="meta">personal site</div><h3>tyler.center</h3>A desktop-style site with accounts, saved channels and automatic publishing.<div class="tech">Supabase · row-level security · Resend · Apps Script · GitHub Actions</div></div></div>
     </div>
-    <div class="also">
+    <div class="also" style="grid-template-columns:repeat(4,1fr)">
       <div><b>mulvey.world</b>360° drone panoramas, stitched with a Python pipeline</div>
       <div><b>landingliteracy.com</b>Site for my wife's literacy consulting business</div>
-      <div><b>mulveyswoodworking.com</b>Woodworking shop with 3D previews of pieces</div>
+      <div><b>mulveyswoodworking.com</b>I run the online store for my mom's woodworking shop</div>
       <div><b>Betting Antelope</b>NFL newsletter since 2019, 300+ editions</div>
-      <div><b>Custom MCP server</b>Brings a content site I subscribe to into Claude. Partly working.</div>
     </div>
-    <p class="cap" style="margin-top:8pt">TomoTomo images are design screens from the project, not App Store screenshots.</p>
     <div class="foot"><span>Tyler Mulvey ✳ selected work</span><span>5 of 8</span></div>
   </div>
 </section>
@@ -291,7 +295,7 @@ td.q{font-family:"Gelasio",serif;font-style:italic;color:var(--slate);font-size:
   <div class="band"><span>tyler.center <span class="ast">✳</span> selected work</span><span>05 fair questions</span></div>
   <div class="inner">
     <div class="opener"><div class="no">05</div><div><h2>Fair questions</h2><div class="sub">the ones I'd ask if I were hiring me.</div></div></div>
-    <div class="qa"><h3>Why hire a seller to roll out AI?</h3><div><p>Because rollouts usually stall on people, and people are my job. Someone has to find the right workflow, get the room on board, teach it, and keep showing up after launch day. Along the way I've:</p><ul><li>run evaluations with CEOs, CFOs, CROs and HR leaders, and with the people who do the work</li><li>built global sales training at Culture Amp and a recorded demo playbook at Notion</li><li>built what I propose, so a pilot starts with something people can click</li></ul></div></div><div class="qa"><h3>What haven&#39;t you done yet?</h3><div><ul><li>I haven't run a company-wide AI rollout as an employee. My rollout work so far is customer discovery, demos and proposed plans, plus my own systems.</li><li>I direct AI coding agents and review their work. I don't write production code by hand.</li><li>My usage numbers come from my own tools, not a thousand-person workforce.</li></ul></div></div><div class="qa"><h3>Couldn&#39;t an engineer do this?</h3><div><p>For the platform, sure. Adoption is mostly listening, teaching, deciding what to cut and reporting what changed. Engineering time is better spent on the product.</p></div></div>
+    <div class="qa"><h3>Why hire a seller to roll out AI?</h3><div><p>Because rollouts usually stall on people, and people are my job. Someone has to find the right workflow, get the room on board, teach it, and keep showing up after launch day. Along the way I've:</p><ul><li>run evaluations with CEOs, CFOs, CROs and HR leaders, and with the people who do the work</li><li>built global sales training at Culture Amp and a recorded demo playbook at Notion</li><li>built what I propose, so a pilot starts with something people can click</li></ul></div></div><div class="qa"><h3>What haven&#39;t you done yet?</h3><div><p>Most people still aren't using AI, or they think it's just a chatbot. Roles like this one barely existed a couple of years ago, so nobody has a long track record in it. I've spent more than ten years in sales and did well. I'm a dad of two, and as I head into this phase of life I want to work where the industry is going. Building energizes me. Here's what I haven't done yet:</p><ul><li>I haven't run a company-wide AI rollout as an employee. My rollout work so far is customer discovery, demos and proposed plans, plus my own systems.</li><li>I direct AI coding agents and review their work. I don't write production code by hand.</li><li>My usage numbers come from my own tools, not a thousand-person workforce.</li></ul></div></div><div class="qa"><h3>Couldn&#39;t an engineer do this?</h3><div><p>For the platform, sure. Adoption is mostly listening, teaching, deciding what to cut and reporting what changed. Engineering time is better spent on the product.</p></div></div>
     <div style="margin-top:auto;display:grid;grid-template-columns:1.25fr 1fr;gap:16pt;align-items:center">
       <img src="img/hawthorne-park.jpg" alt="Diamond Bridge Avenue in Hawthorne Free Roam" style="width:100%;height:1.5in;object-fit:cover">
       <div><div class="quote" style="color:var(--navy)">"He's a manager's dream."<small style="color:var(--mute)">sales manager, culture amp, 2021</small></div></div>

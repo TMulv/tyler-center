@@ -16,7 +16,7 @@ const STARTER_PROJECTS = [{
   url:'https://bettingantelope.substack.com/', websiteUrl:'https://bettingantelope.substack.com/subscribe', websiteLabel:'Sign up for our emails ↗', image:'assets/betting-antelope-textured.png', created:'2019-09-01'
 }, {
   id:'hawthorne-free-roam', title:'Hawthorne Free Roam', category:'Game · 3D browser',
-  description:'My hometown in 3D. Walk, drive or fly real streets in the browser, from Roosevelt School to the town pool. Built by directing AI coding agents, with automated tests on every change.',
+  description:'My hometown in 3D, and a new project. Agents run in the background building the town from the plan I set, and every morning I wake up to more of the map filled in. Walk, drive or fly real streets, from Roosevelt School to the town pool.',
   url:'https://hawthorne.website/world.html', image:'assets/hawthorne-preview.jpg', created:'2026-12-14'
 }, {
   id:'ai-agent-hq', title:'AI Agent HQ', category:'AI agents · Notion',
