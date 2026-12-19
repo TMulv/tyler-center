@@ -468554,6 +468554,1514 @@
           "url": "http://coolstuff.nyc/"
         }
       ]
+    },
+    {
+      "id": "digest-43b8153c-8a3e-81f7-b126-dbd990210e71",
+      "channel": "newsletters",
+      "source": "notion",
+      "kind": "Agent-written digest",
+      "domain": "Daily newsletter digest",
+      "title": "Dogs share our personality genes, AI chip kill switches scare security experts, Nicky Hilton and the lobster salad - Saturday, December 19, 2026",
+      "url": "",
+      "description": "Saturday, December 19, 2026 - Morning Edition",
+      "body": "Saturday, December 19, 2026 - Morning Edition\n\nToday's Numbers\n\n• 1,089: adult retrievers ran through behavior tests and had their genomes sequenced. Boldness and sociability in the dogs lined up with gene sets tied to human temperament, including reliability, sensitivity, and antisocial traits. Your dog may be anxious for some of the same genetic reasons you are.\n\n• 96.3%: of heavy metal drummers were still alive over a multi-decade career in a study of 614,340 musicians, debunking the Spinal Tap drummer curse. Vocalists fared worst at 95.1%, while keyboardists did best at 98.2%. No drummer in three million drummer years died by spontaneous combustion.\n\n• 88: teeny tiny gifts in New York Magazine's roundup, each small enough to fit in your hand and under $40. A useful list for anyone still shopping on the last Saturday before Christmas.\n\n• 20: most WIRED books of all time, ranked by WIRED staff. The pitch is that books force us to engage with the power conflicts of our world and come up with ways to solve them.\n\nQuotes of the Day\n\n• \"Peace on Earth, goodwill toward men (some restrictions apply).\" (Counterpoint, introducing its Saturday bonus cartoons) (Counterpoint)\n\n• \"Why deflesh Neanderthal bodies?\" (A new study of 57,000 year old Neanderthal bones from Les Pradelles in France, where cut marks suggest careful treatment of the dead rather than cannibalism) (404 Media)\n\n• \"Translation: Send the meteor King Jesus...\" (Hunter Harris, after asking film people to explain how the old Avengers and the new Avengers can coexist in Avengers: Doomsday) (Hung Up)\n\nAI & The Machines\n\nSecurity experts and Nvidia both hate the idea of kill switches for AI chips. The US government is considering a mandate that would brick AI chips if they cross into blacklisted territories. The people who would have to build that backdoor say it is a security nightmare waiting to be exploited. (WIRED)\n\nMistral thinks cheap beats powerful. The French lab's new open weight models are not as strong as China's offerings, but Mistral says the price point makes up for it and could let it leapfrog Chinese rivals. In the model wars, the discount rack is now a strategy. (WIRED)\n\nAI conquered chess, and chess got more human. As two 20 year old prodigies prepare to battle for the world championship, the Guardian argues the game offers a hopeful lesson about what AI cannot replicate. The machines won, and people kept playing anyway. (Why is this interesting?)\n\nMoney & Power\n\nNicky Hilton, a lobster salad, and the golden islands of wealth. Hilton told a podcast she was embarrassed when her nanny chose the pricey lobster salad from a fancy LA menu, and the internet convicted her of punching down. David Roberts uses the pile on to revisit Howards End and its warning that the rich forget what looks like a joke from their island is reality below the sea. (Sparks from Culture)\n\nScience & Strange\n\nYour future lamp could be glowing fungus in a block of wood. Scientists soaked ash, beech, maple, and pine, then let a bioluminescent fungus colonize the wood for months. Scots pine and Norway maple glowed brightest, pointing toward living luminous materials for homes and buildings. (404 Media)\n\nThe Culture\n\nThe Dune universe bans thinking machines, and WIRED says we should take the hint. Frank Herbert's novels outlaw AI weapons after a long ago machine war. Jonathan Bratten argues 21st century humans might want to pay attention before building the real thing. (WIRED)\n\nQuick Hits & Curiosities\n\n• The London Review of Books goes long on zoos in \"Squawking at the Gate,\" for anyone whose holiday reading needs more cages and moral ambiguity. (Why is this interesting?)\n\n• Flock is moving to delete records that show what cops use Flock for, citing state law, a deletion that would hit records across the whole system. (404 Media)\n\n• Counterpoint's one safe prediction for 2027 is that America's editorial cartoonists will not suffer from a shortage of material. Sanity, perhaps. Material, no. (Counterpoint)",
+      "blocks": [
+        {
+          "type": "heading_1",
+          "runs": [
+            {
+              "text": "Saturday, December 19, 2026 - Morning Edition",
+              "url": "",
+              "bold": false,
+              "italic": false
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "runs": [
+            {
+              "text": "Today's Numbers",
+              "url": "",
+              "bold": true,
+              "italic": false
+            }
+          ]
+        },
+        {
+          "type": "bulleted_list_item",
+          "runs": [
+            {
+              "text": "1,089",
+              "url": "https://www.404media.co/",
+              "bold": true,
+              "italic": false
+            },
+            {
+              "text": ": adult retrievers ran through behavior tests and had their genomes sequenced. Boldness and sociability in the dogs lined up with gene sets tied to human temperament, including reliability, sensitivity, and antisocial traits. Your dog may be anxious for some of the same genetic reasons you are.",
+              "url": "",
+              "bold": false,
+              "italic": false
+            }
+          ]
+        },
+        {
+          "type": "bulleted_list_item",
+          "runs": [
+            {
+              "text": "96.3%",
+              "url": "https://www.404media.co/",
+              "bold": true,
+              "italic": false
+            },
+            {
+              "text": ": of heavy metal drummers were still alive over a multi-decade career in a study of 614,340 musicians, debunking the Spinal Tap drummer curse. Vocalists fared worst at 95.1%, while keyboardists did best at 98.2%. No drummer in three million drummer years died by spontaneous combustion.",
+              "url": "",
+              "bold": false,
+              "italic": false
+            }
+          ]
+        },
+        {
+          "type": "bulleted_list_item",
+          "runs": [
+            {
+              "text": "88",
+              "url": "https://whyisthisinteresting.substack.com/p/the-saturday-selection-vol-134",
+              "bold": true,
+              "italic": false
+            },
+            {
+              "text": ": teeny tiny gifts in New York Magazine's roundup, each small enough to fit in your hand and under $40. A useful list for anyone still shopping on the last Saturday before Christmas.",
+              "url": "",
+              "bold": false,
+              "italic": false
+            }
+          ]
+        },
+        {
+          "type": "bulleted_list_item",
+          "runs": [
+            {
+              "text": "20",
+              "url": "https://www.wired.com/",
+              "bold": true,
+              "italic": false
+            },
+            {
+              "text": ": most WIRED books of all time, ranked by WIRED staff. The pitch is that books force us to engage with the power conflicts of our world and come up with ways to solve them.",
+              "url": "",
+              "bold": false,
+              "italic": false
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "runs": [
+            {
+              "text": "Quotes of the Day",
+              "url": "",
+              "bold": true,
+              "italic": false
+            }
+          ]
+        },
+        {
+          "type": "bulleted_list_item",
+          "runs": [
+            {
+              "text": "\"Peace on Earth, goodwill toward men (some restrictions apply).\" (Counterpoint, introducing its Saturday bonus cartoons) (",
+              "url": "",
+              "bold": false,
+              "italic": false
+            },
+            {
+              "text": "Counterpoint",
+              "url": "https://counterpoint.substack.com/",
+              "bold": false,
+              "italic": false
+            },
+            {
+              "text": ")",
+              "url": "",
+              "bold": false,
+              "italic": false
+            }
+          ]
+        },
+        {
+          "type": "bulleted_list_item",
+          "runs": [
+            {
+              "text": "\"Why deflesh Neanderthal bodies?\" (A new study of 57,000 year old Neanderthal bones from Les Pradelles in France, where cut marks suggest careful treatment of the dead rather than cannibalism) (",
+              "url": "",
+              "bold": false,
+              "italic": false
+            },
+            {
+              "text": "404 Media",
+              "url": "https://www.404media.co/",
+              "bold": false,
+              "italic": false
+            },
+            {
+              "text": ")",
+              "url": "",
+              "bold": false,
+              "italic": false
+            }
+          ]
+        },
+        {
+          "type": "bulleted_list_item",
+          "runs": [
+            {
+              "text": "\"Translation: Send the meteor King Jesus...\" (Hunter Harris, after asking film people to explain how the old Avengers and the new Avengers can coexist in Avengers: Doomsday) (",
+              "url": "",
+              "bold": false,
+              "italic": false
+            },
+            {
+              "text": "Hung Up",
+              "url": "https://hunterharris.substack.com/p/maybe-that-kai-cenat-stream-is-what",
+              "bold": false,
+              "italic": false
+            },
+            {
+              "text": ")",
+              "url": "",
+              "bold": false,
+              "italic": false
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "runs": [
+            {
+              "text": "AI & The Machines",
+              "url": "",
+              "bold": true,
+              "italic": false
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "runs": [
+            {
+              "text": "Security experts and Nvidia both hate the idea of kill switches for AI chips.",
+              "url": "",
+              "bold": true,
+              "italic": false
+            },
+            {
+              "text": " The US government is considering a mandate that would brick AI chips if they cross into blacklisted territories. The people who would have to build that backdoor say it is a security nightmare waiting to be exploited. (",
+              "url": "",
+              "bold": false,
+              "italic": false
+            },
+            {
+              "text": "WIRED",
+              "url": "https://www.wired.com/",
+              "bold": false,
+              "italic": false
+            },
+            {
+              "text": ")",
+              "url": "",
+              "bold": false,
+              "italic": false
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "runs": [
+            {
+              "text": "Mistral thinks cheap beats powerful.",
+              "url": "",
+              "bold": true,
+              "italic": false
+            },
+            {
+              "text": " The French lab's new open weight models are not as strong as China's offerings, but Mistral says the price point makes up for it and could let it leapfrog Chinese rivals. In the model wars, the discount rack is now a strategy. (",
+              "url": "",
+              "bold": false,
+              "italic": false
+            },
+            {
+              "text": "WIRED",
+              "url": "https://www.wired.com/",
+              "bold": false,
+              "italic": false
+            },
+            {
+              "text": ")",
+              "url": "",
+              "bold": false,
+              "italic": false
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "runs": [
+            {
+              "text": "AI conquered chess, and chess got more human.",
+              "url": "",
+              "bold": true,
+              "italic": false
+            },
+            {
+              "text": " As two 20 year old prodigies prepare to battle for the world championship, the Guardian argues the game offers a hopeful lesson about what AI cannot replicate. The machines won, and people kept playing anyway. (",
+              "url": "",
+              "bold": false,
+              "italic": false
+            },
+            {
+              "text": "Why is this interesting?",
+              "url": "https://whyisthisinteresting.substack.com/p/the-saturday-selection-vol-134",
+              "bold": false,
+              "italic": false
+            },
+            {
+              "text": ")",
+              "url": "",
+              "bold": false,
+              "italic": false
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "runs": [
+            {
+              "text": "Money & Power",
+              "url": "",
+              "bold": true,
+              "italic": false
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "runs": [
+            {
+              "text": "Nicky Hilton, a lobster salad, and the golden islands of wealth.",
+              "url": "",
+              "bold": true,
+              "italic": false
+            },
+            {
+              "text": " Hilton told a podcast she was embarrassed when her nanny chose the pricey lobster salad from a fancy LA menu, and the internet convicted her of punching down. David Roberts uses the pile on to revisit Howards End and its warning that the rich forget what looks like a joke from their island is reality below the sea. (",
+              "url": "",
+              "bold": false,
+              "italic": false
+            },
+            {
+              "text": "Sparks from Culture",
+              "url": "https://www.davidnroberts.com/",
+              "bold": false,
+              "italic": false
+            },
+            {
+              "text": ")",
+              "url": "",
+              "bold": false,
+              "italic": false
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "runs": [
+            {
+              "text": "Science & Strange",
+              "url": "",
+              "bold": true,
+              "italic": false
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "runs": [
+            {
+              "text": "Your future lamp could be glowing fungus in a block of wood.",
+              "url": "",
+              "bold": true,
+              "italic": false
+            },
+            {
+              "text": " Scientists soaked ash, beech, maple, and pine, then let a bioluminescent fungus colonize the wood for months. Scots pine and Norway maple glowed brightest, pointing toward living luminous materials for homes and buildings. (",
+              "url": "",
+              "bold": false,
+              "italic": false
+            },
+            {
+              "text": "404 Media",
+              "url": "https://www.404media.co/",
+              "bold": false,
+              "italic": false
+            },
+            {
+              "text": ")",
+              "url": "",
+              "bold": false,
+              "italic": false
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "runs": [
+            {
+              "text": "The Culture",
+              "url": "",
+              "bold": true,
+              "italic": false
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "runs": [
+            {
+              "text": "The Dune universe bans thinking machines, and WIRED says we should take the hint.",
+              "url": "",
+              "bold": true,
+              "italic": false
+            },
+            {
+              "text": " Frank Herbert's novels outlaw AI weapons after a long ago machine war. Jonathan Bratten argues 21st century humans might want to pay attention before building the real thing. (",
+              "url": "",
+              "bold": false,
+              "italic": false
+            },
+            {
+              "text": "WIRED",
+              "url": "https://www.wired.com/",
+              "bold": false,
+              "italic": false
+            },
+            {
+              "text": ")",
+              "url": "",
+              "bold": false,
+              "italic": false
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "runs": [
+            {
+              "text": "Quick Hits & Curiosities",
+              "url": "",
+              "bold": true,
+              "italic": false
+            }
+          ]
+        },
+        {
+          "type": "bulleted_list_item",
+          "runs": [
+            {
+              "text": "The London Review of Books goes long on zoos in \"Squawking at the Gate,\" for anyone whose holiday reading needs more cages and moral ambiguity. (",
+              "url": "",
+              "bold": false,
+              "italic": false
+            },
+            {
+              "text": "Why is this interesting?",
+              "url": "https://whyisthisinteresting.substack.com/p/the-saturday-selection-vol-134",
+              "bold": false,
+              "italic": false
+            },
+            {
+              "text": ")",
+              "url": "",
+              "bold": false,
+              "italic": false
+            }
+          ]
+        },
+        {
+          "type": "bulleted_list_item",
+          "runs": [
+            {
+              "text": "Flock is moving to delete records that show what cops use Flock for, citing state law, a deletion that would hit records across the whole system. (",
+              "url": "",
+              "bold": false,
+              "italic": false
+            },
+            {
+              "text": "404 Media",
+              "url": "https://www.404media.co/",
+              "bold": false,
+              "italic": false
+            },
+            {
+              "text": ")",
+              "url": "",
+              "bold": false,
+              "italic": false
+            }
+          ]
+        },
+        {
+          "type": "bulleted_list_item",
+          "runs": [
+            {
+              "text": "Counterpoint's one safe prediction for 2027 is that America's editorial cartoonists will not suffer from a shortage of material. Sanity, perhaps. Material, no. (",
+              "url": "",
+              "bold": false,
+              "italic": false
+            },
+            {
+              "text": "Counterpoint",
+              "url": "https://counterpoint.substack.com/",
+              "bold": false,
+              "italic": false
+            },
+            {
+              "text": ")",
+              "url": "",
+              "bold": false,
+              "italic": false
+            }
+          ]
+        }
+      ],
+      "publishedAt": "2026-12-19T12:59:00Z",
+      "links": [
+        {
+          "title": "404 Media",
+          "url": "https://www.404media.co/"
+        },
+        {
+          "title": "Why is this interesting?",
+          "url": "https://whyisthisinteresting.substack.com/p/the-saturday-selection-vol-134"
+        },
+        {
+          "title": "WIRED",
+          "url": "https://www.wired.com/"
+        },
+        {
+          "title": "Counterpoint",
+          "url": "https://counterpoint.substack.com/"
+        },
+        {
+          "title": "Hung Up",
+          "url": "https://hunterharris.substack.com/p/maybe-that-kai-cenat-stream-is-what"
+        },
+        {
+          "title": "Sparks from Culture",
+          "url": "https://www.davidnroberts.com/"
+        }
+      ],
+      "versions": {
+        "morning": {
+          "body": "Saturday, December 19, 2026 - Morning Edition\n\nToday's Numbers\n\n• 1,089: adult retrievers ran through behavior tests and had their genomes sequenced. Boldness and sociability in the dogs lined up with gene sets tied to human temperament, including reliability, sensitivity, and antisocial traits. Your dog may be anxious for some of the same genetic reasons you are.\n\n• 96.3%: of heavy metal drummers were still alive over a multi-decade career in a study of 614,340 musicians, debunking the Spinal Tap drummer curse. Vocalists fared worst at 95.1%, while keyboardists did best at 98.2%. No drummer in three million drummer years died by spontaneous combustion.\n\n• 88: teeny tiny gifts in New York Magazine's roundup, each small enough to fit in your hand and under $40. A useful list for anyone still shopping on the last Saturday before Christmas.\n\n• 20: most WIRED books of all time, ranked by WIRED staff. The pitch is that books force us to engage with the power conflicts of our world and come up with ways to solve them.\n\nQuotes of the Day\n\n• \"Peace on Earth, goodwill toward men (some restrictions apply).\" (Counterpoint, introducing its Saturday bonus cartoons) (Counterpoint)\n\n• \"Why deflesh Neanderthal bodies?\" (A new study of 57,000 year old Neanderthal bones from Les Pradelles in France, where cut marks suggest careful treatment of the dead rather than cannibalism) (404 Media)\n\n• \"Translation: Send the meteor King Jesus...\" (Hunter Harris, after asking film people to explain how the old Avengers and the new Avengers can coexist in Avengers: Doomsday) (Hung Up)\n\nAI & The Machines\n\nSecurity experts and Nvidia both hate the idea of kill switches for AI chips. The US government is considering a mandate that would brick AI chips if they cross into blacklisted territories. The people who would have to build that backdoor say it is a security nightmare waiting to be exploited. (WIRED)\n\nMistral thinks cheap beats powerful. The French lab's new open weight models are not as strong as China's offerings, but Mistral says the price point makes up for it and could let it leapfrog Chinese rivals. In the model wars, the discount rack is now a strategy. (WIRED)\n\nAI conquered chess, and chess got more human. As two 20 year old prodigies prepare to battle for the world championship, the Guardian argues the game offers a hopeful lesson about what AI cannot replicate. The machines won, and people kept playing anyway. (Why is this interesting?)\n\nMoney & Power\n\nNicky Hilton, a lobster salad, and the golden islands of wealth. Hilton told a podcast she was embarrassed when her nanny chose the pricey lobster salad from a fancy LA menu, and the internet convicted her of punching down. David Roberts uses the pile on to revisit Howards End and its warning that the rich forget what looks like a joke from their island is reality below the sea. (Sparks from Culture)\n\nScience & Strange\n\nYour future lamp could be glowing fungus in a block of wood. Scientists soaked ash, beech, maple, and pine, then let a bioluminescent fungus colonize the wood for months. Scots pine and Norway maple glowed brightest, pointing toward living luminous materials for homes and buildings. (404 Media)\n\nThe Culture\n\nThe Dune universe bans thinking machines, and WIRED says we should take the hint. Frank Herbert's novels outlaw AI weapons after a long ago machine war. Jonathan Bratten argues 21st century humans might want to pay attention before building the real thing. (WIRED)\n\nQuick Hits & Curiosities\n\n• The London Review of Books goes long on zoos in \"Squawking at the Gate,\" for anyone whose holiday reading needs more cages and moral ambiguity. (Why is this interesting?)\n\n• Flock is moving to delete records that show what cops use Flock for, citing state law, a deletion that would hit records across the whole system. (404 Media)\n\n• Counterpoint's one safe prediction for 2027 is that America's editorial cartoonists will not suffer from a shortage of material. Sanity, perhaps. Material, no. (Counterpoint)",
+          "blocks": [
+            {
+              "type": "heading_1",
+              "runs": [
+                {
+                  "text": "Saturday, December 19, 2026 - Morning Edition",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "runs": [
+                {
+                  "text": "Today's Numbers",
+                  "url": "",
+                  "bold": true,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "bulleted_list_item",
+              "runs": [
+                {
+                  "text": "1,089",
+                  "url": "https://www.404media.co/",
+                  "bold": true,
+                  "italic": false
+                },
+                {
+                  "text": ": adult retrievers ran through behavior tests and had their genomes sequenced. Boldness and sociability in the dogs lined up with gene sets tied to human temperament, including reliability, sensitivity, and antisocial traits. Your dog may be anxious for some of the same genetic reasons you are.",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "bulleted_list_item",
+              "runs": [
+                {
+                  "text": "96.3%",
+                  "url": "https://www.404media.co/",
+                  "bold": true,
+                  "italic": false
+                },
+                {
+                  "text": ": of heavy metal drummers were still alive over a multi-decade career in a study of 614,340 musicians, debunking the Spinal Tap drummer curse. Vocalists fared worst at 95.1%, while keyboardists did best at 98.2%. No drummer in three million drummer years died by spontaneous combustion.",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "bulleted_list_item",
+              "runs": [
+                {
+                  "text": "88",
+                  "url": "https://whyisthisinteresting.substack.com/p/the-saturday-selection-vol-134",
+                  "bold": true,
+                  "italic": false
+                },
+                {
+                  "text": ": teeny tiny gifts in New York Magazine's roundup, each small enough to fit in your hand and under $40. A useful list for anyone still shopping on the last Saturday before Christmas.",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "bulleted_list_item",
+              "runs": [
+                {
+                  "text": "20",
+                  "url": "https://www.wired.com/",
+                  "bold": true,
+                  "italic": false
+                },
+                {
+                  "text": ": most WIRED books of all time, ranked by WIRED staff. The pitch is that books force us to engage with the power conflicts of our world and come up with ways to solve them.",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "runs": [
+                {
+                  "text": "Quotes of the Day",
+                  "url": "",
+                  "bold": true,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "bulleted_list_item",
+              "runs": [
+                {
+                  "text": "\"Peace on Earth, goodwill toward men (some restrictions apply).\" (Counterpoint, introducing its Saturday bonus cartoons) (",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": "Counterpoint",
+                  "url": "https://counterpoint.substack.com/",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": ")",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "bulleted_list_item",
+              "runs": [
+                {
+                  "text": "\"Why deflesh Neanderthal bodies?\" (A new study of 57,000 year old Neanderthal bones from Les Pradelles in France, where cut marks suggest careful treatment of the dead rather than cannibalism) (",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": "404 Media",
+                  "url": "https://www.404media.co/",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": ")",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "bulleted_list_item",
+              "runs": [
+                {
+                  "text": "\"Translation: Send the meteor King Jesus...\" (Hunter Harris, after asking film people to explain how the old Avengers and the new Avengers can coexist in Avengers: Doomsday) (",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": "Hung Up",
+                  "url": "https://hunterharris.substack.com/p/maybe-that-kai-cenat-stream-is-what",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": ")",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "runs": [
+                {
+                  "text": "AI & The Machines",
+                  "url": "",
+                  "bold": true,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "runs": [
+                {
+                  "text": "Security experts and Nvidia both hate the idea of kill switches for AI chips.",
+                  "url": "",
+                  "bold": true,
+                  "italic": false
+                },
+                {
+                  "text": " The US government is considering a mandate that would brick AI chips if they cross into blacklisted territories. The people who would have to build that backdoor say it is a security nightmare waiting to be exploited. (",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": "WIRED",
+                  "url": "https://www.wired.com/",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": ")",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "runs": [
+                {
+                  "text": "Mistral thinks cheap beats powerful.",
+                  "url": "",
+                  "bold": true,
+                  "italic": false
+                },
+                {
+                  "text": " The French lab's new open weight models are not as strong as China's offerings, but Mistral says the price point makes up for it and could let it leapfrog Chinese rivals. In the model wars, the discount rack is now a strategy. (",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": "WIRED",
+                  "url": "https://www.wired.com/",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": ")",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "runs": [
+                {
+                  "text": "AI conquered chess, and chess got more human.",
+                  "url": "",
+                  "bold": true,
+                  "italic": false
+                },
+                {
+                  "text": " As two 20 year old prodigies prepare to battle for the world championship, the Guardian argues the game offers a hopeful lesson about what AI cannot replicate. The machines won, and people kept playing anyway. (",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": "Why is this interesting?",
+                  "url": "https://whyisthisinteresting.substack.com/p/the-saturday-selection-vol-134",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": ")",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "runs": [
+                {
+                  "text": "Money & Power",
+                  "url": "",
+                  "bold": true,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "runs": [
+                {
+                  "text": "Nicky Hilton, a lobster salad, and the golden islands of wealth.",
+                  "url": "",
+                  "bold": true,
+                  "italic": false
+                },
+                {
+                  "text": " Hilton told a podcast she was embarrassed when her nanny chose the pricey lobster salad from a fancy LA menu, and the internet convicted her of punching down. David Roberts uses the pile on to revisit Howards End and its warning that the rich forget what looks like a joke from their island is reality below the sea. (",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": "Sparks from Culture",
+                  "url": "https://www.davidnroberts.com/",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": ")",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "runs": [
+                {
+                  "text": "Science & Strange",
+                  "url": "",
+                  "bold": true,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "runs": [
+                {
+                  "text": "Your future lamp could be glowing fungus in a block of wood.",
+                  "url": "",
+                  "bold": true,
+                  "italic": false
+                },
+                {
+                  "text": " Scientists soaked ash, beech, maple, and pine, then let a bioluminescent fungus colonize the wood for months. Scots pine and Norway maple glowed brightest, pointing toward living luminous materials for homes and buildings. (",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": "404 Media",
+                  "url": "https://www.404media.co/",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": ")",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "runs": [
+                {
+                  "text": "The Culture",
+                  "url": "",
+                  "bold": true,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "runs": [
+                {
+                  "text": "The Dune universe bans thinking machines, and WIRED says we should take the hint.",
+                  "url": "",
+                  "bold": true,
+                  "italic": false
+                },
+                {
+                  "text": " Frank Herbert's novels outlaw AI weapons after a long ago machine war. Jonathan Bratten argues 21st century humans might want to pay attention before building the real thing. (",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": "WIRED",
+                  "url": "https://www.wired.com/",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": ")",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "runs": [
+                {
+                  "text": "Quick Hits & Curiosities",
+                  "url": "",
+                  "bold": true,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "bulleted_list_item",
+              "runs": [
+                {
+                  "text": "The London Review of Books goes long on zoos in \"Squawking at the Gate,\" for anyone whose holiday reading needs more cages and moral ambiguity. (",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": "Why is this interesting?",
+                  "url": "https://whyisthisinteresting.substack.com/p/the-saturday-selection-vol-134",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": ")",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "bulleted_list_item",
+              "runs": [
+                {
+                  "text": "Flock is moving to delete records that show what cops use Flock for, citing state law, a deletion that would hit records across the whole system. (",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": "404 Media",
+                  "url": "https://www.404media.co/",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": ")",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "bulleted_list_item",
+              "runs": [
+                {
+                  "text": "Counterpoint's one safe prediction for 2027 is that America's editorial cartoonists will not suffer from a shortage of material. Sanity, perhaps. Material, no. (",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": "Counterpoint",
+                  "url": "https://counterpoint.substack.com/",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": ")",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                }
+              ]
+            }
+          ],
+          "links": [
+            {
+              "title": "404 Media",
+              "url": "https://www.404media.co/"
+            },
+            {
+              "title": "Why is this interesting?",
+              "url": "https://whyisthisinteresting.substack.com/p/the-saturday-selection-vol-134"
+            },
+            {
+              "title": "WIRED",
+              "url": "https://www.wired.com/"
+            },
+            {
+              "title": "Counterpoint",
+              "url": "https://counterpoint.substack.com/"
+            },
+            {
+              "title": "Hung Up",
+              "url": "https://hunterharris.substack.com/p/maybe-that-kai-cenat-stream-is-what"
+            },
+            {
+              "title": "Sparks from Culture",
+              "url": "https://www.davidnroberts.com/"
+            }
+          ]
+        },
+        "full": {
+          "body": "Saturday, December 19, 2026 - Morning Edition\n\nToday's Numbers\n\n• 1,089: adult retrievers ran through behavior tests and had their genomes sequenced. Boldness and sociability in the dogs lined up with gene sets tied to human temperament, including reliability, sensitivity, and antisocial traits. Your dog may be anxious for some of the same genetic reasons you are.\n\n• 96.3%: of heavy metal drummers were still alive over a multi-decade career in a study of 614,340 musicians, debunking the Spinal Tap drummer curse. Vocalists fared worst at 95.1%, while keyboardists did best at 98.2%. No drummer in three million drummer years died by spontaneous combustion.\n\n• 88: teeny tiny gifts in New York Magazine's roundup, each small enough to fit in your hand and under $40. A useful list for anyone still shopping on the last Saturday before Christmas.\n\n• 20: most WIRED books of all time, ranked by WIRED staff. The pitch is that books force us to engage with the power conflicts of our world and come up with ways to solve them.\n\nQuotes of the Day\n\n• \"Peace on Earth, goodwill toward men (some restrictions apply).\" (Counterpoint, introducing its Saturday bonus cartoons) (Counterpoint)\n\n• \"Why deflesh Neanderthal bodies?\" (A new study of 57,000 year old Neanderthal bones from Les Pradelles in France, where cut marks suggest careful treatment of the dead rather than cannibalism) (404 Media)\n\n• \"Translation: Send the meteor King Jesus...\" (Hunter Harris, after asking film people to explain how the old Avengers and the new Avengers can coexist in Avengers: Doomsday) (Hung Up)\n\nAI & The Machines\n\nSecurity experts and Nvidia both hate the idea of kill switches for AI chips. The US government is considering a mandate that would brick AI chips if they cross into blacklisted territories. The people who would have to build that backdoor say it is a security nightmare waiting to be exploited. (WIRED)\n\nMistral thinks cheap beats powerful. The French lab's new open weight models are not as strong as China's offerings, but Mistral says the price point makes up for it and could let it leapfrog Chinese rivals. In the model wars, the discount rack is now a strategy. (WIRED)\n\nAI conquered chess, and chess got more human. As two 20 year old prodigies prepare to battle for the world championship, the Guardian argues the game offers a hopeful lesson about what AI cannot replicate. The machines won, and people kept playing anyway. (Why is this interesting?)\n\nMoney & Power\n\nNicky Hilton, a lobster salad, and the golden islands of wealth. Hilton told a podcast she was embarrassed when her nanny chose the pricey lobster salad from a fancy LA menu, and the internet convicted her of punching down. David Roberts uses the pile on to revisit Howards End and its warning that the rich forget what looks like a joke from their island is reality below the sea. (Sparks from Culture)\n\nScience & Strange\n\nYour future lamp could be glowing fungus in a block of wood. Scientists soaked ash, beech, maple, and pine, then let a bioluminescent fungus colonize the wood for months. Scots pine and Norway maple glowed brightest, pointing toward living luminous materials for homes and buildings. (404 Media)\n\nThe Culture\n\nThe Dune universe bans thinking machines, and WIRED says we should take the hint. Frank Herbert's novels outlaw AI weapons after a long ago machine war. Jonathan Bratten argues 21st century humans might want to pay attention before building the real thing. (WIRED)\n\nQuick Hits & Curiosities\n\n• The London Review of Books goes long on zoos in \"Squawking at the Gate,\" for anyone whose holiday reading needs more cages and moral ambiguity. (Why is this interesting?)\n\n• Flock is moving to delete records that show what cops use Flock for, citing state law, a deletion that would hit records across the whole system. (404 Media)\n\n• Counterpoint's one safe prediction for 2027 is that America's editorial cartoonists will not suffer from a shortage of material. Sanity, perhaps. Material, no. (Counterpoint)",
+          "blocks": [
+            {
+              "type": "heading_1",
+              "runs": [
+                {
+                  "text": "Saturday, December 19, 2026 - Morning Edition",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "runs": [
+                {
+                  "text": "Today's Numbers",
+                  "url": "",
+                  "bold": true,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "bulleted_list_item",
+              "runs": [
+                {
+                  "text": "1,089",
+                  "url": "https://www.404media.co/",
+                  "bold": true,
+                  "italic": false
+                },
+                {
+                  "text": ": adult retrievers ran through behavior tests and had their genomes sequenced. Boldness and sociability in the dogs lined up with gene sets tied to human temperament, including reliability, sensitivity, and antisocial traits. Your dog may be anxious for some of the same genetic reasons you are.",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "bulleted_list_item",
+              "runs": [
+                {
+                  "text": "96.3%",
+                  "url": "https://www.404media.co/",
+                  "bold": true,
+                  "italic": false
+                },
+                {
+                  "text": ": of heavy metal drummers were still alive over a multi-decade career in a study of 614,340 musicians, debunking the Spinal Tap drummer curse. Vocalists fared worst at 95.1%, while keyboardists did best at 98.2%. No drummer in three million drummer years died by spontaneous combustion.",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "bulleted_list_item",
+              "runs": [
+                {
+                  "text": "88",
+                  "url": "https://whyisthisinteresting.substack.com/p/the-saturday-selection-vol-134",
+                  "bold": true,
+                  "italic": false
+                },
+                {
+                  "text": ": teeny tiny gifts in New York Magazine's roundup, each small enough to fit in your hand and under $40. A useful list for anyone still shopping on the last Saturday before Christmas.",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "bulleted_list_item",
+              "runs": [
+                {
+                  "text": "20",
+                  "url": "https://www.wired.com/",
+                  "bold": true,
+                  "italic": false
+                },
+                {
+                  "text": ": most WIRED books of all time, ranked by WIRED staff. The pitch is that books force us to engage with the power conflicts of our world and come up with ways to solve them.",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "runs": [
+                {
+                  "text": "Quotes of the Day",
+                  "url": "",
+                  "bold": true,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "bulleted_list_item",
+              "runs": [
+                {
+                  "text": "\"Peace on Earth, goodwill toward men (some restrictions apply).\" (Counterpoint, introducing its Saturday bonus cartoons) (",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": "Counterpoint",
+                  "url": "https://counterpoint.substack.com/",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": ")",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "bulleted_list_item",
+              "runs": [
+                {
+                  "text": "\"Why deflesh Neanderthal bodies?\" (A new study of 57,000 year old Neanderthal bones from Les Pradelles in France, where cut marks suggest careful treatment of the dead rather than cannibalism) (",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": "404 Media",
+                  "url": "https://www.404media.co/",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": ")",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "bulleted_list_item",
+              "runs": [
+                {
+                  "text": "\"Translation: Send the meteor King Jesus...\" (Hunter Harris, after asking film people to explain how the old Avengers and the new Avengers can coexist in Avengers: Doomsday) (",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": "Hung Up",
+                  "url": "https://hunterharris.substack.com/p/maybe-that-kai-cenat-stream-is-what",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": ")",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "runs": [
+                {
+                  "text": "AI & The Machines",
+                  "url": "",
+                  "bold": true,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "runs": [
+                {
+                  "text": "Security experts and Nvidia both hate the idea of kill switches for AI chips.",
+                  "url": "",
+                  "bold": true,
+                  "italic": false
+                },
+                {
+                  "text": " The US government is considering a mandate that would brick AI chips if they cross into blacklisted territories. The people who would have to build that backdoor say it is a security nightmare waiting to be exploited. (",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": "WIRED",
+                  "url": "https://www.wired.com/",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": ")",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "runs": [
+                {
+                  "text": "Mistral thinks cheap beats powerful.",
+                  "url": "",
+                  "bold": true,
+                  "italic": false
+                },
+                {
+                  "text": " The French lab's new open weight models are not as strong as China's offerings, but Mistral says the price point makes up for it and could let it leapfrog Chinese rivals. In the model wars, the discount rack is now a strategy. (",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": "WIRED",
+                  "url": "https://www.wired.com/",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": ")",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "runs": [
+                {
+                  "text": "AI conquered chess, and chess got more human.",
+                  "url": "",
+                  "bold": true,
+                  "italic": false
+                },
+                {
+                  "text": " As two 20 year old prodigies prepare to battle for the world championship, the Guardian argues the game offers a hopeful lesson about what AI cannot replicate. The machines won, and people kept playing anyway. (",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": "Why is this interesting?",
+                  "url": "https://whyisthisinteresting.substack.com/p/the-saturday-selection-vol-134",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": ")",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "runs": [
+                {
+                  "text": "Money & Power",
+                  "url": "",
+                  "bold": true,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "runs": [
+                {
+                  "text": "Nicky Hilton, a lobster salad, and the golden islands of wealth.",
+                  "url": "",
+                  "bold": true,
+                  "italic": false
+                },
+                {
+                  "text": " Hilton told a podcast she was embarrassed when her nanny chose the pricey lobster salad from a fancy LA menu, and the internet convicted her of punching down. David Roberts uses the pile on to revisit Howards End and its warning that the rich forget what looks like a joke from their island is reality below the sea. (",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": "Sparks from Culture",
+                  "url": "https://www.davidnroberts.com/",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": ")",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "runs": [
+                {
+                  "text": "Science & Strange",
+                  "url": "",
+                  "bold": true,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "runs": [
+                {
+                  "text": "Your future lamp could be glowing fungus in a block of wood.",
+                  "url": "",
+                  "bold": true,
+                  "italic": false
+                },
+                {
+                  "text": " Scientists soaked ash, beech, maple, and pine, then let a bioluminescent fungus colonize the wood for months. Scots pine and Norway maple glowed brightest, pointing toward living luminous materials for homes and buildings. (",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": "404 Media",
+                  "url": "https://www.404media.co/",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": ")",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "runs": [
+                {
+                  "text": "The Culture",
+                  "url": "",
+                  "bold": true,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "runs": [
+                {
+                  "text": "The Dune universe bans thinking machines, and WIRED says we should take the hint.",
+                  "url": "",
+                  "bold": true,
+                  "italic": false
+                },
+                {
+                  "text": " Frank Herbert's novels outlaw AI weapons after a long ago machine war. Jonathan Bratten argues 21st century humans might want to pay attention before building the real thing. (",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": "WIRED",
+                  "url": "https://www.wired.com/",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": ")",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "runs": [
+                {
+                  "text": "Quick Hits & Curiosities",
+                  "url": "",
+                  "bold": true,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "bulleted_list_item",
+              "runs": [
+                {
+                  "text": "The London Review of Books goes long on zoos in \"Squawking at the Gate,\" for anyone whose holiday reading needs more cages and moral ambiguity. (",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": "Why is this interesting?",
+                  "url": "https://whyisthisinteresting.substack.com/p/the-saturday-selection-vol-134",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": ")",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "bulleted_list_item",
+              "runs": [
+                {
+                  "text": "Flock is moving to delete records that show what cops use Flock for, citing state law, a deletion that would hit records across the whole system. (",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": "404 Media",
+                  "url": "https://www.404media.co/",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": ")",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "bulleted_list_item",
+              "runs": [
+                {
+                  "text": "Counterpoint's one safe prediction for 2027 is that America's editorial cartoonists will not suffer from a shortage of material. Sanity, perhaps. Material, no. (",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": "Counterpoint",
+                  "url": "https://counterpoint.substack.com/",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": ")",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                }
+              ]
+            }
+          ],
+          "links": [
+            {
+              "title": "404 Media",
+              "url": "https://www.404media.co/"
+            },
+            {
+              "title": "Why is this interesting?",
+              "url": "https://whyisthisinteresting.substack.com/p/the-saturday-selection-vol-134"
+            },
+            {
+              "title": "WIRED",
+              "url": "https://www.wired.com/"
+            },
+            {
+              "title": "Counterpoint",
+              "url": "https://counterpoint.substack.com/"
+            },
+            {
+              "title": "Hung Up",
+              "url": "https://hunterharris.substack.com/p/maybe-that-kai-cenat-stream-is-what"
+            },
+            {
+              "title": "Sparks from Culture",
+              "url": "https://www.davidnroberts.com/"
+            }
+          ]
+        }
+      }
     }
   ]
 }
