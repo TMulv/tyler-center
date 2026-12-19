@@ -48,7 +48,7 @@ Read this file before changing the site. These are Tyler's standing project pref
 ## Selected work page
 
 - `/work/` hosts Tyler's selected-work portfolio (web page plus a downloadable PDF), built from the same source as the PDFs he sends with applications. It appears in `what-i've-built` as the standalone "Selected work" card.
-- The portfolio uses Tyler's own look (navy, Special Elite typewriter labels, a Georgia-style serif body, DM Sans headings, red ✳ accents). Avoid the generic cream-and-serif look and slogan-style headlines. Hawthorne images must be real screenshots from the current game.
+- The public Selected work is laid out like an S-1 prospectus (Tyler chose this Dec 19, 2026, modeled on the SpaceX S-1): a prospectus cover, a full-bleed Hawthorne photo with a pull quote, then black-and-white prospectus pages (Prospectus Summary, Our Market Opportunity, Business, Risk Factors, Selected Financial Data, Use of Proceeds, Management). Tone is straight-faced with a light wink. It must still say plainly that it's a portfolio, not an offer of securities. Company-tailored portfolios keep the tyler.center look (navy, Special Elite labels, red ✳ accents). Hawthorne images must be real screenshots from the current game.
 - The public version uses `mail@tyler.center` and "Northern New Jersey", with no phone number, customer names or customer data. Tailored, company-specific versions stay private and are never published here.
 
 ## Publishing, privacy, and verification

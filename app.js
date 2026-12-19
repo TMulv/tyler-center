@@ -24,7 +24,7 @@ const STARTER_PROJECTS = [{
   url:'https://tyler.center/work/#agent-hq', image:'assets/agent-hq-preview.jpg', created:'2026-12-14'
 }, {
   id:'selected-work', title:'Selected work', category:'Portfolio · Web and PDF',
-  description:'How I sell, build and roll out AI, laid out like the strategy briefs I write for customers. My own agent system, the products I’ve shipped, and ten years of sales numbers.',
+  description:'My work, laid out like an S-1: the mission, the market, how I run a rollout, the agents I run, the risk factors, and ten years of selling numbers.',
   url:'https://tyler.center/work/', websiteUrl:'https://tyler.center/work/Tyler_Mulvey_Selected_Work.pdf', websiteLabel:'Download the PDF ↗', image:'assets/selected-work-preview.jpg', created:'2026-12-18'
 }, {
   id:'domain-3eb8153c8a3e80d89ceec81441ec3b55', title:'Kanye2024.com', category:'Website · Sold',

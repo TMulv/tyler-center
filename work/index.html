@@ -3,341 +3,345 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Tyler Mulvey · Selected work</title>
-<meta name="description" content="Tyler Mulvey&#39;s selected work: how he&#39;d roll out AI at a company, his own agent system, the products he&#39;s built, and ten years of sales results.">
+<title>Tyler Mulvey · Preliminary Prospectus</title>
+<meta name="description" content="Tyler Mulvey's selected work, laid out like an S-1: the mission, the market, the business, the risk factors and ten years of results.">
 <link rel="icon" href="../assets/favicon.png">
 <style>
 @font-face{font-family:"DM Sans";src:url("fonts/DMSans.woff2") format("woff2");font-weight:100 1000}
 @font-face{font-family:"Gelasio";src:url("fonts/Gelasio.woff2") format("woff2");font-weight:400 700;font-style:normal}
 @font-face{font-family:"Gelasio";src:url("fonts/Gelasio-Italic.woff2") format("woff2");font-weight:400 700;font-style:italic}
-@font-face{font-family:"Special Elite";src:url("fonts/SpecialElite.woff2") format("woff2")}
-:root{--navy:#233E4E;--deep:#16262F;--ink:#1D2A33;--body:#33414A;--slate:#4E6470;--mute:#7C8A92;--line:#D3DCE0;--wash:#EEF2F4;--red:#C4412F;--white:#fff}
+:root{--ink:#111;--body:#222;--mute:#666;--rule:#111;--hair:#bbb;--wash:#f3f3f1}
 *{box-sizing:border-box;margin:0;padding:0}
 @page{size:8.5in 11in;margin:0}
-html{background:#cfd7db}
-body{font-family:"Gelasio",Georgia,serif;color:var(--body);font-size:9.8pt;line-height:1.5;-webkit-print-color-adjust:exact;print-color-adjust:exact}
-.page{width:8.5in;height:11in;background:var(--white);position:relative;overflow:hidden;display:flex;flex-direction:column;page-break-after:always;break-after:page}
+html{background:#d9d9d6}
+body{font-family:"Gelasio",Georgia,"Times New Roman",serif;color:var(--body);font-size:10.2pt;line-height:1.45;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+.page{width:8.5in;height:11in;background:#fff;position:relative;overflow:hidden;display:flex;flex-direction:column;break-after:page;page-break-after:always}
 .page:last-child{break-after:auto;page-break-after:auto}
-.band{background:var(--navy);color:#E9EEF0;height:.34in;padding:0 .6in;display:flex;align-items:center;justify-content:space-between;font-family:"Special Elite",monospace;font-size:8.6pt;flex:none}
-.band .ast{color:#F07A62}
-.inner{padding:.42in .6in .34in;display:flex;flex-direction:column;flex:1;min-height:0}
-.tw{font-family:"Special Elite","Courier New",monospace}
-.sans{font-family:"DM Sans",system-ui,sans-serif}
-.label{font-family:"Special Elite",monospace;font-size:8.6pt;color:var(--red);margin-bottom:4pt}
-.opener{display:grid;grid-template-columns:.62in 1fr;align-items:start;margin-bottom:10pt}
-.opener .no{font-family:"Special Elite",monospace;font-size:24pt;color:var(--red);line-height:1;padding-top:3pt}
-h1,h2,h3{font-family:"DM Sans",sans-serif;color:var(--ink);font-weight:650;letter-spacing:-.015em}
-h2{font-size:24pt;line-height:1.08}
-.sub{font-family:"Special Elite",monospace;font-size:9.5pt;color:var(--slate);margin-top:5pt}
-h3{font-size:11.5pt;line-height:1.25;margin-bottom:3pt;letter-spacing:-.005em}
-.lead{font-size:11.8pt;line-height:1.55;color:var(--body);max-width:5.7in;margin:0 0 12pt .62in}
-p+p{margin-top:5pt}
-b,strong{color:var(--ink);font-weight:700}
-.foot{margin-top:auto;padding-top:8pt;display:flex;justify-content:space-between;font-family:"Special Elite",monospace;font-size:7.6pt;color:var(--mute)}
-.indent{margin-left:.62in}
-.g2{display:grid;grid-template-columns:1fr 1fr;gap:.26in}
-.g3{display:grid;grid-template-columns:repeat(3,1fr);gap:.2in}
-.split{display:grid;grid-template-columns:1.6fr 1fr;gap:.3in}
-.big{font-family:"DM Sans",sans-serif;font-weight:700;font-size:28pt;line-height:1;color:var(--navy);letter-spacing:-.02em}
-.stat p{font-family:"DM Sans",sans-serif;font-size:7.9pt;line-height:1.35;color:var(--slate);margin-top:4pt}
-.panel{background:var(--wash);border-left:3pt solid var(--navy);padding:10pt 12pt}
-.panel.red{border-left-color:var(--red)}
-.list{list-style:none}
-.list li{padding:8pt 0 8pt 14pt;font-size:10.2pt;border-top:.5pt solid var(--line);position:relative}
-.list li::before{content:"✳";position:absolute;left:0;top:6.5pt;color:var(--red);font-size:8pt}
-table{width:100%;border-collapse:collapse;font-family:"DM Sans",sans-serif;font-size:8.8pt;line-height:1.38;color:var(--body)}
-th{font-weight:700;color:var(--navy);text-align:left;padding:0 9pt 5pt 0;border-bottom:1.2pt solid var(--navy);font-size:7.8pt}
-td{padding:7.5pt 9pt 7.5pt 0;border-bottom:.5pt solid var(--line);vertical-align:top}
+.in{padding:.62in .8in .5in;display:flex;flex-direction:column;flex:1;min-height:0}
+.run{font-family:"DM Sans",sans-serif;font-size:7.2pt;letter-spacing:.06em;color:var(--mute);display:flex;justify-content:space-between;border-bottom:.5pt solid var(--hair);padding-bottom:5pt;margin-bottom:18pt;text-transform:uppercase}
+.pno{margin-top:auto;text-align:center;font-size:8.5pt;color:var(--mute);padding-top:10pt}
+h1,h2,h3{color:var(--ink);font-weight:700}
+.sect{font-size:13pt;text-align:center;text-transform:uppercase;letter-spacing:.04em;margin-bottom:12pt}
+h3{font-size:11pt;margin:12pt 0 4pt}
+p+p{margin-top:6pt}
+b{color:var(--ink)}
+.small{font-size:8.4pt;color:var(--mute);line-height:1.4}
+.sans{font-family:"DM Sans",sans-serif}
+table{width:100%;border-collapse:collapse;font-size:9pt;line-height:1.35}
+th{text-align:left;font-weight:700;color:var(--ink);border-bottom:1pt solid var(--rule);padding:0 8pt 4pt 0;font-size:8.4pt;vertical-align:bottom}
+td{padding:6pt 8pt 6pt 0;border-bottom:.5pt solid var(--hair);vertical-align:top}
 td.k{font-weight:700;color:var(--ink)}
-td.q{font-family:"Gelasio",serif;font-style:italic;color:var(--slate);font-size:9.2pt}
-.flow{display:grid;grid-template-columns:repeat(5,1fr);border-top:1.2pt solid var(--navy);margin-bottom:14pt}
-.flow div{padding:9pt 10pt 0 0;font-family:"DM Sans",sans-serif;font-size:8.5pt;line-height:1.38;color:var(--body)}
-.flow .n{font-family:"Special Elite",monospace;color:var(--red);font-size:11pt}
-.flow b{display:block;font-size:9.5pt;margin:2pt 0}
-.flow .out{display:block;margin-top:5pt;font-family:"Special Elite",monospace;color:var(--slate);font-size:7.6pt}
-.diag{display:grid;grid-template-columns:1fr 1fr 1.15fr;gap:20pt;align-items:center;border:.6pt solid var(--line);padding:16pt 16pt;margin-bottom:16pt}
-.box{border:.6pt solid var(--line);padding:7pt 9pt;margin-bottom:6pt;font-family:"DM Sans",sans-serif;font-size:9pt;line-height:1.3;background:#fff}
-.box small{display:block;color:var(--mute);font-size:7.2pt}
-.hub{background:var(--navy);color:#fff;padding:16pt 14pt;font-family:"DM Sans",sans-serif;position:relative}
-.hub b{display:block;color:#fff;font-size:12pt;margin-bottom:4pt}
-.hub small{font-size:8.4pt;color:#C9D5DB;line-height:1.4;display:block}
-.hub::before,.hub::after{content:"→";position:absolute;top:44%;color:var(--red);font-family:"DM Sans";font-size:12pt}
-.hub::before{left:-15pt}.hub::after{right:-15pt}
-.chips{display:grid;grid-template-columns:1fr 1fr;gap:5pt}
-.chips .box{margin:0;font-weight:600}
-.outs{grid-column:1/-1;border-top:.5pt dashed var(--line);padding-top:8pt;display:flex;flex-wrap:wrap;gap:6pt;font-family:"DM Sans";font-size:7.6pt;align-items:center}
-.outs span{background:var(--wash);padding:3pt 7pt}
-.card{border:.6pt solid var(--line);position:relative;display:flex;flex-direction:column;background:#fff}
-.card img{display:block;width:100%;object-fit:cover}
-.card .body{padding:8pt 10pt 9pt;font-size:8.4pt;line-height:1.42}
-.card .meta{font-family:"Special Elite",monospace;font-size:7.8pt;color:var(--red);margin-bottom:2pt}
-.card .tech{font-family:"DM Sans",sans-serif;font-size:7.1pt;color:var(--mute);margin-top:5pt}
-.stamp{position:absolute;top:8pt;right:8pt;font-family:"Special Elite",monospace;font-size:9pt;color:var(--red);border:1.2pt solid var(--red);padding:1pt 6pt;transform:rotate(-4deg);background:rgba(255,255,255,.9);z-index:2}
-.strip{display:grid;grid-template-columns:1.3fr 1fr 1fr;gap:4pt}
-.strip img{height:1.6in}
-.textcard{background:var(--navy);color:#E3EAEE;padding:10pt;height:1.15in;display:flex;flex-direction:column;justify-content:flex-end;font-family:"DM Sans";font-size:9.6pt;line-height:1.3;font-weight:600}
-.textcard small{font-family:"Special Elite";font-weight:400;font-size:7.6pt;color:#A9BCC6;margin-top:4pt}
-.also{display:grid;grid-template-columns:repeat(5,1fr);gap:9pt;margin-top:12pt}
-.also div{border-top:1.2pt solid var(--navy);padding-top:5pt;font-family:"DM Sans";font-size:7.4pt;line-height:1.35;color:var(--slate)}
-.also b{display:block;font-size:8pt;margin-bottom:1pt}
-.qa{display:grid;grid-template-columns:1.9in 1fr;gap:16pt;padding:13pt 0;border-top:.6pt solid var(--line)}
-.qa h3{font-size:12pt}
-.qa p,.qa li{font-size:10pt}
-.qa ul{list-style:none}.qa li{padding-left:13pt;position:relative;margin-top:3pt}.qa li::before{content:"✳";position:absolute;left:0;color:var(--red);font-size:7.5pt;top:2pt}
-.page.navy{background:var(--navy);color:#DCE4E8}
-.navy h2{color:#fff}.navy .lead{color:#C3CFD5}.navy .foot{color:#8FA4AF}
-.navy .opener .no{color:#F07A62}
-.rec{display:grid;grid-template-columns:1.2in 1.15in 1fr;gap:14pt;padding:10pt 0;border-top:.6pt solid #3D5866;align-items:baseline}
-.rec .co{font-family:"Special Elite",monospace;font-size:9pt;color:#F3A08F}
-.rec .co small{display:block;color:#8FA4AF;font-size:7.6pt}
-.rec .big{color:#fff;font-size:24pt}
-.rec p{font-size:8.9pt;line-height:1.5;color:#C9D5DB}
-.rec p b{color:#fff}
-.quote{font-family:"Gelasio",serif;font-style:italic;font-size:15pt;line-height:1.3;color:#fff}
-.quote small{display:block;font-family:"Special Elite";font-style:normal;font-size:7.8pt;color:#8FA4AF;margin-top:4pt}
-.tbl2 td:first-child{font-weight:700;color:var(--ink);width:1.3in}
-.days{display:grid;grid-template-columns:repeat(3,1fr);gap:14pt}
-.days div{border-top:1.2pt solid var(--navy);padding-top:6pt;font-size:9.8pt;line-height:1.45}
-.days b{display:block;font-family:"Special Elite",monospace;font-weight:400;color:var(--red);font-size:11pt;margin-bottom:2pt}
-.cover-photo{display:block;width:100%;height:4.4in;object-fit:cover}
-.cap{font-family:"Special Elite",monospace;font-size:7.8pt;color:var(--slate);margin-top:4pt}
-.toc{font-family:"DM Sans";font-size:8.6pt;list-style:none}
-.toc li{display:grid;grid-template-columns:22pt 1fr;padding:3.5pt 0;border-top:.5pt solid var(--line)}
-.toc span{font-family:"Special Elite";color:var(--red)}
-.letter p{font-size:10.3pt;line-height:1.5;margin-top:7pt}
-.letter ul{list-style:none;margin-top:5pt}
-.letter li{font-size:9.9pt;line-height:1.45;padding:3.5pt 0 3.5pt 13pt;position:relative}
-.letter li::before{content:"✳";position:absolute;left:0;top:4.5pt;color:var(--red);font-size:7.5pt}
+td.num,th.num{text-align:right;padding-right:0;white-space:nowrap}
+.box{border:1pt solid var(--rule);padding:9pt 11pt;font-size:8.8pt;line-height:1.42}
+.risk{margin-top:9pt}
+.risk b{font-style:italic;display:block;margin-bottom:2pt}
+.risk p{font-size:9.6pt}
+ul.b{margin:4pt 0 0 14pt}ul.b li{margin-top:3pt}
+/* cover */
+.cover .in{padding-top:.55in}
+.filed{font-size:8pt;display:flex;justify-content:space-between;color:var(--mute)}
+.ctr{text-align:center}
+.caps{text-transform:uppercase;letter-spacing:.05em}
+.prelim{font-size:15pt;font-weight:700;color:var(--ink);letter-spacing:.06em;margin-top:6pt}
+.offer{font-size:22pt;font-weight:700;color:var(--ink);margin-top:20pt;line-height:1.1}
+.wordmark{font-family:"DM Sans",sans-serif;font-weight:800;font-size:40pt;letter-spacing:-.035em;color:var(--ink);line-height:1;margin:18pt 0 4pt}
+.subj{font-size:8.2pt;color:#8a1c1c;border:1pt solid #8a1c1c;padding:6pt 9pt;margin-top:20pt;line-height:1.4;text-align:left}
+/* photo pages */
+.photo{background:#000;color:#fff}
+.photo .bg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.photo .shade{position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,.05) 35%,rgba(0,0,0,.82) 100%)}
+.photo .q{position:absolute;left:.8in;right:.8in;bottom:.85in}
+.pull{font-family:"Gelasio",serif;font-style:italic;font-size:25pt;line-height:1.22;color:#fff}
+.attr{font-family:"DM Sans",sans-serif;font-size:8.4pt;letter-spacing:.08em;text-transform:uppercase;color:#cfcfcf;margin-top:12pt}
+.cap{font-family:"DM Sans",sans-serif;font-size:7.4pt;color:#bdbdbd;position:absolute;top:.4in;left:.8in;letter-spacing:.04em}
+/* toc */
+.toc{list-style:none;font-size:10pt}
+.toc li{display:flex;align-items:baseline;padding:3.2pt 0}
+.toc li span.d{flex:1;border-bottom:1pt dotted #888;margin:0 6pt;transform:translateY(-3pt)}
+.metrics{display:grid;grid-template-columns:repeat(4,1fr);border-top:1.2pt solid var(--rule);border-bottom:1.2pt solid var(--rule);margin:12pt 0}
+.metrics div{padding:9pt 8pt 9pt 0}
+.metrics .n{font-family:"DM Sans",sans-serif;font-weight:800;font-size:22pt;letter-spacing:-.03em;color:var(--ink);line-height:1}
+.metrics p{font-size:7.8pt;color:var(--mute);margin-top:4pt;line-height:1.3}
+.mission{font-size:15pt;line-height:1.35;color:var(--ink);font-style:italic;border-left:2.5pt solid var(--ink);padding-left:12pt;margin:6pt 0 10pt}
+/* TAM chart */
+.tam{margin-top:10pt}
+.tam .row{display:grid;grid-template-columns:2.4in 1fr;gap:10pt;align-items:center;margin-top:6pt;font-size:8.8pt}
+.tam .bar{height:13pt;background:var(--ink)}
+.flow{display:grid;grid-template-columns:repeat(5,1fr);gap:8pt;border-top:1pt solid var(--rule);padding-top:8pt;margin:6pt 0 12pt}
+.flow div{font-size:8.6pt;line-height:1.35}
+.flow b{display:block;font-family:"DM Sans",sans-serif;font-size:9pt}
+.flow .n{font-family:"DM Sans",sans-serif;font-weight:800;font-size:15pt;color:var(--ink)}
+.diag{display:grid;grid-template-columns:1fr 1.05fr 1fr;gap:14pt;align-items:center;border:1pt solid var(--rule);padding:12pt;margin:8pt 0 10pt;font-family:"DM Sans",sans-serif;font-size:8.4pt}
+.diag .bx{border:.6pt solid var(--hair);padding:5pt 7pt;margin-top:5pt}
+.diag .bx small{display:block;color:var(--mute);font-size:7pt}
+.diag .hub{background:var(--ink);color:#fff;padding:12pt}
+.diag .hub b{color:#fff;display:block;font-size:10.5pt;margin-bottom:3pt}
+.chips{display:grid;grid-template-columns:1fr 1fr;gap:5pt;margin-top:5pt}
+.chips div{border:.6pt solid var(--hair);padding:4pt 6pt;text-align:center;font-weight:600}
+.g3{display:grid;grid-template-columns:repeat(3,1fr);gap:14pt}
+.g2{display:grid;grid-template-columns:1fr 1fr;gap:16pt}
+.lbl{font-family:"DM Sans",sans-serif;font-size:7.6pt;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--ink);margin-bottom:3pt}
+.strip{display:grid;grid-template-columns:1.3fr 1fr 1fr;gap:3pt}
+.strip img{width:100%;height:1.7in;object-fit:cover;display:block}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:12pt;margin-top:12pt}
+.card{border-top:1.2pt solid var(--rule);padding-top:6pt;font-size:8.6pt;line-height:1.4}
+.card h3{margin:2pt 0 2pt;font-size:10.5pt}
+.card .t{font-family:"DM Sans",sans-serif;font-size:7.2pt;color:var(--mute);margin-top:4pt}
+.card img{width:100%;height:1in;object-fit:cover;display:block;margin-bottom:6pt}
+.also{display:grid;grid-template-columns:repeat(4,1fr);gap:10pt;margin-top:12pt}
+.also div{border-top:.6pt solid var(--hair);padding-top:4pt;font-size:7.8pt;line-height:1.35;color:var(--body)}
+.also b{display:block;font-family:"DM Sans",sans-serif;font-size:8pt}
+.quote2{font-style:italic;font-size:14pt;color:var(--ink);line-height:1.3}
+.quote2 small{display:block;font-style:normal;font-family:"DM Sans",sans-serif;font-size:7.6pt;letter-spacing:.06em;text-transform:uppercase;color:var(--mute);margin-top:5pt}
+.days{display:grid;grid-template-columns:repeat(3,1fr);gap:14pt;margin:6pt 0 12pt}
+.days div{border-top:1.2pt solid var(--rule);padding-top:5pt;font-size:9.4pt}
+.days b{display:block;font-family:"DM Sans",sans-serif;font-size:9pt;text-transform:uppercase;letter-spacing:.06em}
+table.fin{table-layout:fixed}.fin td:nth-child(4),.fin th:nth-child(4){padding-left:14pt}.fin td.num{font-family:"DM Sans",sans-serif;font-weight:700;color:var(--ink)}
 .web-only{display:none}
 @media screen{
   body{padding:26px 0 60px}
-  .page{margin:0 auto 24px;box-shadow:0 1px 2px rgba(0,0,0,.08),0 14px 40px rgba(22,38,47,.2)}
+  .page{margin:0 auto 24px;box-shadow:0 1px 2px rgba(0,0,0,.08),0 14px 40px rgba(0,0,0,.22)}
   .web-only{display:flex}
-  .webbar{max-width:8.5in;margin:0 auto 14px;justify-content:space-between;font-family:"Special Elite",monospace;font-size:13px;color:var(--navy)}
-  .webbar a{color:var(--red)}
+  .webbar{max-width:8.5in;margin:0 auto 14px;justify-content:space-between;font-family:"DM Sans",sans-serif;font-size:13px;color:#111}
+  .webbar a{color:#111}
 }
 @media screen and (max-width:860px){
   html,body{background:#fff}
   body{padding:0;font-size:16px}
   .webbar{padding:14px 18px 6px}
-  .page{width:auto;height:auto;box-shadow:none;margin:0;border-bottom:8px solid var(--wash)}
-  .page.navy{border-bottom-color:var(--deep)}
-  .band{padding:0 18px}
-  .inner{padding:26px 18px 20px}
-  .opener{grid-template-columns:44px 1fr}.lead,.indent{margin-left:0}
-  h2{font-size:28px}
-  .g2,.g3,.split,.diag,.days,.flow,.also,.qa,.rec,.strip,.cols,.lettergrid{grid-template-columns:1fr !important}
-  .hub::before,.hub::after{display:none}
-  .table-wrap{overflow-x:auto}
-  table{font-size:13px;min-width:560px}
-  .cover-photo{height:240px}
-  .strip img{height:200px}
-  .foot{margin-top:18px}
+  .page{width:auto;height:auto;box-shadow:none;margin:0;border-bottom:8px solid #eee}
+  .photo{height:78vh}
+  .in{padding:26px 18px 20px}
+  .metrics,.flow,.diag,.g3,.g2,.cards,.also,.days,.strip,.tam .row{grid-template-columns:1fr !important}
+  .pull{font-size:22px}.photo .q{left:18px;right:18px;bottom:28px}.cap{left:18px}
+  table{font-size:13px}.tw{overflow-x:auto}
+  .pno{margin-top:18px}
 }
 </style>
 </head>
 <body>
-<div class="webbar web-only"><span>tyler.center ✳ work</span><a href="Tyler_Mulvey_Selected_Work.pdf">download the pdf ↓</a></div>
+<div class="webbar web-only"><span>tyler.center · work</span><a href="Tyler_Mulvey_Selected_Work.pdf">download the pdf ↓</a></div>
 
+<!-- 1. Cover -->
+<section class="page cover"><div class="in">
+  <div class="filed"><span>As published on tyler.center on December 19, 2026</span><span>Registration No. TM-2026-0001</span></div>
+  <div class="ctr" style="margin-top:22pt">
+    <div class="small caps" style="color:var(--ink)">The information in this prospectus is not complete and may change.</div>
+    <div class="prelim">PRELIMINARY PROSPECTUS</div>
+    <div class="small" style="margin-top:3pt">Subject to completion, dated December 19, 2026</div>
+    <div class="offer">One (1) Tyler Mulvey</div>
+    <div class="small" style="margin-top:6pt">Solutions consultant, seller and builder, available for full-time employment</div>
+    <div class="wordmark">Tyler Mulvey</div>
+    <div class="small caps">Northern New Jersey · tyler.center</div>
+  </div>
+  <p style="margin-top:24pt">This is the offering of one person. Tyler Mulvey has spent more than ten years selling software to the people who have to live with it, and the last year building with AI: a team of agents that runs his week, a 3D version of his hometown that agents build overnight, and an iPhone app on the App Store. He is currently a Solutions Consultant at Notion.</p>
+  <p>There is no public market for Mr. Mulvey. He does not intend to list on any exchange.</p>
+  <p style="margin-top:12pt"><b>Hiring Mr. Mulvey involves risks. See "Risk Factors" beginning on page 6.</b></p>
+  <div class="tw" style="margin-top:16pt"><table>
+    <tr><th></th><th class="num">Per hire</th><th class="num">Total</th></tr>
+    <tr><td>Price to employer</td><td class="num">Negotiable</td><td class="num">Negotiable</td></tr>
+    <tr><td>Years of selling software included</td><td class="num">10+</td><td class="num">10+</td></tr>
+    <tr><td>Agents included, already running</td><td class="num">7</td><td class="num">7</td></tr>
+  </table></div>
+  <div class="subj">This document is a portfolio laid out like an S-1. It is not an offer to sell securities, and Mr. Mulvey is a person, not a company. Figures come from performance reviews, comp plans and Salesforce unless marked "resume." No customer names or customer data appear here.</div>
+  <div class="ctr small caps" style="margin-top:auto;color:var(--ink)">References available on request</div>
+</div></section>
 
-<section class="page">
-  <div class="band"><span>tyler.center <span class="ast">✳</span> selected work</span><span>a note first</span></div>
-  <div class="inner">
-    <div style="display:flex;justify-content:space-between;align-items:flex-end;gap:20pt;padding-bottom:12pt;border-bottom:1.2pt solid var(--navy)">
-      <div><h1 style="font-size:36pt;line-height:1;letter-spacing:-.03em;color:var(--navy)">Tyler Mulvey</h1>
-      <div class="tw" style="font-size:10.5pt;color:var(--red);margin-top:6pt">selected work ✳ how i sell, build and roll out ai</div></div>
-      <div class="tw" style="font-size:9pt;color:var(--slate);text-align:right;line-height:1.5">tyler.center</div>
-    </div>
-    <div class="lettergrid" style="display:grid;grid-template-columns:1fr 1.85in;gap:.34in;margin-top:16pt;flex:1;min-height:0">
-      <div class="letter">
-        <div class="tw" style="font-size:8.8pt;color:var(--slate);margin-bottom:10pt">December 2026<br>Re: the work behind this packet</div>
-        <p>Hi, I'm Tyler.</p><p>For more than ten years I've sold software to the people who have to live with it. For the last year I've also been building with AI: a team of agents that runs my week, a 3D version of my hometown that agents build overnight, and an iPhone app on the App Store.</p><p>I'm a Solutions Consultant at Notion, the AI workspace used by 100M+ people and 62% of the Fortune 100. I run technical discovery, build the customer's agents live in the demo, and tie the proposal to a projected ROI. I was the first on my team to run that motion successfully, and it became the blueprint in our sales playbook. Before that I closed the largest deal in Notion's Americas mid-market segment at the time: 2,450 seats, signed in the middle of the customer's merger.</p><p>What I bring to an AI team:</p><ul><li><b>Discovery to working agents.</b> I map how a team works and where its data lives, then build the first version myself so a pilot starts with something people can click.</li><li><b>Rollouts with a person in the loop.</b> I've set up agents on a customer's live pipeline with a person approving every output, and flagged setup gaps before go-live instead of calling it ready.</li><li><b>Adoption and training.</b> I built sales training for Culture Amp's global team, and set up Claude for my Notion teammates with a recorded enablement video and a shared skill.</li><li><b>Hands on the tools.</b> I use Claude Code, Codex, ChatGPT and Claude every day, and run agents connected to Gmail, Slack, Notion and Calendar through MCP.</li></ul><p>The rest of this packet shows how I'd run a rollout, the systems I run, what I've built and my sales record. It also covers what I haven't done yet, because you should hear that part up front.</p>
-        <div style="margin-top:12pt"><div style="font-family:'Gelasio';font-style:italic;font-size:17pt;color:var(--navy);line-height:1">Tyler Mulvey</div><div class="tw" style="font-size:8.4pt;color:var(--slate);margin-top:4pt">mail@tyler.center ✳ northern new jersey</div></div>
-      </div>
-      <div>
-        <div class="stat" style="border-top:1.2pt solid var(--navy);padding-top:8pt"><div class="big">$340K</div><p>largest deal in Notion's Americas mid-market segment at the time, 2,450 seats</p></div>
-        <div class="stat" style="border-top:.6pt solid var(--line);padding-top:8pt;margin-top:10pt"><div class="big">249%</div><p>to goal in H1 2021 at Culture Amp, the best first half of any AE worldwide</p></div>
-        <div class="stat" style="border-top:.6pt solid var(--line);padding-top:8pt;margin-top:10pt"><div class="big" style="color:var(--red)">7</div><p>live apps and sites I've built with AI coding agents</p></div>
-        <div class="label" style="margin-top:16pt">in this packet</div>
-        <ol class="toc"><li><span>01</span>The problem I keep running into</li><li><span>02</span>How I&#39;d run a rollout</li><li><span>03</span>AI Agent HQ</li><li><span>04</span>Things I&#39;ve built</li><li><span>05</span>Fair questions</li><li><span>06</span>Sales record</li><li><span>07</span>The first 90 days</li></ol>
-        <div style="margin-top:12pt;font-family:'DM Sans';font-size:8pt;line-height:1.5;color:var(--slate)">mail@tyler.center<br>tyler.center<br>Northern New Jersey</div>
-      </div>
-    </div>
-    <div class="foot"><span>Tyler Mulvey ✳ selected work</span><span>1 of 8</span></div>
+<!-- 2. Photo -->
+<section class="page photo">
+  <img class="bg" src="img/hawthorne-highview.jpg" alt="Highview Terrace in Hawthorne Free Roam">
+  <div class="shade"></div>
+  <div class="cap">Highview Terrace, Hawthorne Free Roam. A real screenshot from the live game.</div>
+  <div class="q">
+    <div class="pull">"Agents build the town in the background from the plan I set. I wake up every morning to more of the map filled in."</div>
+    <div class="attr">Tyler Mulvey, on Hawthorne Free Roam</div>
   </div>
 </section>
 
-
-<section class="page">
-  <div class="band"><span>tyler.center <span class="ast">✳</span> selected work</span><span>01 the problem</span></div>
-  <div class="inner">
-    <div class="opener"><div class="no">01</div><div><h2>The problem I keep running into</h2></div></div>
-    <p class="lead">Most companies I talk to have already bought AI. Claude, ChatGPT, Gemini, sometimes all three. The models are fine. What&#39;s missing is the company&#39;s own context: how it sells, how it serves people, what it decided last quarter and why. Without that, the answers come back confident and generic.</p>
-    <div class="split indent">
-      <ul class="list">
-        <li><b>Every new tool rebuilds the same picture.</b> Each one connects to the same systems and re-reads the same material, and the company pays for that reading every time.</li>
-        <li><b>The best prompts stay private.</b> Someone figures out a great workflow in their own chat, and nobody else ever sees it.</li>
-        <li><b>Nobody owns what's true.</b> Agents read whatever they can reach, including the doc from two years ago.</li>
-        <li><b>Usage drops after launch.</b> Seats get bought, there's a spike, then it flattens and nobody can say what it saved.</li>
-      </ul>
-      <div>
-        <div class="panel"><div class="label">where i sit</div><p style="font-size:9.8pt">I see this from both sides. At work I help companies plan the layer their agents read from. At home my own agents read from one shared workspace (section 03).</p></div>
-        <div style="margin-top:14pt" class="stat"><div class="big" style="color:var(--red)">3 hrs</div><p style="font-size:8.2pt">How often my own agents check for new work and update the board.</p></div>
-      </div>
-    </div>
-    <div class="indent table-wrap" style="margin-top:18pt">
-      <div class="label">six months later</div>
-      <table>
-        <tr><th style="width:24%">If the company…</th><th style="width:38%">and its context is scattered across tools</th><th>and its context lives in one shared place</th></tr>
-        <tr><td class="k">switches AI vendors</td><td>Skills, prompts and saved work get rebuilt in the new tool.</td><td>The new tool reads the same instructions and sources on day one.</td></tr>
-        <tr><td class="k">loses a key person</td><td>Their chats, spreadsheets and local files leave with them.</td><td>Their work stays on shared pages with an owner and a history.</td></tr>
-        <tr><td class="k">adds another agent</td><td>It starts from zero and pulls the same data again.</td><td>It starts from what the team already knows.</td></tr>
-        <tr><td class="k">renews its AI contracts</td><td>Nobody can show what each seat did.</td><td>Usage, time saved and cost are tracked by team.</td></tr>
-      </table>
-    </div>
-    <div class="foot"><span>Tyler Mulvey ✳ selected work</span><span>2 of 8</span></div>
+<!-- 3. Contents + Prospectus summary -->
+<section class="page"><div class="in">
+  <div class="run"><span>Tyler Mulvey</span><span>Preliminary prospectus</span></div>
+  <div class="sect">Table of contents</div>
+  <ol class="toc">
+    <li>Prospectus Summary<span class="d"></span>1</li><li>Our Market Opportunity<span class="d"></span>2</li><li>Business<span class="d"></span>3</li><li>Risk Factors<span class="d"></span>6</li><li>Selected Financial Data<span class="d"></span>7</li><li>Use of Proceeds<span class="d"></span>8</li><li>Management<span class="d"></span>8</li>
+  </ol>
+  <div class="sect" style="margin-top:22pt">Prospectus summary</div>
+  <p class="small" style="margin-bottom:8pt">This summary highlights information found elsewhere in this prospectus. It does not contain everything you should consider before hiring Mr. Mulvey. Read the whole thing, especially "Risk Factors."</p>
+  <h3>Our Mission</h3>
+  <div class="mission">To take AI from a demo to the way a team works every day, and to show the numbers behind it.</div>
+  <h3>Overview</h3>
+  <p>Mr. Mulvey is a Solutions Consultant at Notion, the AI workspace used by 100M+ people and 62% of the Fortune 100. He runs technical discovery, builds the customer's agents live in the demo, and ties the proposal to a projected ROI. He was the first on his team to run that motion successfully, and it became the blueprint in the team's sales methodology and playbook.</p>
+  <div class="metrics">
+    <div><div class="n">$340K</div><p>largest deal in Notion's Americas mid-market segment at the time, 2,450 seats</p></div>
+    <div><div class="n">249%</div><p>to goal in H1 2021 at Culture Amp, the best first half of any AE worldwide</p></div>
+    <div><div class="n">$3.8M+</div><p>in new business from 150+ customers at Culture Amp</p></div>
+    <div><div class="n">7</div><p>live apps and sites built by directing AI coding agents</p></div>
   </div>
-</section>
+  <div class="pno">1</div>
+</div></section>
 
-<section class="page">
-  <div class="band"><span>tyler.center <span class="ast">✳</span> selected work</span><span>02 how i&#39;d run it</span></div>
-  <div class="inner">
-    <div class="opener"><div class="no">02</div><div><h2>How I&#39;d run a rollout</h2></div></div>
-    <p class="lead">Five steps. I use the same ones in an enterprise deal and in my own builds, and each one ends with something people can look at.</p>
-    <div class="indent">
-      <div class="flow">
-        <div><span class="n">1</span><b>Listen</b>Sit with the team. Map how the work moves today and where it breaks.<span class="out">→ one-page current state</span></div>
-        <div><span class="n">2</span><b>Pick</b>Two or three workflows, each with an owner and a number to move.<span class="out">→ ranked use cases</span></div>
-        <div><span class="n">3</span><b>Build</b>A first version of the skill or agent, with real context and a person reviewing the output.<span class="out">→ something to try</span></div>
-        <div><span class="n">4</span><b>Launch</b>Champions, short trainings, one-page guides and a place to ask questions.<span class="out">→ launch kit</span></div>
-        <div><span class="n">5</span><b>Measure</b>Baselines first, then adoption, time saved and cost by team.<span class="out">→ monthly readout</span></div>
-      </div>
-      <div class="table-wrap">
-      <table>
-        <tr><th style="width:17%">Team</th><th style="width:27%">What I usually hear</th><th style="width:33%">What I'd do</th><th>How I'd measure it</th></tr>
-        <tr><td class="k">Leadership</td><td class="q">We bought the seats. What did we get?</td><td>Give every workflow an owner and report results each month.</td><td>Adoption, hours saved and dollars by team.</td></tr><tr><td class="k">Front-line teams</td><td class="q">I don&#39;t have time for another tool.</td><td>Put the skill inside a task they already do, with a one-page guide.</td><td>Weekly active users. Repeat use after 30 days.</td></tr><tr><td class="k">IT and security</td><td class="q">Which tools and connectors are allowed?</td><td>One approval path, permissions agents respect, a record of every change.</td><td>Approval turnaround. Permission tests passed.</td></tr><tr><td class="k">Finance</td><td class="q">Why are we paying for four AI tools?</td><td>Track seats and usage. Cut what nobody uses at renewal.</td><td>Cost per active user. Spend on idle seats.</td></tr><tr><td class="k">Ops and enablement</td><td class="q">Our docs are out of date.</td><td>Owners and review dates on everything agents read.</td><td>Content with a named owner. Accuracy on common questions.</td></tr>
-      </table>
-      </div>
-      <p style="font-size:8.4pt;color:var(--mute);margin-top:9pt">Recent customer work behind this: a media brand&#39;s custom workspace and agents built overnight, an M&amp;A workspace with agents and human review for a software acquirer, and a 235-seat edtech rollout planned with Professional Services and Customer Success before signature.</p>
-    </div>
-    <div class="foot"><span>Tyler Mulvey ✳ selected work</span><span>3 of 8</span></div>
+<!-- 4. Market opportunity -->
+<section class="page"><div class="in">
+  <div class="run"><span>Tyler Mulvey</span><span>Prospectus summary</span></div>
+  <div class="sect">Our market opportunity</div>
+  <p>Most companies I talk to have already bought AI. Claude, ChatGPT, Gemini, sometimes all three. The models are fine. What&#39;s missing is the company&#39;s own context: how it sells, how it serves people, what it decided last quarter and why. Without that, the answers come back confident and generic.</p>
+  <div class="tam">
+    <div class="lbl">Tyler's estimated TAM by segment</div>
+    <div class="row"><span>Companies that bought AI seats and can't say what they did</span><div class="bar" style="width:100%"></div></div>
+    <div class="row"><span>Teams whose best prompts live in one person's private chat</span><div class="bar" style="width:84%"></div></div>
+    <div class="row"><span>Agents reading the doc from two years ago</span><div class="bar" style="width:71%"></div></div>
+    <div class="row"><span>Rollouts with a spike, a plateau and no readout</span><div class="bar" style="width:63%"></div></div>
+    <p class="small" style="margin-top:6pt">Segment sizes are management estimates, are not to scale, and are smaller than the largest actionable total addressable market in human history.</p>
   </div>
-</section>
+  <h3 style="margin-top:16pt">Why this matters now</h3>
+  <ul class="b">
+    <li><b>Every new tool rebuilds the same picture.</b> Each one connects to the same systems and re-reads the same material, and the company pays for that reading every time.</li>
+    <li><b>Nobody owns what's true.</b> Agents read whatever they can reach.</li>
+    <li><b>Usage drops after launch.</b> Seats get bought, there's a spike, then it flattens and nobody can say what it saved.</li>
+  </ul>
+  <div class="tw" style="margin-top:14pt"><table>
+    <tr><th style="width:24%">Six months later, if a company…</th><th style="width:38%">and its context is scattered</th><th>and its context lives in one shared place</th></tr>
+    <tr><td class="k">switches AI vendors</td><td>Skills, prompts and saved work get rebuilt.</td><td>The new tool reads the same sources on day one.</td></tr>
+    <tr><td class="k">loses a key person</td><td>Their chats and local files leave with them.</td><td>Their work stays on shared pages with an owner.</td></tr>
+    <tr><td class="k">adds another agent</td><td>It starts from zero.</td><td>It starts from what the team already knows.</td></tr>
+    <tr><td class="k">renews its AI contracts</td><td>Nobody can show what each seat did.</td><td>Usage, time saved and cost are tracked by team.</td></tr>
+  </table></div>
+  <div class="pno">2</div>
+</div></section>
 
-<section class="page">
-  <div class="band"><span>tyler.center <span class="ast">✳</span> selected work</span><span>03 ai agent hq</span></div>
-  <div class="inner">
-    <div class="opener" id="agent-hq"><div class="no">03</div><div><h2>AI Agent HQ</h2><div class="sub">my own system. it runs every day without me starting it.</div></div></div>
-    <p class="lead">I set up a small team of agents in Notion. A Chief of Staff agent reads what came in, routes each item to one of six specialists, and writes the next step. Each specialist works from its own written instructions.</p>
-    <div class="diag">
-      <div>
-        <div class="label">what it reads</div>
-        <div class="box"><b>Gmail and Calendar</b><small>what came in, what's booked</small></div>
-        <div class="box"><b>Slack</b><small>threads that need a reply</small></div>
-        <div class="box"><b>Notion</b><small>projects, trackers, standing rules</small></div>
-        <div class="box" style="margin:0"><b>Shared work log</b><small>where Claude, ChatGPT and Codex left off</small></div>
-      </div>
-      <div class="hub"><b>Chief of Staff</b><small>Triages the inbox, routes each item, writes the next step, flags anything stale.</small></div>
-      <div>
-        <div class="label">specialists</div>
-        <div class="chips"><div class="box">Research</div><div class="box">Writing</div><div class="box">Scheduling</div><div class="box">Finance</div><div class="box">Family</div><div class="box">Build</div></div>
-      </div>
-      <div class="outs"><b class="sans" style="margin-right:2pt">What comes out:</b><span>a morning brief</span><span>a check every 3 hours</span><span>a projects board with next steps</span><span>drafts for me to review</span></div>
-    </div>
-    <div class="g3">
-      <div><div class="label">what i built</div><p style="font-size:9.8pt">Skill pages with standing rules, an inbox, a projects board, and one work log that every AI tool reads and writes, so the next agent picks up where the last one stopped.</p></div>
-      <div><div class="label">what broke</div><p style="font-size:9.8pt">An agent drafted recruiter replies from an old batch after I'd already answered in Gmail. Now there's a standing rule to check Sent mail first, and old batches get marked so nothing sends them.</p></div>
-      <div><div class="label">what i learned</div><p style="font-size:9.8pt">Agents go wrong on stale information more often than on bad reasoning. Owners, freshness checks and one place to look did more for me than switching models.</p></div>
-    </div>
-    <div class="panel" style="margin-top:14pt;display:grid;grid-template-columns:1.25fr 1fr;gap:16pt;align-items:center">
-      <div><div class="label">same idea at work</div><p style="font-size:9.8pt">I connected Claude to Gmail, Slack, Notion, ZoomInfo and Calendar through the Model Context Protocol (MCP), so every customer call starts with a brief I review first. I recorded the way I build demos as a playbook for the Americas mid-market team.</p></div>
-      <div class="g2" style="gap:10pt"><div class="stat"><div class="big">6</div><p>specialist agents with written instructions</p></div><div class="stat"><div class="big">4</div><p>AI tools sharing one work log</p></div></div>
-    </div>
-    <div class="foot"><span>Tyler Mulvey ✳ selected work</span><span>4 of 8</span></div>
+<!-- 5. Business: rollout -->
+<section class="page"><div class="in">
+  <div class="run"><span>Tyler Mulvey</span><span>Business</span></div>
+  <div class="sect">Business</div>
+  <h3 style="margin-top:0">How we run a rollout</h3>
+  <p>Five steps. I use the same ones in an enterprise deal and in my own builds, and each one ends with something people can look at.</p>
+  <div class="flow">
+    <div><span class="n">1</span><b>Listen</b>Sit with the team. Map how the work moves and where it breaks.</div>
+    <div><span class="n">2</span><b>Pick</b>Two or three workflows, each with an owner and a number to move.</div>
+    <div><span class="n">3</span><b>Build</b>A first version with real context and a person reviewing the output.</div>
+    <div><span class="n">4</span><b>Launch</b>Champions, short trainings, one-page guides, a place to ask.</div>
+    <div><span class="n">5</span><b>Measure</b>Baselines first, then adoption, time saved and cost by team.</div>
   </div>
-</section>
+  <div class="tw"><table>
+    <tr><th style="width:17%">Team</th><th style="width:27%">What we usually hear</th><th style="width:31%">What we do</th><th>How we measure it</th></tr>
+    <tr><td class="k">Leadership</td><td><i>We bought the seats. What did we get?</i></td><td>Give every workflow an owner and report results each month.</td><td>Adoption, hours saved and dollars by team.</td></tr><tr><td class="k">Front-line teams</td><td><i>I don&#39;t have time for another tool.</i></td><td>Put the skill inside a task they already do, with a one-page guide.</td><td>Weekly active users. Repeat use after 30 days.</td></tr><tr><td class="k">IT and security</td><td><i>Which tools and connectors are allowed?</i></td><td>One approval path, permissions agents respect, a record of every change.</td><td>Approval turnaround. Permission tests passed.</td></tr><tr><td class="k">Finance</td><td><i>Why are we paying for four AI tools?</i></td><td>Track seats and usage. Cut what nobody uses at renewal.</td><td>Cost per active user. Spend on idle seats.</td></tr><tr><td class="k">Ops and enablement</td><td><i>Our docs are out of date.</i></td><td>Owners and review dates on everything agents read.</td><td>Content with a named owner. Accuracy on common questions.</td></tr>
+  </table></div>
+  <h3>Recent customer work</h3>
+  <ul class="b">
+    <li><b>Discovery to working agents.</b> A media brand's requirements arrived one afternoon; a custom workspace with a handoff agent and AI recap dashboards was demoed the next day, and became the model for the segment.</li>
+    <li><b>Rollouts with a person in the loop.</b> Agents for pipeline monitoring, outreach drafting and post-close handoff, set up live on a serial software acquirer's pipeline with a person approving every output. An email admin dependency was flagged before go-live.</li>
+    <li><b>Planned before signature.</b> A 235-seat edtech rollout planned with Professional Services, Customer Success and a migration partner, with an ROI case presented to the CEO and CFO.</li>
+  </ul>
+  <div class="pno">3</div>
+</div></section>
 
-<section class="page">
-  <div class="band"><span>tyler.center <span class="ast">✳</span> selected work</span><span>04 things i've built</span></div>
-  <div class="inner">
-    <div class="opener"><div class="no">04</div><div><h2>Things I've built</h2></div></div>
-    <p class="lead">I write the plan and the rules, direct AI coding agents, check their work, test it and ship it. I don't write production code by hand. Everything here is live.</p>
-    <div class="card">
-      <div class="stamp">live</div>
-      <div class="strip"><img src="img/hawthorne-school.jpg" alt="Roosevelt School in Hawthorne Free Roam"><img src="img/hawthorne-pool.jpg" alt="Hawthorne Memorial Pool in Hawthorne Free Roam"><img src="img/hawthorne-flight.jpg" alt="Flying over the river in Hawthorne Free Roam"></div>
-      <div class="body" style="display:grid;grid-template-columns:1fr 1.4fr;gap:14pt">
-        <div><div class="meta">3d browser game ✳ hawthorne.website</div><h3>Hawthorne Free Roam</h3></div>
-        <div>My hometown in 3D, and a new project. Agents run in the background building the town from the plan I set, and every morning I wake up to more of the map filled in. Walk, drive or fly real streets, from Roosevelt School to the town pool.<div class="tech">WebGL · GitHub Pages · automated regression tests · real screenshots from the live game</div></div>
-      </div>
-    </div>
-    <div class="g3" style="margin-top:12pt;gap:12pt">
-      <div class="card"><div class="stamp">app store</div><img src="img/tomotomo.jpg" alt="TomoTomo app design screens" style="height:1.15in"><div class="body"><div class="meta">iphone app</div><h3>TomoTomo</h3>Keeps ebooks and audiobooks in sync, using files you already own.<div class="tech">SwiftUI · OCR · audio-to-text alignment · StoreKit · cloud sync</div></div></div>
-      <div class="card"><div class="textcard">Bank accounts → a Claude assistant that answers spending questions<small>public demo with sample data: butter.living</small></div><div class="body"><div class="meta">data + integrations</div><h3>Mulvey Money</h3>Our household finances, pulled from the bank every night and sorted on their own. It replaces apps like Mint and Origin.<div class="tech">TypeScript · Plaid API · Claude API · Cloudflare</div></div></div>
-      <div class="card"><div class="textcard">Email-code sign-in, private reading lists and comments<small>the site this came from</small></div><div class="body"><div class="meta">personal site</div><h3>tyler.center</h3>A desktop-style site with accounts, saved channels and automatic publishing.<div class="tech">Supabase · row-level security · Resend · Apps Script · GitHub Actions</div></div></div>
-    </div>
-    <div class="also" style="grid-template-columns:repeat(4,1fr)">
-      <div><b>mulvey.world</b>360° drone panoramas, stitched with a Python pipeline</div>
-      <div><b>landingliteracy.com</b>Site for my wife's literacy consulting business</div>
-      <div><b>mulveyswoodworking.com</b>I run the online store for my mom's woodworking shop</div>
-      <div><b>Betting Antelope</b>NFL newsletter since 2019, 300+ editions</div>
-    </div>
-    <div class="foot"><span>Tyler Mulvey ✳ selected work</span><span>5 of 8</span></div>
+<!-- 6. Business: Agent HQ -->
+<section class="page"><div class="in" id="agent-hq">
+  <div class="run"><span>Tyler Mulvey</span><span>Business</span></div>
+  <h3 style="margin-top:0;font-size:13pt">AI Agent HQ</h3>
+  <p>Mr. Mulvey runs a small team of agents in Notion every day. A Chief of Staff agent reads what came in, routes each item to one of six specialists, and writes the next step. Each specialist works from its own written instructions.</p>
+  <div class="diag">
+    <div><div class="lbl">What it reads</div>
+      <div class="bx"><b>Gmail and Calendar</b><small>what came in, what's booked</small></div>
+      <div class="bx"><b>Slack</b><small>threads that need a reply</small></div>
+      <div class="bx"><b>Notion</b><small>projects, trackers, standing rules</small></div>
+      <div class="bx"><b>Shared work log</b><small>where Claude, ChatGPT and Codex left off</small></div></div>
+    <div class="hub"><b>Chief of Staff</b>Triages the inbox every 3 hours, routes each item, writes the next step, flags anything stale.</div>
+    <div><div class="lbl">Specialists</div><div class="chips"><div>Research</div><div>Writing</div><div>Scheduling</div><div>Finance</div><div>Family</div><div>Build</div></div></div>
   </div>
-</section>
+  <div class="g3">
+    <div><div class="lbl">What was built</div><p style="font-size:9.2pt">Skill pages with standing rules, an inbox, a projects board, and one work log every AI tool reads and writes, so the next agent picks up where the last one stopped.</p></div>
+    <div><div class="lbl">What broke</div><p style="font-size:9.2pt">An agent drafted recruiter replies from an old batch after they'd already been answered. Now there's a standing rule to check sent mail first, and old batches are locked so nothing sends them.</p></div>
+    <div><div class="lbl">What was learned</div><p style="font-size:9.2pt">Agents go wrong on stale information more often than on bad reasoning. Owners, freshness checks and one place to look did more than switching models.</p></div>
+  </div>
+  <div class="box" style="margin-top:14pt"><b>Same idea at work.</b> Claude is connected to Gmail, Slack, Notion, ZoomInfo and Calendar through the Model Context Protocol (MCP), so every customer call starts with a brief Mr. Mulvey reviews first. His demo-building process was recorded as a playbook for the Americas mid-market team.</div>
+  <div class="pno">4</div>
+</div></section>
 
-<section class="page">
-  <div class="band"><span>tyler.center <span class="ast">✳</span> selected work</span><span>05 fair questions</span></div>
-  <div class="inner">
-    <div class="opener"><div class="no">05</div><div><h2>Fair questions</h2><div class="sub">the ones I'd ask if I were hiring me.</div></div></div>
-    <div class="qa"><h3>Why hire a seller to roll out AI?</h3><div><p>Because rollouts usually stall on people, and people are my job. Someone has to find the right workflow, get the room on board, teach it, and keep showing up after launch day. Along the way I've:</p><ul><li>run evaluations with CEOs, CFOs, CROs and HR leaders, and with the people who do the work</li><li>built global sales training at Culture Amp and a recorded demo playbook at Notion</li><li>built what I propose, so a pilot starts with something people can click</li></ul></div></div><div class="qa"><h3>What haven&#39;t you done yet?</h3><div><p>Most people still aren't using AI, or they think it's just a chatbot. Roles like this one barely existed a couple of years ago, so nobody has a long track record in it. I've spent more than ten years in sales and did well. I'm a dad of two, and as I head into this phase of life I want to work where the industry is going. Building energizes me. Here's what I haven't done yet:</p><ul><li>I haven't run a company-wide AI rollout as an employee. My rollout work so far is customer discovery, demos and proposed plans, plus my own systems.</li><li>I direct AI coding agents and review their work. I don't write production code by hand.</li><li>My usage numbers come from my own tools, not a thousand-person workforce.</li></ul></div></div><div class="qa"><h3>Couldn&#39;t an engineer do this?</h3><div><p>For the platform, sure. Adoption is mostly listening, teaching, deciding what to cut and reporting what changed. Engineering time is better spent on the product.</p></div></div>
-    <div style="margin-top:auto;display:grid;grid-template-columns:1.25fr 1fr;gap:16pt;align-items:center">
-      <img src="img/hawthorne-park.jpg" alt="Diamond Bridge Avenue in Hawthorne Free Roam" style="width:100%;height:1.5in;object-fit:cover">
-      <div><div class="quote" style="color:var(--navy)">"He's a manager's dream."<small style="color:var(--mute)">sales manager, culture amp, 2021</small></div></div>
-    </div>
-    <div class="foot"><span>Tyler Mulvey ✳ selected work</span><span>6 of 8</span></div>
+<!-- 7. Things built -->
+<section class="page"><div class="in">
+  <div class="run"><span>Tyler Mulvey</span><span>Business</span></div>
+  <h3 style="margin-top:0;font-size:13pt">Things we've built</h3>
+  <p>Mr. Mulvey writes the plan and the rules, directs AI coding agents, checks their work, tests it and ships it. He does not write production code by hand. Everything here is live.</p>
+  <div class="strip" style="margin-top:10pt"><img src="img/hawthorne-school.jpg" alt="Roosevelt School in Hawthorne Free Roam"><img src="img/hawthorne-pool.jpg" alt="Hawthorne Memorial Pool in Hawthorne Free Roam"><img src="img/hawthorne-flight.jpg" alt="Flying over the river in Hawthorne Free Roam"></div>
+  <div class="g2" style="margin-top:8pt">
+    <div><div class="lbl">3D browser game · hawthorne.website</div><h3 style="margin:0">Hawthorne Free Roam</h3></div>
+    <p style="font-size:9.2pt">His hometown in 3D. Agents run in the background building the town from the plan he set, and every change runs through automated tests before it ships. Walk, drive or fly real streets, from Roosevelt School to the town pool.</p>
   </div>
-</section>
+  <div class="cards">
+    <div class="card"><img src="img/tomotomo.jpg" alt="TomoTomo app design screens"><div class="lbl">iPhone app · App Store</div><h3>TomoTomo</h3>Keeps ebooks and audiobooks in sync, using files you already own.</div>
+    <div class="card"><div class="lbl">Data and integrations</div><h3>Mulvey Money</h3>Household finances pulled from the bank every night, with a Claude assistant that answers spending questions. Replaces apps like Mint and Origin. Public demo with sample data at butter.living.<div class="t">TypeScript · Plaid API · Claude API</div></div>
+    <div class="card"><div class="lbl">Personal site</div><h3>tyler.center</h3>A desktop-style site with email-code sign-in, private reading lists, comments and automatic publishing.<div class="t">Supabase · row-level security · GitHub Actions</div></div>
+  </div>
+  <div class="also">
+    <div><b>mulvey.world</b>360° drone panoramas, stitched with a Python pipeline</div>
+    <div><b>landingliteracy.com</b>Site for his wife's literacy consulting business</div>
+    <div><b>mulveyswoodworking.com</b>The online store he runs for his mom's woodworking shop</div>
+    <div><b>Betting Antelope</b>NFL newsletter since 2019, 300+ editions</div>
+  </div>
+  <div class="pno">5</div>
+</div></section>
 
-<section class="page navy">
-  <div class="band" style="background:var(--deep)"><span>tyler.center <span class="ast">✳</span> selected work</span><span>06 sales record</span></div>
-  <div class="inner">
-    <div class="opener"><div class="no">06</div><div><h2>Sales record</h2></div></div>
-    <p class="lead">Ten-plus years of selling software. Figures come from performance reviews, comp plans and Salesforce, except where it says resume.</p>
-    <div class="indent">
-    <div class="rec"><div class="co">Notion<small>2025 to now</small></div><div class="big">$340K</div><p><b>The largest deal in Notion's Americas mid-market segment at the time:</b> 2,450 seats for a data infrastructure company in the middle of a merger. $512K in new annual revenue my first year, above 109% of goal for the first half. As a solutions consultant I build customers' agent workflows myself, like a media brand's custom workspace built overnight that became my team's model for demos. <span style="color:#8FA4AF">Notion is the AI workspace used by 100M+ people and 62% of the Fortune 100.</span></p></div>
-    <div class="rec"><div class="co">Culture Amp<small>2018 to 2025</small></div><div class="big">249%</div><p><b>To goal in the first half of 2021,</b> the best H1 of any AE worldwide. 179% for 2021 and 154% in 2022 (Top Achiever). Team-high win rate of about 45%. $3.8M+ in new business from 150+ customers. Ran the "DNA of a Top Performer" workshop for the global sales team.</p></div>
-    <div class="rec"><div class="co">Falcon.io<small>2015 to 2018</small></div><div class="big">#1</div><p><b>Top U.S. account executive in 2016 and 2017</b> (resume). About 107% of quota on average across six documented quarters, peaking near 136%.</p></div>
-    <div class="rec"><div class="co">Offerpop<small>2014 to 2015</small></div><div class="big">136%</div><p><b>#1 BDR in the U.S.</b> in my first sales job (resume).</p></div>
-    <div class="rec"><div class="co">Nava Benefits<small>2025</small></div><div class="big" style="font-size:17pt">first hire</div><p><b>First technology sales hire</b> at an AI-powered benefits brokerage. Built the sales process and tools, and passed both New Jersey insurance producer exams on the first try.</p></div>
-    </div>
-    <div class="indent" style="margin-top:auto;padding-top:12pt;border-top:.6pt solid #3D5866">
-      <div class="quote">"Million Dollar Mulvey."<small>team nickname, 2022, after $1M+ in new annual revenue</small></div>
-    </div>
-    <div class="foot"><span>Tyler Mulvey ✳ selected work</span><span>7 of 8</span></div>
+<!-- 8. Risk factors -->
+<section class="page"><div class="in">
+  <div class="run"><span>Tyler Mulvey</span><span>Risk factors</span></div>
+  <div class="sect">Risk factors</div>
+  <p class="small">Hiring Mr. Mulvey involves risks. Consider the risks below, together with everything else in this prospectus, before making an offer.</p>
+  <h3>Risks related to the role</h3>
+  <div class="risk"><b>Most people still aren't using AI, or think it's just a chatbot.</b><p>Roles like the ones Mr. Mulvey is applying for barely existed a couple of years ago, so nobody has a long track record in them, including him. He has spent more than ten years in sales and did well, and sees this as where the industry is going.</p></div>
+  <div class="risk"><b>Mr. Mulvey has not run a company-wide AI rollout as an employee.</b><p>His rollout work so far is customer discovery, demos and planned rollouts, plus his own systems. His usage numbers come from his own tools, not a thousand-person workforce.</p></div>
+  <div class="risk"><b>Mr. Mulvey does not write production code by hand.</b><p>He directs AI coding agents and reviews their work. For the platform itself, an engineer may be the better hire. Adoption is mostly listening, teaching, deciding what to cut and reporting what changed.</p></div>
+  <h3>Risks related to Mr. Mulvey</h3>
+  <div class="risk"><b>We are highly dependent on the continued service of Mr. Mulvey.</b><p>Mr. Mulvey is the founder, sole employee and only member of the board. He is also a dad of two and does not devote his full time and attention to work, which management considers a feature.</p></div>
+  <div class="risk"><b>Mr. Mulvey may build things nobody asked for.</b><p>See "Things we've built," including a 3D version of his hometown. Management believes this habit is also why customer demos arrive the next day.</p></div>
+  <h3>Cautionary statement regarding forward-looking statements</h3>
+  <p style="font-size:9.4pt">This prospectus contains forward-looking statements, including the plan in "Use of Proceeds." They reflect how Mr. Mulvey would approach the work, not results he has already delivered at your company.</p>
+  <div style="margin-top:auto;display:grid;grid-template-columns:1.2fr 1fr;gap:16pt;align-items:center">
+    <img src="img/hawthorne-park.jpg" alt="Diamond Bridge Avenue in Hawthorne Free Roam" style="width:100%;height:1.35in;object-fit:cover">
+    <div class="quote2">"He's a manager's dream."<small>Sales manager, Culture Amp, 2021</small></div>
   </div>
-</section>
+  <div class="pno">6</div>
+</div></section>
 
-<section class="page">
-  <div class="band"><span>tyler.center <span class="ast">✳</span> selected work</span><span>07 the first 90 days</span></div>
-  <div class="inner">
-    <div class="opener"><div class="no">07</div><div><h2>The first 90 days</h2><div class="sub">listen first, ship two workflows by day 60, bring real numbers to day 90.</div></div></div>
-    <div class="indent">
-      <div class="days" style="margin-bottom:18pt"><div><b>day 30</b>Meet every team lead. Map the top ten workflows. Baseline current AI usage and spend.</div><div><b>day 60</b>Ship the first two workflows with champions. Set up the skill library and the approval path.</div><div><b>day 90</b>First readout: adoption, hours saved, spend. Decide what to scale and what to cut.</div></div>
-      <div class="label">where things should stand by june 2027</div>
-      <div class="table-wrap"><table>
-        <tr><th style="width:50%">Today, at most companies</th><th>Six months in</th></tr>
-        <tr><td>Seats get bought, then usage fades.</td><td><b>A champion on every team, weekly usage tracked.</b></td></tr><tr><td>Good prompts live in private chats.</td><td><b>A shared skill library with owners and review dates.</b></td></tr><tr><td>IT reviews tools one ticket at a time.</td><td><b>One approval path for tools and connectors.</b></td></tr><tr><td>Finance pays for tools that overlap.</td><td><b>Spend by team, low-value tools cut at renewal.</b></td></tr><tr><td>Leaders hear anecdotes.</td><td><b>A monthly readout: adoption, hours saved, dollars.</b></td></tr>
-      </table></div>
-      <div class="label" style="margin-top:16pt">how we'd know it worked</div>
-      <div class="table-wrap"><table class="tbl2"><tr><td>Adoption</td><td>Weekly active users by team, and repeat use after 30 days.</td></tr><tr><td>Time saved</td><td>Hours saved on the first two workflows, against the baseline.</td></tr><tr><td>Quality</td><td>Skills in the library with a named owner and a review date.</td></tr><tr><td>Cost</td><td>AI spend per active user, before and after.</td></tr></table></div>
-      <div class="panel red" style="margin-top:16pt"><p style="font-size:9.4pt">Nothing scales until it has numbers behind it. That&#39;s the same rule I&#39;ve used on every quota I&#39;ve carried.</p></div>
-    </div>
-    <div style="margin-top:auto;padding-top:12pt;display:flex;justify-content:space-between;align-items:flex-end" class="indent">
-      <div><div class="sans" style="font-size:16pt;font-weight:700;color:var(--navy)">tyler.center</div><div class="tw" style="font-size:8.6pt;color:var(--slate)">mail@tyler.center ✳ northern new jersey</div></div>
-      <div class="tw" style="font-size:7.6pt;color:var(--mute);max-width:3in;text-align:right">Project descriptions cover my own builds. No customer names or customer data appear here.</div>
-    </div>
-    <div class="foot"><span>Tyler Mulvey ✳ selected work</span><span>8 of 8</span></div>
+<!-- 9. Selected financial data -->
+<section class="page"><div class="in">
+  <div class="run"><span>Tyler Mulvey</span><span>Selected financial data</span></div>
+  <div class="sect">Selected financial data</div>
+  <p class="small">Figures come from performance reviews, comp plans and Salesforce, except where marked "resume." Notion is the AI workspace used by 100M+ people and 62% of the Fortune 100.</p>
+  <div class="tw" style="margin-top:10pt"><table class="fin">
+    <tr><th style="width:15%">Period</th><th style="width:23%">Company and role</th><th class="num" style="width:13%">Result</th><th>What it was</th></tr>
+    <tr><td>2026</td><td class="k">Notion<br><span style="font-weight:400">Solutions Consultant</span></td><td class="num">Blueprint</td><td>First on the team to run the solutions-consultant motion successfully; written into the sales methodology and playbook rolled out to Americas mid-market.</td></tr>
+    <tr><td>Sep 2025 – Aug 2026</td><td class="k">Notion<br><span style="font-weight:400">Account Executive, Mid-Market</span></td><td class="num">$340K</td><td>Largest deal in the Americas mid-market segment at the time: 2,450 seats, an 11-month cycle across two merging companies. $512K in new annual revenue in the first year, above 109% of goal for the first half.</td></tr>
+    <tr><td>2025</td><td class="k">Nava Benefits<br><span style="font-weight:400">Senior Sales Executive</span></td><td class="num">First hire</td><td>First technology sales hire at an AI-powered benefits brokerage. Built the sales process from zero; passed both New Jersey insurance producer exams on the first try.</td></tr>
+    <tr><td>2022</td><td class="k">Culture Amp<br><span style="font-weight:400">Lead Account Executive</span></td><td class="num">154%</td><td>Top Achiever, $1.08M closed.</td></tr>
+    <tr><td>2021</td><td class="k">Culture Amp</td><td class="num">249%</td><td>Best first half of any AE worldwide; 179% for the year ($1.25M), team-high win rate of about 45%.</td></tr>
+    <tr><td>2018 – 2025</td><td class="k">Culture Amp</td><td class="num">$3.8M+</td><td>New business from 150+ customers. Built the "DNA of a Top Performer" training for the global sales team.</td></tr>
+    <tr><td>2016 – 2017</td><td class="k">Falcon.io<br><span style="font-weight:400">Senior Account Executive</span></td><td class="num">#1</td><td>Top U.S. account executive both years (resume); about 107% of quota across six documented quarters.</td></tr>
+    <tr><td>2014 – 2015</td><td class="k">Offerpop<br><span style="font-weight:400">BDR</span></td><td class="num">136%</td><td>#1 BDR in the U.S. (resume).</td></tr>
+  </table></div>
+  <div style="margin-top:auto;padding-top:14pt;border-top:1pt solid var(--rule)">
+    <div class="quote2">"Million Dollar Mulvey."<small>Team nickname, 2022, after $1M+ in new annual revenue</small></div>
   </div>
-</section>
+  <div class="pno">7</div>
+</div></section>
+
+<!-- 10. Use of proceeds + management -->
+<section class="page"><div class="in">
+  <div class="run"><span>Tyler Mulvey</span><span>Use of proceeds</span></div>
+  <div class="sect">Use of proceeds</div>
+  <p>Mr. Mulvey intends to use the first 90 days at his next company as follows. Listen first, ship two workflows by day 60, bring real numbers to day 90.</p>
+  <div class="days"><div><b>day 30</b>Meet every team lead. Map the top ten workflows. Baseline current AI usage and spend.</div><div><b>day 60</b>Ship the first two workflows with champions. Set up the skill library and the approval path.</div><div><b>day 90</b>First readout: adoption, hours saved, spend. Decide what to scale and what to cut.</div></div>
+  <div class="tw"><table>
+    <tr><th style="width:50%">Today, at most companies</th><th>Six months in</th></tr>
+    <tr><td>Seats get bought, then usage fades.</td><td><b>A champion on every team, weekly usage tracked.</b></td></tr><tr><td>Good prompts live in private chats.</td><td><b>A shared skill library with owners and review dates.</b></td></tr><tr><td>IT reviews tools one ticket at a time.</td><td><b>One approval path for tools and connectors.</b></td></tr><tr><td>Finance pays for tools that overlap.</td><td><b>Spend by team, low-value tools cut at renewal.</b></td></tr><tr><td>Leaders hear anecdotes.</td><td><b>A monthly readout: adoption, hours saved, dollars.</b></td></tr>
+  </table></div>
+  <div class="sect" style="margin-top:22pt">Management</div>
+  <div class="g2">
+    <div><p><b>Tyler Mulvey</b>, Founder, Chief Executive Officer and sole employee. Solutions Consultant at Notion since August 2026, after a year as a Mid-Market Account Executive there. Previously the first technology sales hire at Nava Benefits, six-plus years at Culture Amp (Account Executive to Lead), Falcon.io and Offerpop. B.A., Public Relations, Rowan University, summa cum laude.</p></div>
+    <div><div class="lbl">Where you can find additional information</div><p style="font-size:9.4pt">mail@tyler.center<br>tyler.center<br>hawthorne.website<br>Northern New Jersey</p>
+    <p class="small" style="margin-top:8pt">Project descriptions cover Mr. Mulvey's own builds. No customer names or customer data appear here.</p></div>
+  </div>
+  <div class="pno">8</div>
+</div></section>
 </body>
 </html>
