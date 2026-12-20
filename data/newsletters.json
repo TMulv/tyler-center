@@ -476235,6 +476235,336 @@
           ]
         }
       }
+    },
+    {
+      "id": "digest-fc78153c-8a3e-828d-98b2-81f8f5f7fd4d",
+      "channel": "newsletters",
+      "source": "notion",
+      "kind": "Agent-written digest",
+      "domain": "Daily newsletter digest",
+      "title": "The Slopocalypse, Weird Girl Winter & Tamales for Christmas",
+      "url": "",
+      "description": "THE SUNDAY EDITION — A final pre-holiday dispatch: the internet got less searchable, AI got more personal, “weird” became a lifestyle category, and the smartest thing in the inbox was a freezer bag full of butter wrappers.",
+      "body": "THE SUNDAY EDITION — A final pre-holiday dispatch: the internet got less searchable, AI got more personal, “weird” became a lifestyle category, and the smartest thing in the inbox was a freezer bag full of butter wrappers.\n\nBest links\n\n• The year the internet changed shape. Links I Would Gchat You If We Were Friends turns roughly 800 recommendations into six 2026 storylines: AI slop industrialized; search became an answer box instead of a habit; bots started entering our personal messages; inconvenience became aspirational; surveillance followed us home; and optimization went feral. The useful diagnosis: we are not just getting new tools, but new defaults.\n\n• The book-destruction pipeline. 404 Media’s year-end podcast newsletter leads with Meta’s reported plan to acquire millions of books, scan them, and destroy them for AI training, then pairs it with an infinite-scroll app made entirely from AI-generated content. A grim double feature: machines consuming the archive while manufacturing the feed.\n\nIdeas to steal\n\n• Replace resolutions with systems. JA Westenberg’s 2027 protocol is refreshingly concrete: pick three pillars, protect the first 90 minutes of the workday, run a 20-minute Friday review, and ship one uncomfortable thing each month. The best line is also the thesis: goals do not change until systems change first.\n\n• Make taste the scarce resource. If “good enough” work is cheap and plentiful, the differentiator moves upward: judgment, curiosity, perspective, trust, and the ability to decide what deserves to exist. Use AI for grunt work and adversarial thinking; do not outsource discernment.\n\n• Try bullets before cannonballs. Run four low-cost experiments per quarter instead of composing a five-year fantasy: publish 12 essays before writing the book, call five potential clients before building the consultancy, or test two durable habits for 30 days before redesigning your life.\n\nCulture desk\n\n• Who gets to be weird? Dazed’s “weird girl winter” dispatch catches a live tension: social media has made oddness aspirational and monetizable, but the aesthetic version of “weird” can erase the people who were actually punished for being different. The sharpest question is whether a trend can build a bigger tent without turning identity into another shopping category.\n\n• The holiday news beat, with a cat and Timothée. ✿ shit you should care about ✿ offers a compressed year-end mix: Timothée Chalamet using SNL to call for AI guardrails, Club Chalamet drama, Luigi Mangione’s sentence, and the Epstein files — plus the very relatable detail of returning home to clean a childhood-bedroom shower drain and serve a 21-year-old cat.\n\nFood & places\n\n• Tamales are a project, not a shortcut. NYT Cooking’s Rick Martínez recipe is built around braised pork and red chile sauce, with an explicit recommendation to enlist extra hands for filling and folding. Also steal Melissa Clark’s tiny domestic trick: soften butter in its wrapper, fold the greasy paper over, and freeze it for pan-greasing later.\n\n• The supporting cast: porchetta, red-wine short ribs, roasted squash panzanella, braised chicken with fennel, miso-and-apple-glazed ham, and vanilla meringues. The newsletter’s unofficial pairing is Barbara Pym with a plate of meringues and an over-steeped cup of tea.\n\nOne-liners\n\n• “Search” may now mean asking a machine not to show you the sources.\n\n• The new status symbol is having a mind that can stay with one hard thing for 30 minutes.\n\n• Weirdness is an open invitation — until the algorithm starts selling tickets at the door.\n\n• Average work is getting cheaper; taste is getting more expensive.\n\n• Save the butter wrappers. Future-you has a cake pan to grease.\n\nFiled from the Sunday inbox, with holiday lights blinking somewhere off-screen.",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "runs": [
+            {
+              "text": "THE SUNDAY EDITION",
+              "url": "",
+              "bold": true,
+              "italic": false
+            },
+            {
+              "text": " — A final pre-holiday dispatch: the internet got less searchable, AI got more personal, “weird” became a lifestyle category, and the smartest thing in the inbox was a freezer bag full of butter wrappers.",
+              "url": "",
+              "bold": false,
+              "italic": false
+            }
+          ]
+        },
+        {
+          "type": "heading_2",
+          "runs": [
+            {
+              "text": "Best links",
+              "url": "",
+              "bold": false,
+              "italic": false
+            }
+          ]
+        },
+        {
+          "type": "bulleted_list_item",
+          "runs": [
+            {
+              "text": "The year the internet changed shape.",
+              "url": "",
+              "bold": true,
+              "italic": false
+            },
+            {
+              "text": " ",
+              "url": "",
+              "bold": false,
+              "italic": false
+            },
+            {
+              "text": "Links I Would Gchat You If We Were Friends",
+              "url": "",
+              "bold": false,
+              "italic": true
+            },
+            {
+              "text": " turns roughly 800 recommendations into six 2026 storylines: AI slop industrialized; search became an answer box instead of a habit; bots started entering our personal messages; inconvenience became aspirational; surveillance followed us home; and optimization went feral. The useful diagnosis: we are not just getting new tools, but new defaults. ",
+              "url": "",
+              "bold": false,
+              "italic": false
+            }
+          ]
+        },
+        {
+          "type": "bulleted_list_item",
+          "runs": [
+            {
+              "text": "The book-destruction pipeline.",
+              "url": "",
+              "bold": true,
+              "italic": false
+            },
+            {
+              "text": " 404 Media’s year-end podcast newsletter leads with Meta’s reported plan to acquire millions of books, scan them, and destroy them for AI training, then pairs it with an infinite-scroll app made entirely from AI-generated content. A grim double feature: machines consuming the archive while manufacturing the feed. ",
+              "url": "",
+              "bold": false,
+              "italic": false
+            }
+          ]
+        },
+        {
+          "type": "heading_2",
+          "runs": [
+            {
+              "text": "Ideas to steal",
+              "url": "",
+              "bold": false,
+              "italic": false
+            }
+          ]
+        },
+        {
+          "type": "bulleted_list_item",
+          "runs": [
+            {
+              "text": "Replace resolutions with systems.",
+              "url": "",
+              "bold": true,
+              "italic": false
+            },
+            {
+              "text": " JA Westenberg’s 2027 protocol is refreshingly concrete: pick three pillars, protect the first 90 minutes of the workday, run a 20-minute Friday review, and ship one uncomfortable thing each month. The best line is also the thesis: goals do not change until systems change first. ",
+              "url": "",
+              "bold": false,
+              "italic": false
+            }
+          ]
+        },
+        {
+          "type": "bulleted_list_item",
+          "runs": [
+            {
+              "text": "Make taste the scarce resource.",
+              "url": "",
+              "bold": true,
+              "italic": false
+            },
+            {
+              "text": " If “good enough” work is cheap and plentiful, the differentiator moves upward: judgment, curiosity, perspective, trust, and the ability to decide what deserves to exist. Use AI for grunt work and adversarial thinking; do not outsource discernment. ",
+              "url": "",
+              "bold": false,
+              "italic": false
+            }
+          ]
+        },
+        {
+          "type": "bulleted_list_item",
+          "runs": [
+            {
+              "text": "Try bullets before cannonballs.",
+              "url": "",
+              "bold": true,
+              "italic": false
+            },
+            {
+              "text": " Run four low-cost experiments per quarter instead of composing a five-year fantasy: publish 12 essays before writing the book, call five potential clients before building the consultancy, or test two durable habits for 30 days before redesigning your life. ",
+              "url": "",
+              "bold": false,
+              "italic": false
+            }
+          ]
+        },
+        {
+          "type": "heading_2",
+          "runs": [
+            {
+              "text": "Culture desk",
+              "url": "",
+              "bold": false,
+              "italic": false
+            }
+          ]
+        },
+        {
+          "type": "bulleted_list_item",
+          "runs": [
+            {
+              "text": "Who gets to be weird?",
+              "url": "",
+              "bold": true,
+              "italic": false
+            },
+            {
+              "text": " Dazed’s “weird girl winter” dispatch catches a live tension: social media has made oddness aspirational and monetizable, but the aesthetic version of “weird” can erase the people who were actually punished for being different. The sharpest question is whether a trend can build a bigger tent without turning identity into another shopping category. ",
+              "url": "",
+              "bold": false,
+              "italic": false
+            }
+          ]
+        },
+        {
+          "type": "bulleted_list_item",
+          "runs": [
+            {
+              "text": "The holiday news beat, with a cat and Timothée.",
+              "url": "",
+              "bold": true,
+              "italic": false
+            },
+            {
+              "text": " ",
+              "url": "",
+              "bold": false,
+              "italic": false
+            },
+            {
+              "text": "✿ shit you should care about ✿",
+              "url": "",
+              "bold": false,
+              "italic": true
+            },
+            {
+              "text": " offers a compressed year-end mix: Timothée Chalamet using SNL to call for AI guardrails, Club Chalamet drama, Luigi Mangione’s sentence, and the Epstein files — plus the very relatable detail of returning home to clean a childhood-bedroom shower drain and serve a 21-year-old cat. ",
+              "url": "",
+              "bold": false,
+              "italic": false
+            }
+          ]
+        },
+        {
+          "type": "heading_2",
+          "runs": [
+            {
+              "text": "Food & places",
+              "url": "",
+              "bold": false,
+              "italic": false
+            }
+          ]
+        },
+        {
+          "type": "bulleted_list_item",
+          "runs": [
+            {
+              "text": "Tamales are a project, not a shortcut.",
+              "url": "",
+              "bold": true,
+              "italic": false
+            },
+            {
+              "text": " NYT Cooking’s Rick Martínez recipe is built around braised pork and red chile sauce, with an explicit recommendation to enlist extra hands for filling and folding. Also steal Melissa Clark’s tiny domestic trick: soften butter in its wrapper, fold the greasy paper over, and freeze it for pan-greasing later. ",
+              "url": "",
+              "bold": false,
+              "italic": false
+            }
+          ]
+        },
+        {
+          "type": "bulleted_list_item",
+          "runs": [
+            {
+              "text": "The supporting cast:",
+              "url": "",
+              "bold": true,
+              "italic": false
+            },
+            {
+              "text": " porchetta, red-wine short ribs, roasted squash panzanella, braised chicken with fennel, miso-and-apple-glazed ham, and vanilla meringues. The newsletter’s unofficial pairing is Barbara Pym with a plate of meringues and an over-steeped cup of tea. ",
+              "url": "",
+              "bold": false,
+              "italic": false
+            }
+          ]
+        },
+        {
+          "type": "heading_2",
+          "runs": [
+            {
+              "text": "One-liners",
+              "url": "",
+              "bold": false,
+              "italic": false
+            }
+          ]
+        },
+        {
+          "type": "bulleted_list_item",
+          "runs": [
+            {
+              "text": "“Search” may now mean asking a machine not to show you the sources.",
+              "url": "",
+              "bold": false,
+              "italic": false
+            }
+          ]
+        },
+        {
+          "type": "bulleted_list_item",
+          "runs": [
+            {
+              "text": "The new status symbol is having a mind that can stay with one hard thing for 30 minutes.",
+              "url": "",
+              "bold": false,
+              "italic": false
+            }
+          ]
+        },
+        {
+          "type": "bulleted_list_item",
+          "runs": [
+            {
+              "text": "Weirdness is an open invitation — until the algorithm starts selling tickets at the door.",
+              "url": "",
+              "bold": false,
+              "italic": false
+            }
+          ]
+        },
+        {
+          "type": "bulleted_list_item",
+          "runs": [
+            {
+              "text": "Average work is getting cheaper; taste is getting more expensive.",
+              "url": "",
+              "bold": false,
+              "italic": false
+            }
+          ]
+        },
+        {
+          "type": "bulleted_list_item",
+          "runs": [
+            {
+              "text": "Save the butter wrappers. Future-you has a cake pan to grease.",
+              "url": "",
+              "bold": false,
+              "italic": false
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "runs": [
+            {
+              "text": "Filed from the Sunday inbox, with holiday lights blinking somewhere off-screen.",
+              "url": "",
+              "bold": false,
+              "italic": true
+            }
+          ]
+        }
+      ],
+      "publishedAt": "2026-12-20T22:13:00Z",
+      "links": []
     }
   ]
 }
