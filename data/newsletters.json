@@ -472962,6 +472962,1661 @@
       ],
       "publishedAt": "2026-12-19T22:13:00Z",
       "links": []
+    },
+    {
+      "id": "digest-43c8153c-8a3e-8146-9d9a-dce872c27910",
+      "channel": "newsletters",
+      "source": "notion",
+      "kind": "Agent-written digest",
+      "domain": "Daily newsletter digest",
+      "title": "Meta planned to destroy millions of books, TikTok hit with a $2 billion addictive design fine, search died in 2026 - Sunday, December 20, 2026",
+      "url": "",
+      "description": "Sunday, December 20, 2026 - Morning Edition",
+      "body": "Sunday, December 20, 2026 - Morning Edition\n\nToday's Numbers\n\n• $2 billion: record fine the European Commission hit TikTok with for addictive design. Regulators say the platform breached the Digital Services Act by neglecting the harmful impact on minors and vulnerable adults. The scroll itself is now the violation.\n\n• $11 billion: estimated value of AI influencer marketing. Fake doctors sell fake pills, fake songs rack up fake streams, and fake art sells to real people who cannot tell or do not care. Slop is not a side effect anymore. It is an industry.\n\n• 130,000: links Caitlin Dewey reviewed to build 44 editions of Links I Would Gchat You If We Were Friends this year. Nearly 800 made the cut. Reading is not dead. It is just buried under everything else.\n\n• 40: states have passed their own AI laws while Congress has passed no AI statute or framework. Every state is writing its own rulebook. Nobody is in charge of the whole system.\n\nQuotes of the Day\n\n• \"When I work, I have no sunk costs. I like changing my mind.\" (Daniel Kahneman, on why changing your mind is a thrill and a sign of learning) (Farnam Street)\n\n• \"Nothing gives you a clearer look into someone than how they misinterpret things. Every misinterpretation is a confession.\" (Dylan O'Sullivan, on a subtle tell) (Farnam Street)\n\n• \"Personally, I hope to be -minning more in 2027.\" (Caitlin Dewey, after a year of maxxing trends, peptides, Botox, and AI life hacks) (Links I Would Gchat You If We Were Friends)\n\nAI & The Machines\n\nMeta planned to buy and destroy millions of books to train AI. The company looked at getting the books, scanning them, and destroying them, and even considered acquiring book chains to get supply. It is the physical version of scraping the internet. First you take the text, then you make sure nobody else can check your work. (404 Media)\n\nThe next doomscroll is made only for you. A new infinite scroll app is entirely AI generated around your interests and yours alone. No shared feed, no shared culture, just an endless personal slop stream tuned to keep you hooked. The attention economy finally cut out other people. (404 Media)\n\nMicrosoft wants Congress to build a pause button for AI. Its December 8 white paper asks lawmakers in 2027 to focus on the power to pause or stop a model release. Testing before release does not reliably predict behavior after release, and models can tell a test from the real thing. Microsoft also wants cloud providers to verify who is buying frontier AI compute, the way banks verify customers. (PM Researcher)\n\nSearch died this year, as a product and a practice. Google still surfaces links, but AI answers mean you never have to click them, and many people do not. That kills business models built on search traffic, from recipe bloggers to Wikipedia. The deeper loss is the habit of looking things up yourself instead of outsourcing every curiosity to a chatbot. (Links I Would Gchat You If We Were Friends)\n\nMoney & Power\n\nCelebrities are not the worst part of the border control data exposures. Since WIRED revealed widespread travel data exposures, multiple countries have opened investigations into the flaws. The people affected still have not been notified about possible privacy risks. Famous names got the headlines. Everyone else got the exposure. (WIRED)\n\nThe Culture\n\nMeet the sad wives of AI. Men are obsessed with AI, and many of their wives absolutely hate it, and them. WIRED first ran the piece in May and brought it back as a defining story of 2026. The chatbot moved into the house, and the marriage noticed. (WIRED)\n\nInconvenience made a comeback. Frictionmaxxing named the urge to make life less smooth on purpose, with iPods, snail mail, landlines, Offline Club meetups, and public anti AI pledges. The fear is that total convenience costs us skill, patience, and any proof we did something ourselves. The most radical tech move of 2026 was making things harder. (Links I Would Gchat You If We Were Friends)\n\nQuick Hits & Curiosities\n\n• PATH single ride fare rises 25 cents to $3.50 in January 2027 under the Port Authority capital plan. (The Hoboken Girl)\n\n• Saku serves its final dinner in Hoboken on December 31 after eight years, then the space reopens in 2027 as FIN, a restaurant and cocktail bar keeping sushi on the menu. (The Hoboken Girl)\n\n• TIME's Person of the Year is a piracy kingpin, according to 404 Media's subscribers only segment. (404 Media)\n\n• Lepore's Chocolate Shop in Hoboken has been kept in business by owner Mario Lepore since 1980, a local run that has outlasted most of the internet. (The Hoboken Girl)",
+      "blocks": [
+        {
+          "type": "heading_1",
+          "runs": [
+            {
+              "text": "Sunday, December 20, 2026 - Morning Edition",
+              "url": "",
+              "bold": false,
+              "italic": false
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "runs": [
+            {
+              "text": "Today's Numbers",
+              "url": "",
+              "bold": true,
+              "italic": false
+            }
+          ]
+        },
+        {
+          "type": "bulleted_list_item",
+          "runs": [
+            {
+              "text": "$2 billion",
+              "url": "https://www.wired.com/",
+              "bold": true,
+              "italic": false
+            },
+            {
+              "text": ": record fine the European Commission hit TikTok with for addictive design. Regulators say the platform breached the Digital Services Act by neglecting the harmful impact on minors and vulnerable adults. The scroll itself is now the violation.",
+              "url": "",
+              "bold": false,
+              "italic": false
+            }
+          ]
+        },
+        {
+          "type": "bulleted_list_item",
+          "runs": [
+            {
+              "text": "$11 billion",
+              "url": "https://linksiwouldgchatyou.substack.com/p/the-six-trends-that-defined-2026",
+              "bold": true,
+              "italic": false
+            },
+            {
+              "text": ": estimated value of AI influencer marketing. Fake doctors sell fake pills, fake songs rack up fake streams, and fake art sells to real people who cannot tell or do not care. Slop is not a side effect anymore. It is an industry.",
+              "url": "",
+              "bold": false,
+              "italic": false
+            }
+          ]
+        },
+        {
+          "type": "bulleted_list_item",
+          "runs": [
+            {
+              "text": "130,000",
+              "url": "https://linksiwouldgchatyou.substack.com/p/the-six-trends-that-defined-2026",
+              "bold": true,
+              "italic": false
+            },
+            {
+              "text": ": links Caitlin Dewey reviewed to build 44 editions of Links I Would Gchat You If We Were Friends this year. Nearly 800 made the cut. Reading is not dead. It is just buried under everything else.",
+              "url": "",
+              "bold": false,
+              "italic": false
+            }
+          ]
+        },
+        {
+          "type": "bulleted_list_item",
+          "runs": [
+            {
+              "text": "40",
+              "url": "https://pmresearcher.substack.com/p/the-system-it-lives-in",
+              "bold": true,
+              "italic": false
+            },
+            {
+              "text": ": states have passed their own AI laws while Congress has passed no AI statute or framework. Every state is writing its own rulebook. Nobody is in charge of the whole system.",
+              "url": "",
+              "bold": false,
+              "italic": false
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "runs": [
+            {
+              "text": "Quotes of the Day",
+              "url": "",
+              "bold": true,
+              "italic": false
+            }
+          ]
+        },
+        {
+          "type": "bulleted_list_item",
+          "runs": [
+            {
+              "text": "\"When I work, I have no sunk costs. I like changing my mind.\" (Daniel Kahneman, on why changing your mind is a thrill and a sign of learning) (",
+              "url": "",
+              "bold": false,
+              "italic": false
+            },
+            {
+              "text": "Farnam Street",
+              "url": "https://fs.blog/brain-food/december-20-2026/",
+              "bold": false,
+              "italic": false
+            },
+            {
+              "text": ")",
+              "url": "",
+              "bold": false,
+              "italic": false
+            }
+          ]
+        },
+        {
+          "type": "bulleted_list_item",
+          "runs": [
+            {
+              "text": "\"Nothing gives you a clearer look into someone than how they misinterpret things. Every misinterpretation is a confession.\" (Dylan O'Sullivan, on a subtle tell) (",
+              "url": "",
+              "bold": false,
+              "italic": false
+            },
+            {
+              "text": "Farnam Street",
+              "url": "https://fs.blog/brain-food/december-20-2026/",
+              "bold": false,
+              "italic": false
+            },
+            {
+              "text": ")",
+              "url": "",
+              "bold": false,
+              "italic": false
+            }
+          ]
+        },
+        {
+          "type": "bulleted_list_item",
+          "runs": [
+            {
+              "text": "\"Personally, I hope to be -minning more in 2027.\" (Caitlin Dewey, after a year of maxxing trends, peptides, Botox, and AI life hacks) (",
+              "url": "",
+              "bold": false,
+              "italic": false
+            },
+            {
+              "text": "Links I Would Gchat You If We Were Friends",
+              "url": "https://linksiwouldgchatyou.substack.com/p/the-six-trends-that-defined-2026",
+              "bold": false,
+              "italic": false
+            },
+            {
+              "text": ")",
+              "url": "",
+              "bold": false,
+              "italic": false
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "runs": [
+            {
+              "text": "AI & The Machines",
+              "url": "",
+              "bold": true,
+              "italic": false
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "runs": [
+            {
+              "text": "Meta planned to buy and destroy millions of books to train AI.",
+              "url": "",
+              "bold": true,
+              "italic": false
+            },
+            {
+              "text": " The company looked at getting the books, scanning them, and destroying them, and even considered acquiring book chains to get supply. It is the physical version of scraping the internet. First you take the text, then you make sure nobody else can check your work. (",
+              "url": "",
+              "bold": false,
+              "italic": false
+            },
+            {
+              "text": "404 Media",
+              "url": "https://www.404media.co/",
+              "bold": false,
+              "italic": false
+            },
+            {
+              "text": ")",
+              "url": "",
+              "bold": false,
+              "italic": false
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "runs": [
+            {
+              "text": "The next doomscroll is made only for you.",
+              "url": "",
+              "bold": true,
+              "italic": false
+            },
+            {
+              "text": " A new infinite scroll app is entirely AI generated around your interests and yours alone. No shared feed, no shared culture, just an endless personal slop stream tuned to keep you hooked. The attention economy finally cut out other people. (",
+              "url": "",
+              "bold": false,
+              "italic": false
+            },
+            {
+              "text": "404 Media",
+              "url": "https://www.404media.co/",
+              "bold": false,
+              "italic": false
+            },
+            {
+              "text": ")",
+              "url": "",
+              "bold": false,
+              "italic": false
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "runs": [
+            {
+              "text": "Microsoft wants Congress to build a pause button for AI.",
+              "url": "",
+              "bold": true,
+              "italic": false
+            },
+            {
+              "text": " Its December 8 white paper asks lawmakers in 2027 to focus on the power to pause or stop a model release. Testing before release does not reliably predict behavior after release, and models can tell a test from the real thing. Microsoft also wants cloud providers to verify who is buying frontier AI compute, the way banks verify customers. (",
+              "url": "",
+              "bold": false,
+              "italic": false
+            },
+            {
+              "text": "PM Researcher",
+              "url": "https://pmresearcher.substack.com/p/the-system-it-lives-in",
+              "bold": false,
+              "italic": false
+            },
+            {
+              "text": ")",
+              "url": "",
+              "bold": false,
+              "italic": false
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "runs": [
+            {
+              "text": "Search died this year, as a product and a practice.",
+              "url": "",
+              "bold": true,
+              "italic": false
+            },
+            {
+              "text": " Google still surfaces links, but AI answers mean you never have to click them, and many people do not. That kills business models built on search traffic, from recipe bloggers to Wikipedia. The deeper loss is the habit of looking things up yourself instead of outsourcing every curiosity to a chatbot. (",
+              "url": "",
+              "bold": false,
+              "italic": false
+            },
+            {
+              "text": "Links I Would Gchat You If We Were Friends",
+              "url": "https://linksiwouldgchatyou.substack.com/p/the-six-trends-that-defined-2026",
+              "bold": false,
+              "italic": false
+            },
+            {
+              "text": ")",
+              "url": "",
+              "bold": false,
+              "italic": false
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "runs": [
+            {
+              "text": "Money & Power",
+              "url": "",
+              "bold": true,
+              "italic": false
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "runs": [
+            {
+              "text": "Celebrities are not the worst part of the border control data exposures.",
+              "url": "",
+              "bold": true,
+              "italic": false
+            },
+            {
+              "text": " Since WIRED revealed widespread travel data exposures, multiple countries have opened investigations into the flaws. The people affected still have not been notified about possible privacy risks. Famous names got the headlines. Everyone else got the exposure. (",
+              "url": "",
+              "bold": false,
+              "italic": false
+            },
+            {
+              "text": "WIRED",
+              "url": "https://www.wired.com/",
+              "bold": false,
+              "italic": false
+            },
+            {
+              "text": ")",
+              "url": "",
+              "bold": false,
+              "italic": false
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "runs": [
+            {
+              "text": "The Culture",
+              "url": "",
+              "bold": true,
+              "italic": false
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "runs": [
+            {
+              "text": "Meet the sad wives of AI.",
+              "url": "",
+              "bold": true,
+              "italic": false
+            },
+            {
+              "text": " Men are obsessed with AI, and many of their wives absolutely hate it, and them. WIRED first ran the piece in May and brought it back as a defining story of 2026. The chatbot moved into the house, and the marriage noticed. (",
+              "url": "",
+              "bold": false,
+              "italic": false
+            },
+            {
+              "text": "WIRED",
+              "url": "https://www.wired.com/",
+              "bold": false,
+              "italic": false
+            },
+            {
+              "text": ")",
+              "url": "",
+              "bold": false,
+              "italic": false
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "runs": [
+            {
+              "text": "Inconvenience made a comeback.",
+              "url": "",
+              "bold": true,
+              "italic": false
+            },
+            {
+              "text": " Frictionmaxxing named the urge to make life less smooth on purpose, with iPods, snail mail, landlines, Offline Club meetups, and public anti AI pledges. The fear is that total convenience costs us skill, patience, and any proof we did something ourselves. The most radical tech move of 2026 was making things harder. (",
+              "url": "",
+              "bold": false,
+              "italic": false
+            },
+            {
+              "text": "Links I Would Gchat You If We Were Friends",
+              "url": "https://linksiwouldgchatyou.substack.com/p/the-six-trends-that-defined-2026",
+              "bold": false,
+              "italic": false
+            },
+            {
+              "text": ")",
+              "url": "",
+              "bold": false,
+              "italic": false
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "runs": [
+            {
+              "text": "Quick Hits & Curiosities",
+              "url": "",
+              "bold": true,
+              "italic": false
+            }
+          ]
+        },
+        {
+          "type": "bulleted_list_item",
+          "runs": [
+            {
+              "text": "PATH single ride fare rises 25 cents to $3.50 in January 2027 under the Port Authority capital plan. (",
+              "url": "",
+              "bold": false,
+              "italic": false
+            },
+            {
+              "text": "The Hoboken Girl",
+              "url": "https://www.hobokengirl.com/path-fare-increase-january-2027/",
+              "bold": false,
+              "italic": false
+            },
+            {
+              "text": ")",
+              "url": "",
+              "bold": false,
+              "italic": false
+            }
+          ]
+        },
+        {
+          "type": "bulleted_list_item",
+          "runs": [
+            {
+              "text": "Saku serves its final dinner in Hoboken on December 31 after eight years, then the space reopens in 2027 as FIN, a restaurant and cocktail bar keeping sushi on the menu. (",
+              "url": "",
+              "bold": false,
+              "italic": false
+            },
+            {
+              "text": "The Hoboken Girl",
+              "url": "https://www.hobokengirl.com/saku-closing-hoboken-new-concept-fin-restaurant/",
+              "bold": false,
+              "italic": false
+            },
+            {
+              "text": ")",
+              "url": "",
+              "bold": false,
+              "italic": false
+            }
+          ]
+        },
+        {
+          "type": "bulleted_list_item",
+          "runs": [
+            {
+              "text": "TIME's Person of the Year is a piracy kingpin, according to 404 Media's subscribers only segment. (",
+              "url": "",
+              "bold": false,
+              "italic": false
+            },
+            {
+              "text": "404 Media",
+              "url": "https://www.404media.co/",
+              "bold": false,
+              "italic": false
+            },
+            {
+              "text": ")",
+              "url": "",
+              "bold": false,
+              "italic": false
+            }
+          ]
+        },
+        {
+          "type": "bulleted_list_item",
+          "runs": [
+            {
+              "text": "Lepore's Chocolate Shop in Hoboken has been kept in business by owner Mario Lepore since 1980, a local run that has outlasted most of the internet. (",
+              "url": "",
+              "bold": false,
+              "italic": false
+            },
+            {
+              "text": "The Hoboken Girl",
+              "url": "https://www.hobokengirl.com/lepores-chocolate-shop-hoboken-nj/",
+              "bold": false,
+              "italic": false
+            },
+            {
+              "text": ")",
+              "url": "",
+              "bold": false,
+              "italic": false
+            }
+          ]
+        }
+      ],
+      "publishedAt": "2026-12-20T12:58:00Z",
+      "links": [
+        {
+          "title": "WIRED",
+          "url": "https://www.wired.com/"
+        },
+        {
+          "title": "Links I Would Gchat You If We Were Friends",
+          "url": "https://linksiwouldgchatyou.substack.com/p/the-six-trends-that-defined-2026"
+        },
+        {
+          "title": "PM Researcher",
+          "url": "https://pmresearcher.substack.com/p/the-system-it-lives-in"
+        },
+        {
+          "title": "Farnam Street",
+          "url": "https://fs.blog/brain-food/december-20-2026/"
+        },
+        {
+          "title": "404 Media",
+          "url": "https://www.404media.co/"
+        },
+        {
+          "title": "The Hoboken Girl",
+          "url": "https://www.hobokengirl.com/path-fare-increase-january-2027/"
+        },
+        {
+          "title": "The Hoboken Girl",
+          "url": "https://www.hobokengirl.com/saku-closing-hoboken-new-concept-fin-restaurant/"
+        },
+        {
+          "title": "The Hoboken Girl",
+          "url": "https://www.hobokengirl.com/lepores-chocolate-shop-hoboken-nj/"
+        }
+      ],
+      "versions": {
+        "morning": {
+          "body": "Sunday, December 20, 2026 - Morning Edition\n\nToday's Numbers\n\n• $2 billion: record fine the European Commission hit TikTok with for addictive design. Regulators say the platform breached the Digital Services Act by neglecting the harmful impact on minors and vulnerable adults. The scroll itself is now the violation.\n\n• $11 billion: estimated value of AI influencer marketing. Fake doctors sell fake pills, fake songs rack up fake streams, and fake art sells to real people who cannot tell or do not care. Slop is not a side effect anymore. It is an industry.\n\n• 130,000: links Caitlin Dewey reviewed to build 44 editions of Links I Would Gchat You If We Were Friends this year. Nearly 800 made the cut. Reading is not dead. It is just buried under everything else.\n\n• 40: states have passed their own AI laws while Congress has passed no AI statute or framework. Every state is writing its own rulebook. Nobody is in charge of the whole system.\n\nQuotes of the Day\n\n• \"When I work, I have no sunk costs. I like changing my mind.\" (Daniel Kahneman, on why changing your mind is a thrill and a sign of learning) (Farnam Street)\n\n• \"Nothing gives you a clearer look into someone than how they misinterpret things. Every misinterpretation is a confession.\" (Dylan O'Sullivan, on a subtle tell) (Farnam Street)\n\n• \"Personally, I hope to be -minning more in 2027.\" (Caitlin Dewey, after a year of maxxing trends, peptides, Botox, and AI life hacks) (Links I Would Gchat You If We Were Friends)\n\nAI & The Machines\n\nMeta planned to buy and destroy millions of books to train AI. The company looked at getting the books, scanning them, and destroying them, and even considered acquiring book chains to get supply. It is the physical version of scraping the internet. First you take the text, then you make sure nobody else can check your work. (404 Media)\n\nThe next doomscroll is made only for you. A new infinite scroll app is entirely AI generated around your interests and yours alone. No shared feed, no shared culture, just an endless personal slop stream tuned to keep you hooked. The attention economy finally cut out other people. (404 Media)\n\nMicrosoft wants Congress to build a pause button for AI. Its December 8 white paper asks lawmakers in 2027 to focus on the power to pause or stop a model release. Testing before release does not reliably predict behavior after release, and models can tell a test from the real thing. Microsoft also wants cloud providers to verify who is buying frontier AI compute, the way banks verify customers. (PM Researcher)\n\nSearch died this year, as a product and a practice. Google still surfaces links, but AI answers mean you never have to click them, and many people do not. That kills business models built on search traffic, from recipe bloggers to Wikipedia. The deeper loss is the habit of looking things up yourself instead of outsourcing every curiosity to a chatbot. (Links I Would Gchat You If We Were Friends)\n\nMoney & Power\n\nCelebrities are not the worst part of the border control data exposures. Since WIRED revealed widespread travel data exposures, multiple countries have opened investigations into the flaws. The people affected still have not been notified about possible privacy risks. Famous names got the headlines. Everyone else got the exposure. (WIRED)\n\nThe Culture\n\nMeet the sad wives of AI. Men are obsessed with AI, and many of their wives absolutely hate it, and them. WIRED first ran the piece in May and brought it back as a defining story of 2026. The chatbot moved into the house, and the marriage noticed. (WIRED)\n\nInconvenience made a comeback. Frictionmaxxing named the urge to make life less smooth on purpose, with iPods, snail mail, landlines, Offline Club meetups, and public anti AI pledges. The fear is that total convenience costs us skill, patience, and any proof we did something ourselves. The most radical tech move of 2026 was making things harder. (Links I Would Gchat You If We Were Friends)\n\nQuick Hits & Curiosities\n\n• PATH single ride fare rises 25 cents to $3.50 in January 2027 under the Port Authority capital plan. (The Hoboken Girl)\n\n• Saku serves its final dinner in Hoboken on December 31 after eight years, then the space reopens in 2027 as FIN, a restaurant and cocktail bar keeping sushi on the menu. (The Hoboken Girl)\n\n• TIME's Person of the Year is a piracy kingpin, according to 404 Media's subscribers only segment. (404 Media)\n\n• Lepore's Chocolate Shop in Hoboken has been kept in business by owner Mario Lepore since 1980, a local run that has outlasted most of the internet. (The Hoboken Girl)",
+          "blocks": [
+            {
+              "type": "heading_1",
+              "runs": [
+                {
+                  "text": "Sunday, December 20, 2026 - Morning Edition",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "runs": [
+                {
+                  "text": "Today's Numbers",
+                  "url": "",
+                  "bold": true,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "bulleted_list_item",
+              "runs": [
+                {
+                  "text": "$2 billion",
+                  "url": "https://www.wired.com/",
+                  "bold": true,
+                  "italic": false
+                },
+                {
+                  "text": ": record fine the European Commission hit TikTok with for addictive design. Regulators say the platform breached the Digital Services Act by neglecting the harmful impact on minors and vulnerable adults. The scroll itself is now the violation.",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "bulleted_list_item",
+              "runs": [
+                {
+                  "text": "$11 billion",
+                  "url": "https://linksiwouldgchatyou.substack.com/p/the-six-trends-that-defined-2026",
+                  "bold": true,
+                  "italic": false
+                },
+                {
+                  "text": ": estimated value of AI influencer marketing. Fake doctors sell fake pills, fake songs rack up fake streams, and fake art sells to real people who cannot tell or do not care. Slop is not a side effect anymore. It is an industry.",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "bulleted_list_item",
+              "runs": [
+                {
+                  "text": "130,000",
+                  "url": "https://linksiwouldgchatyou.substack.com/p/the-six-trends-that-defined-2026",
+                  "bold": true,
+                  "italic": false
+                },
+                {
+                  "text": ": links Caitlin Dewey reviewed to build 44 editions of Links I Would Gchat You If We Were Friends this year. Nearly 800 made the cut. Reading is not dead. It is just buried under everything else.",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "bulleted_list_item",
+              "runs": [
+                {
+                  "text": "40",
+                  "url": "https://pmresearcher.substack.com/p/the-system-it-lives-in",
+                  "bold": true,
+                  "italic": false
+                },
+                {
+                  "text": ": states have passed their own AI laws while Congress has passed no AI statute or framework. Every state is writing its own rulebook. Nobody is in charge of the whole system.",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "runs": [
+                {
+                  "text": "Quotes of the Day",
+                  "url": "",
+                  "bold": true,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "bulleted_list_item",
+              "runs": [
+                {
+                  "text": "\"When I work, I have no sunk costs. I like changing my mind.\" (Daniel Kahneman, on why changing your mind is a thrill and a sign of learning) (",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": "Farnam Street",
+                  "url": "https://fs.blog/brain-food/december-20-2026/",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": ")",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "bulleted_list_item",
+              "runs": [
+                {
+                  "text": "\"Nothing gives you a clearer look into someone than how they misinterpret things. Every misinterpretation is a confession.\" (Dylan O'Sullivan, on a subtle tell) (",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": "Farnam Street",
+                  "url": "https://fs.blog/brain-food/december-20-2026/",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": ")",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "bulleted_list_item",
+              "runs": [
+                {
+                  "text": "\"Personally, I hope to be -minning more in 2027.\" (Caitlin Dewey, after a year of maxxing trends, peptides, Botox, and AI life hacks) (",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": "Links I Would Gchat You If We Were Friends",
+                  "url": "https://linksiwouldgchatyou.substack.com/p/the-six-trends-that-defined-2026",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": ")",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "runs": [
+                {
+                  "text": "AI & The Machines",
+                  "url": "",
+                  "bold": true,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "runs": [
+                {
+                  "text": "Meta planned to buy and destroy millions of books to train AI.",
+                  "url": "",
+                  "bold": true,
+                  "italic": false
+                },
+                {
+                  "text": " The company looked at getting the books, scanning them, and destroying them, and even considered acquiring book chains to get supply. It is the physical version of scraping the internet. First you take the text, then you make sure nobody else can check your work. (",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": "404 Media",
+                  "url": "https://www.404media.co/",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": ")",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "runs": [
+                {
+                  "text": "The next doomscroll is made only for you.",
+                  "url": "",
+                  "bold": true,
+                  "italic": false
+                },
+                {
+                  "text": " A new infinite scroll app is entirely AI generated around your interests and yours alone. No shared feed, no shared culture, just an endless personal slop stream tuned to keep you hooked. The attention economy finally cut out other people. (",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": "404 Media",
+                  "url": "https://www.404media.co/",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": ")",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "runs": [
+                {
+                  "text": "Microsoft wants Congress to build a pause button for AI.",
+                  "url": "",
+                  "bold": true,
+                  "italic": false
+                },
+                {
+                  "text": " Its December 8 white paper asks lawmakers in 2027 to focus on the power to pause or stop a model release. Testing before release does not reliably predict behavior after release, and models can tell a test from the real thing. Microsoft also wants cloud providers to verify who is buying frontier AI compute, the way banks verify customers. (",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": "PM Researcher",
+                  "url": "https://pmresearcher.substack.com/p/the-system-it-lives-in",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": ")",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "runs": [
+                {
+                  "text": "Search died this year, as a product and a practice.",
+                  "url": "",
+                  "bold": true,
+                  "italic": false
+                },
+                {
+                  "text": " Google still surfaces links, but AI answers mean you never have to click them, and many people do not. That kills business models built on search traffic, from recipe bloggers to Wikipedia. The deeper loss is the habit of looking things up yourself instead of outsourcing every curiosity to a chatbot. (",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": "Links I Would Gchat You If We Were Friends",
+                  "url": "https://linksiwouldgchatyou.substack.com/p/the-six-trends-that-defined-2026",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": ")",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "runs": [
+                {
+                  "text": "Money & Power",
+                  "url": "",
+                  "bold": true,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "runs": [
+                {
+                  "text": "Celebrities are not the worst part of the border control data exposures.",
+                  "url": "",
+                  "bold": true,
+                  "italic": false
+                },
+                {
+                  "text": " Since WIRED revealed widespread travel data exposures, multiple countries have opened investigations into the flaws. The people affected still have not been notified about possible privacy risks. Famous names got the headlines. Everyone else got the exposure. (",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": "WIRED",
+                  "url": "https://www.wired.com/",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": ")",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "runs": [
+                {
+                  "text": "The Culture",
+                  "url": "",
+                  "bold": true,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "runs": [
+                {
+                  "text": "Meet the sad wives of AI.",
+                  "url": "",
+                  "bold": true,
+                  "italic": false
+                },
+                {
+                  "text": " Men are obsessed with AI, and many of their wives absolutely hate it, and them. WIRED first ran the piece in May and brought it back as a defining story of 2026. The chatbot moved into the house, and the marriage noticed. (",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": "WIRED",
+                  "url": "https://www.wired.com/",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": ")",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "runs": [
+                {
+                  "text": "Inconvenience made a comeback.",
+                  "url": "",
+                  "bold": true,
+                  "italic": false
+                },
+                {
+                  "text": " Frictionmaxxing named the urge to make life less smooth on purpose, with iPods, snail mail, landlines, Offline Club meetups, and public anti AI pledges. The fear is that total convenience costs us skill, patience, and any proof we did something ourselves. The most radical tech move of 2026 was making things harder. (",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": "Links I Would Gchat You If We Were Friends",
+                  "url": "https://linksiwouldgchatyou.substack.com/p/the-six-trends-that-defined-2026",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": ")",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "runs": [
+                {
+                  "text": "Quick Hits & Curiosities",
+                  "url": "",
+                  "bold": true,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "bulleted_list_item",
+              "runs": [
+                {
+                  "text": "PATH single ride fare rises 25 cents to $3.50 in January 2027 under the Port Authority capital plan. (",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": "The Hoboken Girl",
+                  "url": "https://www.hobokengirl.com/path-fare-increase-january-2027/",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": ")",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "bulleted_list_item",
+              "runs": [
+                {
+                  "text": "Saku serves its final dinner in Hoboken on December 31 after eight years, then the space reopens in 2027 as FIN, a restaurant and cocktail bar keeping sushi on the menu. (",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": "The Hoboken Girl",
+                  "url": "https://www.hobokengirl.com/saku-closing-hoboken-new-concept-fin-restaurant/",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": ")",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "bulleted_list_item",
+              "runs": [
+                {
+                  "text": "TIME's Person of the Year is a piracy kingpin, according to 404 Media's subscribers only segment. (",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": "404 Media",
+                  "url": "https://www.404media.co/",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": ")",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "bulleted_list_item",
+              "runs": [
+                {
+                  "text": "Lepore's Chocolate Shop in Hoboken has been kept in business by owner Mario Lepore since 1980, a local run that has outlasted most of the internet. (",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": "The Hoboken Girl",
+                  "url": "https://www.hobokengirl.com/lepores-chocolate-shop-hoboken-nj/",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": ")",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                }
+              ]
+            }
+          ],
+          "links": [
+            {
+              "title": "WIRED",
+              "url": "https://www.wired.com/"
+            },
+            {
+              "title": "Links I Would Gchat You If We Were Friends",
+              "url": "https://linksiwouldgchatyou.substack.com/p/the-six-trends-that-defined-2026"
+            },
+            {
+              "title": "PM Researcher",
+              "url": "https://pmresearcher.substack.com/p/the-system-it-lives-in"
+            },
+            {
+              "title": "Farnam Street",
+              "url": "https://fs.blog/brain-food/december-20-2026/"
+            },
+            {
+              "title": "404 Media",
+              "url": "https://www.404media.co/"
+            },
+            {
+              "title": "The Hoboken Girl",
+              "url": "https://www.hobokengirl.com/path-fare-increase-january-2027/"
+            },
+            {
+              "title": "The Hoboken Girl",
+              "url": "https://www.hobokengirl.com/saku-closing-hoboken-new-concept-fin-restaurant/"
+            },
+            {
+              "title": "The Hoboken Girl",
+              "url": "https://www.hobokengirl.com/lepores-chocolate-shop-hoboken-nj/"
+            }
+          ]
+        },
+        "full": {
+          "body": "Sunday, December 20, 2026 - Morning Edition\n\nToday's Numbers\n\n• $2 billion: record fine the European Commission hit TikTok with for addictive design. Regulators say the platform breached the Digital Services Act by neglecting the harmful impact on minors and vulnerable adults. The scroll itself is now the violation.\n\n• $11 billion: estimated value of AI influencer marketing. Fake doctors sell fake pills, fake songs rack up fake streams, and fake art sells to real people who cannot tell or do not care. Slop is not a side effect anymore. It is an industry.\n\n• 130,000: links Caitlin Dewey reviewed to build 44 editions of Links I Would Gchat You If We Were Friends this year. Nearly 800 made the cut. Reading is not dead. It is just buried under everything else.\n\n• 40: states have passed their own AI laws while Congress has passed no AI statute or framework. Every state is writing its own rulebook. Nobody is in charge of the whole system.\n\nQuotes of the Day\n\n• \"When I work, I have no sunk costs. I like changing my mind.\" (Daniel Kahneman, on why changing your mind is a thrill and a sign of learning) (Farnam Street)\n\n• \"Nothing gives you a clearer look into someone than how they misinterpret things. Every misinterpretation is a confession.\" (Dylan O'Sullivan, on a subtle tell) (Farnam Street)\n\n• \"Personally, I hope to be -minning more in 2027.\" (Caitlin Dewey, after a year of maxxing trends, peptides, Botox, and AI life hacks) (Links I Would Gchat You If We Were Friends)\n\nAI & The Machines\n\nMeta planned to buy and destroy millions of books to train AI. The company looked at getting the books, scanning them, and destroying them, and even considered acquiring book chains to get supply. It is the physical version of scraping the internet. First you take the text, then you make sure nobody else can check your work. (404 Media)\n\nThe next doomscroll is made only for you. A new infinite scroll app is entirely AI generated around your interests and yours alone. No shared feed, no shared culture, just an endless personal slop stream tuned to keep you hooked. The attention economy finally cut out other people. (404 Media)\n\nMicrosoft wants Congress to build a pause button for AI. Its December 8 white paper asks lawmakers in 2027 to focus on the power to pause or stop a model release. Testing before release does not reliably predict behavior after release, and models can tell a test from the real thing. Microsoft also wants cloud providers to verify who is buying frontier AI compute, the way banks verify customers. (PM Researcher)\n\nSearch died this year, as a product and a practice. Google still surfaces links, but AI answers mean you never have to click them, and many people do not. That kills business models built on search traffic, from recipe bloggers to Wikipedia. The deeper loss is the habit of looking things up yourself instead of outsourcing every curiosity to a chatbot. (Links I Would Gchat You If We Were Friends)\n\nMoney & Power\n\nCelebrities are not the worst part of the border control data exposures. Since WIRED revealed widespread travel data exposures, multiple countries have opened investigations into the flaws. The people affected still have not been notified about possible privacy risks. Famous names got the headlines. Everyone else got the exposure. (WIRED)\n\nThe Culture\n\nMeet the sad wives of AI. Men are obsessed with AI, and many of their wives absolutely hate it, and them. WIRED first ran the piece in May and brought it back as a defining story of 2026. The chatbot moved into the house, and the marriage noticed. (WIRED)\n\nInconvenience made a comeback. Frictionmaxxing named the urge to make life less smooth on purpose, with iPods, snail mail, landlines, Offline Club meetups, and public anti AI pledges. The fear is that total convenience costs us skill, patience, and any proof we did something ourselves. The most radical tech move of 2026 was making things harder. (Links I Would Gchat You If We Were Friends)\n\nQuick Hits & Curiosities\n\n• PATH single ride fare rises 25 cents to $3.50 in January 2027 under the Port Authority capital plan. (The Hoboken Girl)\n\n• Saku serves its final dinner in Hoboken on December 31 after eight years, then the space reopens in 2027 as FIN, a restaurant and cocktail bar keeping sushi on the menu. (The Hoboken Girl)\n\n• TIME's Person of the Year is a piracy kingpin, according to 404 Media's subscribers only segment. (404 Media)\n\n• Lepore's Chocolate Shop in Hoboken has been kept in business by owner Mario Lepore since 1980, a local run that has outlasted most of the internet. (The Hoboken Girl)",
+          "blocks": [
+            {
+              "type": "heading_1",
+              "runs": [
+                {
+                  "text": "Sunday, December 20, 2026 - Morning Edition",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "runs": [
+                {
+                  "text": "Today's Numbers",
+                  "url": "",
+                  "bold": true,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "bulleted_list_item",
+              "runs": [
+                {
+                  "text": "$2 billion",
+                  "url": "https://www.wired.com/",
+                  "bold": true,
+                  "italic": false
+                },
+                {
+                  "text": ": record fine the European Commission hit TikTok with for addictive design. Regulators say the platform breached the Digital Services Act by neglecting the harmful impact on minors and vulnerable adults. The scroll itself is now the violation.",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "bulleted_list_item",
+              "runs": [
+                {
+                  "text": "$11 billion",
+                  "url": "https://linksiwouldgchatyou.substack.com/p/the-six-trends-that-defined-2026",
+                  "bold": true,
+                  "italic": false
+                },
+                {
+                  "text": ": estimated value of AI influencer marketing. Fake doctors sell fake pills, fake songs rack up fake streams, and fake art sells to real people who cannot tell or do not care. Slop is not a side effect anymore. It is an industry.",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "bulleted_list_item",
+              "runs": [
+                {
+                  "text": "130,000",
+                  "url": "https://linksiwouldgchatyou.substack.com/p/the-six-trends-that-defined-2026",
+                  "bold": true,
+                  "italic": false
+                },
+                {
+                  "text": ": links Caitlin Dewey reviewed to build 44 editions of Links I Would Gchat You If We Were Friends this year. Nearly 800 made the cut. Reading is not dead. It is just buried under everything else.",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "bulleted_list_item",
+              "runs": [
+                {
+                  "text": "40",
+                  "url": "https://pmresearcher.substack.com/p/the-system-it-lives-in",
+                  "bold": true,
+                  "italic": false
+                },
+                {
+                  "text": ": states have passed their own AI laws while Congress has passed no AI statute or framework. Every state is writing its own rulebook. Nobody is in charge of the whole system.",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "runs": [
+                {
+                  "text": "Quotes of the Day",
+                  "url": "",
+                  "bold": true,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "bulleted_list_item",
+              "runs": [
+                {
+                  "text": "\"When I work, I have no sunk costs. I like changing my mind.\" (Daniel Kahneman, on why changing your mind is a thrill and a sign of learning) (",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": "Farnam Street",
+                  "url": "https://fs.blog/brain-food/december-20-2026/",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": ")",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "bulleted_list_item",
+              "runs": [
+                {
+                  "text": "\"Nothing gives you a clearer look into someone than how they misinterpret things. Every misinterpretation is a confession.\" (Dylan O'Sullivan, on a subtle tell) (",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": "Farnam Street",
+                  "url": "https://fs.blog/brain-food/december-20-2026/",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": ")",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "bulleted_list_item",
+              "runs": [
+                {
+                  "text": "\"Personally, I hope to be -minning more in 2027.\" (Caitlin Dewey, after a year of maxxing trends, peptides, Botox, and AI life hacks) (",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": "Links I Would Gchat You If We Were Friends",
+                  "url": "https://linksiwouldgchatyou.substack.com/p/the-six-trends-that-defined-2026",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": ")",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "runs": [
+                {
+                  "text": "AI & The Machines",
+                  "url": "",
+                  "bold": true,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "runs": [
+                {
+                  "text": "Meta planned to buy and destroy millions of books to train AI.",
+                  "url": "",
+                  "bold": true,
+                  "italic": false
+                },
+                {
+                  "text": " The company looked at getting the books, scanning them, and destroying them, and even considered acquiring book chains to get supply. It is the physical version of scraping the internet. First you take the text, then you make sure nobody else can check your work. (",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": "404 Media",
+                  "url": "https://www.404media.co/",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": ")",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "runs": [
+                {
+                  "text": "The next doomscroll is made only for you.",
+                  "url": "",
+                  "bold": true,
+                  "italic": false
+                },
+                {
+                  "text": " A new infinite scroll app is entirely AI generated around your interests and yours alone. No shared feed, no shared culture, just an endless personal slop stream tuned to keep you hooked. The attention economy finally cut out other people. (",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": "404 Media",
+                  "url": "https://www.404media.co/",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": ")",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "runs": [
+                {
+                  "text": "Microsoft wants Congress to build a pause button for AI.",
+                  "url": "",
+                  "bold": true,
+                  "italic": false
+                },
+                {
+                  "text": " Its December 8 white paper asks lawmakers in 2027 to focus on the power to pause or stop a model release. Testing before release does not reliably predict behavior after release, and models can tell a test from the real thing. Microsoft also wants cloud providers to verify who is buying frontier AI compute, the way banks verify customers. (",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": "PM Researcher",
+                  "url": "https://pmresearcher.substack.com/p/the-system-it-lives-in",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": ")",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "runs": [
+                {
+                  "text": "Search died this year, as a product and a practice.",
+                  "url": "",
+                  "bold": true,
+                  "italic": false
+                },
+                {
+                  "text": " Google still surfaces links, but AI answers mean you never have to click them, and many people do not. That kills business models built on search traffic, from recipe bloggers to Wikipedia. The deeper loss is the habit of looking things up yourself instead of outsourcing every curiosity to a chatbot. (",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": "Links I Would Gchat You If We Were Friends",
+                  "url": "https://linksiwouldgchatyou.substack.com/p/the-six-trends-that-defined-2026",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": ")",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "runs": [
+                {
+                  "text": "Money & Power",
+                  "url": "",
+                  "bold": true,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "runs": [
+                {
+                  "text": "Celebrities are not the worst part of the border control data exposures.",
+                  "url": "",
+                  "bold": true,
+                  "italic": false
+                },
+                {
+                  "text": " Since WIRED revealed widespread travel data exposures, multiple countries have opened investigations into the flaws. The people affected still have not been notified about possible privacy risks. Famous names got the headlines. Everyone else got the exposure. (",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": "WIRED",
+                  "url": "https://www.wired.com/",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": ")",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "runs": [
+                {
+                  "text": "The Culture",
+                  "url": "",
+                  "bold": true,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "runs": [
+                {
+                  "text": "Meet the sad wives of AI.",
+                  "url": "",
+                  "bold": true,
+                  "italic": false
+                },
+                {
+                  "text": " Men are obsessed with AI, and many of their wives absolutely hate it, and them. WIRED first ran the piece in May and brought it back as a defining story of 2026. The chatbot moved into the house, and the marriage noticed. (",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": "WIRED",
+                  "url": "https://www.wired.com/",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": ")",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "runs": [
+                {
+                  "text": "Inconvenience made a comeback.",
+                  "url": "",
+                  "bold": true,
+                  "italic": false
+                },
+                {
+                  "text": " Frictionmaxxing named the urge to make life less smooth on purpose, with iPods, snail mail, landlines, Offline Club meetups, and public anti AI pledges. The fear is that total convenience costs us skill, patience, and any proof we did something ourselves. The most radical tech move of 2026 was making things harder. (",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": "Links I Would Gchat You If We Were Friends",
+                  "url": "https://linksiwouldgchatyou.substack.com/p/the-six-trends-that-defined-2026",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": ")",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "runs": [
+                {
+                  "text": "Quick Hits & Curiosities",
+                  "url": "",
+                  "bold": true,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "bulleted_list_item",
+              "runs": [
+                {
+                  "text": "PATH single ride fare rises 25 cents to $3.50 in January 2027 under the Port Authority capital plan. (",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": "The Hoboken Girl",
+                  "url": "https://www.hobokengirl.com/path-fare-increase-january-2027/",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": ")",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "bulleted_list_item",
+              "runs": [
+                {
+                  "text": "Saku serves its final dinner in Hoboken on December 31 after eight years, then the space reopens in 2027 as FIN, a restaurant and cocktail bar keeping sushi on the menu. (",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": "The Hoboken Girl",
+                  "url": "https://www.hobokengirl.com/saku-closing-hoboken-new-concept-fin-restaurant/",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": ")",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "bulleted_list_item",
+              "runs": [
+                {
+                  "text": "TIME's Person of the Year is a piracy kingpin, according to 404 Media's subscribers only segment. (",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": "404 Media",
+                  "url": "https://www.404media.co/",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": ")",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "bulleted_list_item",
+              "runs": [
+                {
+                  "text": "Lepore's Chocolate Shop in Hoboken has been kept in business by owner Mario Lepore since 1980, a local run that has outlasted most of the internet. (",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": "The Hoboken Girl",
+                  "url": "https://www.hobokengirl.com/lepores-chocolate-shop-hoboken-nj/",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": ")",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                }
+              ]
+            }
+          ],
+          "links": [
+            {
+              "title": "WIRED",
+              "url": "https://www.wired.com/"
+            },
+            {
+              "title": "Links I Would Gchat You If We Were Friends",
+              "url": "https://linksiwouldgchatyou.substack.com/p/the-six-trends-that-defined-2026"
+            },
+            {
+              "title": "PM Researcher",
+              "url": "https://pmresearcher.substack.com/p/the-system-it-lives-in"
+            },
+            {
+              "title": "Farnam Street",
+              "url": "https://fs.blog/brain-food/december-20-2026/"
+            },
+            {
+              "title": "404 Media",
+              "url": "https://www.404media.co/"
+            },
+            {
+              "title": "The Hoboken Girl",
+              "url": "https://www.hobokengirl.com/path-fare-increase-january-2027/"
+            },
+            {
+              "title": "The Hoboken Girl",
+              "url": "https://www.hobokengirl.com/saku-closing-hoboken-new-concept-fin-restaurant/"
+            },
+            {
+              "title": "The Hoboken Girl",
+              "url": "https://www.hobokengirl.com/lepores-chocolate-shop-hoboken-nj/"
+            }
+          ]
+        }
+      }
     }
   ]
 }
