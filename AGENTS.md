@@ -61,6 +61,12 @@ Read this file before changing the site. These are Tyler's standing project pref
 - Failed or incomplete source syncs preserve the last good snapshot; one failed source must not erase or block successful independent sources. See `FEED-SETUP.md` for source-specific rules.
 - Visitors' saved username channels are private and live after verified email-code authentication and backend ownership checks. Public comments remain disabled until their separate database and policy checks pass. Do not present a browser-only draft as a sent recommendation.
 
+## Analytics
+
+- `analytics.js` is the only Google Analytics tag. It runs on the live domain only and reports each window, channel, and email edition as its own page view.
+- Never report anything from a visitor's private saved channel, and keep query parameters other than campaign tags out of page addresses.
+- Keep the `analytics.js` script tag in `work/index.html` when regenerating that page.
+
 ## Notion project dates
 
 - For `#what-i've-built`, use the My Domains database's explicit `date ` property. Match its name case-insensitively after trimming whitespace; the current property has a trailing space.
