@@ -65,6 +65,7 @@ Read this file before changing the site. These are Tyler's standing project pref
 
 - `analytics.js` is the only Google Analytics tag. It runs on the live domain only and reports each window, channel, and email edition as its own page view.
 - Never report anything from a visitor's private saved channel, and keep query parameters other than campaign tags out of page addresses.
+- Visitors in Europe are asked before anything from Google loads. Keep Allow and No thanks equally prominent, and keep a Cookie settings control so they can change the choice.
 - Keep the `analytics.js` script tag in `work/index.html` when regenerating that page.
 
 ## Notion project dates

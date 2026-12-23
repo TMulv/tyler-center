@@ -1,6 +1,6 @@
 const {test} = require('node:test');
 const assert = require('node:assert/strict');
-const {shouldTrack, campaign, currentView} = require('../analytics.js');
+const {shouldTrack, needsConsent, campaign, currentView} = require('../analytics.js');
 
 const windowEl=({hidden=false,classes=[],zIndex='',edition}={})=>({
   hidden, style:{zIndex}, classList:{contains:name=>classes.includes(name)},
@@ -14,6 +14,10 @@ test('only the live site with a real ID is tracked, never the embedded preview',
   assert.equal(shouldTrack('','tyler.center',false),false);
   assert.equal(shouldTrack('G-ABC123','localhost',false),false);
   assert.equal(shouldTrack('G-ABC123','tyler.center',true),false);
+});
+test('European and unknown time zones are asked before tracking',()=>{
+  for(const zone of ['Europe/Paris','Europe/London','Atlantic/Canary','Indian/Reunion','UTC',undefined])assert.equal(needsConsent(zone),true,String(zone));
+  for(const zone of ['America/New_York','Asia/Tokyo','Australia/Sydney'])assert.equal(needsConsent(zone),false,zone);
 });
 test('campaign tags are kept and other parameters dropped',()=>{
   assert.equal(campaign('?utm_source=resume&email=a%40b.com&utm_medium=pdf'),'?utm_source=resume&utm_medium=pdf');

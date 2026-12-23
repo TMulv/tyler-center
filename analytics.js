@@ -35,8 +35,19 @@
     return channelTitle?page(`/view/${slug(channelTitle)}`,`#${channelTitle}`):null;
   }
 
-  function start(win,doc) {
-    if(!shouldTrack(MEASUREMENT_ID,win.location.hostname,win.self!==win.top))return;
+  // Visitors in Europe are asked first. The time zone is the only hint a static site has, so
+  // unknown or anonymized zones are asked too.
+  const OUTSIDE_EUROPE_PREFIX=['Atlantic/Azores','Atlantic/Canary','Atlantic/Madeira','Atlantic/Faroe','Atlantic/Reykjavik',
+    'Asia/Nicosia','Asia/Famagusta','Africa/Ceuta','Arctic/Longyearbyen','Indian/Reunion','Indian/Mayotte',
+    'America/Guadeloupe','America/Martinique','America/Cayenne','America/Marigot'];
+  function needsConsent(timeZone) {
+    return !timeZone || /^(Europe\/|Etc\/|UTC$|GMT$)/.test(timeZone) || OUTSIDE_EUROPE_PREFIX.includes(timeZone);
+  }
+
+  // Loads Google's tag and reports views. Returns a switch for visitors who change their mind.
+  function track(win,doc) {
+    let allowed=true;
+    const disable=hidden=>{win[`ga-disable-${MEASUREMENT_ID}`]=!allowed || hidden;};
     win.dataLayer=win.dataLayer || [];
     const gtag=function(){win.dataLayer.push(arguments);};
     const query=campaign(win.location.search);
@@ -52,7 +63,10 @@
     doc.head.appendChild(script);
 
     // Ordinary pages such as /work/ are a single page view.
-    if(!onDesktop){gtag('event','page_view');return;}
+    if(!onDesktop) {
+      gtag('event','page_view');
+      return next=>{allowed=next;disable(false);};
+    }
 
     let lastPath='', timer;
     const read=()=>{
@@ -61,11 +75,11 @@
     };
     const update=()=>{
       // Switch off immediately, before a click on a saved link can be measured.
-      win[`ga-disable-${MEASUREMENT_ID}`]=!!read()?.private;
+      disable(!!read()?.private);
       clearTimeout(timer);
       timer=setTimeout(()=>{
         const view=read();
-        if(!view || view.private || view.path===lastPath)return;
+        if(!allowed || !view || view.private || view.path===lastPath)return;
         const values={page_location:SITE+view.path+query,page_title:view.title};
         if(lastPath)values.page_referrer=SITE+lastPath;
         lastPath=view.path;
@@ -79,8 +93,87 @@
     watch('#emailWindow',{attributes:true,attributeFilter:['class','style','hidden'],childList:true,subtree:true});
     watch('#headerTitle',{childList:true});
     update();
+    return next=>{allowed=next;if(!next)lastPath='';update();};
   }
 
-  const api={shouldTrack,campaign,currentView};
+  const CHOICE='tylers-shelf-analytics-consent';
+  const STYLE=`
+    .cookie-note{position:fixed;right:16px;bottom:16px;z-index:9999;box-sizing:border-box;width:320px;max-width:calc(100vw - 20px);padding:14px 16px;background:#f2eedc;color:#233e4e;border:1px solid #233e4e;box-shadow:5px 5px 0 #102e3e66;font:14px/1.45 Georgia,serif}
+    .cookie-note strong{display:block;margin-bottom:4px;font:16px 'Special Elite','Courier New',monospace}
+    .cookie-note p{margin:0 0 12px}
+    .cookie-note a{color:inherit}
+    .cookie-note div{display:flex;gap:10px}
+    .cookie-note button{flex:1;min-height:44px;border:1px solid #233e4e;border-radius:0;background:#faf7ec;color:#233e4e;font:14px 'Special Elite','Courier New',monospace;cursor:pointer}
+    .cookie-note button:hover{background:#233e4e;color:#f2eedc}
+    .wallpaper-credit.cookie-settings{left:auto;right:20px}
+    .cookie-settings-page{position:fixed;left:12px;bottom:12px;z-index:9998;padding:8px 10px;background:#172f40;color:#f2eedc;border:0;font:11px sans-serif;cursor:pointer}
+    @media(max-width:760px){.cookie-note{left:10px;right:10px;bottom:calc(54px + env(safe-area-inset-bottom));width:auto}}
+    @media print{.cookie-note,.cookie-settings-page{display:none}}`;
+
+  function clearCookies(doc) {
+    doc.cookie.split(';').map(part=>part.split('=')[0].trim()).filter(name=>name.startsWith('_ga')).forEach(name=>{
+      for(const domain of ['','; domain=.tyler.center'])doc.cookie=`${name}=; Max-Age=0; path=/${domain}`;
+    });
+  }
+
+  // Nothing from Google loads until a yes. The choice can be changed from Cookie settings.
+  function askFirst(win,doc) {
+    let setAllowed, note;
+    const saved=()=>{try{return win.localStorage.getItem(CHOICE);}catch{return null;}};
+    const apply=choice=>{
+      if(choice==='granted') {
+        if(setAllowed)setAllowed(true);else setAllowed=track(win,doc);
+      } else if(setAllowed) {setAllowed(false);clearCookies(doc);}
+    };
+    const element=(tag,className,text)=>{
+      const node=doc.createElement(tag);
+      if(className)node.className=className;
+      if(text)node.textContent=text;
+      return node;
+    };
+    const ask=()=>{
+      if(note)return;
+      note=element('section','cookie-note');
+      note.setAttribute('aria-label','Cookie choice');
+      const text=element('p','','I use Google Analytics to count visits and see what gets read. It only runs if you say yes. ');
+      const link=element('a','','How Google uses data');
+      link.href='https://policies.google.com/technologies/partner-sites';link.target='_blank';link.rel='noopener';
+      text.append(link);
+      const buttons=element('div');
+      for(const [choice,label] of [['granted','Allow'],['denied','No thanks']]) {
+        const button=element('button','',label);button.type='button';button.dataset.consent=choice;
+        button.addEventListener('click',()=>{
+          try{win.localStorage.setItem(CHOICE,choice);}catch{ /* Asked again next visit. */ }
+          note.remove();note=null;apply(choice);
+        });
+        buttons.append(button);
+      }
+      note.append(element('strong','','Cookies?'),text,buttons);
+      doc.body.append(note);
+    };
+
+    doc.head.append(element('style','',STYLE));
+    // A way back to the choice: on the wallpaper, in the mobile menu, and on ordinary pages.
+    const settings=(parent,className,label)=>{
+      if(!parent)return;
+      const button=element('button',className,label);button.type='button';
+      button.addEventListener('click',ask);
+      parent.append(button);
+    };
+    if(doc.querySelector('#appWindow')) {
+      settings(doc.body,'wallpaper-credit cookie-settings','Cookie settings');
+      settings(doc.querySelector('.mobile-actions'),'','◍ \u00a0 Cookie settings');
+    } else settings(doc.body,'cookie-settings-page','Cookie settings');
+
+    if(saved())apply(saved());else ask();
+  }
+
+  function start(win,doc) {
+    if(!shouldTrack(MEASUREMENT_ID,win.location.hostname,win.self!==win.top))return;
+    if(needsConsent(win.Intl.DateTimeFormat().resolvedOptions().timeZone))askFirst(win,doc);
+    else track(win,doc);
+  }
+
+  const api={shouldTrack,needsConsent,campaign,currentView};
   if(typeof module!=='undefined' && module.exports)module.exports=api;else start(root,root.document);
 })(globalThis);
