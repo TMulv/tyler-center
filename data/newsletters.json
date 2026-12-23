@@ -483544,6 +483544,410 @@
       ],
       "publishedAt": "2026-12-21T22:04:00Z",
       "links": []
+    },
+    {
+      "id": "digest-4428153c-8a3e-832f-9a0b-014171362fe9",
+      "channel": "newsletters",
+      "source": "notion",
+      "kind": "Agent-written digest",
+      "domain": "Daily newsletter digest",
+      "title": "The AI Sleepwalk, the Nightcap Renaissance, and the First Chapter of Life",
+      "url": "",
+      "description": "The day’s newsletters came bearing three gifts: machines that can work while you sleep, a reminder that stale air may be making you stupid, and the humbling news that science still cannot explain how the first living thing got here.",
+      "body": "The day’s newsletters came bearing three gifts: machines that can work while you sleep, a reminder that stale air may be making you stupid, and the humbling news that science still cannot explain how the first living thing got here.\n\nBest links\n\n• Castmaster, and the return of the sticky media game. Feed Me reports that New York Magazine’s Vulture is building a small game empire: Castmaster, Cinematrix, and a Movies Fantasy League. The clever bit is not just “games drive traffic”—they become brands, sponsorship vehicles, and recurring habits of their own.\n\n• The life story with its opening pages torn out. In Derek Thompson’s newsletter, Carl Zimmer walks through the origin-of-life argument: warm little ponds versus deep-sea vents, the possibility that Earth’s ingredients arrived from space, and the “RNA world” idea. The best provocation: scientists have hundreds of definitions of life, but no agreed theory of living matter.\n\n• A playlist for the year’s ghosts. The New York Times’ Amplifier closes 2026 with 18 songs by artists who died this year, moving from Rob Base and Sonny Rollins to Cybotron, Frankie Valli, and Dolly Parton. It is less an obituary list than an argument for listening as a form of remembrance.\n\nIdeas to steal\n\n• Give the machine a real brief—and something worth judging. Ethan Mollick’s One Useful Thing describes an AI making a brass-and-pulley language model, a 49-minute Call of Cthulhu film from 87,000 lines of code, a playable game, and a research paper while he slept. His practical conclusion is better than the spectacle: pick a challenge you know well enough to evaluate, let the model make ambitious choices, then spend your time correcting its taste and judgment.\n\n• Make the room part of the meeting. Why is this interesting? revisits a classroom where CO₂ crossed 1,000 ppm just as students began fading. The useful intervention is gloriously low-tech: open two doors or a window. A room at 1,200 ppm can reportedly fall to roughly 600–700 ppm in minutes with cross-ventilation.\n\n• Keep the human channel human. 404 Media’s “Stop Talking to Me With AI” is a small but sharp cultural complaint: even private Signal messages are filling with AI-written pitches. The same issue points outward to alleged notification-based access by an AI agent, infostealers, and the coming push toward post-quantum encryption. The internet’s next luxury may be knowing a person is actually speaking.\n\nFood & places\n\n• Mushrooms doing beef stroganoff’s job. NYT Cooking’s Dinner Tonight has a 25-minute vegetarian stroganoff built around mushroom umami. The smart move is optional but excellent: soak dried porcini, then use the mushrooms and their soaking liquid in place of some or all of the stock.\n\n• The nightcap becomes a destination. InsideHook’s IRL finds bars and hotels turning the last drink into a composed final act: a $35 cocktail-and-snack experience in Seattle, a hidden 23-seat Chicago bar, and a Portland happy hour with $10 cocktails and $7 desserts. The governing principle: “A great nightcap doesn’t require pageantry.”\n\nThe money paragraph\n\nKelsey Piper’s Argument essay makes a blunt case for naming relative abundance accurately. Her answer is a long-running Giving What We Can pledge—10% of income, chosen because money that barely registers for a comfortable American can be life-changing elsewhere. The useful shift is not guilt; it is treating resources as leverage.\n\nOne-liners\n\n• “The Atlantic is everywhere.” — the late-December media mood, collected by Feed Me.\n\n• “A great nightcap doesn’t require pageantry.” — InsideHook’s best sentence about ending the evening.\n\n• Life may be “mostly microbes,” and the universe may still be waiting for its second Hamlet. — Carl Zimmer, via Derek Thompson.\n\nFiled from today’s Newsletters label; promotions omitted unless they smuggled in a good idea.",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "runs": [
+            {
+              "text": "The day’s newsletters came bearing three gifts: machines that can work while you sleep, a reminder that stale air may be making you stupid, and the humbling news that science still cannot explain how the first living thing got here.",
+              "url": "",
+              "bold": false,
+              "italic": false
+            }
+          ]
+        },
+        {
+          "type": "heading_2",
+          "runs": [
+            {
+              "text": "Best links",
+              "url": "",
+              "bold": false,
+              "italic": false
+            }
+          ]
+        },
+        {
+          "type": "bulleted_list_item",
+          "runs": [
+            {
+              "text": "Castmaster, and the return of the sticky media game.",
+              "url": "",
+              "bold": true,
+              "italic": false
+            },
+            {
+              "text": " ",
+              "url": "",
+              "bold": false,
+              "italic": false
+            },
+            {
+              "text": "Feed Me",
+              "url": "",
+              "bold": false,
+              "italic": false
+            },
+            {
+              "text": " reports that New York Magazine’s Vulture is building a small game empire: Castmaster, Cinematrix, and a Movies Fantasy League. The clever bit is not just “games drive traffic”—they become brands, sponsorship vehicles, and recurring habits of their own. ",
+              "url": "",
+              "bold": false,
+              "italic": false
+            }
+          ]
+        },
+        {
+          "type": "bulleted_list_item",
+          "runs": [
+            {
+              "text": "The life story with its opening pages torn out.",
+              "url": "",
+              "bold": true,
+              "italic": false
+            },
+            {
+              "text": " In ",
+              "url": "",
+              "bold": false,
+              "italic": false
+            },
+            {
+              "text": "Derek Thompson’s newsletter",
+              "url": "",
+              "bold": false,
+              "italic": false
+            },
+            {
+              "text": ", Carl Zimmer walks through the origin-of-life argument: warm little ponds versus deep-sea vents, the possibility that Earth’s ingredients arrived from space, and the “RNA world” idea. The best provocation: scientists have hundreds of definitions of life, but no agreed theory of living matter. ",
+              "url": "",
+              "bold": false,
+              "italic": false
+            }
+          ]
+        },
+        {
+          "type": "bulleted_list_item",
+          "runs": [
+            {
+              "text": "A playlist for the year’s ghosts.",
+              "url": "",
+              "bold": true,
+              "italic": false
+            },
+            {
+              "text": " The New York Times’ ",
+              "url": "",
+              "bold": false,
+              "italic": false
+            },
+            {
+              "text": "Amplifier",
+              "url": "",
+              "bold": false,
+              "italic": false
+            },
+            {
+              "text": " closes 2026 with 18 songs by artists who died this year, moving from Rob Base and Sonny Rollins to Cybotron, Frankie Valli, and Dolly Parton. It is less an obituary list than an argument for listening as a form of remembrance. ",
+              "url": "",
+              "bold": false,
+              "italic": false
+            }
+          ]
+        },
+        {
+          "type": "heading_2",
+          "runs": [
+            {
+              "text": "Ideas to steal",
+              "url": "",
+              "bold": false,
+              "italic": false
+            }
+          ]
+        },
+        {
+          "type": "bulleted_list_item",
+          "runs": [
+            {
+              "text": "Give the machine a real brief—and something worth judging.",
+              "url": "",
+              "bold": true,
+              "italic": false
+            },
+            {
+              "text": " Ethan Mollick’s ",
+              "url": "",
+              "bold": false,
+              "italic": false
+            },
+            {
+              "text": "One Useful Thing",
+              "url": "",
+              "bold": false,
+              "italic": false
+            },
+            {
+              "text": " describes an AI making a brass-and-pulley language model, a 49-minute ",
+              "url": "",
+              "bold": false,
+              "italic": false
+            },
+            {
+              "text": "Call of Cthulhu",
+              "url": "",
+              "bold": false,
+              "italic": true
+            },
+            {
+              "text": " film from 87,000 lines of code, a playable game, and a research paper while he slept. His practical conclusion is better than the spectacle: pick a challenge you know well enough to evaluate, let the model make ambitious choices, then spend your time correcting its taste and judgment. ",
+              "url": "",
+              "bold": false,
+              "italic": false
+            }
+          ]
+        },
+        {
+          "type": "bulleted_list_item",
+          "runs": [
+            {
+              "text": "Make the room part of the meeting.",
+              "url": "",
+              "bold": true,
+              "italic": false
+            },
+            {
+              "text": " ",
+              "url": "",
+              "bold": false,
+              "italic": false
+            },
+            {
+              "text": "Why is this interesting?",
+              "url": "",
+              "bold": false,
+              "italic": false
+            },
+            {
+              "text": " revisits a classroom where CO₂ crossed 1,000 ppm just as students began fading. The useful intervention is gloriously low-tech: open two doors or a window. A room at 1,200 ppm can reportedly fall to roughly 600–700 ppm in minutes with cross-ventilation. ",
+              "url": "",
+              "bold": false,
+              "italic": false
+            }
+          ]
+        },
+        {
+          "type": "bulleted_list_item",
+          "runs": [
+            {
+              "text": "Keep the human channel human.",
+              "url": "",
+              "bold": true,
+              "italic": false
+            },
+            {
+              "text": " 404 Media’s ",
+              "url": "",
+              "bold": false,
+              "italic": false
+            },
+            {
+              "text": "“Stop Talking to Me With AI”",
+              "url": "",
+              "bold": false,
+              "italic": false
+            },
+            {
+              "text": " is a small but sharp cultural complaint: even private Signal messages are filling with AI-written pitches. The same issue points outward to alleged notification-based access by an AI agent, infostealers, and the coming push toward post-quantum encryption. The internet’s next luxury may be knowing a person is actually speaking. ",
+              "url": "",
+              "bold": false,
+              "italic": false
+            }
+          ]
+        },
+        {
+          "type": "heading_2",
+          "runs": [
+            {
+              "text": "Food & places",
+              "url": "",
+              "bold": false,
+              "italic": false
+            }
+          ]
+        },
+        {
+          "type": "bulleted_list_item",
+          "runs": [
+            {
+              "text": "Mushrooms doing beef stroganoff’s job.",
+              "url": "",
+              "bold": true,
+              "italic": false
+            },
+            {
+              "text": " NYT Cooking’s ",
+              "url": "",
+              "bold": false,
+              "italic": false
+            },
+            {
+              "text": "Dinner Tonight",
+              "url": "",
+              "bold": false,
+              "italic": false
+            },
+            {
+              "text": " has a 25-minute vegetarian stroganoff built around mushroom umami. The smart move is optional but excellent: soak dried porcini, then use the mushrooms and their soaking liquid in place of some or all of the stock. ",
+              "url": "",
+              "bold": false,
+              "italic": false
+            }
+          ]
+        },
+        {
+          "type": "bulleted_list_item",
+          "runs": [
+            {
+              "text": "The nightcap becomes a destination.",
+              "url": "",
+              "bold": true,
+              "italic": false
+            },
+            {
+              "text": " InsideHook’s ",
+              "url": "",
+              "bold": false,
+              "italic": false
+            },
+            {
+              "text": "IRL",
+              "url": "",
+              "bold": false,
+              "italic": false
+            },
+            {
+              "text": " finds bars and hotels turning the last drink into a composed final act: a $35 cocktail-and-snack experience in Seattle, a hidden 23-seat Chicago bar, and a Portland happy hour with $10 cocktails and $7 desserts. The governing principle: “A great nightcap doesn’t require pageantry.” ",
+              "url": "",
+              "bold": false,
+              "italic": false
+            }
+          ]
+        },
+        {
+          "type": "heading_2",
+          "runs": [
+            {
+              "text": "The money paragraph",
+              "url": "",
+              "bold": false,
+              "italic": false
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "runs": [
+            {
+              "text": "Kelsey Piper’s ",
+              "url": "",
+              "bold": false,
+              "italic": false
+            },
+            {
+              "text": "Argument essay",
+              "url": "",
+              "bold": false,
+              "italic": false
+            },
+            {
+              "text": " makes a blunt case for naming relative abundance accurately. Her answer is a long-running Giving What We Can pledge—10% of income, chosen because money that barely registers for a comfortable American can be life-changing elsewhere. The useful shift is not guilt; it is treating resources as leverage. ",
+              "url": "",
+              "bold": false,
+              "italic": false
+            }
+          ]
+        },
+        {
+          "type": "heading_2",
+          "runs": [
+            {
+              "text": "One-liners",
+              "url": "",
+              "bold": false,
+              "italic": false
+            }
+          ]
+        },
+        {
+          "type": "bulleted_list_item",
+          "runs": [
+            {
+              "text": "“The Atlantic is everywhere.” — the late-December media mood, collected by ",
+              "url": "",
+              "bold": false,
+              "italic": false
+            },
+            {
+              "text": "Feed Me",
+              "url": "",
+              "bold": false,
+              "italic": false
+            },
+            {
+              "text": ". ",
+              "url": "",
+              "bold": false,
+              "italic": false
+            }
+          ]
+        },
+        {
+          "type": "bulleted_list_item",
+          "runs": [
+            {
+              "text": "“A great nightcap doesn’t require pageantry.” — InsideHook’s best sentence about ending the evening. ",
+              "url": "",
+              "bold": false,
+              "italic": false
+            }
+          ]
+        },
+        {
+          "type": "bulleted_list_item",
+          "runs": [
+            {
+              "text": "Life may be “mostly microbes,” and the universe may still be waiting for its second Hamlet. — Carl Zimmer, via Derek Thompson. ",
+              "url": "",
+              "bold": false,
+              "italic": false
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "runs": [
+            {
+              "text": "Filed from today’s Newsletters label; promotions omitted unless they smuggled in a good idea.",
+              "url": "",
+              "bold": false,
+              "italic": true
+            }
+          ]
+        }
+      ],
+      "publishedAt": "2026-12-22T22:14:00Z",
+      "links": []
     }
   ]
 }
