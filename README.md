@@ -45,7 +45,7 @@ Built projects come from the public Notion snapshot plus the standalone TomoTomo
 - `app.js`: content and interactions
 - `unread.js`: per-channel read markers
 - `feeds.js` and `data/`: validated shared channel snapshots
-- `analytics.js`: Google Analytics. Inactive until a GA4 Measurement ID is pasted at the top of the file
+- `analytics.js`: Google Analytics (GA4) and the European cookie banner
 - `scripts/sync_feeds.py`: RSS and Notion readers
 - `.github/workflows/sync-feeds.yml`: scheduled publishing
 - `assets/`: local illustrations

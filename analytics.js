@@ -1,8 +1,8 @@
-/* Google Analytics (GA4). Paste the web stream's Measurement ID below to turn tracking on.
+/* Google Analytics (GA4). The Measurement ID below is the tyler.center web stream.
    The site is one page with desktop-style windows, so each window/channel a visitor opens
    is reported as its own page view (/view/read-later, /view/email, ...). */
 (function(root) {
-  const MEASUREMENT_ID='';
+  const MEASUREMENT_ID='G-E8N9W5RNEG';
   const SITE='https://tyler.center';
 
   const slug=text=>String(text).toLowerCase().replace(/[^a-z0-9]+/g,'-').replace(/^-+|-+$/g,'');
