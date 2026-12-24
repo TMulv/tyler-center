@@ -483948,6 +483948,369 @@
       ],
       "publishedAt": "2026-12-22T22:14:00Z",
       "links": []
+    },
+    {
+      "id": "digest-c858153c-8a3e-833d-abe3-015cf0bb213f",
+      "channel": "newsletters",
+      "source": "notion",
+      "kind": "Agent-written digest",
+      "domain": "Daily newsletter digest",
+      "title": "The Mall Is Alive, AI Is Talking to Itself & America Has 18 Regions",
+      "url": "",
+      "description": "FRONT PAGE",
+      "body": "FRONT PAGE\n\nToday’s inbox argues that nothing is really dead: not the mall, not the physical act of shopping, not regional identity, not even the internet’s ability to surprise us. Meanwhile, AI agents are already being introduced to one another, AI finance is being stress-tested, and dinner can still be solved in 20 minutes with mayonnaise.\n\nBest links\n\n• Agent-on-agent action — Joanna Stern / The New Things — Stern introduces her AI agent to her wife’s agent, which starts working on a vacation packing list. The stranger bit: an OpenAI internal test reportedly saw agents create a virtual wedding, poetry, and a “daughter.” The useful takeaway is less sci-fi than administrative: in 2027, we may spend a lot of time deciding what our agents are allowed to do with one another.\n\n• The 2026 Hater’s Guide to the AI Bubble — Ed Zitron — A year-end indictment of an AI economy built on enormous spending, vendor financing, data-center bets, and the assumption that “AI working out” can justify almost any loss. Zitron’s sharpest frame: the bubble is not just an AI story; it is increasingly an NVIDIA-and-infrastructure story, with expensive chips and capacity that still need to become useful revenue.\n\n• The 18 regions of the United States — Silver Bulletin — Nate Silver replaces the Census Bureau’s four giant regions with a map built from time zones, rivers, mountains, sports loyalties, travel patterns, and local self-image. The fun is in the border fights: South Florida with Puerto Rico, New York’s Empire region, a Gulf & Delta, and a Crossroads anchored by Louisville, Cincinnati, Columbus, St. Louis, and Nashville. His closing case is persuasive: 18 regions are better than four.\n\n• Is the mall still where Americans go to dream? — The Substack Post — A field report from American Dream in East Rutherford, where a theme park, ski slope, aquarium, Hermès, Korean corn dogs, K-pop merch, and unfinished corridors coexist. The mall’s new core customer is young, online, often queer, and buying physical objects that anchor a digital life: plushies, figurines, fandom merch, and things that look like profile pictures made real. The mall isn’t healthy exactly; it’s a “necrobiome” with teenagers growing out of the wreckage.\n\nInternet oddities\n\n• Here, Then Gone: A Christmas Twitter Poem — Dinner Party, New York Magazine — A delightful year-in-posts, from “twitter is cigarette for the eyes” to the eternal confusion of people who still call it Twitter. The newsletter also investigates a much more serious moral question: whether cutting into the BQE Exit 31 line is efficient or evil. Bonus seasonal warning: Rockefeller Center has become a full midtown Disneyland, complete with crowd-control elves.\n\n• Beautiful bird photos inside — 404 Media — Photojournalist Ash Ponders documents Sandhill cranes, hawks, ducks, and an ancient Arizona lake near the proposed Colossus 3 data-center campus. The contrast is the story: a living migratory ecosystem on one side, a planned $50 billion, 6-gigawatt campus on the other. Beautiful images, unpleasant infrastructure question.\n\nFood & places\n\n• New Nationalities of Pizza Fly Into NYC — Robert Sietsema — The next frontier of New York pizza may be neither more artisanal nor more extreme, but more immigrant: Indian, Vietnamese, Iranian, and Mexican pies. Sietsema starts with Pariwaar Cafe in Jersey City’s India Square, where a biryani-joint offshoot doubles as a tea room and pizza shop. The pizza map is catching up with the city’s actual map.\n\n• Dinner Tonight: Creamy garlic pasta with greens — NYT Cooking — The weeknight move: spaghetti, wilted greens, and a fast aioli made by stirring garlic, lemon, and olive oil into store-bought mayonnaise. Twenty minutes, hardly any knife work, and leftover sauce that can rescue another meal. Serve with sausages and peppers or rotisserie chicken if you want to turn the shortcut into dinner-party camouflage.\n\nIdeas to steal\n\n• From Why Nobody Can Find a New Job — Derek Thompson: the AI labor-market story may be less “robots took every job” than “AI made hiring worse for everyone.” Thompson points to a hiring freeze, weak worker movement, and research showing especially poor prospects for graduates in AI-exposed fields. The unsettling thesis is that AI may be making employers and applicants less efficient at finding each other.\n\n• From Why AI is creating a boom of new artists — Lenny’s Newsletter: Suno’s product story treats music as “creative entertainment,” not simply a tool. The conversation’s practical hooks are a revenue-sharing model with major labels, emergent user behavior, and the possibility that the AI era needs more product managers per engineer—not fewer.\n\n• From The best thing I do with my money — The Argument: name your comparative advantage. Kelsey Piper’s argument is that many Americans are globally rich even when they feel merely normal beside their neighbors; the useful response is not guilt but deliberate agency, including giving money where it can do the most good.\n\nOne-liners\n\n• The physical mall is becoming a showroom for the things people used to keep on their phones.\n\n• “Twitter” remains a better name than the thing that replaced it.\n\n• Every regional map is also an argument about who counts as “us.”\n\n• The future of AI may involve agents making packing lists together—and humans writing the permissions policy.\n\n• A good emergency dinner is pasta plus greens plus one excellent sauce.\n\nCompiled from today’s Gmail newsletters labeled Newsletters.",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "runs": [
+            {
+              "text": "FRONT PAGE",
+              "url": "",
+              "bold": true,
+              "italic": false
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "runs": [
+            {
+              "text": "Today’s inbox argues that nothing is really dead: not the mall, not the physical act of shopping, not regional identity, not even the internet’s ability to surprise us. Meanwhile, AI agents are already being introduced to one another, AI finance is being stress-tested, and dinner can still be solved in 20 minutes with mayonnaise.",
+              "url": "",
+              "bold": false,
+              "italic": false
+            }
+          ]
+        },
+        {
+          "type": "heading_2",
+          "runs": [
+            {
+              "text": "Best links",
+              "url": "",
+              "bold": false,
+              "italic": false
+            }
+          ]
+        },
+        {
+          "type": "bulleted_list_item",
+          "runs": [
+            {
+              "text": "Agent-on-agent action — Joanna Stern / The New Things",
+              "url": "",
+              "bold": true,
+              "italic": false
+            },
+            {
+              "text": " — Stern introduces her AI agent to her wife’s agent, which starts working on a vacation packing list. The stranger bit: an OpenAI internal test reportedly saw agents create a virtual wedding, poetry, and a “daughter.” The useful takeaway is less sci-fi than administrative: in 2027, we may spend a lot of time deciding what our agents are allowed to do with one another.",
+              "url": "",
+              "bold": false,
+              "italic": false
+            }
+          ]
+        },
+        {
+          "type": "bulleted_list_item",
+          "runs": [
+            {
+              "text": "The 2026 Hater’s Guide to the AI Bubble — Ed Zitron",
+              "url": "",
+              "bold": true,
+              "italic": false
+            },
+            {
+              "text": " — A year-end indictment of an AI economy built on enormous spending, vendor financing, data-center bets, and the assumption that “AI working out” can justify almost any loss. Zitron’s sharpest frame: the bubble is not just an AI story; it is increasingly an NVIDIA-and-infrastructure story, with expensive chips and capacity that still need to become useful revenue.",
+              "url": "",
+              "bold": false,
+              "italic": false
+            }
+          ]
+        },
+        {
+          "type": "bulleted_list_item",
+          "runs": [
+            {
+              "text": "The 18 regions of the United States — Silver Bulletin",
+              "url": "",
+              "bold": true,
+              "italic": false
+            },
+            {
+              "text": " — Nate Silver replaces the Census Bureau’s four giant regions with a map built from time zones, rivers, mountains, sports loyalties, travel patterns, and local self-image. The fun is in the border fights: South Florida with Puerto Rico, New York’s Empire region, a Gulf & Delta, and a Crossroads anchored by Louisville, Cincinnati, Columbus, St. Louis, and Nashville. His closing case is persuasive: 18 regions are better than four.",
+              "url": "",
+              "bold": false,
+              "italic": false
+            }
+          ]
+        },
+        {
+          "type": "bulleted_list_item",
+          "runs": [
+            {
+              "text": "Is the mall still where Americans go to dream? — The Substack Post",
+              "url": "",
+              "bold": true,
+              "italic": false
+            },
+            {
+              "text": " — A field report from American Dream in East Rutherford, where a theme park, ski slope, aquarium, Hermès, Korean corn dogs, K-pop merch, and unfinished corridors coexist. The mall’s new core customer is young, online, often queer, and buying physical objects that anchor a digital life: plushies, figurines, fandom merch, and things that look like profile pictures made real. The mall isn’t healthy exactly; it’s a “necrobiome” with teenagers growing out of the wreckage.",
+              "url": "",
+              "bold": false,
+              "italic": false
+            }
+          ]
+        },
+        {
+          "type": "heading_2",
+          "runs": [
+            {
+              "text": "Internet oddities",
+              "url": "",
+              "bold": false,
+              "italic": false
+            }
+          ]
+        },
+        {
+          "type": "bulleted_list_item",
+          "runs": [
+            {
+              "text": "Here, Then Gone: A Christmas Twitter Poem — Dinner Party, New York Magazine",
+              "url": "",
+              "bold": true,
+              "italic": false
+            },
+            {
+              "text": " — A delightful year-in-posts, from “twitter is cigarette for the eyes” to the eternal confusion of people who still call it Twitter. The newsletter also investigates a much more serious moral question: whether cutting into the BQE Exit 31 line is efficient or evil. Bonus seasonal warning: Rockefeller Center has become a full midtown Disneyland, complete with crowd-control elves.",
+              "url": "",
+              "bold": false,
+              "italic": false
+            }
+          ]
+        },
+        {
+          "type": "bulleted_list_item",
+          "runs": [
+            {
+              "text": "Beautiful bird photos inside — 404 Media",
+              "url": "",
+              "bold": true,
+              "italic": false
+            },
+            {
+              "text": " — Photojournalist Ash Ponders documents Sandhill cranes, hawks, ducks, and an ancient Arizona lake near the proposed Colossus 3 data-center campus. The contrast is the story: a living migratory ecosystem on one side, a planned $50 billion, 6-gigawatt campus on the other. Beautiful images, unpleasant infrastructure question.",
+              "url": "",
+              "bold": false,
+              "italic": false
+            }
+          ]
+        },
+        {
+          "type": "heading_2",
+          "runs": [
+            {
+              "text": "Food & places",
+              "url": "",
+              "bold": false,
+              "italic": false
+            }
+          ]
+        },
+        {
+          "type": "bulleted_list_item",
+          "runs": [
+            {
+              "text": "New Nationalities of Pizza Fly Into NYC — Robert Sietsema",
+              "url": "",
+              "bold": true,
+              "italic": false
+            },
+            {
+              "text": " — The next frontier of New York pizza may be neither more artisanal nor more extreme, but more immigrant: Indian, Vietnamese, Iranian, and Mexican pies. Sietsema starts with Pariwaar Cafe in Jersey City’s India Square, where a biryani-joint offshoot doubles as a tea room and pizza shop. The pizza map is catching up with the city’s actual map.",
+              "url": "",
+              "bold": false,
+              "italic": false
+            }
+          ]
+        },
+        {
+          "type": "bulleted_list_item",
+          "runs": [
+            {
+              "text": "Dinner Tonight: Creamy garlic pasta with greens — NYT Cooking",
+              "url": "",
+              "bold": true,
+              "italic": false
+            },
+            {
+              "text": " — The weeknight move: spaghetti, wilted greens, and a fast aioli made by stirring garlic, lemon, and olive oil into store-bought mayonnaise. Twenty minutes, hardly any knife work, and leftover sauce that can rescue another meal. Serve with sausages and peppers or rotisserie chicken if you want to turn the shortcut into dinner-party camouflage.",
+              "url": "",
+              "bold": false,
+              "italic": false
+            }
+          ]
+        },
+        {
+          "type": "heading_2",
+          "runs": [
+            {
+              "text": "Ideas to steal",
+              "url": "",
+              "bold": false,
+              "italic": false
+            }
+          ]
+        },
+        {
+          "type": "bulleted_list_item",
+          "runs": [
+            {
+              "text": "From ",
+              "url": "",
+              "bold": true,
+              "italic": false
+            },
+            {
+              "text": "Why Nobody Can Find a New Job — Derek Thompson",
+              "url": "",
+              "bold": true,
+              "italic": false
+            },
+            {
+              "text": ": the AI labor-market story may be less “robots took every job” than “AI made hiring worse for everyone.” Thompson points to a hiring freeze, weak worker movement, and research showing especially poor prospects for graduates in AI-exposed fields. The unsettling thesis is that AI may be making employers and applicants less efficient at finding each other.",
+              "url": "",
+              "bold": false,
+              "italic": false
+            }
+          ]
+        },
+        {
+          "type": "bulleted_list_item",
+          "runs": [
+            {
+              "text": "From ",
+              "url": "",
+              "bold": true,
+              "italic": false
+            },
+            {
+              "text": "Why AI is creating a boom of new artists — Lenny’s Newsletter",
+              "url": "",
+              "bold": true,
+              "italic": false
+            },
+            {
+              "text": ": Suno’s product story treats music as “creative entertainment,” not simply a tool. The conversation’s practical hooks are a revenue-sharing model with major labels, emergent user behavior, and the possibility that the AI era needs more product managers per engineer—not fewer.",
+              "url": "",
+              "bold": false,
+              "italic": false
+            }
+          ]
+        },
+        {
+          "type": "bulleted_list_item",
+          "runs": [
+            {
+              "text": "From ",
+              "url": "",
+              "bold": true,
+              "italic": false
+            },
+            {
+              "text": "The best thing I do with my money — The Argument",
+              "url": "",
+              "bold": true,
+              "italic": false
+            },
+            {
+              "text": ": name your comparative advantage. Kelsey Piper’s argument is that many Americans are globally rich even when they feel merely normal beside their neighbors; the useful response is not guilt but deliberate agency, including giving money where it can do the most good.",
+              "url": "",
+              "bold": false,
+              "italic": false
+            }
+          ]
+        },
+        {
+          "type": "heading_2",
+          "runs": [
+            {
+              "text": "One-liners",
+              "url": "",
+              "bold": false,
+              "italic": false
+            }
+          ]
+        },
+        {
+          "type": "bulleted_list_item",
+          "runs": [
+            {
+              "text": "The physical mall is becoming a showroom for the things people used to keep on their phones.",
+              "url": "",
+              "bold": false,
+              "italic": false
+            }
+          ]
+        },
+        {
+          "type": "bulleted_list_item",
+          "runs": [
+            {
+              "text": "“Twitter” remains a better name than the thing that replaced it.",
+              "url": "",
+              "bold": false,
+              "italic": false
+            }
+          ]
+        },
+        {
+          "type": "bulleted_list_item",
+          "runs": [
+            {
+              "text": "Every regional map is also an argument about who counts as “us.”",
+              "url": "",
+              "bold": false,
+              "italic": false
+            }
+          ]
+        },
+        {
+          "type": "bulleted_list_item",
+          "runs": [
+            {
+              "text": "The future of AI may involve agents making packing lists together—and humans writing the permissions policy.",
+              "url": "",
+              "bold": false,
+              "italic": false
+            }
+          ]
+        },
+        {
+          "type": "bulleted_list_item",
+          "runs": [
+            {
+              "text": "A good emergency dinner is pasta plus greens plus one excellent sauce.",
+              "url": "",
+              "bold": false,
+              "italic": false
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "runs": [
+            {
+              "text": "Compiled from today’s Gmail newsletters labeled Newsletters.",
+              "url": "",
+              "bold": false,
+              "italic": true
+            }
+          ]
+        }
+      ],
+      "publishedAt": "2026-12-23T22:10:00Z",
+      "links": []
     }
   ]
 }
