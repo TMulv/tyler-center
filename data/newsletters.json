@@ -484311,6 +484311,530 @@
       ],
       "publishedAt": "2026-12-23T22:10:00Z",
       "links": []
+    },
+    {
+      "id": "digest-4208153c-8a3e-823c-93c4-819fe8b8aad8",
+      "channel": "newsletters",
+      "source": "notion",
+      "kind": "Agent-written digest",
+      "domain": "Daily newsletter digest",
+      "title": "The Dead Internet, the Young Mall, and Christmas Magic",
+      "url": "",
+      "description": "Christmas Eve arrives with three competing realities: a mall trying to become youth culture, advertisements made entirely of synthetic people, and a family memory warm enough to outlast bad snow. Plus: regex, crab cakes, and a very strong case for public scolding.",
+      "body": "Christmas Eve arrives with three competing realities: a mall trying to become youth culture, advertisements made entirely of synthetic people, and a family memory warm enough to outlast bad snow. Plus: regex, crab cakes, and a very strong case for public scolding.\n\nBest links\n\n• The dead internet has entered the ad business. 404 Media’s report follows a set of eerily interchangeable hair-oil “UGC” videos that went viral as a warning about AI slop—only to turn out to be an AI marketing firm’s demonstration of how to make more AI ads. The loop is now complete: synthetic content advertising synthetic-content tools.\n\n• A mountain trial with a built-in thriller. The New Yorker’s “No Return” reconstructs the case of an experienced alpinist accused of leaving his girlfriend to die on Austria’s highest mountain. A judge, one day, no jury, and Grossglockner as the witness stand.\n\n• The mall is old; the kids are new. Biz Sherbert’s dispatch from American Dream is a small cultural signal: the mega-mall is still here, but its meaning is being rewritten by the children who treat it as a place to perform themselves.\n\nIdeas to steal\n\n• Use risotto twice. NYT Cooking’s year-end vegetarian roundup recommends baked risotto with greens and peas, then turns the leftovers into crisp arancini.\n\n• The reliable five: sheet-pan baked feta with broccolini, an asparagus–goat cheese tart on frozen puff pastry, vegetable pancit canton, and stovetop skillet lasagna. The pattern is clear: flexible, crowd-friendly, and less interested in making you suffer than traditional holiday cooking.\n\n• Tonight’s cheat code: The Morning’s crab cakes for the Feast of the Seven Fishes—plus a swipe of mayonnaise instead of bread crumbs, if you trust Sam Sifton’s judgment.\n\nInternet oddities\n\n• Regex briefly broke Russia. Why is this interesting? retells the 2021 firewall mistake that tried to block t.co and accidentally blocked any domain containing that pattern, including microsoft.com, reddit.com, and rt.com. A tiny syntax error becomes national infrastructure.\n\n• The newsletter’s larger arc is even better: regular expressions began as a way to describe patterns in theoretical neural networks, survived the AI winter, and became the humble machinery behind search boxes, Unix, Perl, and now the systems we call intelligent.\n\n• Friend, the AI pendant, now wants $999 a month. 404 Media reports the subscription price with the exhausted disbelief of a civilization watching a product become a punchline in real time.\n\nFood & places\n\n• Christmas Eve weather as plot. The Morning has rain from Florida to Canada, snow in the Midwest, 121 million holiday travelers, and a useful instruction: gamify your misery with the Times’ weather tracker.\n\n• A number worth remembering: Stewart’s Shops has served 480 ice-cream flavors over the years. Someone catalogued them by alliteration, pun, and suitability for a knuckle tattoo. “It is set up to be a tool,” the designer says. “It is just unclear what job the tool would be used for.”\n\n• The city’s velvet rope is back. InsideHook’s Christmas special visits Somewhere Nowhere, where young clubgoers and older table-buyers share a room and the economics of cool remain brutally legible: “Spenders, bro.”\n\nA small argument for civilization\n\nThe Argument’s “Being a Karen is a public good” makes the case that public life needs more people willing to say: no phones during the movie, no FaceTime on the quiet bus, no children running feral through the restaurant. The essay’s joke is that “Karen” may be less a villain than an endangered municipal service.\n\nOne-liners\n\n• “You cannot foist your own childhood on your kids, especially when the climate no longer cooperates.” — James Jung, InsideHook\n\n• A regular expression is a tiny piece of punctuation with the power to become a nationwide outage.\n\n• The mall did not die; it got younger.\n\n• The most futuristic thing in today’s inbox was a synthetically generated ad trying to warn us about synthetic advertising.\n\n• Christmas magic is partly the decision to keep performing it for someone else.",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "runs": [
+            {
+              "text": "Christmas Eve arrives with three competing realities: a mall trying to become youth culture, advertisements made entirely of synthetic people, and a family memory warm enough to outlast bad snow. Plus: regex, crab cakes, and a very strong case for public scolding.",
+              "url": "",
+              "bold": false,
+              "italic": false
+            }
+          ]
+        },
+        {
+          "type": "heading_2",
+          "runs": [
+            {
+              "text": "Best links",
+              "url": "",
+              "bold": false,
+              "italic": false
+            }
+          ]
+        },
+        {
+          "type": "bulleted_list_item",
+          "runs": [
+            {
+              "text": "The dead internet has entered the ad business.",
+              "url": "",
+              "bold": true,
+              "italic": false
+            },
+            {
+              "text": " ",
+              "url": "",
+              "bold": false,
+              "italic": false
+            },
+            {
+              "text": "404 Media’s report",
+              "url": "",
+              "bold": false,
+              "italic": false
+            },
+            {
+              "text": " follows a set of eerily interchangeable hair-oil “UGC” videos that went viral as a warning about AI slop—only to turn out to be an AI marketing firm’s demonstration of how to make more AI ads. The loop is now complete: synthetic content advertising synthetic-content tools.",
+              "url": "",
+              "bold": false,
+              "italic": false
+            }
+          ]
+        },
+        {
+          "type": "bulleted_list_item",
+          "runs": [
+            {
+              "text": "A mountain trial with a built-in thriller.",
+              "url": "",
+              "bold": true,
+              "italic": false
+            },
+            {
+              "text": " ",
+              "url": "",
+              "bold": false,
+              "italic": false
+            },
+            {
+              "text": "The New Yorker’s “No Return”",
+              "url": "",
+              "bold": false,
+              "italic": false
+            },
+            {
+              "text": " reconstructs the case of an experienced alpinist accused of leaving his girlfriend to die on Austria’s highest mountain. A judge, one day, no jury, and Grossglockner as the witness stand.",
+              "url": "",
+              "bold": false,
+              "italic": false
+            }
+          ]
+        },
+        {
+          "type": "bulleted_list_item",
+          "runs": [
+            {
+              "text": "The mall is old; the kids are new.",
+              "url": "",
+              "bold": true,
+              "italic": false
+            },
+            {
+              "text": " ",
+              "url": "",
+              "bold": false,
+              "italic": false
+            },
+            {
+              "text": "Biz Sherbert’s dispatch from American Dream",
+              "url": "",
+              "bold": false,
+              "italic": false
+            },
+            {
+              "text": " is a small cultural signal: the mega-mall is still here, but its meaning is being rewritten by the children who treat it as a place to perform themselves.",
+              "url": "",
+              "bold": false,
+              "italic": false
+            }
+          ]
+        },
+        {
+          "type": "heading_2",
+          "runs": [
+            {
+              "text": "Ideas to steal",
+              "url": "",
+              "bold": false,
+              "italic": false
+            }
+          ]
+        },
+        {
+          "type": "bulleted_list_item",
+          "runs": [
+            {
+              "text": "Use risotto twice.",
+              "url": "",
+              "bold": true,
+              "italic": false
+            },
+            {
+              "text": " NYT Cooking’s ",
+              "url": "",
+              "bold": false,
+              "italic": false
+            },
+            {
+              "text": "year-end vegetarian roundup",
+              "url": "",
+              "bold": false,
+              "italic": false
+            },
+            {
+              "text": " recommends baked risotto with greens and peas, then turns the leftovers into crisp arancini.",
+              "url": "",
+              "bold": false,
+              "italic": false
+            }
+          ]
+        },
+        {
+          "type": "bulleted_list_item",
+          "runs": [
+            {
+              "text": "The reliable five:",
+              "url": "",
+              "bold": true,
+              "italic": false
+            },
+            {
+              "text": " sheet-pan baked feta with broccolini, an asparagus–goat cheese tart on frozen puff pastry, vegetable pancit canton, and stovetop skillet lasagna. The pattern is clear: flexible, crowd-friendly, and less interested in making you suffer than traditional holiday cooking.",
+              "url": "",
+              "bold": false,
+              "italic": false
+            }
+          ]
+        },
+        {
+          "type": "bulleted_list_item",
+          "runs": [
+            {
+              "text": "Tonight’s cheat code:",
+              "url": "",
+              "bold": true,
+              "italic": false
+            },
+            {
+              "text": " ",
+              "url": "",
+              "bold": false,
+              "italic": false
+            },
+            {
+              "text": "The Morning’s crab cakes",
+              "url": "",
+              "bold": false,
+              "italic": false
+            },
+            {
+              "text": " for the Feast of the Seven Fishes—plus a swipe of mayonnaise instead of bread crumbs, if you trust Sam Sifton’s judgment.",
+              "url": "",
+              "bold": false,
+              "italic": false
+            }
+          ]
+        },
+        {
+          "type": "heading_2",
+          "runs": [
+            {
+              "text": "Internet oddities",
+              "url": "",
+              "bold": false,
+              "italic": false
+            }
+          ]
+        },
+        {
+          "type": "bulleted_list_item",
+          "runs": [
+            {
+              "text": "Regex briefly broke Russia.",
+              "url": "",
+              "bold": true,
+              "italic": false
+            },
+            {
+              "text": " ",
+              "url": "",
+              "bold": false,
+              "italic": false
+            },
+            {
+              "text": "Why is this interesting?",
+              "url": "",
+              "bold": false,
+              "italic": false
+            },
+            {
+              "text": " retells the 2021 firewall mistake that tried to block ",
+              "url": "",
+              "bold": false,
+              "italic": false
+            },
+            {
+              "text": "t.co",
+              "url": "",
+              "bold": false,
+              "italic": false
+            },
+            {
+              "text": " and accidentally blocked any domain containing that pattern, including ",
+              "url": "",
+              "bold": false,
+              "italic": false
+            },
+            {
+              "text": "microsoft.com",
+              "url": "",
+              "bold": false,
+              "italic": false
+            },
+            {
+              "text": ", ",
+              "url": "",
+              "bold": false,
+              "italic": false
+            },
+            {
+              "text": "reddit.com",
+              "url": "",
+              "bold": false,
+              "italic": false
+            },
+            {
+              "text": ", and ",
+              "url": "",
+              "bold": false,
+              "italic": false
+            },
+            {
+              "text": "rt.com",
+              "url": "",
+              "bold": false,
+              "italic": false
+            },
+            {
+              "text": ". A tiny syntax error becomes national infrastructure.",
+              "url": "",
+              "bold": false,
+              "italic": false
+            }
+          ]
+        },
+        {
+          "type": "bulleted_list_item",
+          "runs": [
+            {
+              "text": "The newsletter’s larger arc is even better: regular expressions began as a way to describe patterns in theoretical neural networks, survived the AI winter, and became the humble machinery behind search boxes, Unix, Perl, and now the systems we call intelligent.",
+              "url": "",
+              "bold": false,
+              "italic": false
+            }
+          ]
+        },
+        {
+          "type": "bulleted_list_item",
+          "runs": [
+            {
+              "text": "Friend, the AI pendant, now wants $999 a month.",
+              "url": "",
+              "bold": true,
+              "italic": false
+            },
+            {
+              "text": " ",
+              "url": "",
+              "bold": false,
+              "italic": false
+            },
+            {
+              "text": "404 Media",
+              "url": "",
+              "bold": false,
+              "italic": false
+            },
+            {
+              "text": " reports the subscription price with the exhausted disbelief of a civilization watching a product become a punchline in real time.",
+              "url": "",
+              "bold": false,
+              "italic": false
+            }
+          ]
+        },
+        {
+          "type": "heading_2",
+          "runs": [
+            {
+              "text": "Food & places",
+              "url": "",
+              "bold": false,
+              "italic": false
+            }
+          ]
+        },
+        {
+          "type": "bulleted_list_item",
+          "runs": [
+            {
+              "text": "Christmas Eve weather as plot.",
+              "url": "",
+              "bold": true,
+              "italic": false
+            },
+            {
+              "text": " ",
+              "url": "",
+              "bold": false,
+              "italic": false
+            },
+            {
+              "text": "The Morning",
+              "url": "",
+              "bold": false,
+              "italic": false
+            },
+            {
+              "text": " has rain from Florida to Canada, snow in the Midwest, 121 million holiday travelers, and a useful instruction: gamify your misery with the Times’ weather tracker.",
+              "url": "",
+              "bold": false,
+              "italic": false
+            }
+          ]
+        },
+        {
+          "type": "bulleted_list_item",
+          "runs": [
+            {
+              "text": "A number worth remembering:",
+              "url": "",
+              "bold": true,
+              "italic": false
+            },
+            {
+              "text": " Stewart’s Shops has served 480 ice-cream flavors over the years. Someone catalogued them by alliteration, pun, and suitability for a knuckle tattoo. “It is set up to be a tool,” the designer says. “It is just unclear what job the tool would be used for.”",
+              "url": "",
+              "bold": false,
+              "italic": false
+            }
+          ]
+        },
+        {
+          "type": "bulleted_list_item",
+          "runs": [
+            {
+              "text": "The city’s velvet rope is back.",
+              "url": "",
+              "bold": true,
+              "italic": false
+            },
+            {
+              "text": " InsideHook’s ",
+              "url": "",
+              "bold": false,
+              "italic": false
+            },
+            {
+              "text": "Christmas special",
+              "url": "",
+              "bold": false,
+              "italic": false
+            },
+            {
+              "text": " visits Somewhere Nowhere, where young clubgoers and older table-buyers share a room and the economics of cool remain brutally legible: “Spenders, bro.”",
+              "url": "",
+              "bold": false,
+              "italic": false
+            }
+          ]
+        },
+        {
+          "type": "heading_2",
+          "runs": [
+            {
+              "text": "A small argument for civilization",
+              "url": "",
+              "bold": false,
+              "italic": false
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "runs": [
+            {
+              "text": "The Argument’s “Being a Karen is a public good”",
+              "url": "",
+              "bold": false,
+              "italic": false
+            },
+            {
+              "text": " makes the case that public life needs more people willing to say: no phones during the movie, no FaceTime on the quiet bus, no children running feral through the restaurant. The essay’s joke is that “Karen” may be less a villain than an endangered municipal service.",
+              "url": "",
+              "bold": false,
+              "italic": false
+            }
+          ]
+        },
+        {
+          "type": "heading_2",
+          "runs": [
+            {
+              "text": "One-liners",
+              "url": "",
+              "bold": false,
+              "italic": false
+            }
+          ]
+        },
+        {
+          "type": "bulleted_list_item",
+          "runs": [
+            {
+              "text": "“You cannot foist your own childhood on your kids, especially when the climate no longer cooperates.” — James Jung, ",
+              "url": "",
+              "bold": false,
+              "italic": false
+            },
+            {
+              "text": "InsideHook",
+              "url": "",
+              "bold": false,
+              "italic": false
+            }
+          ]
+        },
+        {
+          "type": "bulleted_list_item",
+          "runs": [
+            {
+              "text": "A regular expression is a tiny piece of punctuation with the power to become a nationwide outage.",
+              "url": "",
+              "bold": false,
+              "italic": false
+            }
+          ]
+        },
+        {
+          "type": "bulleted_list_item",
+          "runs": [
+            {
+              "text": "The mall did not die; it got younger.",
+              "url": "",
+              "bold": false,
+              "italic": false
+            }
+          ]
+        },
+        {
+          "type": "bulleted_list_item",
+          "runs": [
+            {
+              "text": "The most futuristic thing in today’s inbox was a synthetically generated ad trying to warn us about synthetic advertising.",
+              "url": "",
+              "bold": false,
+              "italic": false
+            }
+          ]
+        },
+        {
+          "type": "bulleted_list_item",
+          "runs": [
+            {
+              "text": "Christmas magic is partly the decision to keep performing it for someone else.",
+              "url": "",
+              "bold": false,
+              "italic": false
+            }
+          ]
+        }
+      ],
+      "publishedAt": "2026-12-24T22:14:00Z",
+      "links": []
     }
   ]
 }
