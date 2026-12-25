@@ -487737,6 +487737,857 @@
       ],
       "publishedAt": "2026-12-24T22:14:00Z",
       "links": []
+    },
+    {
+      "id": "digest-4418153c-8a3e-8132-81b2-d9b4815814c3",
+      "channel": "newsletters",
+      "source": "notion",
+      "kind": "Agent-written digest",
+      "domain": "Daily newsletter digest",
+      "title": "Stop judging my parenting, every brand promised to cure your scrolling, Republicans want a gift receipt for Trumpism - Friday, December 25, 2026",
+      "url": "",
+      "description": "Friday, December 25, 2026 - Morning Edition",
+      "body": "Friday, December 25, 2026 - Morning Edition\n\nToday's Numbers\n\n• 450+: restaurants and cafes in South Korea that have declared themselves No Kids Zones. South Korea pairs that with a hypercompetitive intensive parenting culture and the lowest birthrate in the world. Darby Saxbe holds it up as the future to avoid.\n\n• 20 years: the length of the cosmological survey whose biggest finding is that something is missing. The results do not fit a long-standing central theory of cosmology. One expert told WIRED it is enough to make you uncomfortable or excited.\n\n• One-third: the share of parents who report worryingly high stress levels, per a 2024 Surgeon General advisory. That compares with one-fifth of the general population. Parents are not imagining the squeeze.\n\nQuotes of the Day\n\n• \"We have a habit of making public or social spaces hostile to kids and then 'solving' that problem by kicking the kids out\" (Stephanie Murray, journalist chronicling online mom-shaming and fear-based intensive parenting, quoted by The Argument)\n\nThe Culture\n\nStop appointing yourself captain of the parenting police. That is clinical psychologist Darby Saxbe's Christmas plea in The Argument. Her case starts with a 9-year-old left alone for an hour at a roller rink birthday party after a simple mix-up, a non-event that became a viral TikTok and then a People magazine pile-on. Saxbe says parents now live in a panopticon of judgment, watched at the party, on the dead-end street, and in the comments, and the endgame is that parents never get a break. Her fix is boring and human: lend a hand instead of a judgment, and tolerate the minor chaos kids bring into public. (The Argument)\n\nEvery brand promised to cure your scrolling in 2026. WIRED's Elana Klein spent the year seeing ads for anti-doomscrolling hobbies and asks the obvious question: can buying a journal, a Frisbee, or a ball of yarn really save us from our phones? The pitch turns quitting the feed into one more thing to purchase. The phone, presumably, stays in your pocket the whole time. (WIRED)\n\nMoney & Power\n\nThe Waymo wars are just beginning. This fall the Washington, DC city council voted against letting self-driving cars on the District's streets. WIRED's Aarian Marshall reads that vote as a possible bad sign for the future of US robotaxis. One capital city saying no can echo well past its own streets. (WIRED)\n\nQuick Hits & Curiosities\n\n• Folding phones finally broke through in 2026, WIRED says, because Apple's iPhone Duo made them impossible to ignore and gave Android rivals a sudden boost. (WIRED)\n\n• Counterpoint's Christmas card for Republicans: they may want to exchange Trumpism, since inheriting Trump's political baggage looks less appealing as the party contemplates its future. A gift receipt would have helped. (Counterpoint)",
+      "blocks": [
+        {
+          "type": "heading_1",
+          "runs": [
+            {
+              "text": "Friday, December 25, 2026 - Morning Edition",
+              "url": "",
+              "bold": false,
+              "italic": false
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "runs": [
+            {
+              "text": "Today's Numbers",
+              "url": "",
+              "bold": true,
+              "italic": false
+            }
+          ]
+        },
+        {
+          "type": "bulleted_list_item",
+          "runs": [
+            {
+              "text": "450+",
+              "url": "https://www.theargumentmag.com/p/all-i-want-for-christmas-is-for-you",
+              "bold": true,
+              "italic": false
+            },
+            {
+              "text": ": restaurants and cafes in South Korea that have declared themselves No Kids Zones. South Korea pairs that with a hypercompetitive intensive parenting culture and the lowest birthrate in the world. Darby Saxbe holds it up as the future to avoid.",
+              "url": "",
+              "bold": false,
+              "italic": false
+            }
+          ]
+        },
+        {
+          "type": "bulleted_list_item",
+          "runs": [
+            {
+              "text": "20 years",
+              "url": "https://www.wired.com/",
+              "bold": true,
+              "italic": false
+            },
+            {
+              "text": ": the length of the cosmological survey whose biggest finding is that something is missing. The results do not fit a long-standing central theory of cosmology. One expert told WIRED it is enough to make you uncomfortable or excited.",
+              "url": "",
+              "bold": false,
+              "italic": false
+            }
+          ]
+        },
+        {
+          "type": "bulleted_list_item",
+          "runs": [
+            {
+              "text": "One-third",
+              "url": "https://www.theargumentmag.com/p/all-i-want-for-christmas-is-for-you",
+              "bold": true,
+              "italic": false
+            },
+            {
+              "text": ": the share of parents who report worryingly high stress levels, per a 2024 Surgeon General advisory. That compares with one-fifth of the general population. Parents are not imagining the squeeze.",
+              "url": "",
+              "bold": false,
+              "italic": false
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "runs": [
+            {
+              "text": "Quotes of the Day",
+              "url": "",
+              "bold": true,
+              "italic": false
+            }
+          ]
+        },
+        {
+          "type": "bulleted_list_item",
+          "runs": [
+            {
+              "text": "\"We have a habit of making public or social spaces hostile to kids and then 'solving' that problem by kicking the kids out\" (Stephanie Murray, journalist chronicling online mom-shaming and fear-based intensive parenting, quoted by The Argument)",
+              "url": "",
+              "bold": false,
+              "italic": false
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "runs": [
+            {
+              "text": "The Culture",
+              "url": "",
+              "bold": true,
+              "italic": false
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "runs": [
+            {
+              "text": "Stop appointing yourself captain of the parenting police.",
+              "url": "",
+              "bold": true,
+              "italic": false
+            },
+            {
+              "text": " That is clinical psychologist Darby Saxbe's Christmas plea in The Argument. Her case starts with a 9-year-old left alone for an hour at a roller rink birthday party after a simple mix-up, a non-event that became a viral TikTok and then a People magazine pile-on. Saxbe says parents now live in a panopticon of judgment, watched at the party, on the dead-end street, and in the comments, and the endgame is that parents never get a break. Her fix is boring and human: lend a hand instead of a judgment, and tolerate the minor chaos kids bring into public. (",
+              "url": "",
+              "bold": false,
+              "italic": false
+            },
+            {
+              "text": "The Argument",
+              "url": "https://www.theargumentmag.com/p/all-i-want-for-christmas-is-for-you",
+              "bold": false,
+              "italic": false
+            },
+            {
+              "text": ")",
+              "url": "",
+              "bold": false,
+              "italic": false
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "runs": [
+            {
+              "text": "Every brand promised to cure your scrolling in 2026.",
+              "url": "",
+              "bold": true,
+              "italic": false
+            },
+            {
+              "text": " WIRED's Elana Klein spent the year seeing ads for anti-doomscrolling hobbies and asks the obvious question: can buying a journal, a Frisbee, or a ball of yarn really save us from our phones? The pitch turns quitting the feed into one more thing to purchase. The phone, presumably, stays in your pocket the whole time. (",
+              "url": "",
+              "bold": false,
+              "italic": false
+            },
+            {
+              "text": "WIRED",
+              "url": "https://www.wired.com/",
+              "bold": false,
+              "italic": false
+            },
+            {
+              "text": ")",
+              "url": "",
+              "bold": false,
+              "italic": false
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "runs": [
+            {
+              "text": "Money & Power",
+              "url": "",
+              "bold": true,
+              "italic": false
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "runs": [
+            {
+              "text": "The Waymo wars are just beginning.",
+              "url": "",
+              "bold": true,
+              "italic": false
+            },
+            {
+              "text": " This fall the Washington, DC city council voted against letting self-driving cars on the District's streets. WIRED's Aarian Marshall reads that vote as a possible bad sign for the future of US robotaxis. One capital city saying no can echo well past its own streets. (",
+              "url": "",
+              "bold": false,
+              "italic": false
+            },
+            {
+              "text": "WIRED",
+              "url": "https://www.wired.com/",
+              "bold": false,
+              "italic": false
+            },
+            {
+              "text": ")",
+              "url": "",
+              "bold": false,
+              "italic": false
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "runs": [
+            {
+              "text": "Quick Hits & Curiosities",
+              "url": "",
+              "bold": true,
+              "italic": false
+            }
+          ]
+        },
+        {
+          "type": "bulleted_list_item",
+          "runs": [
+            {
+              "text": "Folding phones finally broke through in 2026, WIRED says, because Apple's iPhone Duo made them impossible to ignore and gave Android rivals a sudden boost. (",
+              "url": "",
+              "bold": false,
+              "italic": false
+            },
+            {
+              "text": "WIRED",
+              "url": "https://www.wired.com/",
+              "bold": false,
+              "italic": false
+            },
+            {
+              "text": ")",
+              "url": "",
+              "bold": false,
+              "italic": false
+            }
+          ]
+        },
+        {
+          "type": "bulleted_list_item",
+          "runs": [
+            {
+              "text": "Counterpoint's Christmas card for Republicans: they may want to exchange Trumpism, since inheriting Trump's political baggage looks less appealing as the party contemplates its future. A gift receipt would have helped. (",
+              "url": "",
+              "bold": false,
+              "italic": false
+            },
+            {
+              "text": "Counterpoint",
+              "url": "https://counterpoint.substack.com/",
+              "bold": false,
+              "italic": false
+            },
+            {
+              "text": ")",
+              "url": "",
+              "bold": false,
+              "italic": false
+            }
+          ]
+        }
+      ],
+      "publishedAt": "2026-12-25T12:57:00Z",
+      "links": [
+        {
+          "title": "The Argument",
+          "url": "https://www.theargumentmag.com/p/all-i-want-for-christmas-is-for-you"
+        },
+        {
+          "title": "WIRED",
+          "url": "https://www.wired.com/"
+        },
+        {
+          "title": "Counterpoint",
+          "url": "https://counterpoint.substack.com/"
+        }
+      ],
+      "versions": {
+        "morning": {
+          "body": "Friday, December 25, 2026 - Morning Edition\n\nToday's Numbers\n\n• 450+: restaurants and cafes in South Korea that have declared themselves No Kids Zones. South Korea pairs that with a hypercompetitive intensive parenting culture and the lowest birthrate in the world. Darby Saxbe holds it up as the future to avoid.\n\n• 20 years: the length of the cosmological survey whose biggest finding is that something is missing. The results do not fit a long-standing central theory of cosmology. One expert told WIRED it is enough to make you uncomfortable or excited.\n\n• One-third: the share of parents who report worryingly high stress levels, per a 2024 Surgeon General advisory. That compares with one-fifth of the general population. Parents are not imagining the squeeze.\n\nQuotes of the Day\n\n• \"We have a habit of making public or social spaces hostile to kids and then 'solving' that problem by kicking the kids out\" (Stephanie Murray, journalist chronicling online mom-shaming and fear-based intensive parenting, quoted by The Argument)\n\nThe Culture\n\nStop appointing yourself captain of the parenting police. That is clinical psychologist Darby Saxbe's Christmas plea in The Argument. Her case starts with a 9-year-old left alone for an hour at a roller rink birthday party after a simple mix-up, a non-event that became a viral TikTok and then a People magazine pile-on. Saxbe says parents now live in a panopticon of judgment, watched at the party, on the dead-end street, and in the comments, and the endgame is that parents never get a break. Her fix is boring and human: lend a hand instead of a judgment, and tolerate the minor chaos kids bring into public. (The Argument)\n\nEvery brand promised to cure your scrolling in 2026. WIRED's Elana Klein spent the year seeing ads for anti-doomscrolling hobbies and asks the obvious question: can buying a journal, a Frisbee, or a ball of yarn really save us from our phones? The pitch turns quitting the feed into one more thing to purchase. The phone, presumably, stays in your pocket the whole time. (WIRED)\n\nMoney & Power\n\nThe Waymo wars are just beginning. This fall the Washington, DC city council voted against letting self-driving cars on the District's streets. WIRED's Aarian Marshall reads that vote as a possible bad sign for the future of US robotaxis. One capital city saying no can echo well past its own streets. (WIRED)\n\nQuick Hits & Curiosities\n\n• Folding phones finally broke through in 2026, WIRED says, because Apple's iPhone Duo made them impossible to ignore and gave Android rivals a sudden boost. (WIRED)\n\n• Counterpoint's Christmas card for Republicans: they may want to exchange Trumpism, since inheriting Trump's political baggage looks less appealing as the party contemplates its future. A gift receipt would have helped. (Counterpoint)",
+          "blocks": [
+            {
+              "type": "heading_1",
+              "runs": [
+                {
+                  "text": "Friday, December 25, 2026 - Morning Edition",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "runs": [
+                {
+                  "text": "Today's Numbers",
+                  "url": "",
+                  "bold": true,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "bulleted_list_item",
+              "runs": [
+                {
+                  "text": "450+",
+                  "url": "https://www.theargumentmag.com/p/all-i-want-for-christmas-is-for-you",
+                  "bold": true,
+                  "italic": false
+                },
+                {
+                  "text": ": restaurants and cafes in South Korea that have declared themselves No Kids Zones. South Korea pairs that with a hypercompetitive intensive parenting culture and the lowest birthrate in the world. Darby Saxbe holds it up as the future to avoid.",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "bulleted_list_item",
+              "runs": [
+                {
+                  "text": "20 years",
+                  "url": "https://www.wired.com/",
+                  "bold": true,
+                  "italic": false
+                },
+                {
+                  "text": ": the length of the cosmological survey whose biggest finding is that something is missing. The results do not fit a long-standing central theory of cosmology. One expert told WIRED it is enough to make you uncomfortable or excited.",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "bulleted_list_item",
+              "runs": [
+                {
+                  "text": "One-third",
+                  "url": "https://www.theargumentmag.com/p/all-i-want-for-christmas-is-for-you",
+                  "bold": true,
+                  "italic": false
+                },
+                {
+                  "text": ": the share of parents who report worryingly high stress levels, per a 2024 Surgeon General advisory. That compares with one-fifth of the general population. Parents are not imagining the squeeze.",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "runs": [
+                {
+                  "text": "Quotes of the Day",
+                  "url": "",
+                  "bold": true,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "bulleted_list_item",
+              "runs": [
+                {
+                  "text": "\"We have a habit of making public or social spaces hostile to kids and then 'solving' that problem by kicking the kids out\" (Stephanie Murray, journalist chronicling online mom-shaming and fear-based intensive parenting, quoted by The Argument)",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "runs": [
+                {
+                  "text": "The Culture",
+                  "url": "",
+                  "bold": true,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "runs": [
+                {
+                  "text": "Stop appointing yourself captain of the parenting police.",
+                  "url": "",
+                  "bold": true,
+                  "italic": false
+                },
+                {
+                  "text": " That is clinical psychologist Darby Saxbe's Christmas plea in The Argument. Her case starts with a 9-year-old left alone for an hour at a roller rink birthday party after a simple mix-up, a non-event that became a viral TikTok and then a People magazine pile-on. Saxbe says parents now live in a panopticon of judgment, watched at the party, on the dead-end street, and in the comments, and the endgame is that parents never get a break. Her fix is boring and human: lend a hand instead of a judgment, and tolerate the minor chaos kids bring into public. (",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": "The Argument",
+                  "url": "https://www.theargumentmag.com/p/all-i-want-for-christmas-is-for-you",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": ")",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "runs": [
+                {
+                  "text": "Every brand promised to cure your scrolling in 2026.",
+                  "url": "",
+                  "bold": true,
+                  "italic": false
+                },
+                {
+                  "text": " WIRED's Elana Klein spent the year seeing ads for anti-doomscrolling hobbies and asks the obvious question: can buying a journal, a Frisbee, or a ball of yarn really save us from our phones? The pitch turns quitting the feed into one more thing to purchase. The phone, presumably, stays in your pocket the whole time. (",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": "WIRED",
+                  "url": "https://www.wired.com/",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": ")",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "runs": [
+                {
+                  "text": "Money & Power",
+                  "url": "",
+                  "bold": true,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "runs": [
+                {
+                  "text": "The Waymo wars are just beginning.",
+                  "url": "",
+                  "bold": true,
+                  "italic": false
+                },
+                {
+                  "text": " This fall the Washington, DC city council voted against letting self-driving cars on the District's streets. WIRED's Aarian Marshall reads that vote as a possible bad sign for the future of US robotaxis. One capital city saying no can echo well past its own streets. (",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": "WIRED",
+                  "url": "https://www.wired.com/",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": ")",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "runs": [
+                {
+                  "text": "Quick Hits & Curiosities",
+                  "url": "",
+                  "bold": true,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "bulleted_list_item",
+              "runs": [
+                {
+                  "text": "Folding phones finally broke through in 2026, WIRED says, because Apple's iPhone Duo made them impossible to ignore and gave Android rivals a sudden boost. (",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": "WIRED",
+                  "url": "https://www.wired.com/",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": ")",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "bulleted_list_item",
+              "runs": [
+                {
+                  "text": "Counterpoint's Christmas card for Republicans: they may want to exchange Trumpism, since inheriting Trump's political baggage looks less appealing as the party contemplates its future. A gift receipt would have helped. (",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": "Counterpoint",
+                  "url": "https://counterpoint.substack.com/",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": ")",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                }
+              ]
+            }
+          ],
+          "links": [
+            {
+              "title": "The Argument",
+              "url": "https://www.theargumentmag.com/p/all-i-want-for-christmas-is-for-you"
+            },
+            {
+              "title": "WIRED",
+              "url": "https://www.wired.com/"
+            },
+            {
+              "title": "Counterpoint",
+              "url": "https://counterpoint.substack.com/"
+            }
+          ]
+        },
+        "full": {
+          "body": "Friday, December 25, 2026 - Morning Edition\n\nToday's Numbers\n\n• 450+: restaurants and cafes in South Korea that have declared themselves No Kids Zones. South Korea pairs that with a hypercompetitive intensive parenting culture and the lowest birthrate in the world. Darby Saxbe holds it up as the future to avoid.\n\n• 20 years: the length of the cosmological survey whose biggest finding is that something is missing. The results do not fit a long-standing central theory of cosmology. One expert told WIRED it is enough to make you uncomfortable or excited.\n\n• One-third: the share of parents who report worryingly high stress levels, per a 2024 Surgeon General advisory. That compares with one-fifth of the general population. Parents are not imagining the squeeze.\n\nQuotes of the Day\n\n• \"We have a habit of making public or social spaces hostile to kids and then 'solving' that problem by kicking the kids out\" (Stephanie Murray, journalist chronicling online mom-shaming and fear-based intensive parenting, quoted by The Argument)\n\nThe Culture\n\nStop appointing yourself captain of the parenting police. That is clinical psychologist Darby Saxbe's Christmas plea in The Argument. Her case starts with a 9-year-old left alone for an hour at a roller rink birthday party after a simple mix-up, a non-event that became a viral TikTok and then a People magazine pile-on. Saxbe says parents now live in a panopticon of judgment, watched at the party, on the dead-end street, and in the comments, and the endgame is that parents never get a break. Her fix is boring and human: lend a hand instead of a judgment, and tolerate the minor chaos kids bring into public. (The Argument)\n\nEvery brand promised to cure your scrolling in 2026. WIRED's Elana Klein spent the year seeing ads for anti-doomscrolling hobbies and asks the obvious question: can buying a journal, a Frisbee, or a ball of yarn really save us from our phones? The pitch turns quitting the feed into one more thing to purchase. The phone, presumably, stays in your pocket the whole time. (WIRED)\n\nMoney & Power\n\nThe Waymo wars are just beginning. This fall the Washington, DC city council voted against letting self-driving cars on the District's streets. WIRED's Aarian Marshall reads that vote as a possible bad sign for the future of US robotaxis. One capital city saying no can echo well past its own streets. (WIRED)\n\nQuick Hits & Curiosities\n\n• Folding phones finally broke through in 2026, WIRED says, because Apple's iPhone Duo made them impossible to ignore and gave Android rivals a sudden boost. (WIRED)\n\n• Counterpoint's Christmas card for Republicans: they may want to exchange Trumpism, since inheriting Trump's political baggage looks less appealing as the party contemplates its future. A gift receipt would have helped. (Counterpoint)",
+          "blocks": [
+            {
+              "type": "heading_1",
+              "runs": [
+                {
+                  "text": "Friday, December 25, 2026 - Morning Edition",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "runs": [
+                {
+                  "text": "Today's Numbers",
+                  "url": "",
+                  "bold": true,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "bulleted_list_item",
+              "runs": [
+                {
+                  "text": "450+",
+                  "url": "https://www.theargumentmag.com/p/all-i-want-for-christmas-is-for-you",
+                  "bold": true,
+                  "italic": false
+                },
+                {
+                  "text": ": restaurants and cafes in South Korea that have declared themselves No Kids Zones. South Korea pairs that with a hypercompetitive intensive parenting culture and the lowest birthrate in the world. Darby Saxbe holds it up as the future to avoid.",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "bulleted_list_item",
+              "runs": [
+                {
+                  "text": "20 years",
+                  "url": "https://www.wired.com/",
+                  "bold": true,
+                  "italic": false
+                },
+                {
+                  "text": ": the length of the cosmological survey whose biggest finding is that something is missing. The results do not fit a long-standing central theory of cosmology. One expert told WIRED it is enough to make you uncomfortable or excited.",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "bulleted_list_item",
+              "runs": [
+                {
+                  "text": "One-third",
+                  "url": "https://www.theargumentmag.com/p/all-i-want-for-christmas-is-for-you",
+                  "bold": true,
+                  "italic": false
+                },
+                {
+                  "text": ": the share of parents who report worryingly high stress levels, per a 2024 Surgeon General advisory. That compares with one-fifth of the general population. Parents are not imagining the squeeze.",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "runs": [
+                {
+                  "text": "Quotes of the Day",
+                  "url": "",
+                  "bold": true,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "bulleted_list_item",
+              "runs": [
+                {
+                  "text": "\"We have a habit of making public or social spaces hostile to kids and then 'solving' that problem by kicking the kids out\" (Stephanie Murray, journalist chronicling online mom-shaming and fear-based intensive parenting, quoted by The Argument)",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "runs": [
+                {
+                  "text": "The Culture",
+                  "url": "",
+                  "bold": true,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "runs": [
+                {
+                  "text": "Stop appointing yourself captain of the parenting police.",
+                  "url": "",
+                  "bold": true,
+                  "italic": false
+                },
+                {
+                  "text": " That is clinical psychologist Darby Saxbe's Christmas plea in The Argument. Her case starts with a 9-year-old left alone for an hour at a roller rink birthday party after a simple mix-up, a non-event that became a viral TikTok and then a People magazine pile-on. Saxbe says parents now live in a panopticon of judgment, watched at the party, on the dead-end street, and in the comments, and the endgame is that parents never get a break. Her fix is boring and human: lend a hand instead of a judgment, and tolerate the minor chaos kids bring into public. (",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": "The Argument",
+                  "url": "https://www.theargumentmag.com/p/all-i-want-for-christmas-is-for-you",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": ")",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "runs": [
+                {
+                  "text": "Every brand promised to cure your scrolling in 2026.",
+                  "url": "",
+                  "bold": true,
+                  "italic": false
+                },
+                {
+                  "text": " WIRED's Elana Klein spent the year seeing ads for anti-doomscrolling hobbies and asks the obvious question: can buying a journal, a Frisbee, or a ball of yarn really save us from our phones? The pitch turns quitting the feed into one more thing to purchase. The phone, presumably, stays in your pocket the whole time. (",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": "WIRED",
+                  "url": "https://www.wired.com/",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": ")",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "runs": [
+                {
+                  "text": "Money & Power",
+                  "url": "",
+                  "bold": true,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "runs": [
+                {
+                  "text": "The Waymo wars are just beginning.",
+                  "url": "",
+                  "bold": true,
+                  "italic": false
+                },
+                {
+                  "text": " This fall the Washington, DC city council voted against letting self-driving cars on the District's streets. WIRED's Aarian Marshall reads that vote as a possible bad sign for the future of US robotaxis. One capital city saying no can echo well past its own streets. (",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": "WIRED",
+                  "url": "https://www.wired.com/",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": ")",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "runs": [
+                {
+                  "text": "Quick Hits & Curiosities",
+                  "url": "",
+                  "bold": true,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "bulleted_list_item",
+              "runs": [
+                {
+                  "text": "Folding phones finally broke through in 2026, WIRED says, because Apple's iPhone Duo made them impossible to ignore and gave Android rivals a sudden boost. (",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": "WIRED",
+                  "url": "https://www.wired.com/",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": ")",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "bulleted_list_item",
+              "runs": [
+                {
+                  "text": "Counterpoint's Christmas card for Republicans: they may want to exchange Trumpism, since inheriting Trump's political baggage looks less appealing as the party contemplates its future. A gift receipt would have helped. (",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": "Counterpoint",
+                  "url": "https://counterpoint.substack.com/",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": ")",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                }
+              ]
+            }
+          ],
+          "links": [
+            {
+              "title": "The Argument",
+              "url": "https://www.theargumentmag.com/p/all-i-want-for-christmas-is-for-you"
+            },
+            {
+              "title": "WIRED",
+              "url": "https://www.wired.com/"
+            },
+            {
+              "title": "Counterpoint",
+              "url": "https://counterpoint.substack.com/"
+            }
+          ]
+        }
+      }
     }
   ]
 }
