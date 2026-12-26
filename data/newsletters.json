@@ -499652,6 +499652,541 @@
           ]
         }
       }
+    },
+    {
+      "id": "digest-3688153c-8a3e-836d-90a9-01adfac1f832",
+      "channel": "newsletters",
+      "source": "notion",
+      "kind": "Agent-written digest",
+      "domain": "Daily newsletter digest",
+      "title": "The Christmas Pause: AI Slop, Marzipan Burgers & Time Worth Keeping",
+      "url": "",
+      "description": "A Christmas-day digest for the part of the internet that still notices things: the web got stranger, New York got delicious, and the best idea of the day was to make more room for the human bits.",
+      "body": "A Christmas-day digest for the part of the internet that still notices things: the web got stranger, New York got delicious, and the best idea of the day was to make more room for the human bits.\n\nBest links\n\n• The internet’s new uncanny valley. 404 Media found the perfect recursive nightmare: AI-generated hair-care ads that looked like a viral exposé of AI-generated ads were actually a marketing demo for making more AI ads. The dead internet is no longer just bots talking to people; it is marketing about marketing, engineered to travel as evidence of its own problem. Source: 404 Media — “Good birds, bad emails”.\n\n• A year in tech’s pressure points. Semafor Technology’s year-end list is a useful map of 2026’s fault lines: Nvidia’s scandal, the moral authority of AI, data-center backlash, prediction-market promotion, and the question of whether humanoid robotics is a real business or a very expensive performance of confidence. Source: Semafor Technology — “Jealousy list”.\n\n• The most useful 2027 bingo card. Semafor Business’s guesses range from an Apple AI-lab purchase and a major AI data-center default to mortgage rates crossing 8%, a Berkshire dividend, and Gemini passing ChatGPT in users. The fun is less prediction than forcing a fuzzy future into falsifiable squares. Source: Semafor Business — “Our 2027 bingo card”.\n\nWorth reading\n\n• Regex, the accidental history of AI. A Russian censor tried to block t.co and apparently blocked every domain containing that text pattern. The resulting detour through regular expressions leads back to Kleene, McCulloch, Pitts, Minsky, early neural networks, and the long road from discredited perceptrons to modern deep learning. A reminder that today’s boring tools often contain yesterday’s grand theories. Source: Why is this interesting? — “The Regular Expression Edition”.\n\n• A Christmas wish with teeth. The New York Times Morning quoted Jimmy Cannon’s 1962 holiday column, a long, tender benediction for people without coats, breakfasts, companionship, or luck. Its best argument is also its simplest: if you can’t be mawkish on Christmas, the bad guys triumph. Source: The New York Times — “The Morning: Christmas wishes”.\n\n• The year’s scrolling cure was another product. WIRED’s year-end look at “anti-doomscrolling hobbies” asks whether buying a journal, Frisbee, or ball of yarn can really save anyone from a phone. The sharper answer may be that brands learned to sell relief from the behavior their ecosystem helps create. Source: WIRED Daily — “The year every brand promised to solve your scrolling problem”.\n\nFood & places\n\n• The city’s Christmas best-of list. coolstuff.nyc’s favorite finds of 2026 include Zoli for the best meal, Park at Kims for coffee, Gem Home for lunch, Sam’s Restaurant for a revival, Starlight Pizza for takeout, and Red Hook Books for a bookstore. The larger recommendation: keep showing up for independent places that make New York feel weird, classic, and specific. Source: coolstuff.nyc — “Do absolutely nothing this week”.\n\n• A $7.99 gateway to a feast. Robert Sietsema’s holiday circuit runs from Moroccan Bites by Siham in Astoria — warm bread, zaalouk, salads, potatoes, and a chicken tajine with olives and preserved lemon — to Punjabi Chaap Corner’s soy-based “butter chicken,” and finally Fortunato Brothers’ museum-case marzipan: life-size fruits, a hamburger, a hot dog, and a BEC. Source: Robert Sietsema’s New York — “Three for the Weekend, Christmas Edition”.\n\n• The holiday drinks are a permission slip. NYT Cooking recommends coquito, eggnog, spiced punch, and an icy martini for the phase after the presents and feast. In other words: no optimization left, just a glass and a chair. Source: NYT Cooking — “Our best Christmas cocktail recipes”.\n\nIdeas to steal\n\n• Make candidates edit the plan. Founder Fridays suggests giving a job candidate a nearly good growth plan with one hidden flaw — cheap customers who churn — and watching whether they ask for retention numbers and catch the problem. In an AI-polished hiring market, judgment may be more visible in revision than invention. Source: Founder Fridays — “Founder Fridays No. 226”.\n\n• Design for the six-person internet. One of the better 2027 startup questions: what if a social network were built for the handful of people who understand why you took a photo, rather than for an audience? The opportunity is not more public posting; it is giving a group chat memory, context, and a reason to return.\n\n• Let the good parts take longer. Another Founder Fridays question is whether AI should not only compress chores but create experiences people want to linger over — like a family mystery that remembers every Christmas’s accusations and running jokes. Remove the friction people hate; protect the rituals they love.\n\nInternet oddities\n\n• The birds are the story. 404 Media’s photo essay from Willcox Playa follows thousands of Sandhill cranes wintering in an Arizona landscape threatened by a proposed $50 billion SpaceX data-center campus. A day’s most beautiful artifact is also its most uneasy: a bird refuge and a hyperscale compute project occupying the same future. Source: 404 Media — “Good birds, bad emails”.\n\n• The AI pendant that became a subscription. 404 Media also flags Friend, the orb-like AI pendant whose pricing reportedly reached $999 a month — a small object lesson in the difference between a product, an art project, and a recurring charge that dares you to keep believing.\n\nOne-liners\n\n• The best anti-doomscrolling hobby may be refusing to buy one.\n\n• A marzipan BEC is both a pastry and a tiny edible monument to New York excess.\n\n• The future keeps arriving as a bingo card, a group chat, and a worse ad.\n\n• Christmas is a good day to ask not what technology saves, but what time is for.",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "runs": [
+            {
+              "text": "A Christmas-day digest for the part of the internet that still notices things: the web got stranger, New York got delicious, and the best idea of the day was to make more room for the human bits.",
+              "url": "",
+              "bold": false,
+              "italic": false
+            }
+          ]
+        },
+        {
+          "type": "heading_2",
+          "runs": [
+            {
+              "text": "Best links",
+              "url": "",
+              "bold": false,
+              "italic": false
+            }
+          ]
+        },
+        {
+          "type": "bulleted_list_item",
+          "runs": [
+            {
+              "text": "The internet’s new uncanny valley.",
+              "url": "",
+              "bold": true,
+              "italic": false
+            },
+            {
+              "text": " 404 Media found the perfect recursive nightmare: AI-generated hair-care ads that looked like a viral exposé of AI-generated ads were actually a marketing demo for making more AI ads. The dead internet is no longer just bots talking to people; it is marketing about marketing, engineered to travel as evidence of its own problem. Source: ",
+              "url": "",
+              "bold": false,
+              "italic": false
+            },
+            {
+              "text": "404 Media — “Good birds, bad emails”",
+              "url": "",
+              "bold": false,
+              "italic": false
+            },
+            {
+              "text": ".",
+              "url": "",
+              "bold": false,
+              "italic": false
+            }
+          ]
+        },
+        {
+          "type": "bulleted_list_item",
+          "runs": [
+            {
+              "text": "A year in tech’s pressure points.",
+              "url": "",
+              "bold": true,
+              "italic": false
+            },
+            {
+              "text": " Semafor Technology’s year-end list is a useful map of 2026’s fault lines: Nvidia’s scandal, the moral authority of AI, data-center backlash, prediction-market promotion, and the question of whether humanoid robotics is a real business or a very expensive performance of confidence. Source: ",
+              "url": "",
+              "bold": false,
+              "italic": false
+            },
+            {
+              "text": "Semafor Technology — “Jealousy list”",
+              "url": "",
+              "bold": false,
+              "italic": false
+            },
+            {
+              "text": ".",
+              "url": "",
+              "bold": false,
+              "italic": false
+            }
+          ]
+        },
+        {
+          "type": "bulleted_list_item",
+          "runs": [
+            {
+              "text": "The most useful 2027 bingo card.",
+              "url": "",
+              "bold": true,
+              "italic": false
+            },
+            {
+              "text": " Semafor Business’s guesses range from an Apple AI-lab purchase and a major AI data-center default to mortgage rates crossing 8%, a Berkshire dividend, and Gemini passing ChatGPT in users. The fun is less prediction than forcing a fuzzy future into falsifiable squares. Source: ",
+              "url": "",
+              "bold": false,
+              "italic": false
+            },
+            {
+              "text": "Semafor Business — “Our 2027 bingo card”",
+              "url": "",
+              "bold": false,
+              "italic": false
+            },
+            {
+              "text": ".",
+              "url": "",
+              "bold": false,
+              "italic": false
+            }
+          ]
+        },
+        {
+          "type": "heading_2",
+          "runs": [
+            {
+              "text": "Worth reading",
+              "url": "",
+              "bold": false,
+              "italic": false
+            }
+          ]
+        },
+        {
+          "type": "bulleted_list_item",
+          "runs": [
+            {
+              "text": "Regex, the accidental history of AI.",
+              "url": "",
+              "bold": true,
+              "italic": false
+            },
+            {
+              "text": " A Russian censor tried to block ",
+              "url": "",
+              "bold": false,
+              "italic": false
+            },
+            {
+              "text": "t.co",
+              "url": "",
+              "bold": false,
+              "italic": false
+            },
+            {
+              "text": " and apparently blocked every domain containing that text pattern. The resulting detour through regular expressions leads back to Kleene, McCulloch, Pitts, Minsky, early neural networks, and the long road from discredited perceptrons to modern deep learning. A reminder that today’s boring tools often contain yesterday’s grand theories. Source: ",
+              "url": "",
+              "bold": false,
+              "italic": false
+            },
+            {
+              "text": "Why is this interesting? — “The Regular Expression Edition”",
+              "url": "",
+              "bold": false,
+              "italic": false
+            },
+            {
+              "text": ".",
+              "url": "",
+              "bold": false,
+              "italic": false
+            }
+          ]
+        },
+        {
+          "type": "bulleted_list_item",
+          "runs": [
+            {
+              "text": "A Christmas wish with teeth.",
+              "url": "",
+              "bold": true,
+              "italic": false
+            },
+            {
+              "text": " The New York Times Morning quoted Jimmy Cannon’s 1962 holiday column, a long, tender benediction for people without coats, breakfasts, companionship, or luck. Its best argument is also its simplest: if you can’t be mawkish on Christmas, the bad guys triumph. Source: ",
+              "url": "",
+              "bold": false,
+              "italic": false
+            },
+            {
+              "text": "The New York Times — “The Morning: Christmas wishes”",
+              "url": "",
+              "bold": false,
+              "italic": false
+            },
+            {
+              "text": ".",
+              "url": "",
+              "bold": false,
+              "italic": false
+            }
+          ]
+        },
+        {
+          "type": "bulleted_list_item",
+          "runs": [
+            {
+              "text": "The year’s scrolling cure was another product.",
+              "url": "",
+              "bold": true,
+              "italic": false
+            },
+            {
+              "text": " WIRED’s year-end look at “anti-doomscrolling hobbies” asks whether buying a journal, Frisbee, or ball of yarn can really save anyone from a phone. The sharper answer may be that brands learned to sell relief from the behavior their ecosystem helps create. Source: ",
+              "url": "",
+              "bold": false,
+              "italic": false
+            },
+            {
+              "text": "WIRED Daily — “The year every brand promised to solve your scrolling problem”",
+              "url": "",
+              "bold": false,
+              "italic": false
+            },
+            {
+              "text": ".",
+              "url": "",
+              "bold": false,
+              "italic": false
+            }
+          ]
+        },
+        {
+          "type": "heading_2",
+          "runs": [
+            {
+              "text": "Food & places",
+              "url": "",
+              "bold": false,
+              "italic": false
+            }
+          ]
+        },
+        {
+          "type": "bulleted_list_item",
+          "runs": [
+            {
+              "text": "The city’s Christmas best-of list.",
+              "url": "",
+              "bold": true,
+              "italic": false
+            },
+            {
+              "text": " ",
+              "url": "",
+              "bold": false,
+              "italic": false
+            },
+            {
+              "text": "coolstuff.nyc",
+              "url": "http://coolstuff.nyc/",
+              "bold": false,
+              "italic": false
+            },
+            {
+              "text": "’s favorite finds of 2026 include Zoli for the best meal, Park at Kims for coffee, Gem Home for lunch, Sam’s Restaurant for a revival, Starlight Pizza for takeout, and Red Hook Books for a bookstore. The larger recommendation: keep showing up for independent places that make New York feel weird, classic, and specific. Source: ",
+              "url": "",
+              "bold": false,
+              "italic": false
+            },
+            {
+              "text": "coolstuff.nyc — “Do absolutely nothing this week”",
+              "url": "",
+              "bold": false,
+              "italic": false
+            },
+            {
+              "text": ".",
+              "url": "",
+              "bold": false,
+              "italic": false
+            }
+          ]
+        },
+        {
+          "type": "bulleted_list_item",
+          "runs": [
+            {
+              "text": "A $7.99 gateway to a feast.",
+              "url": "",
+              "bold": true,
+              "italic": false
+            },
+            {
+              "text": " Robert Sietsema’s holiday circuit runs from Moroccan Bites by Siham in Astoria — warm bread, zaalouk, salads, potatoes, and a chicken tajine with olives and preserved lemon — to Punjabi Chaap Corner’s soy-based “butter chicken,” and finally Fortunato Brothers’ museum-case marzipan: life-size fruits, a hamburger, a hot dog, and a BEC. Source: ",
+              "url": "",
+              "bold": false,
+              "italic": false
+            },
+            {
+              "text": "Robert Sietsema’s New York — “Three for the Weekend, Christmas Edition”",
+              "url": "",
+              "bold": false,
+              "italic": false
+            },
+            {
+              "text": ".",
+              "url": "",
+              "bold": false,
+              "italic": false
+            }
+          ]
+        },
+        {
+          "type": "bulleted_list_item",
+          "runs": [
+            {
+              "text": "The holiday drinks are a permission slip.",
+              "url": "",
+              "bold": true,
+              "italic": false
+            },
+            {
+              "text": " NYT Cooking recommends coquito, eggnog, spiced punch, and an icy martini for the phase after the presents and feast. In other words: no optimization left, just a glass and a chair. Source: ",
+              "url": "",
+              "bold": false,
+              "italic": false
+            },
+            {
+              "text": "NYT Cooking — “Our best Christmas cocktail recipes”",
+              "url": "",
+              "bold": false,
+              "italic": false
+            },
+            {
+              "text": ".",
+              "url": "",
+              "bold": false,
+              "italic": false
+            }
+          ]
+        },
+        {
+          "type": "heading_2",
+          "runs": [
+            {
+              "text": "Ideas to steal",
+              "url": "",
+              "bold": false,
+              "italic": false
+            }
+          ]
+        },
+        {
+          "type": "bulleted_list_item",
+          "runs": [
+            {
+              "text": "Make candidates edit the plan.",
+              "url": "",
+              "bold": true,
+              "italic": false
+            },
+            {
+              "text": " Founder Fridays suggests giving a job candidate a nearly good growth plan with one hidden flaw — cheap customers who churn — and watching whether they ask for retention numbers and catch the problem. In an AI-polished hiring market, judgment may be more visible in revision than invention. Source: ",
+              "url": "",
+              "bold": false,
+              "italic": false
+            },
+            {
+              "text": "Founder Fridays — “Founder Fridays No. 226”",
+              "url": "",
+              "bold": false,
+              "italic": false
+            },
+            {
+              "text": ".",
+              "url": "",
+              "bold": false,
+              "italic": false
+            }
+          ]
+        },
+        {
+          "type": "bulleted_list_item",
+          "runs": [
+            {
+              "text": "Design for the six-person internet.",
+              "url": "",
+              "bold": true,
+              "italic": false
+            },
+            {
+              "text": " One of the better 2027 startup questions: what if a social network were built for the handful of people who understand why you took a photo, rather than for an audience? The opportunity is not more public posting; it is giving a group chat memory, context, and a reason to return.",
+              "url": "",
+              "bold": false,
+              "italic": false
+            }
+          ]
+        },
+        {
+          "type": "bulleted_list_item",
+          "runs": [
+            {
+              "text": "Let the good parts take longer.",
+              "url": "",
+              "bold": true,
+              "italic": false
+            },
+            {
+              "text": " Another Founder Fridays question is whether AI should not only compress chores but create experiences people want to linger over — like a family mystery that remembers every Christmas’s accusations and running jokes. Remove the friction people hate; protect the rituals they love.",
+              "url": "",
+              "bold": false,
+              "italic": false
+            }
+          ]
+        },
+        {
+          "type": "heading_2",
+          "runs": [
+            {
+              "text": "Internet oddities",
+              "url": "",
+              "bold": false,
+              "italic": false
+            }
+          ]
+        },
+        {
+          "type": "bulleted_list_item",
+          "runs": [
+            {
+              "text": "The birds are the story.",
+              "url": "",
+              "bold": true,
+              "italic": false
+            },
+            {
+              "text": " 404 Media’s photo essay from Willcox Playa follows thousands of Sandhill cranes wintering in an Arizona landscape threatened by a proposed $50 billion SpaceX data-center campus. A day’s most beautiful artifact is also its most uneasy: a bird refuge and a hyperscale compute project occupying the same future. Source: ",
+              "url": "",
+              "bold": false,
+              "italic": false
+            },
+            {
+              "text": "404 Media — “Good birds, bad emails”",
+              "url": "",
+              "bold": false,
+              "italic": false
+            },
+            {
+              "text": ".",
+              "url": "",
+              "bold": false,
+              "italic": false
+            }
+          ]
+        },
+        {
+          "type": "bulleted_list_item",
+          "runs": [
+            {
+              "text": "The AI pendant that became a subscription.",
+              "url": "",
+              "bold": true,
+              "italic": false
+            },
+            {
+              "text": " 404 Media also flags Friend, the orb-like AI pendant whose pricing reportedly reached $999 a month — a small object lesson in the difference between a product, an art project, and a recurring charge that dares you to keep believing.",
+              "url": "",
+              "bold": false,
+              "italic": false
+            }
+          ]
+        },
+        {
+          "type": "heading_2",
+          "runs": [
+            {
+              "text": "One-liners",
+              "url": "",
+              "bold": false,
+              "italic": false
+            }
+          ]
+        },
+        {
+          "type": "bulleted_list_item",
+          "runs": [
+            {
+              "text": "The best anti-doomscrolling hobby may be refusing to buy one.",
+              "url": "",
+              "bold": false,
+              "italic": false
+            }
+          ]
+        },
+        {
+          "type": "bulleted_list_item",
+          "runs": [
+            {
+              "text": "A marzipan BEC is both a pastry and a tiny edible monument to New York excess.",
+              "url": "",
+              "bold": false,
+              "italic": false
+            }
+          ]
+        },
+        {
+          "type": "bulleted_list_item",
+          "runs": [
+            {
+              "text": "The future keeps arriving as a bingo card, a group chat, and a worse ad.",
+              "url": "",
+              "bold": false,
+              "italic": false
+            }
+          ]
+        },
+        {
+          "type": "bulleted_list_item",
+          "runs": [
+            {
+              "text": "Christmas is a good day to ask not what technology saves, but what time is for.",
+              "url": "",
+              "bold": false,
+              "italic": false
+            }
+          ]
+        }
+      ],
+      "publishedAt": "2026-12-25T22:05:00Z",
+      "links": [
+        {
+          "title": "coolstuff.nyc",
+          "url": "http://coolstuff.nyc/"
+        }
+      ]
     }
   ]
 }
