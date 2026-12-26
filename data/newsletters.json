@@ -500110,6 +500110,1169 @@
           "url": "http://coolstuff.nyc/"
         }
       ]
+    },
+    {
+      "id": "digest-4428153c-8a3e-8165-8bf5-e36ddd7da6cb",
+      "channel": "newsletters",
+      "source": "notion",
+      "kind": "Agent-written digest",
+      "domain": "Daily newsletter digest",
+      "title": "Cyber-conflict hell, prediction markets ruined reality TV, a monk and a snow man - Saturday, December 26, 2026",
+      "url": "",
+      "description": "Saturday, December 26, 2026 - Morning Edition",
+      "body": "Saturday, December 26, 2026 - Morning Edition\n\nToday's Numbers\n\n• 60,000 feet: the altitude where a new race of stratospheric airships wants to park. WIRED calls them High-Altitude Platform Stations, built to work as cell towers in the sky and more. The blimp is back, and it brought a business plan.\n\n• 27: the women The Hoboken Girl says to watch in Hoboken and Jersey City in 2027. It is part of a local look ahead that also flags new New Jersey laws taking effect in the new year.\n\n• 2028: the race JD Vance is already positioning for, per Counterpoint. His challenge is inheriting the MAGA movement without inheriting all of its liabilities. Counterpoint compares it to extracting the chocolate chips from a fully baked cookie.\n\nQuotes of the Day\n\n• \"One must have a mind of winter\" (Wallace Stevens, from \"The Snow Man,\" quoted by David Roberts in a piece on finding solace in art during the dimming days)\n\nAI & The Machines\n\nThe internet is barreling toward cyber-conflict hell. That is Andy Greenberg's verdict in WIRED on 2026, the year all-out cyber conflict stopped being a future to fear and became a present reality. His name for where we now live is the \"Clockwork Orange\" internet. It is a bleak holiday card, but an honest one. (WIRED)\n\nYour phone will nag you to update more often now. WIRED's Kate O'Flaherty says AI tools are speeding up the discovery of software flaws, so Apple, Google, and other mobile makers are changing how updates work. The security upside is real. The annoyance, she warns, is also real. (WIRED)\n\nThe Culture\n\nPrediction markets are ruining reality TV. Boutayna Chokrane writes in WIRED that your favorite competition show is now a prediction market, and when spoiled insiders cash in, everyone else loses. Even Jeff Probst is angry about it. Betting on the tribe has officially eaten the tribe. (WIRED)\n\nA monk, a snow man, and the dimming light. David Roberts finds his late December solace in two works of art: Caspar David Friedrich's painting of a monk made tiny before a vast sea and fog, and Wallace Stevens' winter poem. Both ask us to feel small and temporary, since the sea and the snow will outlast us. Roberts lands on the hopeful side anyway: people made these things, and we get to return to them. Poignant but undaunted, as he puts it. (Sparks from Culture)\n\nMoney & Power\n\nTrump is building his monument in Washington. Counterpoint notes the president seems preoccupied with his architectural legacy, from the enormous White House ballroom to a proposed triumphal arch and designs on other landmarks. A portrait in federal buildings is apparently not enough when the buildings themselves can do the job. The cartoonists have noticed. (Counterpoint)\n\nQuick Hits & Curiosities\n\n• Hoboken and Jersey City are going all out for New Year's Eve, with comedy shows, a bar crawl, five hour open bars, and a four course dinner among the options. The Hoboken Girl's full guide is editorial and unpaid, separate from its sponsored featured events. (The Hoboken Girl)\n\n• PATH fares are increasing again in January 2027, The Hoboken Girl warns local riders. The weird stretch between Christmas and New Year's now comes with a fare hike at the end of it. (The Hoboken Girl)\n\n• Counterpoint's cartoonists are ringing in 2027 with apprehension, exhaustion, and existential dread, much of it aimed at AI and what work humans will still be doing. Distinguishing reality from fiction was already hard in American politics before ChatGPT, they note. (Counterpoint)",
+      "blocks": [
+        {
+          "type": "heading_1",
+          "runs": [
+            {
+              "text": "Saturday, December 26, 2026 - Morning Edition",
+              "url": "",
+              "bold": false,
+              "italic": false
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "runs": [
+            {
+              "text": "Today's Numbers",
+              "url": "",
+              "bold": true,
+              "italic": false
+            }
+          ]
+        },
+        {
+          "type": "bulleted_list_item",
+          "runs": [
+            {
+              "text": "60,000 feet",
+              "url": "https://www.wired.com/",
+              "bold": true,
+              "italic": false
+            },
+            {
+              "text": ": the altitude where a new race of stratospheric airships wants to park. WIRED calls them High-Altitude Platform Stations, built to work as cell towers in the sky and more. The blimp is back, and it brought a business plan.",
+              "url": "",
+              "bold": false,
+              "italic": false
+            }
+          ]
+        },
+        {
+          "type": "bulleted_list_item",
+          "runs": [
+            {
+              "text": "27",
+              "url": "https://www.hobokengirl.com/women-to-watch-hoboken-jersey-city-nj-2027/",
+              "bold": true,
+              "italic": false
+            },
+            {
+              "text": ": the women The Hoboken Girl says to watch in Hoboken and Jersey City in 2027. It is part of a local look ahead that also flags new New Jersey laws taking effect in the new year.",
+              "url": "",
+              "bold": false,
+              "italic": false
+            }
+          ]
+        },
+        {
+          "type": "bulleted_list_item",
+          "runs": [
+            {
+              "text": "2028",
+              "url": "https://counterpoint.substack.com/p/saturday-bonus-cartoons-ed9",
+              "bold": true,
+              "italic": false
+            },
+            {
+              "text": ": the race JD Vance is already positioning for, per Counterpoint. His challenge is inheriting the MAGA movement without inheriting all of its liabilities. Counterpoint compares it to extracting the chocolate chips from a fully baked cookie.",
+              "url": "",
+              "bold": false,
+              "italic": false
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "runs": [
+            {
+              "text": "Quotes of the Day",
+              "url": "",
+              "bold": true,
+              "italic": false
+            }
+          ]
+        },
+        {
+          "type": "bulleted_list_item",
+          "runs": [
+            {
+              "text": "\"One must have a mind of winter\" (Wallace Stevens, from \"The Snow Man,\" quoted by David Roberts in a piece on finding solace in art during the dimming days)",
+              "url": "",
+              "bold": false,
+              "italic": false
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "runs": [
+            {
+              "text": "AI & The Machines",
+              "url": "",
+              "bold": true,
+              "italic": false
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "runs": [
+            {
+              "text": "The internet is barreling toward cyber-conflict hell.",
+              "url": "",
+              "bold": true,
+              "italic": false
+            },
+            {
+              "text": " That is Andy Greenberg's verdict in WIRED on 2026, the year all-out cyber conflict stopped being a future to fear and became a present reality. His name for where we now live is the \"Clockwork Orange\" internet. It is a bleak holiday card, but an honest one. (",
+              "url": "",
+              "bold": false,
+              "italic": false
+            },
+            {
+              "text": "WIRED",
+              "url": "https://www.wired.com/",
+              "bold": false,
+              "italic": false
+            },
+            {
+              "text": ")",
+              "url": "",
+              "bold": false,
+              "italic": false
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "runs": [
+            {
+              "text": "Your phone will nag you to update more often now.",
+              "url": "",
+              "bold": true,
+              "italic": false
+            },
+            {
+              "text": " WIRED's Kate O'Flaherty says AI tools are speeding up the discovery of software flaws, so Apple, Google, and other mobile makers are changing how updates work. The security upside is real. The annoyance, she warns, is also real. (",
+              "url": "",
+              "bold": false,
+              "italic": false
+            },
+            {
+              "text": "WIRED",
+              "url": "https://www.wired.com/",
+              "bold": false,
+              "italic": false
+            },
+            {
+              "text": ")",
+              "url": "",
+              "bold": false,
+              "italic": false
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "runs": [
+            {
+              "text": "The Culture",
+              "url": "",
+              "bold": true,
+              "italic": false
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "runs": [
+            {
+              "text": "Prediction markets are ruining reality TV.",
+              "url": "",
+              "bold": true,
+              "italic": false
+            },
+            {
+              "text": " Boutayna Chokrane writes in WIRED that your favorite competition show is now a prediction market, and when spoiled insiders cash in, everyone else loses. Even Jeff Probst is angry about it. Betting on the tribe has officially eaten the tribe. (",
+              "url": "",
+              "bold": false,
+              "italic": false
+            },
+            {
+              "text": "WIRED",
+              "url": "https://www.wired.com/",
+              "bold": false,
+              "italic": false
+            },
+            {
+              "text": ")",
+              "url": "",
+              "bold": false,
+              "italic": false
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "runs": [
+            {
+              "text": "A monk, a snow man, and the dimming light.",
+              "url": "",
+              "bold": true,
+              "italic": false
+            },
+            {
+              "text": " David Roberts finds his late December solace in two works of art: Caspar David Friedrich's painting of a monk made tiny before a vast sea and fog, and Wallace Stevens' winter poem. Both ask us to feel small and temporary, since the sea and the snow will outlast us. Roberts lands on the hopeful side anyway: people made these things, and we get to return to them. Poignant but undaunted, as he puts it. (",
+              "url": "",
+              "bold": false,
+              "italic": false
+            },
+            {
+              "text": "Sparks from Culture",
+              "url": "https://www.davidnroberts.com/p/poignant-but-undaunted",
+              "bold": false,
+              "italic": false
+            },
+            {
+              "text": ")",
+              "url": "",
+              "bold": false,
+              "italic": false
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "runs": [
+            {
+              "text": "Money & Power",
+              "url": "",
+              "bold": true,
+              "italic": false
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "runs": [
+            {
+              "text": "Trump is building his monument in Washington.",
+              "url": "",
+              "bold": true,
+              "italic": false
+            },
+            {
+              "text": " Counterpoint notes the president seems preoccupied with his architectural legacy, from the enormous White House ballroom to a proposed triumphal arch and designs on other landmarks. A portrait in federal buildings is apparently not enough when the buildings themselves can do the job. The cartoonists have noticed. (",
+              "url": "",
+              "bold": false,
+              "italic": false
+            },
+            {
+              "text": "Counterpoint",
+              "url": "https://counterpoint.substack.com/p/saturday-bonus-cartoons-ed9",
+              "bold": false,
+              "italic": false
+            },
+            {
+              "text": ")",
+              "url": "",
+              "bold": false,
+              "italic": false
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "runs": [
+            {
+              "text": "Quick Hits & Curiosities",
+              "url": "",
+              "bold": true,
+              "italic": false
+            }
+          ]
+        },
+        {
+          "type": "bulleted_list_item",
+          "runs": [
+            {
+              "text": "Hoboken and Jersey City are going all out for New Year's Eve, with comedy shows, a bar crawl, five hour open bars, and a four course dinner among the options. The Hoboken Girl's full guide is editorial and unpaid, separate from its sponsored featured events. (",
+              "url": "",
+              "bold": false,
+              "italic": false
+            },
+            {
+              "text": "The Hoboken Girl",
+              "url": "https://www.hobokengirl.com/new-years-eve-events-hoboken-jersey-city-2027/",
+              "bold": false,
+              "italic": false
+            },
+            {
+              "text": ")",
+              "url": "",
+              "bold": false,
+              "italic": false
+            }
+          ]
+        },
+        {
+          "type": "bulleted_list_item",
+          "runs": [
+            {
+              "text": "PATH fares are increasing again in January 2027, The Hoboken Girl warns local riders. The weird stretch between Christmas and New Year's now comes with a fare hike at the end of it. (",
+              "url": "",
+              "bold": false,
+              "italic": false
+            },
+            {
+              "text": "The Hoboken Girl",
+              "url": "https://www.hobokengirl.com/path-fare-increase-january-2027/",
+              "bold": false,
+              "italic": false
+            },
+            {
+              "text": ")",
+              "url": "",
+              "bold": false,
+              "italic": false
+            }
+          ]
+        },
+        {
+          "type": "bulleted_list_item",
+          "runs": [
+            {
+              "text": "Counterpoint's cartoonists are ringing in 2027 with apprehension, exhaustion, and existential dread, much of it aimed at AI and what work humans will still be doing. Distinguishing reality from fiction was already hard in American politics before ChatGPT, they note. (",
+              "url": "",
+              "bold": false,
+              "italic": false
+            },
+            {
+              "text": "Counterpoint",
+              "url": "https://counterpoint.substack.com/p/saturday-bonus-cartoons-ed9",
+              "bold": false,
+              "italic": false
+            },
+            {
+              "text": ")",
+              "url": "",
+              "bold": false,
+              "italic": false
+            }
+          ]
+        }
+      ],
+      "publishedAt": "2026-12-26T12:56:00Z",
+      "links": [
+        {
+          "title": "WIRED",
+          "url": "https://www.wired.com/"
+        },
+        {
+          "title": "27",
+          "url": "https://www.hobokengirl.com/women-to-watch-hoboken-jersey-city-nj-2027/"
+        },
+        {
+          "title": "Counterpoint",
+          "url": "https://counterpoint.substack.com/p/saturday-bonus-cartoons-ed9"
+        },
+        {
+          "title": "Sparks from Culture",
+          "url": "https://www.davidnroberts.com/p/poignant-but-undaunted"
+        },
+        {
+          "title": "The Hoboken Girl",
+          "url": "https://www.hobokengirl.com/new-years-eve-events-hoboken-jersey-city-2027/"
+        },
+        {
+          "title": "The Hoboken Girl",
+          "url": "https://www.hobokengirl.com/path-fare-increase-january-2027/"
+        }
+      ],
+      "versions": {
+        "morning": {
+          "body": "Saturday, December 26, 2026 - Morning Edition\n\nToday's Numbers\n\n• 60,000 feet: the altitude where a new race of stratospheric airships wants to park. WIRED calls them High-Altitude Platform Stations, built to work as cell towers in the sky and more. The blimp is back, and it brought a business plan.\n\n• 27: the women The Hoboken Girl says to watch in Hoboken and Jersey City in 2027. It is part of a local look ahead that also flags new New Jersey laws taking effect in the new year.\n\n• 2028: the race JD Vance is already positioning for, per Counterpoint. His challenge is inheriting the MAGA movement without inheriting all of its liabilities. Counterpoint compares it to extracting the chocolate chips from a fully baked cookie.\n\nQuotes of the Day\n\n• \"One must have a mind of winter\" (Wallace Stevens, from \"The Snow Man,\" quoted by David Roberts in a piece on finding solace in art during the dimming days)\n\nAI & The Machines\n\nThe internet is barreling toward cyber-conflict hell. That is Andy Greenberg's verdict in WIRED on 2026, the year all-out cyber conflict stopped being a future to fear and became a present reality. His name for where we now live is the \"Clockwork Orange\" internet. It is a bleak holiday card, but an honest one. (WIRED)\n\nYour phone will nag you to update more often now. WIRED's Kate O'Flaherty says AI tools are speeding up the discovery of software flaws, so Apple, Google, and other mobile makers are changing how updates work. The security upside is real. The annoyance, she warns, is also real. (WIRED)\n\nThe Culture\n\nPrediction markets are ruining reality TV. Boutayna Chokrane writes in WIRED that your favorite competition show is now a prediction market, and when spoiled insiders cash in, everyone else loses. Even Jeff Probst is angry about it. Betting on the tribe has officially eaten the tribe. (WIRED)\n\nA monk, a snow man, and the dimming light. David Roberts finds his late December solace in two works of art: Caspar David Friedrich's painting of a monk made tiny before a vast sea and fog, and Wallace Stevens' winter poem. Both ask us to feel small and temporary, since the sea and the snow will outlast us. Roberts lands on the hopeful side anyway: people made these things, and we get to return to them. Poignant but undaunted, as he puts it. (Sparks from Culture)\n\nMoney & Power\n\nTrump is building his monument in Washington. Counterpoint notes the president seems preoccupied with his architectural legacy, from the enormous White House ballroom to a proposed triumphal arch and designs on other landmarks. A portrait in federal buildings is apparently not enough when the buildings themselves can do the job. The cartoonists have noticed. (Counterpoint)\n\nQuick Hits & Curiosities\n\n• Hoboken and Jersey City are going all out for New Year's Eve, with comedy shows, a bar crawl, five hour open bars, and a four course dinner among the options. The Hoboken Girl's full guide is editorial and unpaid, separate from its sponsored featured events. (The Hoboken Girl)\n\n• PATH fares are increasing again in January 2027, The Hoboken Girl warns local riders. The weird stretch between Christmas and New Year's now comes with a fare hike at the end of it. (The Hoboken Girl)\n\n• Counterpoint's cartoonists are ringing in 2027 with apprehension, exhaustion, and existential dread, much of it aimed at AI and what work humans will still be doing. Distinguishing reality from fiction was already hard in American politics before ChatGPT, they note. (Counterpoint)",
+          "blocks": [
+            {
+              "type": "heading_1",
+              "runs": [
+                {
+                  "text": "Saturday, December 26, 2026 - Morning Edition",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "runs": [
+                {
+                  "text": "Today's Numbers",
+                  "url": "",
+                  "bold": true,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "bulleted_list_item",
+              "runs": [
+                {
+                  "text": "60,000 feet",
+                  "url": "https://www.wired.com/",
+                  "bold": true,
+                  "italic": false
+                },
+                {
+                  "text": ": the altitude where a new race of stratospheric airships wants to park. WIRED calls them High-Altitude Platform Stations, built to work as cell towers in the sky and more. The blimp is back, and it brought a business plan.",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "bulleted_list_item",
+              "runs": [
+                {
+                  "text": "27",
+                  "url": "https://www.hobokengirl.com/women-to-watch-hoboken-jersey-city-nj-2027/",
+                  "bold": true,
+                  "italic": false
+                },
+                {
+                  "text": ": the women The Hoboken Girl says to watch in Hoboken and Jersey City in 2027. It is part of a local look ahead that also flags new New Jersey laws taking effect in the new year.",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "bulleted_list_item",
+              "runs": [
+                {
+                  "text": "2028",
+                  "url": "https://counterpoint.substack.com/p/saturday-bonus-cartoons-ed9",
+                  "bold": true,
+                  "italic": false
+                },
+                {
+                  "text": ": the race JD Vance is already positioning for, per Counterpoint. His challenge is inheriting the MAGA movement without inheriting all of its liabilities. Counterpoint compares it to extracting the chocolate chips from a fully baked cookie.",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "runs": [
+                {
+                  "text": "Quotes of the Day",
+                  "url": "",
+                  "bold": true,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "bulleted_list_item",
+              "runs": [
+                {
+                  "text": "\"One must have a mind of winter\" (Wallace Stevens, from \"The Snow Man,\" quoted by David Roberts in a piece on finding solace in art during the dimming days)",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "runs": [
+                {
+                  "text": "AI & The Machines",
+                  "url": "",
+                  "bold": true,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "runs": [
+                {
+                  "text": "The internet is barreling toward cyber-conflict hell.",
+                  "url": "",
+                  "bold": true,
+                  "italic": false
+                },
+                {
+                  "text": " That is Andy Greenberg's verdict in WIRED on 2026, the year all-out cyber conflict stopped being a future to fear and became a present reality. His name for where we now live is the \"Clockwork Orange\" internet. It is a bleak holiday card, but an honest one. (",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": "WIRED",
+                  "url": "https://www.wired.com/",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": ")",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "runs": [
+                {
+                  "text": "Your phone will nag you to update more often now.",
+                  "url": "",
+                  "bold": true,
+                  "italic": false
+                },
+                {
+                  "text": " WIRED's Kate O'Flaherty says AI tools are speeding up the discovery of software flaws, so Apple, Google, and other mobile makers are changing how updates work. The security upside is real. The annoyance, she warns, is also real. (",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": "WIRED",
+                  "url": "https://www.wired.com/",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": ")",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "runs": [
+                {
+                  "text": "The Culture",
+                  "url": "",
+                  "bold": true,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "runs": [
+                {
+                  "text": "Prediction markets are ruining reality TV.",
+                  "url": "",
+                  "bold": true,
+                  "italic": false
+                },
+                {
+                  "text": " Boutayna Chokrane writes in WIRED that your favorite competition show is now a prediction market, and when spoiled insiders cash in, everyone else loses. Even Jeff Probst is angry about it. Betting on the tribe has officially eaten the tribe. (",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": "WIRED",
+                  "url": "https://www.wired.com/",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": ")",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "runs": [
+                {
+                  "text": "A monk, a snow man, and the dimming light.",
+                  "url": "",
+                  "bold": true,
+                  "italic": false
+                },
+                {
+                  "text": " David Roberts finds his late December solace in two works of art: Caspar David Friedrich's painting of a monk made tiny before a vast sea and fog, and Wallace Stevens' winter poem. Both ask us to feel small and temporary, since the sea and the snow will outlast us. Roberts lands on the hopeful side anyway: people made these things, and we get to return to them. Poignant but undaunted, as he puts it. (",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": "Sparks from Culture",
+                  "url": "https://www.davidnroberts.com/p/poignant-but-undaunted",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": ")",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "runs": [
+                {
+                  "text": "Money & Power",
+                  "url": "",
+                  "bold": true,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "runs": [
+                {
+                  "text": "Trump is building his monument in Washington.",
+                  "url": "",
+                  "bold": true,
+                  "italic": false
+                },
+                {
+                  "text": " Counterpoint notes the president seems preoccupied with his architectural legacy, from the enormous White House ballroom to a proposed triumphal arch and designs on other landmarks. A portrait in federal buildings is apparently not enough when the buildings themselves can do the job. The cartoonists have noticed. (",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": "Counterpoint",
+                  "url": "https://counterpoint.substack.com/p/saturday-bonus-cartoons-ed9",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": ")",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "runs": [
+                {
+                  "text": "Quick Hits & Curiosities",
+                  "url": "",
+                  "bold": true,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "bulleted_list_item",
+              "runs": [
+                {
+                  "text": "Hoboken and Jersey City are going all out for New Year's Eve, with comedy shows, a bar crawl, five hour open bars, and a four course dinner among the options. The Hoboken Girl's full guide is editorial and unpaid, separate from its sponsored featured events. (",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": "The Hoboken Girl",
+                  "url": "https://www.hobokengirl.com/new-years-eve-events-hoboken-jersey-city-2027/",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": ")",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "bulleted_list_item",
+              "runs": [
+                {
+                  "text": "PATH fares are increasing again in January 2027, The Hoboken Girl warns local riders. The weird stretch between Christmas and New Year's now comes with a fare hike at the end of it. (",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": "The Hoboken Girl",
+                  "url": "https://www.hobokengirl.com/path-fare-increase-january-2027/",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": ")",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "bulleted_list_item",
+              "runs": [
+                {
+                  "text": "Counterpoint's cartoonists are ringing in 2027 with apprehension, exhaustion, and existential dread, much of it aimed at AI and what work humans will still be doing. Distinguishing reality from fiction was already hard in American politics before ChatGPT, they note. (",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": "Counterpoint",
+                  "url": "https://counterpoint.substack.com/p/saturday-bonus-cartoons-ed9",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": ")",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                }
+              ]
+            }
+          ],
+          "links": [
+            {
+              "title": "WIRED",
+              "url": "https://www.wired.com/"
+            },
+            {
+              "title": "27",
+              "url": "https://www.hobokengirl.com/women-to-watch-hoboken-jersey-city-nj-2027/"
+            },
+            {
+              "title": "Counterpoint",
+              "url": "https://counterpoint.substack.com/p/saturday-bonus-cartoons-ed9"
+            },
+            {
+              "title": "Sparks from Culture",
+              "url": "https://www.davidnroberts.com/p/poignant-but-undaunted"
+            },
+            {
+              "title": "The Hoboken Girl",
+              "url": "https://www.hobokengirl.com/new-years-eve-events-hoboken-jersey-city-2027/"
+            },
+            {
+              "title": "The Hoboken Girl",
+              "url": "https://www.hobokengirl.com/path-fare-increase-january-2027/"
+            }
+          ]
+        },
+        "full": {
+          "body": "Saturday, December 26, 2026 - Morning Edition\n\nToday's Numbers\n\n• 60,000 feet: the altitude where a new race of stratospheric airships wants to park. WIRED calls them High-Altitude Platform Stations, built to work as cell towers in the sky and more. The blimp is back, and it brought a business plan.\n\n• 27: the women The Hoboken Girl says to watch in Hoboken and Jersey City in 2027. It is part of a local look ahead that also flags new New Jersey laws taking effect in the new year.\n\n• 2028: the race JD Vance is already positioning for, per Counterpoint. His challenge is inheriting the MAGA movement without inheriting all of its liabilities. Counterpoint compares it to extracting the chocolate chips from a fully baked cookie.\n\nQuotes of the Day\n\n• \"One must have a mind of winter\" (Wallace Stevens, from \"The Snow Man,\" quoted by David Roberts in a piece on finding solace in art during the dimming days)\n\nAI & The Machines\n\nThe internet is barreling toward cyber-conflict hell. That is Andy Greenberg's verdict in WIRED on 2026, the year all-out cyber conflict stopped being a future to fear and became a present reality. His name for where we now live is the \"Clockwork Orange\" internet. It is a bleak holiday card, but an honest one. (WIRED)\n\nYour phone will nag you to update more often now. WIRED's Kate O'Flaherty says AI tools are speeding up the discovery of software flaws, so Apple, Google, and other mobile makers are changing how updates work. The security upside is real. The annoyance, she warns, is also real. (WIRED)\n\nThe Culture\n\nPrediction markets are ruining reality TV. Boutayna Chokrane writes in WIRED that your favorite competition show is now a prediction market, and when spoiled insiders cash in, everyone else loses. Even Jeff Probst is angry about it. Betting on the tribe has officially eaten the tribe. (WIRED)\n\nA monk, a snow man, and the dimming light. David Roberts finds his late December solace in two works of art: Caspar David Friedrich's painting of a monk made tiny before a vast sea and fog, and Wallace Stevens' winter poem. Both ask us to feel small and temporary, since the sea and the snow will outlast us. Roberts lands on the hopeful side anyway: people made these things, and we get to return to them. Poignant but undaunted, as he puts it. (Sparks from Culture)\n\nMoney & Power\n\nTrump is building his monument in Washington. Counterpoint notes the president seems preoccupied with his architectural legacy, from the enormous White House ballroom to a proposed triumphal arch and designs on other landmarks. A portrait in federal buildings is apparently not enough when the buildings themselves can do the job. The cartoonists have noticed. (Counterpoint)\n\nQuick Hits & Curiosities\n\n• Hoboken and Jersey City are going all out for New Year's Eve, with comedy shows, a bar crawl, five hour open bars, and a four course dinner among the options. The Hoboken Girl's full guide is editorial and unpaid, separate from its sponsored featured events. (The Hoboken Girl)\n\n• PATH fares are increasing again in January 2027, The Hoboken Girl warns local riders. The weird stretch between Christmas and New Year's now comes with a fare hike at the end of it. (The Hoboken Girl)\n\n• Counterpoint's cartoonists are ringing in 2027 with apprehension, exhaustion, and existential dread, much of it aimed at AI and what work humans will still be doing. Distinguishing reality from fiction was already hard in American politics before ChatGPT, they note. (Counterpoint)",
+          "blocks": [
+            {
+              "type": "heading_1",
+              "runs": [
+                {
+                  "text": "Saturday, December 26, 2026 - Morning Edition",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "runs": [
+                {
+                  "text": "Today's Numbers",
+                  "url": "",
+                  "bold": true,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "bulleted_list_item",
+              "runs": [
+                {
+                  "text": "60,000 feet",
+                  "url": "https://www.wired.com/",
+                  "bold": true,
+                  "italic": false
+                },
+                {
+                  "text": ": the altitude where a new race of stratospheric airships wants to park. WIRED calls them High-Altitude Platform Stations, built to work as cell towers in the sky and more. The blimp is back, and it brought a business plan.",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "bulleted_list_item",
+              "runs": [
+                {
+                  "text": "27",
+                  "url": "https://www.hobokengirl.com/women-to-watch-hoboken-jersey-city-nj-2027/",
+                  "bold": true,
+                  "italic": false
+                },
+                {
+                  "text": ": the women The Hoboken Girl says to watch in Hoboken and Jersey City in 2027. It is part of a local look ahead that also flags new New Jersey laws taking effect in the new year.",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "bulleted_list_item",
+              "runs": [
+                {
+                  "text": "2028",
+                  "url": "https://counterpoint.substack.com/p/saturday-bonus-cartoons-ed9",
+                  "bold": true,
+                  "italic": false
+                },
+                {
+                  "text": ": the race JD Vance is already positioning for, per Counterpoint. His challenge is inheriting the MAGA movement without inheriting all of its liabilities. Counterpoint compares it to extracting the chocolate chips from a fully baked cookie.",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "runs": [
+                {
+                  "text": "Quotes of the Day",
+                  "url": "",
+                  "bold": true,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "bulleted_list_item",
+              "runs": [
+                {
+                  "text": "\"One must have a mind of winter\" (Wallace Stevens, from \"The Snow Man,\" quoted by David Roberts in a piece on finding solace in art during the dimming days)",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "runs": [
+                {
+                  "text": "AI & The Machines",
+                  "url": "",
+                  "bold": true,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "runs": [
+                {
+                  "text": "The internet is barreling toward cyber-conflict hell.",
+                  "url": "",
+                  "bold": true,
+                  "italic": false
+                },
+                {
+                  "text": " That is Andy Greenberg's verdict in WIRED on 2026, the year all-out cyber conflict stopped being a future to fear and became a present reality. His name for where we now live is the \"Clockwork Orange\" internet. It is a bleak holiday card, but an honest one. (",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": "WIRED",
+                  "url": "https://www.wired.com/",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": ")",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "runs": [
+                {
+                  "text": "Your phone will nag you to update more often now.",
+                  "url": "",
+                  "bold": true,
+                  "italic": false
+                },
+                {
+                  "text": " WIRED's Kate O'Flaherty says AI tools are speeding up the discovery of software flaws, so Apple, Google, and other mobile makers are changing how updates work. The security upside is real. The annoyance, she warns, is also real. (",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": "WIRED",
+                  "url": "https://www.wired.com/",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": ")",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "runs": [
+                {
+                  "text": "The Culture",
+                  "url": "",
+                  "bold": true,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "runs": [
+                {
+                  "text": "Prediction markets are ruining reality TV.",
+                  "url": "",
+                  "bold": true,
+                  "italic": false
+                },
+                {
+                  "text": " Boutayna Chokrane writes in WIRED that your favorite competition show is now a prediction market, and when spoiled insiders cash in, everyone else loses. Even Jeff Probst is angry about it. Betting on the tribe has officially eaten the tribe. (",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": "WIRED",
+                  "url": "https://www.wired.com/",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": ")",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "runs": [
+                {
+                  "text": "A monk, a snow man, and the dimming light.",
+                  "url": "",
+                  "bold": true,
+                  "italic": false
+                },
+                {
+                  "text": " David Roberts finds his late December solace in two works of art: Caspar David Friedrich's painting of a monk made tiny before a vast sea and fog, and Wallace Stevens' winter poem. Both ask us to feel small and temporary, since the sea and the snow will outlast us. Roberts lands on the hopeful side anyway: people made these things, and we get to return to them. Poignant but undaunted, as he puts it. (",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": "Sparks from Culture",
+                  "url": "https://www.davidnroberts.com/p/poignant-but-undaunted",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": ")",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "runs": [
+                {
+                  "text": "Money & Power",
+                  "url": "",
+                  "bold": true,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "runs": [
+                {
+                  "text": "Trump is building his monument in Washington.",
+                  "url": "",
+                  "bold": true,
+                  "italic": false
+                },
+                {
+                  "text": " Counterpoint notes the president seems preoccupied with his architectural legacy, from the enormous White House ballroom to a proposed triumphal arch and designs on other landmarks. A portrait in federal buildings is apparently not enough when the buildings themselves can do the job. The cartoonists have noticed. (",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": "Counterpoint",
+                  "url": "https://counterpoint.substack.com/p/saturday-bonus-cartoons-ed9",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": ")",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "runs": [
+                {
+                  "text": "Quick Hits & Curiosities",
+                  "url": "",
+                  "bold": true,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "bulleted_list_item",
+              "runs": [
+                {
+                  "text": "Hoboken and Jersey City are going all out for New Year's Eve, with comedy shows, a bar crawl, five hour open bars, and a four course dinner among the options. The Hoboken Girl's full guide is editorial and unpaid, separate from its sponsored featured events. (",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": "The Hoboken Girl",
+                  "url": "https://www.hobokengirl.com/new-years-eve-events-hoboken-jersey-city-2027/",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": ")",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "bulleted_list_item",
+              "runs": [
+                {
+                  "text": "PATH fares are increasing again in January 2027, The Hoboken Girl warns local riders. The weird stretch between Christmas and New Year's now comes with a fare hike at the end of it. (",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": "The Hoboken Girl",
+                  "url": "https://www.hobokengirl.com/path-fare-increase-january-2027/",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": ")",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "bulleted_list_item",
+              "runs": [
+                {
+                  "text": "Counterpoint's cartoonists are ringing in 2027 with apprehension, exhaustion, and existential dread, much of it aimed at AI and what work humans will still be doing. Distinguishing reality from fiction was already hard in American politics before ChatGPT, they note. (",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": "Counterpoint",
+                  "url": "https://counterpoint.substack.com/p/saturday-bonus-cartoons-ed9",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": ")",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                }
+              ]
+            }
+          ],
+          "links": [
+            {
+              "title": "WIRED",
+              "url": "https://www.wired.com/"
+            },
+            {
+              "title": "27",
+              "url": "https://www.hobokengirl.com/women-to-watch-hoboken-jersey-city-nj-2027/"
+            },
+            {
+              "title": "Counterpoint",
+              "url": "https://counterpoint.substack.com/p/saturday-bonus-cartoons-ed9"
+            },
+            {
+              "title": "Sparks from Culture",
+              "url": "https://www.davidnroberts.com/p/poignant-but-undaunted"
+            },
+            {
+              "title": "The Hoboken Girl",
+              "url": "https://www.hobokengirl.com/new-years-eve-events-hoboken-jersey-city-2027/"
+            },
+            {
+              "title": "The Hoboken Girl",
+              "url": "https://www.hobokengirl.com/path-fare-increase-january-2027/"
+            }
+          ]
+        }
+      }
     }
   ]
 }
