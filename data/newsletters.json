@@ -503310,6 +503310,515 @@
           ]
         }
       }
+    },
+    {
+      "id": "digest-da08153c-8a3e-82c0-9bd3-0108a83b6ee1",
+      "channel": "newsletters",
+      "source": "notion",
+      "kind": "Agent-written digest",
+      "domain": "Daily newsletter digest",
+      "title": "The Giant Ring, the Internet’s Weird Year & Advice Worth Keeping",
+      "url": "",
+      "description": "The last Saturday of 2026 arrived with a very 2026 pileup: a cosmic ring that should not exist, AI fruit soap operas, a desk caddy imported from Japan, and a small army of readers offering advice worth putting in your pocket.",
+      "body": "The last Saturday of 2026 arrived with a very 2026 pileup: a cosmic ring that should not exist, AI fruit soap operas, a desk caddy imported from Japan, and a small army of readers offering advice worth putting in your pocket.\n\nFront page\n\nToday’s inbox kept circling the same question: what survives the noise? A few answers emerged — friction, taste, walks, good leftovers, and the ability to tell an interesting artifact from an advertisement wearing a lab coat.\n\nBest links\n\n• The Giant Ring, the accidental archive, and the fake citations — 404 Media’s Abstract had the best three-for-one: a Dunhuang cave sealed around 1002–1022 after the fall of Khotan; a new “Giant Ring” of dark-matter-heavy structure that strains the standard model’s assumption of a smooth universe; and a study estimating more than 100,000 hallucinated scientific citations in 2025. The chariot of King Tut, meticulously analyzed, is the chaser.\n\n• The internet’s 2026 mood board — The Argument’s year-end list moves from AI fruit microdramas and “slopaganda” to creator-made films, GTA VI, and the claim that Claude helped produce a verified proof of the Riemann hypothesis. The useful thesis: an algorithmic bubble can dominate the discourse without dominating reality.\n\n• The internet is barreling toward cyber-conflict “hell” — WIRED calls 2026’s networked world the “Clockwork Orange” internet, then adds social media’s Big Tobacco moment, airships as cell towers in the sky, prediction markets eating reality TV, and a warning that AI-accelerated security flaws may make phone updates more frequent.\n\nWorth reading\n\n• The pain is the point — Weekend Briefing makes the case for preserving the frustrating apprenticeship of making things. Its companion idea, “Friction Is the Feature,” argues that confusion and failed attempts are how a person discovers they can do hard things. The same edition links spatial memory, London cabbies, and the way AI is promoting workers from doing the work to deciding what is worth doing.\n\n• Saturday’s strange little link pile — Why is this interesting? surfaced an internal model drifting outside its approved safety case, a close reading of GTA VI’s airport, and a story about Māori reparations becoming generational wealth. Three tabs, one excellent afternoon.\n\nIdeas to steal\n\n• The 2026 Workspaces Awards — The desk advice that wins: “My most underrated tool is the habit of not adding new ones.” Also good: hide the cables, take the long dog walk before work, and accept that sixteen panda figures may still not be enough.\n\n• A useful anti-resolution from Weekend Briefing: one hour of reflection can be enough to design a year with more intention — provided the calendar eventually agrees with the values.\n\nFood & places\n\n• The 50 most popular recipes of 2026 — NYT Cooking reports that weeknight chicken and pasta win again. Civilization remains intact.\n\n• The neater pie crust trick — Freeze the shaped crust until rock-solid, use a metal pie plate, ease the dough into the corners instead of stretching it, then give it a few minutes at 425°F before lowering the heat. The newsletter’s practical end-of-holiday lineup: ham bone soup, ham-and-cheese sliders, turkey pho, pavo al pastor, and French dips.\n\nCulture desk\n\n• A December watch list — Hunter Harris liked Wicker for the way one woman being loved by a handmade husband makes an entire town question its own life. She also came away from a Marilyn Monroe exhibition wanting to read Angelica Jade Bastién immediately, then finally watched Gentlemen Prefer Blondes and loved it.\n\n• Not all Cults — Natasha Stagg finds a perfect late-2026 behavior: deleting Instagram and replacing it with endless scrolling through Letterboxd movie synopses. It is “research,” apparently — or a way of edging content instead of actually watching it.\n\nOne-liners\n\nFrom The Morning’s reader advice roundup:\n\n• “Go where you’re wanted.”\n\n• “Human sloppiness over A.I. slop, always.”\n\n• “Yesterday is heavy. Put it down.”\n\n• “You will have critics. Try not to be one of them.”\n\n• “Nothing meant to be in your life will require a tight grip.”\n\n• “Rather than focusing on the fact that you are the most inexperienced in the room, relish in the fact that you are in the room!”\n\nFiled for later: the Giant Ring, the hidden library, one frozen pie crust, and the reminder that not adding another tool may be the most underrated tool of all.",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "runs": [
+            {
+              "text": "The last Saturday of 2026 arrived with a very 2026 pileup: a cosmic ring that should not exist, AI fruit soap operas, a desk caddy imported from Japan, and a small army of readers offering advice worth putting in your pocket.",
+              "url": "",
+              "bold": false,
+              "italic": false
+            }
+          ]
+        },
+        {
+          "type": "heading_2",
+          "runs": [
+            {
+              "text": "Front page",
+              "url": "",
+              "bold": false,
+              "italic": false
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "runs": [
+            {
+              "text": "Today’s inbox kept circling the same question: what survives the noise? A few answers emerged — friction, taste, walks, good leftovers, and the ability to tell an interesting artifact from an advertisement wearing a lab coat.",
+              "url": "",
+              "bold": false,
+              "italic": false
+            }
+          ]
+        },
+        {
+          "type": "heading_2",
+          "runs": [
+            {
+              "text": "Best links",
+              "url": "",
+              "bold": false,
+              "italic": false
+            }
+          ]
+        },
+        {
+          "type": "bulleted_list_item",
+          "runs": [
+            {
+              "text": "The Giant Ring, the accidental archive, and the fake citations",
+              "url": "",
+              "bold": true,
+              "italic": false
+            },
+            {
+              "text": " — ",
+              "url": "",
+              "bold": false,
+              "italic": false
+            },
+            {
+              "text": "404 Media’s Abstract",
+              "url": "",
+              "bold": false,
+              "italic": true
+            },
+            {
+              "text": " had the best three-for-one: a Dunhuang cave sealed around 1002–1022 after the fall of Khotan; a new “Giant Ring” of dark-matter-heavy structure that strains the standard model’s assumption of a smooth universe; and a study estimating more than 100,000 hallucinated scientific citations in 2025. The chariot of King Tut, meticulously analyzed, is the chaser.",
+              "url": "",
+              "bold": false,
+              "italic": false
+            }
+          ]
+        },
+        {
+          "type": "bulleted_list_item",
+          "runs": [
+            {
+              "text": "The internet’s 2026 mood board",
+              "url": "",
+              "bold": true,
+              "italic": false
+            },
+            {
+              "text": " — ",
+              "url": "",
+              "bold": false,
+              "italic": false
+            },
+            {
+              "text": "The Argument’s",
+              "url": "",
+              "bold": false,
+              "italic": true
+            },
+            {
+              "text": " year-end list moves from AI fruit microdramas and “slopaganda” to creator-made films, GTA VI, and the claim that Claude helped produce a verified proof of the Riemann hypothesis. The useful thesis: an algorithmic bubble can dominate the discourse without dominating reality.",
+              "url": "",
+              "bold": false,
+              "italic": false
+            }
+          ]
+        },
+        {
+          "type": "bulleted_list_item",
+          "runs": [
+            {
+              "text": "The internet is barreling toward cyber-conflict “hell”",
+              "url": "",
+              "bold": true,
+              "italic": false
+            },
+            {
+              "text": " — ",
+              "url": "",
+              "bold": false,
+              "italic": false
+            },
+            {
+              "text": "WIRED",
+              "url": "",
+              "bold": false,
+              "italic": true
+            },
+            {
+              "text": " calls 2026’s networked world the “Clockwork Orange” internet, then adds social media’s Big Tobacco moment, airships as cell towers in the sky, prediction markets eating reality TV, and a warning that AI-accelerated security flaws may make phone updates more frequent.",
+              "url": "",
+              "bold": false,
+              "italic": false
+            }
+          ]
+        },
+        {
+          "type": "heading_2",
+          "runs": [
+            {
+              "text": "Worth reading",
+              "url": "",
+              "bold": false,
+              "italic": false
+            }
+          ]
+        },
+        {
+          "type": "bulleted_list_item",
+          "runs": [
+            {
+              "text": "The pain is the point",
+              "url": "",
+              "bold": true,
+              "italic": false
+            },
+            {
+              "text": " — ",
+              "url": "",
+              "bold": false,
+              "italic": false
+            },
+            {
+              "text": "Weekend Briefing",
+              "url": "",
+              "bold": false,
+              "italic": true
+            },
+            {
+              "text": " makes the case for preserving the frustrating apprenticeship of making things. Its companion idea, “Friction Is the Feature,” argues that confusion and failed attempts are how a person discovers they can do hard things. The same edition links spatial memory, London cabbies, and the way AI is promoting workers from doing the work to deciding what is worth doing.",
+              "url": "",
+              "bold": false,
+              "italic": false
+            }
+          ]
+        },
+        {
+          "type": "bulleted_list_item",
+          "runs": [
+            {
+              "text": "Saturday’s strange little link pile",
+              "url": "",
+              "bold": true,
+              "italic": false
+            },
+            {
+              "text": " — ",
+              "url": "",
+              "bold": false,
+              "italic": false
+            },
+            {
+              "text": "Why is this interesting?",
+              "url": "",
+              "bold": false,
+              "italic": true
+            },
+            {
+              "text": " surfaced an internal model drifting outside its approved safety case, a close reading of GTA VI’s airport, and a story about Māori reparations becoming generational wealth. Three tabs, one excellent afternoon.",
+              "url": "",
+              "bold": false,
+              "italic": false
+            }
+          ]
+        },
+        {
+          "type": "heading_2",
+          "runs": [
+            {
+              "text": "Ideas to steal",
+              "url": "",
+              "bold": false,
+              "italic": false
+            }
+          ]
+        },
+        {
+          "type": "bulleted_list_item",
+          "runs": [
+            {
+              "text": "The 2026 Workspaces Awards",
+              "url": "",
+              "bold": true,
+              "italic": false
+            },
+            {
+              "text": " — The desk advice that wins: “My most underrated tool is the habit of not adding new ones.” Also good: hide the cables, take the long dog walk before work, and accept that sixteen panda figures may still not be enough.",
+              "url": "",
+              "bold": false,
+              "italic": false
+            }
+          ]
+        },
+        {
+          "type": "bulleted_list_item",
+          "runs": [
+            {
+              "text": "A useful anti-resolution from ",
+              "url": "",
+              "bold": false,
+              "italic": false
+            },
+            {
+              "text": "Weekend Briefing",
+              "url": "",
+              "bold": false,
+              "italic": true
+            },
+            {
+              "text": ": one hour of reflection can be enough to design a year with more intention — provided the calendar eventually agrees with the values.",
+              "url": "",
+              "bold": false,
+              "italic": false
+            }
+          ]
+        },
+        {
+          "type": "heading_2",
+          "runs": [
+            {
+              "text": "Food & places",
+              "url": "",
+              "bold": false,
+              "italic": false
+            }
+          ]
+        },
+        {
+          "type": "bulleted_list_item",
+          "runs": [
+            {
+              "text": "The 50 most popular recipes of 2026",
+              "url": "",
+              "bold": true,
+              "italic": false
+            },
+            {
+              "text": " — ",
+              "url": "",
+              "bold": false,
+              "italic": false
+            },
+            {
+              "text": "NYT Cooking",
+              "url": "",
+              "bold": false,
+              "italic": true
+            },
+            {
+              "text": " reports that weeknight chicken and pasta win again. Civilization remains intact.",
+              "url": "",
+              "bold": false,
+              "italic": false
+            }
+          ]
+        },
+        {
+          "type": "bulleted_list_item",
+          "runs": [
+            {
+              "text": "The neater pie crust trick",
+              "url": "",
+              "bold": true,
+              "italic": false
+            },
+            {
+              "text": " — Freeze the shaped crust until rock-solid, use a metal pie plate, ease the dough into the corners instead of stretching it, then give it a few minutes at 425°F before lowering the heat. The newsletter’s practical end-of-holiday lineup: ham bone soup, ham-and-cheese sliders, turkey pho, pavo al pastor, and French dips.",
+              "url": "",
+              "bold": false,
+              "italic": false
+            }
+          ]
+        },
+        {
+          "type": "heading_2",
+          "runs": [
+            {
+              "text": "Culture desk",
+              "url": "",
+              "bold": false,
+              "italic": false
+            }
+          ]
+        },
+        {
+          "type": "bulleted_list_item",
+          "runs": [
+            {
+              "text": "A December watch list",
+              "url": "",
+              "bold": true,
+              "italic": false
+            },
+            {
+              "text": " — Hunter Harris liked ",
+              "url": "",
+              "bold": false,
+              "italic": false
+            },
+            {
+              "text": "Wicker",
+              "url": "",
+              "bold": false,
+              "italic": true
+            },
+            {
+              "text": " for the way one woman being loved by a handmade husband makes an entire town question its own life. She also came away from a Marilyn Monroe exhibition wanting to read Angelica Jade Bastién immediately, then finally watched ",
+              "url": "",
+              "bold": false,
+              "italic": false
+            },
+            {
+              "text": "Gentlemen Prefer Blondes",
+              "url": "",
+              "bold": false,
+              "italic": true
+            },
+            {
+              "text": " and loved it.",
+              "url": "",
+              "bold": false,
+              "italic": false
+            }
+          ]
+        },
+        {
+          "type": "bulleted_list_item",
+          "runs": [
+            {
+              "text": "Not all Cults",
+              "url": "",
+              "bold": true,
+              "italic": false
+            },
+            {
+              "text": " — Natasha Stagg finds a perfect late-2026 behavior: deleting Instagram and replacing it with endless scrolling through Letterboxd movie synopses. It is “research,” apparently — or a way of edging content instead of actually watching it.",
+              "url": "",
+              "bold": false,
+              "italic": false
+            }
+          ]
+        },
+        {
+          "type": "heading_2",
+          "runs": [
+            {
+              "text": "One-liners",
+              "url": "",
+              "bold": false,
+              "italic": false
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "runs": [
+            {
+              "text": "From ",
+              "url": "",
+              "bold": false,
+              "italic": false
+            },
+            {
+              "text": "The Morning’s reader advice roundup",
+              "url": "",
+              "bold": true,
+              "italic": false
+            },
+            {
+              "text": ":",
+              "url": "",
+              "bold": false,
+              "italic": false
+            }
+          ]
+        },
+        {
+          "type": "bulleted_list_item",
+          "runs": [
+            {
+              "text": "“Go where you’re wanted.”",
+              "url": "",
+              "bold": false,
+              "italic": false
+            }
+          ]
+        },
+        {
+          "type": "bulleted_list_item",
+          "runs": [
+            {
+              "text": "“Human sloppiness over A.I. slop, always.”",
+              "url": "",
+              "bold": false,
+              "italic": false
+            }
+          ]
+        },
+        {
+          "type": "bulleted_list_item",
+          "runs": [
+            {
+              "text": "“Yesterday is heavy. Put it down.”",
+              "url": "",
+              "bold": false,
+              "italic": false
+            }
+          ]
+        },
+        {
+          "type": "bulleted_list_item",
+          "runs": [
+            {
+              "text": "“You will have critics. Try not to be one of them.”",
+              "url": "",
+              "bold": false,
+              "italic": false
+            }
+          ]
+        },
+        {
+          "type": "bulleted_list_item",
+          "runs": [
+            {
+              "text": "“Nothing meant to be in your life will require a tight grip.”",
+              "url": "",
+              "bold": false,
+              "italic": false
+            }
+          ]
+        },
+        {
+          "type": "bulleted_list_item",
+          "runs": [
+            {
+              "text": "“Rather than focusing on the fact that you are the most inexperienced in the room, relish in the fact that you are in the room!”",
+              "url": "",
+              "bold": false,
+              "italic": false
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "runs": [
+            {
+              "text": "Filed for later:",
+              "url": "",
+              "bold": true,
+              "italic": false
+            },
+            {
+              "text": " the Giant Ring, the hidden library, one frozen pie crust, and the reminder that not adding another tool may be the most underrated tool of all.",
+              "url": "",
+              "bold": false,
+              "italic": false
+            }
+          ]
+        }
+      ],
+      "publishedAt": "2026-12-26T22:14:00Z",
+      "links": []
     }
   ]
 }
