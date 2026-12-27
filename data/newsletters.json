@@ -503711,6 +503711,1034 @@
       ],
       "publishedAt": "2026-12-26T22:14:00Z",
       "links": []
+    },
+    {
+      "id": "digest-4438153c-8a3e-81a0-96da-fd3d9dc8ea34",
+      "channel": "newsletters",
+      "source": "notion",
+      "kind": "Agent-written digest",
+      "domain": "Daily newsletter digest",
+      "title": "Vibe printing, cold fusion rises, mini brains in labs - Sunday, December 27, 2026",
+      "url": "",
+      "description": "Sunday, December 27, 2026 - Morning Edition",
+      "body": "Sunday, December 27, 2026 - Morning Edition\n\nToday's Numbers\n\n• 11 billion years: how long a mysterious radio burst from deep space traveled before it reached Earth. Astronomers traced it back to \"cosmic noon,\" the era when star formation peaked and half of today's galaxies were formed. The signal left before the Earth existed and still showed up on time.\n\n• hundreds of millions of light years: the span of a \"Giant Ring\" of matter that scientists spotted in space. The structure is so big it seems to defy the laws of the universe. Cosmology keeps finding furniture that should not fit in the room.\n\n• 1 million: the weekly readership Farnam Street's Brain Food now reaches, per issue number 713. Shane Parrish marked the milestone quietly, in the sponsor footer, which is very on brand for a newsletter about thinking clearly.\n\nQuotes of the Day\n\n• \"I was taught to strive not because there were any guarantees of success but because the act of striving is in itself the only way to keep faith with life.\" (Madeleine Albright, from her 2003 memoir Madam Secretary, quoted by Farnam Street)\n\n• \"More is missed by not looking than by not knowing.\" (Physician Thomas McCrae, on looking, quoted by Farnam Street)\n\n• \"If people tell you what you really don't want to hear, what's unpleasant, there's an almost automatic reaction of antipathy. You have to train yourself out of it.\" (Charlie Munger, on Pavlovian association, quoted by Farnam Street)\n\nAI & The Machines\n\nVibe printing is the new home manufacturing. WIRED's Paresh Dave says a movement spent this year using AI chatbots and 3D printers to make toys, props, and housewares right at home. \"Made in China? Not anymore,\" is the pitch. The factory is now a desk, and the supply chain is a prompt. (WIRED)\n\n2026 was the year AI became real, and not in a good way. 404 Media's Joseph Cox says AI powered a new slew of hacking tools that pummeled hundreds of organizations this year. The crew looked back on their biggest year yet, from a Super Bowl ad to tracking a shipment of rare books to an AI training center. Real, it turns out, mostly meant weaponized. (404 Media)\n\nMini human brains are growing in labs everywhere. WIRED's Claire L. Evans writes that these organoids could soon outthink neural networks. Her headline puts it bluntly: AI is dead, organoids are alive. The next computing platform might need feeding. (WIRED)\n\nScience, Sort Of\n\nCold fusion is trying to rise from the dead. WIRED's George Musser writes that scientific scandal killed cold fusion's brief promise decades ago, but some physicists are reviving the idea while hunting for new fundamental laws of nature. It is either a comeback story or a very expensive ghost hunt. Either way, the dream refuses to stay buried. (WIRED)\n\nQuick Hits & Curiosities\n\n• The dead internet is worse than we could have ever imagined, 404 Media warns. New dead internet just dropped, which is exactly what a bot would say. (404 Media)\n\n• \"We rise to the level of our complacency,\" Farnam Street warns, alongside a second thought: the hardest ideas to give up are the ones that used to work. (Farnam Street)",
+      "blocks": [
+        {
+          "type": "heading_1",
+          "runs": [
+            {
+              "text": "Sunday, December 27, 2026 - Morning Edition",
+              "url": "",
+              "bold": false,
+              "italic": false
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "runs": [
+            {
+              "text": "Today's Numbers",
+              "url": "",
+              "bold": true,
+              "italic": false
+            }
+          ]
+        },
+        {
+          "type": "bulleted_list_item",
+          "runs": [
+            {
+              "text": "11 billion years",
+              "url": "https://www.wired.com/",
+              "bold": true,
+              "italic": false
+            },
+            {
+              "text": ": how long a mysterious radio burst from deep space traveled before it reached Earth. Astronomers traced it back to \"cosmic noon,\" the era when star formation peaked and half of today's galaxies were formed. The signal left before the Earth existed and still showed up on time.",
+              "url": "",
+              "bold": false,
+              "italic": false
+            }
+          ]
+        },
+        {
+          "type": "bulleted_list_item",
+          "runs": [
+            {
+              "text": "hundreds of millions of light years",
+              "url": "https://www.404media.co/r/2c6a6ac9",
+              "bold": true,
+              "italic": false
+            },
+            {
+              "text": ": the span of a \"Giant Ring\" of matter that scientists spotted in space. The structure is so big it seems to defy the laws of the universe. Cosmology keeps finding furniture that should not fit in the room.",
+              "url": "",
+              "bold": false,
+              "italic": false
+            }
+          ]
+        },
+        {
+          "type": "bulleted_list_item",
+          "runs": [
+            {
+              "text": "1 million",
+              "url": "https://fs.blog/brain-food/december-27-2026/",
+              "bold": true,
+              "italic": false
+            },
+            {
+              "text": ": the weekly readership Farnam Street's Brain Food now reaches, per issue number 713. Shane Parrish marked the milestone quietly, in the sponsor footer, which is very on brand for a newsletter about thinking clearly.",
+              "url": "",
+              "bold": false,
+              "italic": false
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "runs": [
+            {
+              "text": "Quotes of the Day",
+              "url": "",
+              "bold": true,
+              "italic": false
+            }
+          ]
+        },
+        {
+          "type": "bulleted_list_item",
+          "runs": [
+            {
+              "text": "\"I was taught to strive not because there were any guarantees of success but because the act of striving is in itself the only way to keep faith with life.\" (Madeleine Albright, from her 2003 memoir Madam Secretary, quoted by Farnam Street)",
+              "url": "",
+              "bold": false,
+              "italic": false
+            }
+          ]
+        },
+        {
+          "type": "bulleted_list_item",
+          "runs": [
+            {
+              "text": "\"More is missed by not looking than by not knowing.\" (Physician Thomas McCrae, on looking, quoted by Farnam Street)",
+              "url": "",
+              "bold": false,
+              "italic": false
+            }
+          ]
+        },
+        {
+          "type": "bulleted_list_item",
+          "runs": [
+            {
+              "text": "\"If people tell you what you really don't want to hear, what's unpleasant, there's an almost automatic reaction of antipathy. You have to train yourself out of it.\" (Charlie Munger, on Pavlovian association, quoted by Farnam Street)",
+              "url": "",
+              "bold": false,
+              "italic": false
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "runs": [
+            {
+              "text": "AI & The Machines",
+              "url": "",
+              "bold": true,
+              "italic": false
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "runs": [
+            {
+              "text": "Vibe printing is the new home manufacturing.",
+              "url": "",
+              "bold": true,
+              "italic": false
+            },
+            {
+              "text": " WIRED's Paresh Dave says a movement spent this year using AI chatbots and 3D printers to make toys, props, and housewares right at home. \"Made in China? Not anymore,\" is the pitch. The factory is now a desk, and the supply chain is a prompt. (",
+              "url": "",
+              "bold": false,
+              "italic": false
+            },
+            {
+              "text": "WIRED",
+              "url": "https://www.wired.com/",
+              "bold": false,
+              "italic": false
+            },
+            {
+              "text": ")",
+              "url": "",
+              "bold": false,
+              "italic": false
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "runs": [
+            {
+              "text": "2026 was the year AI became real, and not in a good way.",
+              "url": "",
+              "bold": true,
+              "italic": false
+            },
+            {
+              "text": " 404 Media's Joseph Cox says AI powered a new slew of hacking tools that pummeled hundreds of organizations this year. The crew looked back on their biggest year yet, from a Super Bowl ad to tracking a shipment of rare books to an AI training center. Real, it turns out, mostly meant weaponized. (",
+              "url": "",
+              "bold": false,
+              "italic": false
+            },
+            {
+              "text": "404 Media",
+              "url": "https://www.404media.co/r/cffde963",
+              "bold": false,
+              "italic": false
+            },
+            {
+              "text": ")",
+              "url": "",
+              "bold": false,
+              "italic": false
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "runs": [
+            {
+              "text": "Mini human brains are growing in labs everywhere.",
+              "url": "",
+              "bold": true,
+              "italic": false
+            },
+            {
+              "text": " WIRED's Claire L. Evans writes that these organoids could soon outthink neural networks. Her headline puts it bluntly: AI is dead, organoids are alive. The next computing platform might need feeding. (",
+              "url": "",
+              "bold": false,
+              "italic": false
+            },
+            {
+              "text": "WIRED",
+              "url": "https://www.wired.com/",
+              "bold": false,
+              "italic": false
+            },
+            {
+              "text": ")",
+              "url": "",
+              "bold": false,
+              "italic": false
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "runs": [
+            {
+              "text": "Science, Sort Of",
+              "url": "",
+              "bold": true,
+              "italic": false
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "runs": [
+            {
+              "text": "Cold fusion is trying to rise from the dead.",
+              "url": "",
+              "bold": true,
+              "italic": false
+            },
+            {
+              "text": " WIRED's George Musser writes that scientific scandal killed cold fusion's brief promise decades ago, but some physicists are reviving the idea while hunting for new fundamental laws of nature. It is either a comeback story or a very expensive ghost hunt. Either way, the dream refuses to stay buried. (",
+              "url": "",
+              "bold": false,
+              "italic": false
+            },
+            {
+              "text": "WIRED",
+              "url": "https://www.wired.com/",
+              "bold": false,
+              "italic": false
+            },
+            {
+              "text": ")",
+              "url": "",
+              "bold": false,
+              "italic": false
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "runs": [
+            {
+              "text": "Quick Hits & Curiosities",
+              "url": "",
+              "bold": true,
+              "italic": false
+            }
+          ]
+        },
+        {
+          "type": "bulleted_list_item",
+          "runs": [
+            {
+              "text": "The dead internet is worse than we could have ever imagined, 404 Media warns. New dead internet just dropped, which is exactly what a bot would say. (",
+              "url": "",
+              "bold": false,
+              "italic": false
+            },
+            {
+              "text": "404 Media",
+              "url": "https://www.404media.co/r/76492e2f",
+              "bold": false,
+              "italic": false
+            },
+            {
+              "text": ")",
+              "url": "",
+              "bold": false,
+              "italic": false
+            }
+          ]
+        },
+        {
+          "type": "bulleted_list_item",
+          "runs": [
+            {
+              "text": "\"We rise to the level of our complacency,\" Farnam Street warns, alongside a second thought: the hardest ideas to give up are the ones that used to work. (",
+              "url": "",
+              "bold": false,
+              "italic": false
+            },
+            {
+              "text": "Farnam Street",
+              "url": "https://fs.blog/brain-food/december-27-2026/",
+              "bold": false,
+              "italic": false
+            },
+            {
+              "text": ")",
+              "url": "",
+              "bold": false,
+              "italic": false
+            }
+          ]
+        }
+      ],
+      "publishedAt": "2026-12-27T12:57:00Z",
+      "links": [
+        {
+          "title": "WIRED",
+          "url": "https://www.wired.com/"
+        },
+        {
+          "title": "hundreds of millions of light years",
+          "url": "https://www.404media.co/r/2c6a6ac9"
+        },
+        {
+          "title": "Farnam Street",
+          "url": "https://fs.blog/brain-food/december-27-2026/"
+        },
+        {
+          "title": "404 Media",
+          "url": "https://www.404media.co/r/cffde963"
+        },
+        {
+          "title": "404 Media",
+          "url": "https://www.404media.co/r/76492e2f"
+        }
+      ],
+      "versions": {
+        "morning": {
+          "body": "Sunday, December 27, 2026 - Morning Edition\n\nToday's Numbers\n\n• 11 billion years: how long a mysterious radio burst from deep space traveled before it reached Earth. Astronomers traced it back to \"cosmic noon,\" the era when star formation peaked and half of today's galaxies were formed. The signal left before the Earth existed and still showed up on time.\n\n• hundreds of millions of light years: the span of a \"Giant Ring\" of matter that scientists spotted in space. The structure is so big it seems to defy the laws of the universe. Cosmology keeps finding furniture that should not fit in the room.\n\n• 1 million: the weekly readership Farnam Street's Brain Food now reaches, per issue number 713. Shane Parrish marked the milestone quietly, in the sponsor footer, which is very on brand for a newsletter about thinking clearly.\n\nQuotes of the Day\n\n• \"I was taught to strive not because there were any guarantees of success but because the act of striving is in itself the only way to keep faith with life.\" (Madeleine Albright, from her 2003 memoir Madam Secretary, quoted by Farnam Street)\n\n• \"More is missed by not looking than by not knowing.\" (Physician Thomas McCrae, on looking, quoted by Farnam Street)\n\n• \"If people tell you what you really don't want to hear, what's unpleasant, there's an almost automatic reaction of antipathy. You have to train yourself out of it.\" (Charlie Munger, on Pavlovian association, quoted by Farnam Street)\n\nAI & The Machines\n\nVibe printing is the new home manufacturing. WIRED's Paresh Dave says a movement spent this year using AI chatbots and 3D printers to make toys, props, and housewares right at home. \"Made in China? Not anymore,\" is the pitch. The factory is now a desk, and the supply chain is a prompt. (WIRED)\n\n2026 was the year AI became real, and not in a good way. 404 Media's Joseph Cox says AI powered a new slew of hacking tools that pummeled hundreds of organizations this year. The crew looked back on their biggest year yet, from a Super Bowl ad to tracking a shipment of rare books to an AI training center. Real, it turns out, mostly meant weaponized. (404 Media)\n\nMini human brains are growing in labs everywhere. WIRED's Claire L. Evans writes that these organoids could soon outthink neural networks. Her headline puts it bluntly: AI is dead, organoids are alive. The next computing platform might need feeding. (WIRED)\n\nScience, Sort Of\n\nCold fusion is trying to rise from the dead. WIRED's George Musser writes that scientific scandal killed cold fusion's brief promise decades ago, but some physicists are reviving the idea while hunting for new fundamental laws of nature. It is either a comeback story or a very expensive ghost hunt. Either way, the dream refuses to stay buried. (WIRED)\n\nQuick Hits & Curiosities\n\n• The dead internet is worse than we could have ever imagined, 404 Media warns. New dead internet just dropped, which is exactly what a bot would say. (404 Media)\n\n• \"We rise to the level of our complacency,\" Farnam Street warns, alongside a second thought: the hardest ideas to give up are the ones that used to work. (Farnam Street)",
+          "blocks": [
+            {
+              "type": "heading_1",
+              "runs": [
+                {
+                  "text": "Sunday, December 27, 2026 - Morning Edition",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "runs": [
+                {
+                  "text": "Today's Numbers",
+                  "url": "",
+                  "bold": true,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "bulleted_list_item",
+              "runs": [
+                {
+                  "text": "11 billion years",
+                  "url": "https://www.wired.com/",
+                  "bold": true,
+                  "italic": false
+                },
+                {
+                  "text": ": how long a mysterious radio burst from deep space traveled before it reached Earth. Astronomers traced it back to \"cosmic noon,\" the era when star formation peaked and half of today's galaxies were formed. The signal left before the Earth existed and still showed up on time.",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "bulleted_list_item",
+              "runs": [
+                {
+                  "text": "hundreds of millions of light years",
+                  "url": "https://www.404media.co/r/2c6a6ac9",
+                  "bold": true,
+                  "italic": false
+                },
+                {
+                  "text": ": the span of a \"Giant Ring\" of matter that scientists spotted in space. The structure is so big it seems to defy the laws of the universe. Cosmology keeps finding furniture that should not fit in the room.",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "bulleted_list_item",
+              "runs": [
+                {
+                  "text": "1 million",
+                  "url": "https://fs.blog/brain-food/december-27-2026/",
+                  "bold": true,
+                  "italic": false
+                },
+                {
+                  "text": ": the weekly readership Farnam Street's Brain Food now reaches, per issue number 713. Shane Parrish marked the milestone quietly, in the sponsor footer, which is very on brand for a newsletter about thinking clearly.",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "runs": [
+                {
+                  "text": "Quotes of the Day",
+                  "url": "",
+                  "bold": true,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "bulleted_list_item",
+              "runs": [
+                {
+                  "text": "\"I was taught to strive not because there were any guarantees of success but because the act of striving is in itself the only way to keep faith with life.\" (Madeleine Albright, from her 2003 memoir Madam Secretary, quoted by Farnam Street)",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "bulleted_list_item",
+              "runs": [
+                {
+                  "text": "\"More is missed by not looking than by not knowing.\" (Physician Thomas McCrae, on looking, quoted by Farnam Street)",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "bulleted_list_item",
+              "runs": [
+                {
+                  "text": "\"If people tell you what you really don't want to hear, what's unpleasant, there's an almost automatic reaction of antipathy. You have to train yourself out of it.\" (Charlie Munger, on Pavlovian association, quoted by Farnam Street)",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "runs": [
+                {
+                  "text": "AI & The Machines",
+                  "url": "",
+                  "bold": true,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "runs": [
+                {
+                  "text": "Vibe printing is the new home manufacturing.",
+                  "url": "",
+                  "bold": true,
+                  "italic": false
+                },
+                {
+                  "text": " WIRED's Paresh Dave says a movement spent this year using AI chatbots and 3D printers to make toys, props, and housewares right at home. \"Made in China? Not anymore,\" is the pitch. The factory is now a desk, and the supply chain is a prompt. (",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": "WIRED",
+                  "url": "https://www.wired.com/",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": ")",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "runs": [
+                {
+                  "text": "2026 was the year AI became real, and not in a good way.",
+                  "url": "",
+                  "bold": true,
+                  "italic": false
+                },
+                {
+                  "text": " 404 Media's Joseph Cox says AI powered a new slew of hacking tools that pummeled hundreds of organizations this year. The crew looked back on their biggest year yet, from a Super Bowl ad to tracking a shipment of rare books to an AI training center. Real, it turns out, mostly meant weaponized. (",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": "404 Media",
+                  "url": "https://www.404media.co/r/cffde963",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": ")",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "runs": [
+                {
+                  "text": "Mini human brains are growing in labs everywhere.",
+                  "url": "",
+                  "bold": true,
+                  "italic": false
+                },
+                {
+                  "text": " WIRED's Claire L. Evans writes that these organoids could soon outthink neural networks. Her headline puts it bluntly: AI is dead, organoids are alive. The next computing platform might need feeding. (",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": "WIRED",
+                  "url": "https://www.wired.com/",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": ")",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "runs": [
+                {
+                  "text": "Science, Sort Of",
+                  "url": "",
+                  "bold": true,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "runs": [
+                {
+                  "text": "Cold fusion is trying to rise from the dead.",
+                  "url": "",
+                  "bold": true,
+                  "italic": false
+                },
+                {
+                  "text": " WIRED's George Musser writes that scientific scandal killed cold fusion's brief promise decades ago, but some physicists are reviving the idea while hunting for new fundamental laws of nature. It is either a comeback story or a very expensive ghost hunt. Either way, the dream refuses to stay buried. (",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": "WIRED",
+                  "url": "https://www.wired.com/",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": ")",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "runs": [
+                {
+                  "text": "Quick Hits & Curiosities",
+                  "url": "",
+                  "bold": true,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "bulleted_list_item",
+              "runs": [
+                {
+                  "text": "The dead internet is worse than we could have ever imagined, 404 Media warns. New dead internet just dropped, which is exactly what a bot would say. (",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": "404 Media",
+                  "url": "https://www.404media.co/r/76492e2f",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": ")",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "bulleted_list_item",
+              "runs": [
+                {
+                  "text": "\"We rise to the level of our complacency,\" Farnam Street warns, alongside a second thought: the hardest ideas to give up are the ones that used to work. (",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": "Farnam Street",
+                  "url": "https://fs.blog/brain-food/december-27-2026/",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": ")",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                }
+              ]
+            }
+          ],
+          "links": [
+            {
+              "title": "WIRED",
+              "url": "https://www.wired.com/"
+            },
+            {
+              "title": "hundreds of millions of light years",
+              "url": "https://www.404media.co/r/2c6a6ac9"
+            },
+            {
+              "title": "Farnam Street",
+              "url": "https://fs.blog/brain-food/december-27-2026/"
+            },
+            {
+              "title": "404 Media",
+              "url": "https://www.404media.co/r/cffde963"
+            },
+            {
+              "title": "404 Media",
+              "url": "https://www.404media.co/r/76492e2f"
+            }
+          ]
+        },
+        "full": {
+          "body": "Sunday, December 27, 2026 - Morning Edition\n\nToday's Numbers\n\n• 11 billion years: how long a mysterious radio burst from deep space traveled before it reached Earth. Astronomers traced it back to \"cosmic noon,\" the era when star formation peaked and half of today's galaxies were formed. The signal left before the Earth existed and still showed up on time.\n\n• hundreds of millions of light years: the span of a \"Giant Ring\" of matter that scientists spotted in space. The structure is so big it seems to defy the laws of the universe. Cosmology keeps finding furniture that should not fit in the room.\n\n• 1 million: the weekly readership Farnam Street's Brain Food now reaches, per issue number 713. Shane Parrish marked the milestone quietly, in the sponsor footer, which is very on brand for a newsletter about thinking clearly.\n\nQuotes of the Day\n\n• \"I was taught to strive not because there were any guarantees of success but because the act of striving is in itself the only way to keep faith with life.\" (Madeleine Albright, from her 2003 memoir Madam Secretary, quoted by Farnam Street)\n\n• \"More is missed by not looking than by not knowing.\" (Physician Thomas McCrae, on looking, quoted by Farnam Street)\n\n• \"If people tell you what you really don't want to hear, what's unpleasant, there's an almost automatic reaction of antipathy. You have to train yourself out of it.\" (Charlie Munger, on Pavlovian association, quoted by Farnam Street)\n\nAI & The Machines\n\nVibe printing is the new home manufacturing. WIRED's Paresh Dave says a movement spent this year using AI chatbots and 3D printers to make toys, props, and housewares right at home. \"Made in China? Not anymore,\" is the pitch. The factory is now a desk, and the supply chain is a prompt. (WIRED)\n\n2026 was the year AI became real, and not in a good way. 404 Media's Joseph Cox says AI powered a new slew of hacking tools that pummeled hundreds of organizations this year. The crew looked back on their biggest year yet, from a Super Bowl ad to tracking a shipment of rare books to an AI training center. Real, it turns out, mostly meant weaponized. (404 Media)\n\nMini human brains are growing in labs everywhere. WIRED's Claire L. Evans writes that these organoids could soon outthink neural networks. Her headline puts it bluntly: AI is dead, organoids are alive. The next computing platform might need feeding. (WIRED)\n\nScience, Sort Of\n\nCold fusion is trying to rise from the dead. WIRED's George Musser writes that scientific scandal killed cold fusion's brief promise decades ago, but some physicists are reviving the idea while hunting for new fundamental laws of nature. It is either a comeback story or a very expensive ghost hunt. Either way, the dream refuses to stay buried. (WIRED)\n\nQuick Hits & Curiosities\n\n• The dead internet is worse than we could have ever imagined, 404 Media warns. New dead internet just dropped, which is exactly what a bot would say. (404 Media)\n\n• \"We rise to the level of our complacency,\" Farnam Street warns, alongside a second thought: the hardest ideas to give up are the ones that used to work. (Farnam Street)",
+          "blocks": [
+            {
+              "type": "heading_1",
+              "runs": [
+                {
+                  "text": "Sunday, December 27, 2026 - Morning Edition",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "runs": [
+                {
+                  "text": "Today's Numbers",
+                  "url": "",
+                  "bold": true,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "bulleted_list_item",
+              "runs": [
+                {
+                  "text": "11 billion years",
+                  "url": "https://www.wired.com/",
+                  "bold": true,
+                  "italic": false
+                },
+                {
+                  "text": ": how long a mysterious radio burst from deep space traveled before it reached Earth. Astronomers traced it back to \"cosmic noon,\" the era when star formation peaked and half of today's galaxies were formed. The signal left before the Earth existed and still showed up on time.",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "bulleted_list_item",
+              "runs": [
+                {
+                  "text": "hundreds of millions of light years",
+                  "url": "https://www.404media.co/r/2c6a6ac9",
+                  "bold": true,
+                  "italic": false
+                },
+                {
+                  "text": ": the span of a \"Giant Ring\" of matter that scientists spotted in space. The structure is so big it seems to defy the laws of the universe. Cosmology keeps finding furniture that should not fit in the room.",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "bulleted_list_item",
+              "runs": [
+                {
+                  "text": "1 million",
+                  "url": "https://fs.blog/brain-food/december-27-2026/",
+                  "bold": true,
+                  "italic": false
+                },
+                {
+                  "text": ": the weekly readership Farnam Street's Brain Food now reaches, per issue number 713. Shane Parrish marked the milestone quietly, in the sponsor footer, which is very on brand for a newsletter about thinking clearly.",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "runs": [
+                {
+                  "text": "Quotes of the Day",
+                  "url": "",
+                  "bold": true,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "bulleted_list_item",
+              "runs": [
+                {
+                  "text": "\"I was taught to strive not because there were any guarantees of success but because the act of striving is in itself the only way to keep faith with life.\" (Madeleine Albright, from her 2003 memoir Madam Secretary, quoted by Farnam Street)",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "bulleted_list_item",
+              "runs": [
+                {
+                  "text": "\"More is missed by not looking than by not knowing.\" (Physician Thomas McCrae, on looking, quoted by Farnam Street)",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "bulleted_list_item",
+              "runs": [
+                {
+                  "text": "\"If people tell you what you really don't want to hear, what's unpleasant, there's an almost automatic reaction of antipathy. You have to train yourself out of it.\" (Charlie Munger, on Pavlovian association, quoted by Farnam Street)",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "runs": [
+                {
+                  "text": "AI & The Machines",
+                  "url": "",
+                  "bold": true,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "runs": [
+                {
+                  "text": "Vibe printing is the new home manufacturing.",
+                  "url": "",
+                  "bold": true,
+                  "italic": false
+                },
+                {
+                  "text": " WIRED's Paresh Dave says a movement spent this year using AI chatbots and 3D printers to make toys, props, and housewares right at home. \"Made in China? Not anymore,\" is the pitch. The factory is now a desk, and the supply chain is a prompt. (",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": "WIRED",
+                  "url": "https://www.wired.com/",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": ")",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "runs": [
+                {
+                  "text": "2026 was the year AI became real, and not in a good way.",
+                  "url": "",
+                  "bold": true,
+                  "italic": false
+                },
+                {
+                  "text": " 404 Media's Joseph Cox says AI powered a new slew of hacking tools that pummeled hundreds of organizations this year. The crew looked back on their biggest year yet, from a Super Bowl ad to tracking a shipment of rare books to an AI training center. Real, it turns out, mostly meant weaponized. (",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": "404 Media",
+                  "url": "https://www.404media.co/r/cffde963",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": ")",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "runs": [
+                {
+                  "text": "Mini human brains are growing in labs everywhere.",
+                  "url": "",
+                  "bold": true,
+                  "italic": false
+                },
+                {
+                  "text": " WIRED's Claire L. Evans writes that these organoids could soon outthink neural networks. Her headline puts it bluntly: AI is dead, organoids are alive. The next computing platform might need feeding. (",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": "WIRED",
+                  "url": "https://www.wired.com/",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": ")",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "runs": [
+                {
+                  "text": "Science, Sort Of",
+                  "url": "",
+                  "bold": true,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "runs": [
+                {
+                  "text": "Cold fusion is trying to rise from the dead.",
+                  "url": "",
+                  "bold": true,
+                  "italic": false
+                },
+                {
+                  "text": " WIRED's George Musser writes that scientific scandal killed cold fusion's brief promise decades ago, but some physicists are reviving the idea while hunting for new fundamental laws of nature. It is either a comeback story or a very expensive ghost hunt. Either way, the dream refuses to stay buried. (",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": "WIRED",
+                  "url": "https://www.wired.com/",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": ")",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "runs": [
+                {
+                  "text": "Quick Hits & Curiosities",
+                  "url": "",
+                  "bold": true,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "bulleted_list_item",
+              "runs": [
+                {
+                  "text": "The dead internet is worse than we could have ever imagined, 404 Media warns. New dead internet just dropped, which is exactly what a bot would say. (",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": "404 Media",
+                  "url": "https://www.404media.co/r/76492e2f",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": ")",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "bulleted_list_item",
+              "runs": [
+                {
+                  "text": "\"We rise to the level of our complacency,\" Farnam Street warns, alongside a second thought: the hardest ideas to give up are the ones that used to work. (",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": "Farnam Street",
+                  "url": "https://fs.blog/brain-food/december-27-2026/",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": ")",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                }
+              ]
+            }
+          ],
+          "links": [
+            {
+              "title": "WIRED",
+              "url": "https://www.wired.com/"
+            },
+            {
+              "title": "hundreds of millions of light years",
+              "url": "https://www.404media.co/r/2c6a6ac9"
+            },
+            {
+              "title": "Farnam Street",
+              "url": "https://fs.blog/brain-food/december-27-2026/"
+            },
+            {
+              "title": "404 Media",
+              "url": "https://www.404media.co/r/cffde963"
+            },
+            {
+              "title": "404 Media",
+              "url": "https://www.404media.co/r/76492e2f"
+            }
+          ]
+        }
+      }
     }
   ]
 }
