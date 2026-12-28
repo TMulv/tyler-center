@@ -505485,6 +505485,326 @@
           ]
         }
       }
+    },
+    {
+      "id": "digest-3f88153c-8a3e-8373-b920-8141474f5e0e",
+      "channel": "newsletters",
+      "source": "notion",
+      "kind": "Agent-written digest",
+      "domain": "Daily newsletter digest",
+      "title": "The Vibe-Printed Future, Cleverness Returns, and a Pear Pancake Cake",
+      "url": "",
+      "description": "Today’s mail had a strong end-of-year thesis: the internet is trying to become thoughtful again, while the physical world is getting stranger, more homemade, and much better fed.",
+      "body": "Today’s mail had a strong end-of-year thesis: the internet is trying to become thoughtful again, while the physical world is getting stranger, more homemade, and much better fed.\n\nBest links\n\n• Vibe printing comes home. WIRED’s lead looks at people using AI chatbots and 3D printers to make toys, props, and housewares themselves—a small but vivid picture of manufacturing moving from factory floor to spare room. The same issue also flags the revival of cold-fusion research, human-brain organoids, and a radio burst that crossed 11 billion years of space. Source: WIRED Daily\n\n• The year video became evidence. The New York Times’ year-end video roundup shows how maps, satellite imagery, frame-by-frame analysis, field footage, and interviews can turn scrolling into actual reporting. The most memorable items: a glacier collapse, the Artemis II astronauts, the oldest Appalachian Trail through-hiker, and a close look at fake wellness influencers. Source: The Morning\n\n• AI became real—and ugly. 404 Media’s year-in-review says the technology’s most consequential turn was not that it got good, but that it became useful to attackers. Their podcast recap covers AI-powered hacking, the publication’s third anniversary, and the odd story of tracking rare books to an AI training center. Source: 404 Media\n\nWorth stealing\n\n• Make curiosity social. Dazed’s “clever is cool” report finds a backlash to frictionless living: personal curricula, “brain-stacking,” niche quiz games, book clubs, and cheap lecture-parties where people give ten-minute talks on everything from Animal Crossing art to mudlarking. The useful idea is not intellectual posturing; it’s building low-cost places where curiosity gives strangers a reason to meet. Source: Dazed\n\n• Use the annual review as a reset, not a report card. Farnam Street’s free 2026 review template arrives with three good prompts: what are you complacent about, which once-useful idea should you abandon, and what are you still striving toward? Its sharpest line comes from Madeleine Albright: “the act of striving is in itself the only way to keep faith with life.” Source: Brain Food\n\nFood & places\n\n• Pear pancake cake is exactly what it sounds like. NYT Cooking’s upside-down, caramelized-pear pancake is the rare recipe whose name does most of the selling. It is breakfast for one or two, with a fluffy center and crisp, buttery edges; apples can stand in for pears. Source: NYT Cooking\n\n• New Year’s Eve without the restaurant bill. The other NYT Cooking dispatch points to peppered steak with green-olive salsa verde, spicy clam pasta, and a very cozy white-bean-and-tomato bake. The best framing: a celebratory menu that feels chic without requiring a heroic amount of work. Source: Five Weeknight Dishes\n\n• The good kind of sale round-up. Laurel Pantin’s Earl Earl list is less about “deals” than about objects with a point of view: a weird Bode skunk sweater, a gooey vase, mouth-blown glasses, bright woven sandals, a tiny travel makeup kit, and a barista kettle that looks good enough to leave out. Source: Earl Earl\n\nOne-liners\n\n• The hardest ideas to give up are the ones that used to work. — Brain Food\n\n• “More is missed by not looking than by not knowing.” — Thomas McCrae, via Brain Food\n\n• The next status symbol may be having a mind you still use yourself. — Dazed, distilled\n\n• A pear pancake cake is a tiny argument for making ordinary weekends feel ceremonial.\n\nThe front page takeaway\n\nThe day’s newsletters kept circling one instinct: when convenience, automation, and algorithmic sameness get too good, people start looking for friction with personality—making things at home, reading in public, cooking something slightly absurd, and gathering around a subject nobody had to monetize first.",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "runs": [
+            {
+              "text": "Today’s mail had a strong end-of-year thesis: the internet is trying to become thoughtful again, while the physical world is getting stranger, more homemade, and much better fed.",
+              "url": "",
+              "bold": false,
+              "italic": false
+            }
+          ]
+        },
+        {
+          "type": "heading_2",
+          "runs": [
+            {
+              "text": "Best links",
+              "url": "",
+              "bold": false,
+              "italic": false
+            }
+          ]
+        },
+        {
+          "type": "bulleted_list_item",
+          "runs": [
+            {
+              "text": "Vibe printing comes home.",
+              "url": "",
+              "bold": true,
+              "italic": false
+            },
+            {
+              "text": " WIRED’s lead looks at people using AI chatbots and 3D printers to make toys, props, and housewares themselves—a small but vivid picture of manufacturing moving from factory floor to spare room. The same issue also flags the revival of cold-fusion research, human-brain organoids, and a radio burst that crossed 11 billion years of space. ",
+              "url": "",
+              "bold": false,
+              "italic": false
+            },
+            {
+              "text": "Source: WIRED Daily",
+              "url": "",
+              "bold": false,
+              "italic": false
+            }
+          ]
+        },
+        {
+          "type": "bulleted_list_item",
+          "runs": [
+            {
+              "text": "The year video became evidence.",
+              "url": "",
+              "bold": true,
+              "italic": false
+            },
+            {
+              "text": " The New York Times’ year-end video roundup shows how maps, satellite imagery, frame-by-frame analysis, field footage, and interviews can turn scrolling into actual reporting. The most memorable items: a glacier collapse, the Artemis II astronauts, the oldest Appalachian Trail through-hiker, and a close look at fake wellness influencers. ",
+              "url": "",
+              "bold": false,
+              "italic": false
+            },
+            {
+              "text": "Source: The Morning",
+              "url": "",
+              "bold": false,
+              "italic": false
+            }
+          ]
+        },
+        {
+          "type": "bulleted_list_item",
+          "runs": [
+            {
+              "text": "AI became real—and ugly.",
+              "url": "",
+              "bold": true,
+              "italic": false
+            },
+            {
+              "text": " 404 Media’s year-in-review says the technology’s most consequential turn was not that it got good, but that it became useful to attackers. Their podcast recap covers AI-powered hacking, the publication’s third anniversary, and the odd story of tracking rare books to an AI training center. ",
+              "url": "",
+              "bold": false,
+              "italic": false
+            },
+            {
+              "text": "Source: 404 Media",
+              "url": "",
+              "bold": false,
+              "italic": false
+            }
+          ]
+        },
+        {
+          "type": "heading_2",
+          "runs": [
+            {
+              "text": "Worth stealing",
+              "url": "",
+              "bold": false,
+              "italic": false
+            }
+          ]
+        },
+        {
+          "type": "bulleted_list_item",
+          "runs": [
+            {
+              "text": "Make curiosity social.",
+              "url": "",
+              "bold": true,
+              "italic": false
+            },
+            {
+              "text": " Dazed’s “clever is cool” report finds a backlash to frictionless living: personal curricula, “brain-stacking,” niche quiz games, book clubs, and cheap lecture-parties where people give ten-minute talks on everything from Animal Crossing art to mudlarking. The useful idea is not intellectual posturing; it’s building low-cost places where curiosity gives strangers a reason to meet. ",
+              "url": "",
+              "bold": false,
+              "italic": false
+            },
+            {
+              "text": "Source: Dazed",
+              "url": "",
+              "bold": false,
+              "italic": false
+            }
+          ]
+        },
+        {
+          "type": "bulleted_list_item",
+          "runs": [
+            {
+              "text": "Use the annual review as a reset, not a report card.",
+              "url": "",
+              "bold": true,
+              "italic": false
+            },
+            {
+              "text": " Farnam Street’s free 2026 review template arrives with three good prompts: what are you complacent about, which once-useful idea should you abandon, and what are you still striving toward? Its sharpest line comes from Madeleine Albright: “the act of striving is in itself the only way to keep faith with life.” ",
+              "url": "",
+              "bold": false,
+              "italic": false
+            },
+            {
+              "text": "Source: Brain Food",
+              "url": "",
+              "bold": false,
+              "italic": false
+            }
+          ]
+        },
+        {
+          "type": "heading_2",
+          "runs": [
+            {
+              "text": "Food & places",
+              "url": "",
+              "bold": false,
+              "italic": false
+            }
+          ]
+        },
+        {
+          "type": "bulleted_list_item",
+          "runs": [
+            {
+              "text": "Pear pancake cake is exactly what it sounds like.",
+              "url": "",
+              "bold": true,
+              "italic": false
+            },
+            {
+              "text": " NYT Cooking’s upside-down, caramelized-pear pancake is the rare recipe whose name does most of the selling. It is breakfast for one or two, with a fluffy center and crisp, buttery edges; apples can stand in for pears. ",
+              "url": "",
+              "bold": false,
+              "italic": false
+            },
+            {
+              "text": "Source: NYT Cooking",
+              "url": "",
+              "bold": false,
+              "italic": false
+            }
+          ]
+        },
+        {
+          "type": "bulleted_list_item",
+          "runs": [
+            {
+              "text": "New Year’s Eve without the restaurant bill.",
+              "url": "",
+              "bold": true,
+              "italic": false
+            },
+            {
+              "text": " The other NYT Cooking dispatch points to peppered steak with green-olive salsa verde, spicy clam pasta, and a very cozy white-bean-and-tomato bake. The best framing: a celebratory menu that feels chic without requiring a heroic amount of work. ",
+              "url": "",
+              "bold": false,
+              "italic": false
+            },
+            {
+              "text": "Source: Five Weeknight Dishes",
+              "url": "",
+              "bold": false,
+              "italic": false
+            }
+          ]
+        },
+        {
+          "type": "bulleted_list_item",
+          "runs": [
+            {
+              "text": "The good kind of sale round-up.",
+              "url": "",
+              "bold": true,
+              "italic": false
+            },
+            {
+              "text": " Laurel Pantin’s Earl Earl list is less about “deals” than about objects with a point of view: a weird Bode skunk sweater, a gooey vase, mouth-blown glasses, bright woven sandals, a tiny travel makeup kit, and a barista kettle that looks good enough to leave out. ",
+              "url": "",
+              "bold": false,
+              "italic": false
+            },
+            {
+              "text": "Source: Earl Earl",
+              "url": "",
+              "bold": false,
+              "italic": false
+            }
+          ]
+        },
+        {
+          "type": "heading_2",
+          "runs": [
+            {
+              "text": "One-liners",
+              "url": "",
+              "bold": false,
+              "italic": false
+            }
+          ]
+        },
+        {
+          "type": "bulleted_list_item",
+          "runs": [
+            {
+              "text": "The hardest ideas to give up are the ones that used to work. — Brain Food",
+              "url": "",
+              "bold": false,
+              "italic": false
+            }
+          ]
+        },
+        {
+          "type": "bulleted_list_item",
+          "runs": [
+            {
+              "text": "“More is missed by not looking than by not knowing.” — Thomas McCrae, via Brain Food",
+              "url": "",
+              "bold": false,
+              "italic": false
+            }
+          ]
+        },
+        {
+          "type": "bulleted_list_item",
+          "runs": [
+            {
+              "text": "The next status symbol may be having a mind you still use yourself. — Dazed, distilled",
+              "url": "",
+              "bold": false,
+              "italic": false
+            }
+          ]
+        },
+        {
+          "type": "bulleted_list_item",
+          "runs": [
+            {
+              "text": "A pear pancake cake is a tiny argument for making ordinary weekends feel ceremonial.",
+              "url": "",
+              "bold": false,
+              "italic": false
+            }
+          ]
+        },
+        {
+          "type": "heading_2",
+          "runs": [
+            {
+              "text": "The front page takeaway",
+              "url": "",
+              "bold": false,
+              "italic": false
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "runs": [
+            {
+              "text": "The day’s newsletters kept circling one instinct: when convenience, automation, and algorithmic sameness get too good, people start looking for friction with personality—making things at home, reading in public, cooking something slightly absurd, and gathering around a subject nobody had to monetize first.",
+              "url": "",
+              "bold": false,
+              "italic": false
+            }
+          ]
+        }
+      ],
+      "publishedAt": "2026-12-27T22:06:00Z",
+      "links": []
     }
   ]
 }
