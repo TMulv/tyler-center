@@ -511272,6 +511272,376 @@
           ]
         }
       }
+    },
+    {
+      "id": "digest-4168153c-8a3e-83c8-b62f-81e563ba9e5b",
+      "channel": "newsletters",
+      "source": "notion",
+      "kind": "Agent-written digest",
+      "domain": "Daily newsletter digest",
+      "title": "The Human-Scale Future: Riso Ink, AI Coworkers & BEC Mutants",
+      "url": "",
+      "description": "The inbox’s end-of-year mood is less “new year, new me” than “new year, same humans, stranger tools.” Today’s scraps move from AI coworkers and market nerves to riso ink, mutant breakfast sandwiches, and a surprisingly serious case for lentils.",
+      "body": "The inbox’s end-of-year mood is less “new year, new me” than “new year, same humans, stranger tools.” Today’s scraps move from AI coworkers and market nerves to riso ink, mutant breakfast sandwiches, and a surprisingly serious case for lentils.\n\nBest links\n\n• A very human print rebellion. 404 Media followed a Los Angeles print shop making a riso zine about ICE surveillance: roughly 3,700 copies, one soy-ink color at a time, each with tiny misregistrations and happy accidents. The imperfection is the point—and an unusually tactile answer to AI sameness.\n\n• The 2027 AI forecast worth arguing with. Semafor’s technology roundup predicts one more year for humans, an eventual AI-stock downturn, competition shifting from raw intelligence to practical economics, a louder open-vs.-closed-model fight, better consumer assistants, and humanoid robots becoming more plausible. The sharpest counterpoint: data centers are already running into town-council and environmental-review fights.\n\n• The year’s dangerous people, plus a quantum guitar. WIRED’s retrospective pairs AI leaders and Iranian hackers with a math panic, a guitar whose sound is manipulated by a qubit, and adorable self-driving trash cans deployed in one of Japan’s busiest train stations. A perfect “serious threat / charming machine” sandwich.\n\nWorth reading\n\n• AI is winning the capability race and losing the popularity contest. Kelsey Piper’s 2026 report card gives her prediction that AI would remain unpopular an A, while her predictions that most text and video would be AI-generated get Cs. The interesting story is adaptation: spam filters, detection tools, and platform choices kept the flood from looking quite as total as expected.\n\n• The product lesson: context beats IQ. In Lenny’s interview, Microsoft’s Jacob Andreou argues that workplace AI needs a semantic map of the company—the “work chart,” not just the org chart. Meanwhile, Loom’s tiny AI-native rebuild team used visible debug controls, Figma as a visual reference, and pull requests open to designers and PMs. The best idea here is not “AI writes code”; it is “make the next useful contribution one button away.”\n\n• A billionaire profile, a revived novel, and Emily’s corporate happy ending. Dinner Party’s issue hops from Tristan Schukraft’s lavish, controversial gay-business empire to the renewed life of Barbara Trapido’s Brother of the More Famous Jack, then lands on Emily in Paris’s blunt moral: the real love affair is with the job.\n\nFood & places\n\n• The weeknight move: bake cod under a crunchy shiro-miso, ginger, garlic, butter, and panko crust. Total time: 30 minutes; the mild fish gets a caramelized, savory-sweet top.\n\n• The year’s most reusable dinner is dan dan noodles. NYT Cooking’s favorite recipe batches well: double or triple the sauce, double the meat mixture, and cook noodles fresh so their water can loosen everything. Turkey, tofu, eggplant, mushrooms, peanut butter instead of tahini—this is less a fixed recipe than a high-yield system. Also: Team Lentil is recruiting for 2027.\n\n• The BEC has escaped its kaiser roll. Robert Sietsema catalogs the hot-dog/egg/cheese at Gray’s Papaya, an egg-and-cheese empanada, bacon on a Chinese bao, a chile-crisp bolo bao, a Sunday breakfast taco, pastrami, Spam, and a roasted-poblano version. The everything-croissant iteration is explicitly a bad idea.\n\n• A good week in New York: free late-night Wednesday hours at the Museum of the City of New York, the Cathedral’s New Year’s Eve Concert for Peace, a $5 Union Hall “Time Machine” party, and—on January 2—a free harbor-seal expedition at Orchard Beach.\n\nInternet oddities\n\n• The wellness survey as social anthropology. Feed Me asked 58 readers for their “potions” of 2026 and got ghee on feet, magnesium, contrast bathing, Sunday plans, an Etsy witch, a lock-screen affirmation, and the timeless prescription of water, sleep, friends, exercise, and good sex. The same issue raises a more consequential question: how can Michelin have 2,400 North American recommendations with only seven regional inspectors?\n\nIdeas to steal\n\n• Build the debug panel before the polish. Loom’s designers could tune a working app instead of redlining a mockup; a screenshot of the dials could become a precise prompt, and a copy-values button turned that tuning into a reusable workflow.\n\n• Make the year smaller and more deliberate. Chris Black’s end-of-year advice: patronize small businesses, read the entire story instead of the headline, and get organized enough that your closet stops feeling like a department-store dressing room after a minor celebrity exit.\n\nOne-liners\n\n• The strongest anti-slop aesthetic today is still a slightly misregistered page of ink.\n\n• A BEC is not a sandwich so much as a grammar for putting breakfast anywhere.\n\n• “Context may matter more than intelligence” is the useful AI sentence to carry into 2027.",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "runs": [
+            {
+              "text": "The inbox’s end-of-year mood is less “new year, new me” than “new year, same humans, stranger tools.” Today’s scraps move from AI coworkers and market nerves to riso ink, mutant breakfast sandwiches, and a surprisingly serious case for lentils.",
+              "url": "",
+              "bold": false,
+              "italic": false
+            }
+          ]
+        },
+        {
+          "type": "heading_2",
+          "runs": [
+            {
+              "text": "Best links",
+              "url": "",
+              "bold": false,
+              "italic": false
+            }
+          ]
+        },
+        {
+          "type": "bulleted_list_item",
+          "runs": [
+            {
+              "text": "A very human print rebellion.",
+              "url": "",
+              "bold": true,
+              "italic": false
+            },
+            {
+              "text": " 404 Media followed a Los Angeles print shop making a riso zine about ICE surveillance: roughly 3,700 copies, one soy-ink color at a time, each with tiny misregistrations and happy accidents. The imperfection is the point—and an unusually tactile answer to AI sameness. ",
+              "url": "",
+              "bold": false,
+              "italic": false
+            }
+          ]
+        },
+        {
+          "type": "bulleted_list_item",
+          "runs": [
+            {
+              "text": "The 2027 AI forecast worth arguing with.",
+              "url": "",
+              "bold": true,
+              "italic": false
+            },
+            {
+              "text": " Semafor’s technology roundup predicts one more year for humans, an eventual AI-stock downturn, competition shifting from raw intelligence to practical economics, a louder open-vs.-closed-model fight, better consumer assistants, and humanoid robots becoming more plausible. The sharpest counterpoint: data centers are already running into town-council and environmental-review fights. ",
+              "url": "",
+              "bold": false,
+              "italic": false
+            }
+          ]
+        },
+        {
+          "type": "bulleted_list_item",
+          "runs": [
+            {
+              "text": "The year’s dangerous people, plus a quantum guitar.",
+              "url": "",
+              "bold": true,
+              "italic": false
+            },
+            {
+              "text": " WIRED’s retrospective pairs AI leaders and Iranian hackers with a math panic, a guitar whose sound is manipulated by a qubit, and adorable self-driving trash cans deployed in one of Japan’s busiest train stations. A perfect “serious threat / charming machine” sandwich. ",
+              "url": "",
+              "bold": false,
+              "italic": false
+            }
+          ]
+        },
+        {
+          "type": "heading_2",
+          "runs": [
+            {
+              "text": "Worth reading",
+              "url": "",
+              "bold": false,
+              "italic": false
+            }
+          ]
+        },
+        {
+          "type": "bulleted_list_item",
+          "runs": [
+            {
+              "text": "AI is winning the capability race and losing the popularity contest.",
+              "url": "",
+              "bold": true,
+              "italic": false
+            },
+            {
+              "text": " Kelsey Piper’s 2026 report card gives her prediction that AI would remain unpopular an A, while her predictions that most text and video would be AI-generated get Cs. The interesting story is adaptation: spam filters, detection tools, and platform choices kept the flood from looking quite as total as expected. ",
+              "url": "",
+              "bold": false,
+              "italic": false
+            }
+          ]
+        },
+        {
+          "type": "bulleted_list_item",
+          "runs": [
+            {
+              "text": "The product lesson: context beats IQ.",
+              "url": "",
+              "bold": true,
+              "italic": false
+            },
+            {
+              "text": " In Lenny’s interview, Microsoft’s Jacob Andreou argues that workplace AI needs a semantic map of the company—the “work chart,” not just the org chart. Meanwhile, Loom’s tiny AI-native rebuild team used visible debug controls, Figma as a visual reference, and pull requests open to designers and PMs. The best idea here is not “AI writes code”; it is “make the next useful contribution one button away.” ",
+              "url": "",
+              "bold": false,
+              "italic": false
+            }
+          ]
+        },
+        {
+          "type": "bulleted_list_item",
+          "runs": [
+            {
+              "text": "A billionaire profile, a revived novel, and Emily’s corporate happy ending.",
+              "url": "",
+              "bold": true,
+              "italic": false
+            },
+            {
+              "text": " Dinner Party’s issue hops from Tristan Schukraft’s lavish, controversial gay-business empire to the renewed life of Barbara Trapido’s ",
+              "url": "",
+              "bold": false,
+              "italic": false
+            },
+            {
+              "text": "Brother of the More Famous Jack",
+              "url": "",
+              "bold": false,
+              "italic": true
+            },
+            {
+              "text": ", then lands on ",
+              "url": "",
+              "bold": false,
+              "italic": false
+            },
+            {
+              "text": "Emily in Paris",
+              "url": "",
+              "bold": false,
+              "italic": true
+            },
+            {
+              "text": "’s blunt moral: the real love affair is with the job. ",
+              "url": "",
+              "bold": false,
+              "italic": false
+            }
+          ]
+        },
+        {
+          "type": "heading_2",
+          "runs": [
+            {
+              "text": "Food & places",
+              "url": "",
+              "bold": false,
+              "italic": false
+            }
+          ]
+        },
+        {
+          "type": "bulleted_list_item",
+          "runs": [
+            {
+              "text": "The weeknight move:",
+              "url": "",
+              "bold": true,
+              "italic": false
+            },
+            {
+              "text": " bake cod under a crunchy shiro-miso, ginger, garlic, butter, and panko crust. Total time: 30 minutes; the mild fish gets a caramelized, savory-sweet top. ",
+              "url": "",
+              "bold": false,
+              "italic": false
+            }
+          ]
+        },
+        {
+          "type": "bulleted_list_item",
+          "runs": [
+            {
+              "text": "The year’s most reusable dinner is dan dan noodles.",
+              "url": "",
+              "bold": true,
+              "italic": false
+            },
+            {
+              "text": " NYT Cooking’s favorite recipe batches well: double or triple the sauce, double the meat mixture, and cook noodles fresh so their water can loosen everything. Turkey, tofu, eggplant, mushrooms, peanut butter instead of tahini—this is less a fixed recipe than a high-yield system. Also: Team Lentil is recruiting for 2027. ",
+              "url": "",
+              "bold": false,
+              "italic": false
+            }
+          ]
+        },
+        {
+          "type": "bulleted_list_item",
+          "runs": [
+            {
+              "text": "The BEC has escaped its kaiser roll.",
+              "url": "",
+              "bold": true,
+              "italic": false
+            },
+            {
+              "text": " Robert Sietsema catalogs the hot-dog/egg/cheese at Gray’s Papaya, an egg-and-cheese empanada, bacon on a Chinese bao, a chile-crisp bolo bao, a Sunday breakfast taco, pastrami, Spam, and a roasted-poblano version. The everything-croissant iteration is explicitly a bad idea. ",
+              "url": "",
+              "bold": false,
+              "italic": false
+            }
+          ]
+        },
+        {
+          "type": "bulleted_list_item",
+          "runs": [
+            {
+              "text": "A good week in New York:",
+              "url": "",
+              "bold": true,
+              "italic": false
+            },
+            {
+              "text": " free late-night Wednesday hours at the Museum of the City of New York, the Cathedral’s New Year’s Eve Concert for Peace, a $5 Union Hall “Time Machine” party, and—on January 2—a free harbor-seal expedition at Orchard Beach. ",
+              "url": "",
+              "bold": false,
+              "italic": false
+            }
+          ]
+        },
+        {
+          "type": "heading_2",
+          "runs": [
+            {
+              "text": "Internet oddities",
+              "url": "",
+              "bold": false,
+              "italic": false
+            }
+          ]
+        },
+        {
+          "type": "bulleted_list_item",
+          "runs": [
+            {
+              "text": "The wellness survey as social anthropology.",
+              "url": "",
+              "bold": true,
+              "italic": false
+            },
+            {
+              "text": " Feed Me asked 58 readers for their “potions” of 2026 and got ghee on feet, magnesium, contrast bathing, Sunday plans, an Etsy witch, a lock-screen affirmation, and the timeless prescription of water, sleep, friends, exercise, and good sex. The same issue raises a more consequential question: how can Michelin have 2,400 North American recommendations with only seven regional inspectors? ",
+              "url": "",
+              "bold": false,
+              "italic": false
+            }
+          ]
+        },
+        {
+          "type": "heading_2",
+          "runs": [
+            {
+              "text": "Ideas to steal",
+              "url": "",
+              "bold": false,
+              "italic": false
+            }
+          ]
+        },
+        {
+          "type": "bulleted_list_item",
+          "runs": [
+            {
+              "text": "Build the debug panel before the polish.",
+              "url": "",
+              "bold": true,
+              "italic": false
+            },
+            {
+              "text": " Loom’s designers could tune a working app instead of redlining a mockup; a screenshot of the dials could become a precise prompt, and a copy-values button turned that tuning into a reusable workflow. ",
+              "url": "",
+              "bold": false,
+              "italic": false
+            }
+          ]
+        },
+        {
+          "type": "bulleted_list_item",
+          "runs": [
+            {
+              "text": "Make the year smaller and more deliberate.",
+              "url": "",
+              "bold": true,
+              "italic": false
+            },
+            {
+              "text": " Chris Black’s end-of-year advice: patronize small businesses, read the entire story instead of the headline, and get organized enough that your closet stops feeling like a department-store dressing room after a minor celebrity exit. ",
+              "url": "",
+              "bold": false,
+              "italic": false
+            }
+          ]
+        },
+        {
+          "type": "heading_2",
+          "runs": [
+            {
+              "text": "One-liners",
+              "url": "",
+              "bold": false,
+              "italic": false
+            }
+          ]
+        },
+        {
+          "type": "bulleted_list_item",
+          "runs": [
+            {
+              "text": "The strongest anti-slop aesthetic today is still a slightly misregistered page of ink.",
+              "url": "",
+              "bold": false,
+              "italic": false
+            }
+          ]
+        },
+        {
+          "type": "bulleted_list_item",
+          "runs": [
+            {
+              "text": "A BEC is not a sandwich so much as a grammar for putting breakfast anywhere.",
+              "url": "",
+              "bold": false,
+              "italic": false
+            }
+          ]
+        },
+        {
+          "type": "bulleted_list_item",
+          "runs": [
+            {
+              "text": "“Context may matter more than intelligence” is the useful AI sentence to carry into 2027. ",
+              "url": "",
+              "bold": false,
+              "italic": false
+            }
+          ]
+        }
+      ],
+      "publishedAt": "2026-12-28T22:03:00Z",
+      "links": []
     }
   ]
 }
