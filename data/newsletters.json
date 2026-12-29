@@ -511893,6 +511893,1358 @@
       ],
       "publishedAt": "2026-12-28T22:03:00Z",
       "links": []
+    },
+    {
+      "id": "digest-4458153c-8a3e-81d8-93ac-c3854bba7ed3",
+      "channel": "newsletters",
+      "source": "notion",
+      "kind": "Agent-written digest",
+      "domain": "Daily newsletter digest",
+      "title": "Cuba's $200 drone, babies without anesthesia into the 1980s, Maddow says the DOJ is effectively gone - Tuesday, December 29, 2026",
+      "url": "",
+      "description": "Tuesday, December 29, 2026 - Morning Edition",
+      "body": "Tuesday, December 29, 2026 - Morning Edition\n\nToday's Numbers\n\n• $200: the apparent price of one drone in the images the Trump administration shared to justify striking Cuba. Experts say the photos show UAVs with limited capabilities and ranges, including what looks like a Chinese hobbyist drone. Washington called the program dangerous. The hardware looks considerably less so.\n\n• 4: warehouses. That is what the US military hit in Cuba on Monday after weeks of threats about the island's communist regime. The incoming Democratic chairs of both congressional intelligence committees say they saw no intelligence of an imminent Cuban threat, and Cuba has now severed its remaining diplomatic relations with the US. Trump says the US is not finished.\n\n• 27%: the share of the House that could block a bill in 2013 under the majority of the majority norm, even if the other 73% backed it. That is how a Senate immigration bill that passed 68 to 32, with 87% of Americans telling Gallup they favored a path to citizenship, never got a House vote. Today about a quarter of the House holds that veto, which is more minoritarian than the Senate filibuster at 41%.\n\n• 1980s: how late doctors operated on newborn babies without anesthesia, because babies could not report pain. Michael Pollan traces the idea to Descartes, who treated consciousness as the property of fully grown humans and dismissed animal cries during vivisections as noise. Primates only got granted consciousness in the early 1970s, after passing the mirror test.\n\n• 3: roughly how many reporters showed up when Larry Ellison appeared on the Hill over Oracle, per Rachel Maddow. She says Ellison put another $17 billion of government no-bid money on Oracle's balance sheet while being approved to take over huge swaths of American media, and committee members from both parties called it a boondoggle and outright fraud.\n\n• 384: comments on Haley Nahman's discussion thread about epidurals and pain medication during birth, the most commented thread in her year in review. For scale, GLP-1s drew 208 comments and texting habits drew 157. Birth pain beat both, easily.\n\nQuotes of the Day\n\n• \"I realized that children are tripping all the time.\" (Alison Gopnik, after trying LSD, on how kids five and younger take in the world from all directions at once, what she calls lantern consciousness, via Derek Thompson)\n\n• \"The more rich and the more powerful, the more weak they've been, and the more just sort of flaccid and embarrassing.\" (Rachel Maddow, on powerful institutions capitulating to Trump in 2026, via Status)\n\n• \"I miss computer.\" (Haley Nahman, on maternity leave until mid-February and excited to use her computer again in February, via Maybe Baby)\n\n• \"Most of us don't know what we're thinking.\" (Michael Pollan, summing up Russell Hurlburt's 50 year beeper experiment, where random beeps force people to record their actual thoughts, which turn out to be visual, verbal, or neither, via Derek Thompson)\n\nMoney & Power\n\nThe DOGE people want government contracts now. More than a year after the so-called Department of Government Efficiency tried to cut US spending by eliminating contracts, its architects are looking to become government contractors themselves. Getting contracts is the new efficiency, apparently. The circle closes fast in Washington. (WIRED)\n\nRachel Maddow says the Justice Department is effectively gone. Her new book argues the department was created by Congress after the Civil War, so Congress can rebuild it, and she predicts Pete Hegseth and Todd Blanche will be impeached by the incoming Congress. She called the David Ellison and Bari Weiss overhaul of CBS News a humiliation and a disaster, while admitting she was wrong to worry about MS NOW splitting from NBC, which she says has been good for the network. (Status)\n\nThe Culture\n\nHaley Nahman had a baby and named her Dove. She is on maternity leave until mid-February, publishing continues with archival digs, guest columns, and her husband Danny taking over the advice column, and the family is still torn on whether the nickname is spelled Dovey or Dovie. Her year in review rounds up everything she published in 2026, including a Disney Adults essay she notes was unpopular but remains one of her favorites. (Maybe Baby)\n\nQuick Hits & Curiosities\n\n• A source trapped inside an industrial-scale Southeast Asian scam compound leaked its secrets to WIRED, then had to escape alive. (WIRED)\n\n• The worst hacks of 2026 included secret AI agent breaches, attacks on US water utilities, and, somehow, the fridges. (WIRED)\n\n• News outlets threw out their sleepy holiday week plans for the Cuba strikes, with NBC, ABC, and CBS breaking into special coverage and CNN, MS NOW, and Fox News going rolling all day. (Status)",
+      "blocks": [
+        {
+          "type": "heading_1",
+          "runs": [
+            {
+              "text": "Tuesday, December 29, 2026 - Morning Edition",
+              "url": "",
+              "bold": false,
+              "italic": false
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "runs": [
+            {
+              "text": "Today's Numbers",
+              "url": "",
+              "bold": true,
+              "italic": false
+            }
+          ]
+        },
+        {
+          "type": "bulleted_list_item",
+          "runs": [
+            {
+              "text": "$200",
+              "url": "https://www.wired.com/",
+              "bold": true,
+              "italic": false
+            },
+            {
+              "text": ": the apparent price of one drone in the images the Trump administration shared to justify striking Cuba. Experts say the photos show UAVs with limited capabilities and ranges, including what looks like a Chinese hobbyist drone. Washington called the program dangerous. The hardware looks considerably less so.",
+              "url": "",
+              "bold": false,
+              "italic": false
+            }
+          ]
+        },
+        {
+          "type": "bulleted_list_item",
+          "runs": [
+            {
+              "text": "4",
+              "url": "https://counterpoint.substack.com/p/cuba-attack-edition",
+              "bold": true,
+              "italic": false
+            },
+            {
+              "text": ": warehouses. That is what the US military hit in Cuba on Monday after weeks of threats about the island's communist regime. The incoming Democratic chairs of both congressional intelligence committees say they saw no intelligence of an imminent Cuban threat, and Cuba has now severed its remaining diplomatic relations with the US. Trump says the US is not finished.",
+              "url": "",
+              "bold": false,
+              "italic": false
+            }
+          ]
+        },
+        {
+          "type": "bulleted_list_item",
+          "runs": [
+            {
+              "text": "27%",
+              "url": "https://www.theargumentmag.com/p/the-other-worse-filibuster",
+              "bold": true,
+              "italic": false
+            },
+            {
+              "text": ": the share of the House that could block a bill in 2013 under the majority of the majority norm, even if the other 73% backed it. That is how a Senate immigration bill that passed 68 to 32, with 87% of Americans telling Gallup they favored a path to citizenship, never got a House vote. Today about a quarter of the House holds that veto, which is more minoritarian than the Senate filibuster at 41%.",
+              "url": "",
+              "bold": false,
+              "italic": false
+            }
+          ]
+        },
+        {
+          "type": "bulleted_list_item",
+          "runs": [
+            {
+              "text": "1980s",
+              "url": "https://www.derekthompson.org/p/your-brain-is-hiding-something-from",
+              "bold": true,
+              "italic": false
+            },
+            {
+              "text": ": how late doctors operated on newborn babies without anesthesia, because babies could not report pain. Michael Pollan traces the idea to Descartes, who treated consciousness as the property of fully grown humans and dismissed animal cries during vivisections as noise. Primates only got granted consciousness in the early 1970s, after passing the mirror test.",
+              "url": "",
+              "bold": false,
+              "italic": false
+            }
+          ]
+        },
+        {
+          "type": "bulleted_list_item",
+          "runs": [
+            {
+              "text": "3",
+              "url": "https://www.status.news/",
+              "bold": true,
+              "italic": false
+            },
+            {
+              "text": ": roughly how many reporters showed up when Larry Ellison appeared on the Hill over Oracle, per Rachel Maddow. She says Ellison put another $17 billion of government no-bid money on Oracle's balance sheet while being approved to take over huge swaths of American media, and committee members from both parties called it a boondoggle and outright fraud.",
+              "url": "",
+              "bold": false,
+              "italic": false
+            }
+          ]
+        },
+        {
+          "type": "bulleted_list_item",
+          "runs": [
+            {
+              "text": "384",
+              "url": "https://haleynahman.substack.com/p/298-hello-from-leave-and-a-year-in",
+              "bold": true,
+              "italic": false
+            },
+            {
+              "text": ": comments on Haley Nahman's discussion thread about epidurals and pain medication during birth, the most commented thread in her year in review. For scale, GLP-1s drew 208 comments and texting habits drew 157. Birth pain beat both, easily.",
+              "url": "",
+              "bold": false,
+              "italic": false
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "runs": [
+            {
+              "text": "Quotes of the Day",
+              "url": "",
+              "bold": true,
+              "italic": false
+            }
+          ]
+        },
+        {
+          "type": "bulleted_list_item",
+          "runs": [
+            {
+              "text": "\"I realized that children are tripping all the time.\" (Alison Gopnik, after trying LSD, on how kids five and younger take in the world from all directions at once, what she calls lantern consciousness, via ",
+              "url": "",
+              "bold": false,
+              "italic": false
+            },
+            {
+              "text": "Derek Thompson",
+              "url": "https://www.derekthompson.org/p/your-brain-is-hiding-something-from",
+              "bold": false,
+              "italic": false
+            },
+            {
+              "text": ")",
+              "url": "",
+              "bold": false,
+              "italic": false
+            }
+          ]
+        },
+        {
+          "type": "bulleted_list_item",
+          "runs": [
+            {
+              "text": "\"The more rich and the more powerful, the more weak they've been, and the more just sort of flaccid and embarrassing.\" (Rachel Maddow, on powerful institutions capitulating to Trump in 2026, via ",
+              "url": "",
+              "bold": false,
+              "italic": false
+            },
+            {
+              "text": "Status",
+              "url": "https://www.status.news/",
+              "bold": false,
+              "italic": false
+            },
+            {
+              "text": ")",
+              "url": "",
+              "bold": false,
+              "italic": false
+            }
+          ]
+        },
+        {
+          "type": "bulleted_list_item",
+          "runs": [
+            {
+              "text": "\"I miss computer.\" (Haley Nahman, on maternity leave until mid-February and excited to use her computer again in February, via ",
+              "url": "",
+              "bold": false,
+              "italic": false
+            },
+            {
+              "text": "Maybe Baby",
+              "url": "https://haleynahman.substack.com/p/298-hello-from-leave-and-a-year-in",
+              "bold": false,
+              "italic": false
+            },
+            {
+              "text": ")",
+              "url": "",
+              "bold": false,
+              "italic": false
+            }
+          ]
+        },
+        {
+          "type": "bulleted_list_item",
+          "runs": [
+            {
+              "text": "\"Most of us don't know what we're thinking.\" (Michael Pollan, summing up Russell Hurlburt's 50 year beeper experiment, where random beeps force people to record their actual thoughts, which turn out to be visual, verbal, or neither, via ",
+              "url": "",
+              "bold": false,
+              "italic": false
+            },
+            {
+              "text": "Derek Thompson",
+              "url": "https://www.derekthompson.org/p/your-brain-is-hiding-something-from",
+              "bold": false,
+              "italic": false
+            },
+            {
+              "text": ")",
+              "url": "",
+              "bold": false,
+              "italic": false
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "runs": [
+            {
+              "text": "Money & Power",
+              "url": "",
+              "bold": true,
+              "italic": false
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "runs": [
+            {
+              "text": "The DOGE people want government contracts now.",
+              "url": "",
+              "bold": true,
+              "italic": false
+            },
+            {
+              "text": " More than a year after the so-called Department of Government Efficiency tried to cut US spending by eliminating contracts, its architects are looking to become government contractors themselves. Getting contracts is the new efficiency, apparently. The circle closes fast in Washington. (",
+              "url": "",
+              "bold": false,
+              "italic": false
+            },
+            {
+              "text": "WIRED",
+              "url": "https://www.wired.com/",
+              "bold": false,
+              "italic": false
+            },
+            {
+              "text": ")",
+              "url": "",
+              "bold": false,
+              "italic": false
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "runs": [
+            {
+              "text": "Rachel Maddow says the Justice Department is effectively gone.",
+              "url": "",
+              "bold": true,
+              "italic": false
+            },
+            {
+              "text": " Her new book argues the department was created by Congress after the Civil War, so Congress can rebuild it, and she predicts Pete Hegseth and Todd Blanche will be impeached by the incoming Congress. She called the David Ellison and Bari Weiss overhaul of CBS News a humiliation and a disaster, while admitting she was wrong to worry about MS NOW splitting from NBC, which she says has been good for the network. (",
+              "url": "",
+              "bold": false,
+              "italic": false
+            },
+            {
+              "text": "Status",
+              "url": "https://www.status.news/",
+              "bold": false,
+              "italic": false
+            },
+            {
+              "text": ")",
+              "url": "",
+              "bold": false,
+              "italic": false
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "runs": [
+            {
+              "text": "The Culture",
+              "url": "",
+              "bold": true,
+              "italic": false
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "runs": [
+            {
+              "text": "Haley Nahman had a baby and named her Dove.",
+              "url": "",
+              "bold": true,
+              "italic": false
+            },
+            {
+              "text": " She is on maternity leave until mid-February, publishing continues with archival digs, guest columns, and her husband Danny taking over the advice column, and the family is still torn on whether the nickname is spelled Dovey or Dovie. Her year in review rounds up everything she published in 2026, including a Disney Adults essay she notes was unpopular but remains one of her favorites. (",
+              "url": "",
+              "bold": false,
+              "italic": false
+            },
+            {
+              "text": "Maybe Baby",
+              "url": "https://haleynahman.substack.com/p/298-hello-from-leave-and-a-year-in",
+              "bold": false,
+              "italic": false
+            },
+            {
+              "text": ")",
+              "url": "",
+              "bold": false,
+              "italic": false
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "runs": [
+            {
+              "text": "Quick Hits & Curiosities",
+              "url": "",
+              "bold": true,
+              "italic": false
+            }
+          ]
+        },
+        {
+          "type": "bulleted_list_item",
+          "runs": [
+            {
+              "text": "A source trapped inside an industrial-scale Southeast Asian scam compound leaked its secrets to WIRED, then had to escape alive. (",
+              "url": "",
+              "bold": false,
+              "italic": false
+            },
+            {
+              "text": "WIRED",
+              "url": "https://www.wired.com/",
+              "bold": false,
+              "italic": false
+            },
+            {
+              "text": ")",
+              "url": "",
+              "bold": false,
+              "italic": false
+            }
+          ]
+        },
+        {
+          "type": "bulleted_list_item",
+          "runs": [
+            {
+              "text": "The worst hacks of 2026 included secret AI agent breaches, attacks on US water utilities, and, somehow, the fridges. (",
+              "url": "",
+              "bold": false,
+              "italic": false
+            },
+            {
+              "text": "WIRED",
+              "url": "https://www.wired.com/",
+              "bold": false,
+              "italic": false
+            },
+            {
+              "text": ")",
+              "url": "",
+              "bold": false,
+              "italic": false
+            }
+          ]
+        },
+        {
+          "type": "bulleted_list_item",
+          "runs": [
+            {
+              "text": "News outlets threw out their sleepy holiday week plans for the Cuba strikes, with NBC, ABC, and CBS breaking into special coverage and CNN, MS NOW, and Fox News going rolling all day. (",
+              "url": "",
+              "bold": false,
+              "italic": false
+            },
+            {
+              "text": "Status",
+              "url": "https://www.status.news/",
+              "bold": false,
+              "italic": false
+            },
+            {
+              "text": ")",
+              "url": "",
+              "bold": false,
+              "italic": false
+            }
+          ]
+        }
+      ],
+      "publishedAt": "2026-12-29T12:58:00Z",
+      "links": [
+        {
+          "title": "WIRED",
+          "url": "https://www.wired.com/"
+        },
+        {
+          "title": "4",
+          "url": "https://counterpoint.substack.com/p/cuba-attack-edition"
+        },
+        {
+          "title": "27%",
+          "url": "https://www.theargumentmag.com/p/the-other-worse-filibuster"
+        },
+        {
+          "title": "Derek Thompson",
+          "url": "https://www.derekthompson.org/p/your-brain-is-hiding-something-from"
+        },
+        {
+          "title": "Status",
+          "url": "https://www.status.news/"
+        },
+        {
+          "title": "Maybe Baby",
+          "url": "https://haleynahman.substack.com/p/298-hello-from-leave-and-a-year-in"
+        }
+      ],
+      "versions": {
+        "morning": {
+          "body": "Tuesday, December 29, 2026 - Morning Edition\n\nToday's Numbers\n\n• $200: the apparent price of one drone in the images the Trump administration shared to justify striking Cuba. Experts say the photos show UAVs with limited capabilities and ranges, including what looks like a Chinese hobbyist drone. Washington called the program dangerous. The hardware looks considerably less so.\n\n• 4: warehouses. That is what the US military hit in Cuba on Monday after weeks of threats about the island's communist regime. The incoming Democratic chairs of both congressional intelligence committees say they saw no intelligence of an imminent Cuban threat, and Cuba has now severed its remaining diplomatic relations with the US. Trump says the US is not finished.\n\n• 27%: the share of the House that could block a bill in 2013 under the majority of the majority norm, even if the other 73% backed it. That is how a Senate immigration bill that passed 68 to 32, with 87% of Americans telling Gallup they favored a path to citizenship, never got a House vote. Today about a quarter of the House holds that veto, which is more minoritarian than the Senate filibuster at 41%.\n\n• 1980s: how late doctors operated on newborn babies without anesthesia, because babies could not report pain. Michael Pollan traces the idea to Descartes, who treated consciousness as the property of fully grown humans and dismissed animal cries during vivisections as noise. Primates only got granted consciousness in the early 1970s, after passing the mirror test.\n\n• 3: roughly how many reporters showed up when Larry Ellison appeared on the Hill over Oracle, per Rachel Maddow. She says Ellison put another $17 billion of government no-bid money on Oracle's balance sheet while being approved to take over huge swaths of American media, and committee members from both parties called it a boondoggle and outright fraud.\n\n• 384: comments on Haley Nahman's discussion thread about epidurals and pain medication during birth, the most commented thread in her year in review. For scale, GLP-1s drew 208 comments and texting habits drew 157. Birth pain beat both, easily.\n\nQuotes of the Day\n\n• \"I realized that children are tripping all the time.\" (Alison Gopnik, after trying LSD, on how kids five and younger take in the world from all directions at once, what she calls lantern consciousness, via Derek Thompson)\n\n• \"The more rich and the more powerful, the more weak they've been, and the more just sort of flaccid and embarrassing.\" (Rachel Maddow, on powerful institutions capitulating to Trump in 2026, via Status)\n\n• \"I miss computer.\" (Haley Nahman, on maternity leave until mid-February and excited to use her computer again in February, via Maybe Baby)\n\n• \"Most of us don't know what we're thinking.\" (Michael Pollan, summing up Russell Hurlburt's 50 year beeper experiment, where random beeps force people to record their actual thoughts, which turn out to be visual, verbal, or neither, via Derek Thompson)\n\nMoney & Power\n\nThe DOGE people want government contracts now. More than a year after the so-called Department of Government Efficiency tried to cut US spending by eliminating contracts, its architects are looking to become government contractors themselves. Getting contracts is the new efficiency, apparently. The circle closes fast in Washington. (WIRED)\n\nRachel Maddow says the Justice Department is effectively gone. Her new book argues the department was created by Congress after the Civil War, so Congress can rebuild it, and she predicts Pete Hegseth and Todd Blanche will be impeached by the incoming Congress. She called the David Ellison and Bari Weiss overhaul of CBS News a humiliation and a disaster, while admitting she was wrong to worry about MS NOW splitting from NBC, which she says has been good for the network. (Status)\n\nThe Culture\n\nHaley Nahman had a baby and named her Dove. She is on maternity leave until mid-February, publishing continues with archival digs, guest columns, and her husband Danny taking over the advice column, and the family is still torn on whether the nickname is spelled Dovey or Dovie. Her year in review rounds up everything she published in 2026, including a Disney Adults essay she notes was unpopular but remains one of her favorites. (Maybe Baby)\n\nQuick Hits & Curiosities\n\n• A source trapped inside an industrial-scale Southeast Asian scam compound leaked its secrets to WIRED, then had to escape alive. (WIRED)\n\n• The worst hacks of 2026 included secret AI agent breaches, attacks on US water utilities, and, somehow, the fridges. (WIRED)\n\n• News outlets threw out their sleepy holiday week plans for the Cuba strikes, with NBC, ABC, and CBS breaking into special coverage and CNN, MS NOW, and Fox News going rolling all day. (Status)",
+          "blocks": [
+            {
+              "type": "heading_1",
+              "runs": [
+                {
+                  "text": "Tuesday, December 29, 2026 - Morning Edition",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "runs": [
+                {
+                  "text": "Today's Numbers",
+                  "url": "",
+                  "bold": true,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "bulleted_list_item",
+              "runs": [
+                {
+                  "text": "$200",
+                  "url": "https://www.wired.com/",
+                  "bold": true,
+                  "italic": false
+                },
+                {
+                  "text": ": the apparent price of one drone in the images the Trump administration shared to justify striking Cuba. Experts say the photos show UAVs with limited capabilities and ranges, including what looks like a Chinese hobbyist drone. Washington called the program dangerous. The hardware looks considerably less so.",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "bulleted_list_item",
+              "runs": [
+                {
+                  "text": "4",
+                  "url": "https://counterpoint.substack.com/p/cuba-attack-edition",
+                  "bold": true,
+                  "italic": false
+                },
+                {
+                  "text": ": warehouses. That is what the US military hit in Cuba on Monday after weeks of threats about the island's communist regime. The incoming Democratic chairs of both congressional intelligence committees say they saw no intelligence of an imminent Cuban threat, and Cuba has now severed its remaining diplomatic relations with the US. Trump says the US is not finished.",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "bulleted_list_item",
+              "runs": [
+                {
+                  "text": "27%",
+                  "url": "https://www.theargumentmag.com/p/the-other-worse-filibuster",
+                  "bold": true,
+                  "italic": false
+                },
+                {
+                  "text": ": the share of the House that could block a bill in 2013 under the majority of the majority norm, even if the other 73% backed it. That is how a Senate immigration bill that passed 68 to 32, with 87% of Americans telling Gallup they favored a path to citizenship, never got a House vote. Today about a quarter of the House holds that veto, which is more minoritarian than the Senate filibuster at 41%.",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "bulleted_list_item",
+              "runs": [
+                {
+                  "text": "1980s",
+                  "url": "https://www.derekthompson.org/p/your-brain-is-hiding-something-from",
+                  "bold": true,
+                  "italic": false
+                },
+                {
+                  "text": ": how late doctors operated on newborn babies without anesthesia, because babies could not report pain. Michael Pollan traces the idea to Descartes, who treated consciousness as the property of fully grown humans and dismissed animal cries during vivisections as noise. Primates only got granted consciousness in the early 1970s, after passing the mirror test.",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "bulleted_list_item",
+              "runs": [
+                {
+                  "text": "3",
+                  "url": "https://www.status.news/",
+                  "bold": true,
+                  "italic": false
+                },
+                {
+                  "text": ": roughly how many reporters showed up when Larry Ellison appeared on the Hill over Oracle, per Rachel Maddow. She says Ellison put another $17 billion of government no-bid money on Oracle's balance sheet while being approved to take over huge swaths of American media, and committee members from both parties called it a boondoggle and outright fraud.",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "bulleted_list_item",
+              "runs": [
+                {
+                  "text": "384",
+                  "url": "https://haleynahman.substack.com/p/298-hello-from-leave-and-a-year-in",
+                  "bold": true,
+                  "italic": false
+                },
+                {
+                  "text": ": comments on Haley Nahman's discussion thread about epidurals and pain medication during birth, the most commented thread in her year in review. For scale, GLP-1s drew 208 comments and texting habits drew 157. Birth pain beat both, easily.",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "runs": [
+                {
+                  "text": "Quotes of the Day",
+                  "url": "",
+                  "bold": true,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "bulleted_list_item",
+              "runs": [
+                {
+                  "text": "\"I realized that children are tripping all the time.\" (Alison Gopnik, after trying LSD, on how kids five and younger take in the world from all directions at once, what she calls lantern consciousness, via ",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": "Derek Thompson",
+                  "url": "https://www.derekthompson.org/p/your-brain-is-hiding-something-from",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": ")",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "bulleted_list_item",
+              "runs": [
+                {
+                  "text": "\"The more rich and the more powerful, the more weak they've been, and the more just sort of flaccid and embarrassing.\" (Rachel Maddow, on powerful institutions capitulating to Trump in 2026, via ",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": "Status",
+                  "url": "https://www.status.news/",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": ")",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "bulleted_list_item",
+              "runs": [
+                {
+                  "text": "\"I miss computer.\" (Haley Nahman, on maternity leave until mid-February and excited to use her computer again in February, via ",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": "Maybe Baby",
+                  "url": "https://haleynahman.substack.com/p/298-hello-from-leave-and-a-year-in",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": ")",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "bulleted_list_item",
+              "runs": [
+                {
+                  "text": "\"Most of us don't know what we're thinking.\" (Michael Pollan, summing up Russell Hurlburt's 50 year beeper experiment, where random beeps force people to record their actual thoughts, which turn out to be visual, verbal, or neither, via ",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": "Derek Thompson",
+                  "url": "https://www.derekthompson.org/p/your-brain-is-hiding-something-from",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": ")",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "runs": [
+                {
+                  "text": "Money & Power",
+                  "url": "",
+                  "bold": true,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "runs": [
+                {
+                  "text": "The DOGE people want government contracts now.",
+                  "url": "",
+                  "bold": true,
+                  "italic": false
+                },
+                {
+                  "text": " More than a year after the so-called Department of Government Efficiency tried to cut US spending by eliminating contracts, its architects are looking to become government contractors themselves. Getting contracts is the new efficiency, apparently. The circle closes fast in Washington. (",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": "WIRED",
+                  "url": "https://www.wired.com/",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": ")",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "runs": [
+                {
+                  "text": "Rachel Maddow says the Justice Department is effectively gone.",
+                  "url": "",
+                  "bold": true,
+                  "italic": false
+                },
+                {
+                  "text": " Her new book argues the department was created by Congress after the Civil War, so Congress can rebuild it, and she predicts Pete Hegseth and Todd Blanche will be impeached by the incoming Congress. She called the David Ellison and Bari Weiss overhaul of CBS News a humiliation and a disaster, while admitting she was wrong to worry about MS NOW splitting from NBC, which she says has been good for the network. (",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": "Status",
+                  "url": "https://www.status.news/",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": ")",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "runs": [
+                {
+                  "text": "The Culture",
+                  "url": "",
+                  "bold": true,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "runs": [
+                {
+                  "text": "Haley Nahman had a baby and named her Dove.",
+                  "url": "",
+                  "bold": true,
+                  "italic": false
+                },
+                {
+                  "text": " She is on maternity leave until mid-February, publishing continues with archival digs, guest columns, and her husband Danny taking over the advice column, and the family is still torn on whether the nickname is spelled Dovey or Dovie. Her year in review rounds up everything she published in 2026, including a Disney Adults essay she notes was unpopular but remains one of her favorites. (",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": "Maybe Baby",
+                  "url": "https://haleynahman.substack.com/p/298-hello-from-leave-and-a-year-in",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": ")",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "runs": [
+                {
+                  "text": "Quick Hits & Curiosities",
+                  "url": "",
+                  "bold": true,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "bulleted_list_item",
+              "runs": [
+                {
+                  "text": "A source trapped inside an industrial-scale Southeast Asian scam compound leaked its secrets to WIRED, then had to escape alive. (",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": "WIRED",
+                  "url": "https://www.wired.com/",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": ")",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "bulleted_list_item",
+              "runs": [
+                {
+                  "text": "The worst hacks of 2026 included secret AI agent breaches, attacks on US water utilities, and, somehow, the fridges. (",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": "WIRED",
+                  "url": "https://www.wired.com/",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": ")",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "bulleted_list_item",
+              "runs": [
+                {
+                  "text": "News outlets threw out their sleepy holiday week plans for the Cuba strikes, with NBC, ABC, and CBS breaking into special coverage and CNN, MS NOW, and Fox News going rolling all day. (",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": "Status",
+                  "url": "https://www.status.news/",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": ")",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                }
+              ]
+            }
+          ],
+          "links": [
+            {
+              "title": "WIRED",
+              "url": "https://www.wired.com/"
+            },
+            {
+              "title": "4",
+              "url": "https://counterpoint.substack.com/p/cuba-attack-edition"
+            },
+            {
+              "title": "27%",
+              "url": "https://www.theargumentmag.com/p/the-other-worse-filibuster"
+            },
+            {
+              "title": "Derek Thompson",
+              "url": "https://www.derekthompson.org/p/your-brain-is-hiding-something-from"
+            },
+            {
+              "title": "Status",
+              "url": "https://www.status.news/"
+            },
+            {
+              "title": "Maybe Baby",
+              "url": "https://haleynahman.substack.com/p/298-hello-from-leave-and-a-year-in"
+            }
+          ]
+        },
+        "full": {
+          "body": "Tuesday, December 29, 2026 - Morning Edition\n\nToday's Numbers\n\n• $200: the apparent price of one drone in the images the Trump administration shared to justify striking Cuba. Experts say the photos show UAVs with limited capabilities and ranges, including what looks like a Chinese hobbyist drone. Washington called the program dangerous. The hardware looks considerably less so.\n\n• 4: warehouses. That is what the US military hit in Cuba on Monday after weeks of threats about the island's communist regime. The incoming Democratic chairs of both congressional intelligence committees say they saw no intelligence of an imminent Cuban threat, and Cuba has now severed its remaining diplomatic relations with the US. Trump says the US is not finished.\n\n• 27%: the share of the House that could block a bill in 2013 under the majority of the majority norm, even if the other 73% backed it. That is how a Senate immigration bill that passed 68 to 32, with 87% of Americans telling Gallup they favored a path to citizenship, never got a House vote. Today about a quarter of the House holds that veto, which is more minoritarian than the Senate filibuster at 41%.\n\n• 1980s: how late doctors operated on newborn babies without anesthesia, because babies could not report pain. Michael Pollan traces the idea to Descartes, who treated consciousness as the property of fully grown humans and dismissed animal cries during vivisections as noise. Primates only got granted consciousness in the early 1970s, after passing the mirror test.\n\n• 3: roughly how many reporters showed up when Larry Ellison appeared on the Hill over Oracle, per Rachel Maddow. She says Ellison put another $17 billion of government no-bid money on Oracle's balance sheet while being approved to take over huge swaths of American media, and committee members from both parties called it a boondoggle and outright fraud.\n\n• 384: comments on Haley Nahman's discussion thread about epidurals and pain medication during birth, the most commented thread in her year in review. For scale, GLP-1s drew 208 comments and texting habits drew 157. Birth pain beat both, easily.\n\nQuotes of the Day\n\n• \"I realized that children are tripping all the time.\" (Alison Gopnik, after trying LSD, on how kids five and younger take in the world from all directions at once, what she calls lantern consciousness, via Derek Thompson)\n\n• \"The more rich and the more powerful, the more weak they've been, and the more just sort of flaccid and embarrassing.\" (Rachel Maddow, on powerful institutions capitulating to Trump in 2026, via Status)\n\n• \"I miss computer.\" (Haley Nahman, on maternity leave until mid-February and excited to use her computer again in February, via Maybe Baby)\n\n• \"Most of us don't know what we're thinking.\" (Michael Pollan, summing up Russell Hurlburt's 50 year beeper experiment, where random beeps force people to record their actual thoughts, which turn out to be visual, verbal, or neither, via Derek Thompson)\n\nMoney & Power\n\nThe DOGE people want government contracts now. More than a year after the so-called Department of Government Efficiency tried to cut US spending by eliminating contracts, its architects are looking to become government contractors themselves. Getting contracts is the new efficiency, apparently. The circle closes fast in Washington. (WIRED)\n\nRachel Maddow says the Justice Department is effectively gone. Her new book argues the department was created by Congress after the Civil War, so Congress can rebuild it, and she predicts Pete Hegseth and Todd Blanche will be impeached by the incoming Congress. She called the David Ellison and Bari Weiss overhaul of CBS News a humiliation and a disaster, while admitting she was wrong to worry about MS NOW splitting from NBC, which she says has been good for the network. (Status)\n\nThe Culture\n\nHaley Nahman had a baby and named her Dove. She is on maternity leave until mid-February, publishing continues with archival digs, guest columns, and her husband Danny taking over the advice column, and the family is still torn on whether the nickname is spelled Dovey or Dovie. Her year in review rounds up everything she published in 2026, including a Disney Adults essay she notes was unpopular but remains one of her favorites. (Maybe Baby)\n\nQuick Hits & Curiosities\n\n• A source trapped inside an industrial-scale Southeast Asian scam compound leaked its secrets to WIRED, then had to escape alive. (WIRED)\n\n• The worst hacks of 2026 included secret AI agent breaches, attacks on US water utilities, and, somehow, the fridges. (WIRED)\n\n• News outlets threw out their sleepy holiday week plans for the Cuba strikes, with NBC, ABC, and CBS breaking into special coverage and CNN, MS NOW, and Fox News going rolling all day. (Status)",
+          "blocks": [
+            {
+              "type": "heading_1",
+              "runs": [
+                {
+                  "text": "Tuesday, December 29, 2026 - Morning Edition",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "runs": [
+                {
+                  "text": "Today's Numbers",
+                  "url": "",
+                  "bold": true,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "bulleted_list_item",
+              "runs": [
+                {
+                  "text": "$200",
+                  "url": "https://www.wired.com/",
+                  "bold": true,
+                  "italic": false
+                },
+                {
+                  "text": ": the apparent price of one drone in the images the Trump administration shared to justify striking Cuba. Experts say the photos show UAVs with limited capabilities and ranges, including what looks like a Chinese hobbyist drone. Washington called the program dangerous. The hardware looks considerably less so.",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "bulleted_list_item",
+              "runs": [
+                {
+                  "text": "4",
+                  "url": "https://counterpoint.substack.com/p/cuba-attack-edition",
+                  "bold": true,
+                  "italic": false
+                },
+                {
+                  "text": ": warehouses. That is what the US military hit in Cuba on Monday after weeks of threats about the island's communist regime. The incoming Democratic chairs of both congressional intelligence committees say they saw no intelligence of an imminent Cuban threat, and Cuba has now severed its remaining diplomatic relations with the US. Trump says the US is not finished.",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "bulleted_list_item",
+              "runs": [
+                {
+                  "text": "27%",
+                  "url": "https://www.theargumentmag.com/p/the-other-worse-filibuster",
+                  "bold": true,
+                  "italic": false
+                },
+                {
+                  "text": ": the share of the House that could block a bill in 2013 under the majority of the majority norm, even if the other 73% backed it. That is how a Senate immigration bill that passed 68 to 32, with 87% of Americans telling Gallup they favored a path to citizenship, never got a House vote. Today about a quarter of the House holds that veto, which is more minoritarian than the Senate filibuster at 41%.",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "bulleted_list_item",
+              "runs": [
+                {
+                  "text": "1980s",
+                  "url": "https://www.derekthompson.org/p/your-brain-is-hiding-something-from",
+                  "bold": true,
+                  "italic": false
+                },
+                {
+                  "text": ": how late doctors operated on newborn babies without anesthesia, because babies could not report pain. Michael Pollan traces the idea to Descartes, who treated consciousness as the property of fully grown humans and dismissed animal cries during vivisections as noise. Primates only got granted consciousness in the early 1970s, after passing the mirror test.",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "bulleted_list_item",
+              "runs": [
+                {
+                  "text": "3",
+                  "url": "https://www.status.news/",
+                  "bold": true,
+                  "italic": false
+                },
+                {
+                  "text": ": roughly how many reporters showed up when Larry Ellison appeared on the Hill over Oracle, per Rachel Maddow. She says Ellison put another $17 billion of government no-bid money on Oracle's balance sheet while being approved to take over huge swaths of American media, and committee members from both parties called it a boondoggle and outright fraud.",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "bulleted_list_item",
+              "runs": [
+                {
+                  "text": "384",
+                  "url": "https://haleynahman.substack.com/p/298-hello-from-leave-and-a-year-in",
+                  "bold": true,
+                  "italic": false
+                },
+                {
+                  "text": ": comments on Haley Nahman's discussion thread about epidurals and pain medication during birth, the most commented thread in her year in review. For scale, GLP-1s drew 208 comments and texting habits drew 157. Birth pain beat both, easily.",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "runs": [
+                {
+                  "text": "Quotes of the Day",
+                  "url": "",
+                  "bold": true,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "bulleted_list_item",
+              "runs": [
+                {
+                  "text": "\"I realized that children are tripping all the time.\" (Alison Gopnik, after trying LSD, on how kids five and younger take in the world from all directions at once, what she calls lantern consciousness, via ",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": "Derek Thompson",
+                  "url": "https://www.derekthompson.org/p/your-brain-is-hiding-something-from",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": ")",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "bulleted_list_item",
+              "runs": [
+                {
+                  "text": "\"The more rich and the more powerful, the more weak they've been, and the more just sort of flaccid and embarrassing.\" (Rachel Maddow, on powerful institutions capitulating to Trump in 2026, via ",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": "Status",
+                  "url": "https://www.status.news/",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": ")",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "bulleted_list_item",
+              "runs": [
+                {
+                  "text": "\"I miss computer.\" (Haley Nahman, on maternity leave until mid-February and excited to use her computer again in February, via ",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": "Maybe Baby",
+                  "url": "https://haleynahman.substack.com/p/298-hello-from-leave-and-a-year-in",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": ")",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "bulleted_list_item",
+              "runs": [
+                {
+                  "text": "\"Most of us don't know what we're thinking.\" (Michael Pollan, summing up Russell Hurlburt's 50 year beeper experiment, where random beeps force people to record their actual thoughts, which turn out to be visual, verbal, or neither, via ",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": "Derek Thompson",
+                  "url": "https://www.derekthompson.org/p/your-brain-is-hiding-something-from",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": ")",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "runs": [
+                {
+                  "text": "Money & Power",
+                  "url": "",
+                  "bold": true,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "runs": [
+                {
+                  "text": "The DOGE people want government contracts now.",
+                  "url": "",
+                  "bold": true,
+                  "italic": false
+                },
+                {
+                  "text": " More than a year after the so-called Department of Government Efficiency tried to cut US spending by eliminating contracts, its architects are looking to become government contractors themselves. Getting contracts is the new efficiency, apparently. The circle closes fast in Washington. (",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": "WIRED",
+                  "url": "https://www.wired.com/",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": ")",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "runs": [
+                {
+                  "text": "Rachel Maddow says the Justice Department is effectively gone.",
+                  "url": "",
+                  "bold": true,
+                  "italic": false
+                },
+                {
+                  "text": " Her new book argues the department was created by Congress after the Civil War, so Congress can rebuild it, and she predicts Pete Hegseth and Todd Blanche will be impeached by the incoming Congress. She called the David Ellison and Bari Weiss overhaul of CBS News a humiliation and a disaster, while admitting she was wrong to worry about MS NOW splitting from NBC, which she says has been good for the network. (",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": "Status",
+                  "url": "https://www.status.news/",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": ")",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "runs": [
+                {
+                  "text": "The Culture",
+                  "url": "",
+                  "bold": true,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "runs": [
+                {
+                  "text": "Haley Nahman had a baby and named her Dove.",
+                  "url": "",
+                  "bold": true,
+                  "italic": false
+                },
+                {
+                  "text": " She is on maternity leave until mid-February, publishing continues with archival digs, guest columns, and her husband Danny taking over the advice column, and the family is still torn on whether the nickname is spelled Dovey or Dovie. Her year in review rounds up everything she published in 2026, including a Disney Adults essay she notes was unpopular but remains one of her favorites. (",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": "Maybe Baby",
+                  "url": "https://haleynahman.substack.com/p/298-hello-from-leave-and-a-year-in",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": ")",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "runs": [
+                {
+                  "text": "Quick Hits & Curiosities",
+                  "url": "",
+                  "bold": true,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "bulleted_list_item",
+              "runs": [
+                {
+                  "text": "A source trapped inside an industrial-scale Southeast Asian scam compound leaked its secrets to WIRED, then had to escape alive. (",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": "WIRED",
+                  "url": "https://www.wired.com/",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": ")",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "bulleted_list_item",
+              "runs": [
+                {
+                  "text": "The worst hacks of 2026 included secret AI agent breaches, attacks on US water utilities, and, somehow, the fridges. (",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": "WIRED",
+                  "url": "https://www.wired.com/",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": ")",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "bulleted_list_item",
+              "runs": [
+                {
+                  "text": "News outlets threw out their sleepy holiday week plans for the Cuba strikes, with NBC, ABC, and CBS breaking into special coverage and CNN, MS NOW, and Fox News going rolling all day. (",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": "Status",
+                  "url": "https://www.status.news/",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": ")",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                }
+              ]
+            }
+          ],
+          "links": [
+            {
+              "title": "WIRED",
+              "url": "https://www.wired.com/"
+            },
+            {
+              "title": "4",
+              "url": "https://counterpoint.substack.com/p/cuba-attack-edition"
+            },
+            {
+              "title": "27%",
+              "url": "https://www.theargumentmag.com/p/the-other-worse-filibuster"
+            },
+            {
+              "title": "Derek Thompson",
+              "url": "https://www.derekthompson.org/p/your-brain-is-hiding-something-from"
+            },
+            {
+              "title": "Status",
+              "url": "https://www.status.news/"
+            },
+            {
+              "title": "Maybe Baby",
+              "url": "https://haleynahman.substack.com/p/298-hello-from-leave-and-a-year-in"
+            }
+          ]
+        }
+      }
     }
   ]
 }
