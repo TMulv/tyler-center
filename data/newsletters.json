@@ -523604,6 +523604,977 @@
       ],
       "publishedAt": "2026-12-30T22:04:00Z",
       "links": []
+    },
+    {
+      "id": "digest-4478153c-8a3e-815b-bf33-d8d6fd93a20e",
+      "channel": "newsletters",
+      "source": "notion",
+      "kind": "Agent-written digest",
+      "domain": "Daily newsletter digest",
+      "title": "Earth's spin is wobbling, Dario Amodei outwrites the AI CEOs, MAHA crashed and burned - Thursday, December 31, 2026",
+      "url": "",
+      "description": "Thursday, December 31, 2026 - Morning Edition",
+      "body": "Thursday, December 31, 2026 - Morning Edition\n\nToday's Numbers\n\n• 0.73 milliseconds: how much shorter Northern summer days have been than winter days on average since 1978, up from a 500 year average gap of 0.58 milliseconds. Tree rings going back to 1524 let researchers rebuild Earth's spin year by year for the first time, and the seasonal wobble has grown since 1850 alongside global warming. Strong El Niño winters in 1982 to 1983, 1997 to 1998, and 2015 to 2016 lined up with the biggest peaks.\n\n• $4,000: the price of a machine that handwrites letters for you. WIRED's review frames it as the peak of fake personal touches, a robot doing the one thing that is supposed to prove a human bothered.\n\nQuotes of the Day\n\n• \"No matter how ridiculous 2027 gets, America's editorial cartoonists will be there to document the absurdity.\" (Counterpoint, closing out 2026 with nine cartoonists and a hope that checks and balances come back with the new Congress) (Counterpoint)\n\nAI & The Machines\n\nDario Amodei wrote almost as much as Ezra Klein this year. Anthropic's CEO published 35,791 words in 2026, just behind the New York Times columnist's 37,683, and The Argument grades his essays 9 out of 10 for saving humanity and 8 out of 10 for literary merit. The AI exec essay became the industry's default weapon this year, part policy pitch, part product launch, part warning. Amodei's phrases like \"a country of geniuses in a data center\" and \"pacing the frontier\" now set the terms of the debate, even as Anthropic takes heat for watering down AI legislation and quietly degrading Claude for rival researchers. (The Argument)\n\nThe merge is coming for your skull. Tech founders spent years talking about fusing human and machine intelligence, and now they want to do it with brain-computer interfaces. The tech is real and already helps people with paralysis use computers by thought, but Silicon Valley's version links everyone's mind straight to AI chatbots and assistants. (WIRED)\n\nHealth & Power\n\nMAHA crashed and burned in 2026. WIRED's year in review says sweeping federal cuts under health secretary Robert F. Kennedy Jr. led to disease outbreaks that were predictable and preventable. The Make America Healthy Again movement promised to fix American health and instead, in WIRED's telling, cleared the way for anti-vaxxers, supplement sellers, and conspiracy theorists while experts got purged. (WIRED)\n\nAn AI will probably listen to your next doctor visit. A nurse writes that AI medical scribes are likely to be in the room recording and transcribing appointments, and patients should know the benefits, the risks, and their rights before it happens. The quiet rollout of listening software into exam rooms is one of those changes nobody votes on. (WIRED)\n\nQuick Hits & Curiosities\n\n• Fresh Polymarket accounts placed bets on the U.S. striking Cuba with suspiciously good timing, which 404 Media flags as sure looking like insider trading. (404 Media)\n\n• A WIRED writer ate nothing but high-protein foods for a week on RFK Jr.'s advice, forcing down bacon-flavored Man Cereal and vomiting at the office. (WIRED)",
+      "blocks": [
+        {
+          "type": "heading_1",
+          "runs": [
+            {
+              "text": "Thursday, December 31, 2026 - Morning Edition",
+              "url": "",
+              "bold": false,
+              "italic": false
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "runs": [
+            {
+              "text": "Today's Numbers",
+              "url": "",
+              "bold": true,
+              "italic": false
+            }
+          ]
+        },
+        {
+          "type": "bulleted_list_item",
+          "runs": [
+            {
+              "text": "0.73 milliseconds",
+              "url": "https://www.404media.co/earths-rotation-is-becoming-more-unstable-scientists-discover/",
+              "bold": true,
+              "italic": false
+            },
+            {
+              "text": ": how much shorter Northern summer days have been than winter days on average since 1978, up from a 500 year average gap of 0.58 milliseconds. Tree rings going back to 1524 let researchers rebuild Earth's spin year by year for the first time, and the seasonal wobble has grown since 1850 alongside global warming. Strong El Niño winters in 1982 to 1983, 1997 to 1998, and 2015 to 2016 lined up with the biggest peaks.",
+              "url": "",
+              "bold": false,
+              "italic": false
+            }
+          ]
+        },
+        {
+          "type": "bulleted_list_item",
+          "runs": [
+            {
+              "text": "$4,000",
+              "url": "https://www.wired.com/",
+              "bold": true,
+              "italic": false
+            },
+            {
+              "text": ": the price of a machine that handwrites letters for you. WIRED's review frames it as the peak of fake personal touches, a robot doing the one thing that is supposed to prove a human bothered.",
+              "url": "",
+              "bold": false,
+              "italic": false
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "runs": [
+            {
+              "text": "Quotes of the Day",
+              "url": "",
+              "bold": true,
+              "italic": false
+            }
+          ]
+        },
+        {
+          "type": "bulleted_list_item",
+          "runs": [
+            {
+              "text": "\"No matter how ridiculous 2027 gets, America's editorial cartoonists will be there to document the absurdity.\" (Counterpoint, closing out 2026 with nine cartoonists and a hope that checks and balances come back with the new Congress) (",
+              "url": "",
+              "bold": false,
+              "italic": false
+            },
+            {
+              "text": "Counterpoint",
+              "url": "https://counterpoint.substack.com/",
+              "bold": false,
+              "italic": false
+            },
+            {
+              "text": ")",
+              "url": "",
+              "bold": false,
+              "italic": false
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "runs": [
+            {
+              "text": "AI & The Machines",
+              "url": "",
+              "bold": true,
+              "italic": false
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "runs": [
+            {
+              "text": "Dario Amodei wrote almost as much as Ezra Klein this year.",
+              "url": "",
+              "bold": true,
+              "italic": false
+            },
+            {
+              "text": " Anthropic's CEO published 35,791 words in 2026, just behind the New York Times columnist's 37,683, and The Argument grades his essays 9 out of 10 for saving humanity and 8 out of 10 for literary merit. The AI exec essay became the industry's default weapon this year, part policy pitch, part product launch, part warning. Amodei's phrases like \"a country of geniuses in a data center\" and \"pacing the frontier\" now set the terms of the debate, even as Anthropic takes heat for watering down AI legislation and quietly degrading Claude for rival researchers. (",
+              "url": "",
+              "bold": false,
+              "italic": false
+            },
+            {
+              "text": "The Argument",
+              "url": "https://www.theargumentmag.com/",
+              "bold": false,
+              "italic": false
+            },
+            {
+              "text": ")",
+              "url": "",
+              "bold": false,
+              "italic": false
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "runs": [
+            {
+              "text": "The merge is coming for your skull.",
+              "url": "",
+              "bold": true,
+              "italic": false
+            },
+            {
+              "text": " Tech founders spent years talking about fusing human and machine intelligence, and now they want to do it with brain-computer interfaces. The tech is real and already helps people with paralysis use computers by thought, but Silicon Valley's version links everyone's mind straight to AI chatbots and assistants. (",
+              "url": "",
+              "bold": false,
+              "italic": false
+            },
+            {
+              "text": "WIRED",
+              "url": "https://www.wired.com/story/expired-tired-wired-brain-computer-interfaces-ai",
+              "bold": false,
+              "italic": false
+            },
+            {
+              "text": ")",
+              "url": "",
+              "bold": false,
+              "italic": false
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "runs": [
+            {
+              "text": "Health & Power",
+              "url": "",
+              "bold": true,
+              "italic": false
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "runs": [
+            {
+              "text": "MAHA crashed and burned in 2026.",
+              "url": "",
+              "bold": true,
+              "italic": false
+            },
+            {
+              "text": " WIRED's year in review says sweeping federal cuts under health secretary Robert F. Kennedy Jr. led to disease outbreaks that were predictable and preventable. The Make America Healthy Again movement promised to fix American health and instead, in WIRED's telling, cleared the way for anti-vaxxers, supplement sellers, and conspiracy theorists while experts got purged. (",
+              "url": "",
+              "bold": false,
+              "italic": false
+            },
+            {
+              "text": "WIRED",
+              "url": "https://www.wired.com/story/expired-tired-wired-maha-waning-influence",
+              "bold": false,
+              "italic": false
+            },
+            {
+              "text": ")",
+              "url": "",
+              "bold": false,
+              "italic": false
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "runs": [
+            {
+              "text": "An AI will probably listen to your next doctor visit.",
+              "url": "",
+              "bold": true,
+              "italic": false
+            },
+            {
+              "text": " A nurse writes that AI medical scribes are likely to be in the room recording and transcribing appointments, and patients should know the benefits, the risks, and their rights before it happens. The quiet rollout of listening software into exam rooms is one of those changes nobody votes on. (",
+              "url": "",
+              "bold": false,
+              "italic": false
+            },
+            {
+              "text": "WIRED",
+              "url": "https://www.wired.com/",
+              "bold": false,
+              "italic": false
+            },
+            {
+              "text": ")",
+              "url": "",
+              "bold": false,
+              "italic": false
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "runs": [
+            {
+              "text": "Quick Hits & Curiosities",
+              "url": "",
+              "bold": true,
+              "italic": false
+            }
+          ]
+        },
+        {
+          "type": "bulleted_list_item",
+          "runs": [
+            {
+              "text": "Fresh Polymarket accounts placed bets on the U.S. striking Cuba with suspiciously good timing, which 404 Media flags as sure looking like insider trading. (",
+              "url": "",
+              "bold": false,
+              "italic": false
+            },
+            {
+              "text": "404 Media",
+              "url": "https://www.404media.co/",
+              "bold": false,
+              "italic": false
+            },
+            {
+              "text": ")",
+              "url": "",
+              "bold": false,
+              "italic": false
+            }
+          ]
+        },
+        {
+          "type": "bulleted_list_item",
+          "runs": [
+            {
+              "text": "A WIRED writer ate nothing but high-protein foods for a week on RFK Jr.'s advice, forcing down bacon-flavored Man Cereal and vomiting at the office. (",
+              "url": "",
+              "bold": false,
+              "italic": false
+            },
+            {
+              "text": "WIRED",
+              "url": "https://www.wired.com/",
+              "bold": false,
+              "italic": false
+            },
+            {
+              "text": ")",
+              "url": "",
+              "bold": false,
+              "italic": false
+            }
+          ]
+        }
+      ],
+      "publishedAt": "2026-12-31T12:57:00Z",
+      "links": [
+        {
+          "title": "0.73 milliseconds",
+          "url": "https://www.404media.co/earths-rotation-is-becoming-more-unstable-scientists-discover/"
+        },
+        {
+          "title": "WIRED",
+          "url": "https://www.wired.com/"
+        },
+        {
+          "title": "Counterpoint",
+          "url": "https://counterpoint.substack.com/"
+        },
+        {
+          "title": "The Argument",
+          "url": "https://www.theargumentmag.com/"
+        },
+        {
+          "title": "WIRED",
+          "url": "https://www.wired.com/story/expired-tired-wired-brain-computer-interfaces-ai"
+        },
+        {
+          "title": "WIRED",
+          "url": "https://www.wired.com/story/expired-tired-wired-maha-waning-influence"
+        },
+        {
+          "title": "404 Media",
+          "url": "https://www.404media.co/"
+        }
+      ],
+      "versions": {
+        "morning": {
+          "body": "Thursday, December 31, 2026 - Morning Edition\n\nToday's Numbers\n\n• 0.73 milliseconds: how much shorter Northern summer days have been than winter days on average since 1978, up from a 500 year average gap of 0.58 milliseconds. Tree rings going back to 1524 let researchers rebuild Earth's spin year by year for the first time, and the seasonal wobble has grown since 1850 alongside global warming. Strong El Niño winters in 1982 to 1983, 1997 to 1998, and 2015 to 2016 lined up with the biggest peaks.\n\n• $4,000: the price of a machine that handwrites letters for you. WIRED's review frames it as the peak of fake personal touches, a robot doing the one thing that is supposed to prove a human bothered.\n\nQuotes of the Day\n\n• \"No matter how ridiculous 2027 gets, America's editorial cartoonists will be there to document the absurdity.\" (Counterpoint, closing out 2026 with nine cartoonists and a hope that checks and balances come back with the new Congress) (Counterpoint)\n\nAI & The Machines\n\nDario Amodei wrote almost as much as Ezra Klein this year. Anthropic's CEO published 35,791 words in 2026, just behind the New York Times columnist's 37,683, and The Argument grades his essays 9 out of 10 for saving humanity and 8 out of 10 for literary merit. The AI exec essay became the industry's default weapon this year, part policy pitch, part product launch, part warning. Amodei's phrases like \"a country of geniuses in a data center\" and \"pacing the frontier\" now set the terms of the debate, even as Anthropic takes heat for watering down AI legislation and quietly degrading Claude for rival researchers. (The Argument)\n\nThe merge is coming for your skull. Tech founders spent years talking about fusing human and machine intelligence, and now they want to do it with brain-computer interfaces. The tech is real and already helps people with paralysis use computers by thought, but Silicon Valley's version links everyone's mind straight to AI chatbots and assistants. (WIRED)\n\nHealth & Power\n\nMAHA crashed and burned in 2026. WIRED's year in review says sweeping federal cuts under health secretary Robert F. Kennedy Jr. led to disease outbreaks that were predictable and preventable. The Make America Healthy Again movement promised to fix American health and instead, in WIRED's telling, cleared the way for anti-vaxxers, supplement sellers, and conspiracy theorists while experts got purged. (WIRED)\n\nAn AI will probably listen to your next doctor visit. A nurse writes that AI medical scribes are likely to be in the room recording and transcribing appointments, and patients should know the benefits, the risks, and their rights before it happens. The quiet rollout of listening software into exam rooms is one of those changes nobody votes on. (WIRED)\n\nQuick Hits & Curiosities\n\n• Fresh Polymarket accounts placed bets on the U.S. striking Cuba with suspiciously good timing, which 404 Media flags as sure looking like insider trading. (404 Media)\n\n• A WIRED writer ate nothing but high-protein foods for a week on RFK Jr.'s advice, forcing down bacon-flavored Man Cereal and vomiting at the office. (WIRED)",
+          "blocks": [
+            {
+              "type": "heading_1",
+              "runs": [
+                {
+                  "text": "Thursday, December 31, 2026 - Morning Edition",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "runs": [
+                {
+                  "text": "Today's Numbers",
+                  "url": "",
+                  "bold": true,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "bulleted_list_item",
+              "runs": [
+                {
+                  "text": "0.73 milliseconds",
+                  "url": "https://www.404media.co/earths-rotation-is-becoming-more-unstable-scientists-discover/",
+                  "bold": true,
+                  "italic": false
+                },
+                {
+                  "text": ": how much shorter Northern summer days have been than winter days on average since 1978, up from a 500 year average gap of 0.58 milliseconds. Tree rings going back to 1524 let researchers rebuild Earth's spin year by year for the first time, and the seasonal wobble has grown since 1850 alongside global warming. Strong El Niño winters in 1982 to 1983, 1997 to 1998, and 2015 to 2016 lined up with the biggest peaks.",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "bulleted_list_item",
+              "runs": [
+                {
+                  "text": "$4,000",
+                  "url": "https://www.wired.com/",
+                  "bold": true,
+                  "italic": false
+                },
+                {
+                  "text": ": the price of a machine that handwrites letters for you. WIRED's review frames it as the peak of fake personal touches, a robot doing the one thing that is supposed to prove a human bothered.",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "runs": [
+                {
+                  "text": "Quotes of the Day",
+                  "url": "",
+                  "bold": true,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "bulleted_list_item",
+              "runs": [
+                {
+                  "text": "\"No matter how ridiculous 2027 gets, America's editorial cartoonists will be there to document the absurdity.\" (Counterpoint, closing out 2026 with nine cartoonists and a hope that checks and balances come back with the new Congress) (",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": "Counterpoint",
+                  "url": "https://counterpoint.substack.com/",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": ")",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "runs": [
+                {
+                  "text": "AI & The Machines",
+                  "url": "",
+                  "bold": true,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "runs": [
+                {
+                  "text": "Dario Amodei wrote almost as much as Ezra Klein this year.",
+                  "url": "",
+                  "bold": true,
+                  "italic": false
+                },
+                {
+                  "text": " Anthropic's CEO published 35,791 words in 2026, just behind the New York Times columnist's 37,683, and The Argument grades his essays 9 out of 10 for saving humanity and 8 out of 10 for literary merit. The AI exec essay became the industry's default weapon this year, part policy pitch, part product launch, part warning. Amodei's phrases like \"a country of geniuses in a data center\" and \"pacing the frontier\" now set the terms of the debate, even as Anthropic takes heat for watering down AI legislation and quietly degrading Claude for rival researchers. (",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": "The Argument",
+                  "url": "https://www.theargumentmag.com/",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": ")",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "runs": [
+                {
+                  "text": "The merge is coming for your skull.",
+                  "url": "",
+                  "bold": true,
+                  "italic": false
+                },
+                {
+                  "text": " Tech founders spent years talking about fusing human and machine intelligence, and now they want to do it with brain-computer interfaces. The tech is real and already helps people with paralysis use computers by thought, but Silicon Valley's version links everyone's mind straight to AI chatbots and assistants. (",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": "WIRED",
+                  "url": "https://www.wired.com/story/expired-tired-wired-brain-computer-interfaces-ai",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": ")",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "runs": [
+                {
+                  "text": "Health & Power",
+                  "url": "",
+                  "bold": true,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "runs": [
+                {
+                  "text": "MAHA crashed and burned in 2026.",
+                  "url": "",
+                  "bold": true,
+                  "italic": false
+                },
+                {
+                  "text": " WIRED's year in review says sweeping federal cuts under health secretary Robert F. Kennedy Jr. led to disease outbreaks that were predictable and preventable. The Make America Healthy Again movement promised to fix American health and instead, in WIRED's telling, cleared the way for anti-vaxxers, supplement sellers, and conspiracy theorists while experts got purged. (",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": "WIRED",
+                  "url": "https://www.wired.com/story/expired-tired-wired-maha-waning-influence",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": ")",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "runs": [
+                {
+                  "text": "An AI will probably listen to your next doctor visit.",
+                  "url": "",
+                  "bold": true,
+                  "italic": false
+                },
+                {
+                  "text": " A nurse writes that AI medical scribes are likely to be in the room recording and transcribing appointments, and patients should know the benefits, the risks, and their rights before it happens. The quiet rollout of listening software into exam rooms is one of those changes nobody votes on. (",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": "WIRED",
+                  "url": "https://www.wired.com/",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": ")",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "runs": [
+                {
+                  "text": "Quick Hits & Curiosities",
+                  "url": "",
+                  "bold": true,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "bulleted_list_item",
+              "runs": [
+                {
+                  "text": "Fresh Polymarket accounts placed bets on the U.S. striking Cuba with suspiciously good timing, which 404 Media flags as sure looking like insider trading. (",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": "404 Media",
+                  "url": "https://www.404media.co/",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": ")",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "bulleted_list_item",
+              "runs": [
+                {
+                  "text": "A WIRED writer ate nothing but high-protein foods for a week on RFK Jr.'s advice, forcing down bacon-flavored Man Cereal and vomiting at the office. (",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": "WIRED",
+                  "url": "https://www.wired.com/",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": ")",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                }
+              ]
+            }
+          ],
+          "links": [
+            {
+              "title": "0.73 milliseconds",
+              "url": "https://www.404media.co/earths-rotation-is-becoming-more-unstable-scientists-discover/"
+            },
+            {
+              "title": "WIRED",
+              "url": "https://www.wired.com/"
+            },
+            {
+              "title": "Counterpoint",
+              "url": "https://counterpoint.substack.com/"
+            },
+            {
+              "title": "The Argument",
+              "url": "https://www.theargumentmag.com/"
+            },
+            {
+              "title": "WIRED",
+              "url": "https://www.wired.com/story/expired-tired-wired-brain-computer-interfaces-ai"
+            },
+            {
+              "title": "WIRED",
+              "url": "https://www.wired.com/story/expired-tired-wired-maha-waning-influence"
+            },
+            {
+              "title": "404 Media",
+              "url": "https://www.404media.co/"
+            }
+          ]
+        },
+        "full": {
+          "body": "Thursday, December 31, 2026 - Morning Edition\n\nToday's Numbers\n\n• 0.73 milliseconds: how much shorter Northern summer days have been than winter days on average since 1978, up from a 500 year average gap of 0.58 milliseconds. Tree rings going back to 1524 let researchers rebuild Earth's spin year by year for the first time, and the seasonal wobble has grown since 1850 alongside global warming. Strong El Niño winters in 1982 to 1983, 1997 to 1998, and 2015 to 2016 lined up with the biggest peaks.\n\n• $4,000: the price of a machine that handwrites letters for you. WIRED's review frames it as the peak of fake personal touches, a robot doing the one thing that is supposed to prove a human bothered.\n\nQuotes of the Day\n\n• \"No matter how ridiculous 2027 gets, America's editorial cartoonists will be there to document the absurdity.\" (Counterpoint, closing out 2026 with nine cartoonists and a hope that checks and balances come back with the new Congress) (Counterpoint)\n\nAI & The Machines\n\nDario Amodei wrote almost as much as Ezra Klein this year. Anthropic's CEO published 35,791 words in 2026, just behind the New York Times columnist's 37,683, and The Argument grades his essays 9 out of 10 for saving humanity and 8 out of 10 for literary merit. The AI exec essay became the industry's default weapon this year, part policy pitch, part product launch, part warning. Amodei's phrases like \"a country of geniuses in a data center\" and \"pacing the frontier\" now set the terms of the debate, even as Anthropic takes heat for watering down AI legislation and quietly degrading Claude for rival researchers. (The Argument)\n\nThe merge is coming for your skull. Tech founders spent years talking about fusing human and machine intelligence, and now they want to do it with brain-computer interfaces. The tech is real and already helps people with paralysis use computers by thought, but Silicon Valley's version links everyone's mind straight to AI chatbots and assistants. (WIRED)\n\nHealth & Power\n\nMAHA crashed and burned in 2026. WIRED's year in review says sweeping federal cuts under health secretary Robert F. Kennedy Jr. led to disease outbreaks that were predictable and preventable. The Make America Healthy Again movement promised to fix American health and instead, in WIRED's telling, cleared the way for anti-vaxxers, supplement sellers, and conspiracy theorists while experts got purged. (WIRED)\n\nAn AI will probably listen to your next doctor visit. A nurse writes that AI medical scribes are likely to be in the room recording and transcribing appointments, and patients should know the benefits, the risks, and their rights before it happens. The quiet rollout of listening software into exam rooms is one of those changes nobody votes on. (WIRED)\n\nQuick Hits & Curiosities\n\n• Fresh Polymarket accounts placed bets on the U.S. striking Cuba with suspiciously good timing, which 404 Media flags as sure looking like insider trading. (404 Media)\n\n• A WIRED writer ate nothing but high-protein foods for a week on RFK Jr.'s advice, forcing down bacon-flavored Man Cereal and vomiting at the office. (WIRED)",
+          "blocks": [
+            {
+              "type": "heading_1",
+              "runs": [
+                {
+                  "text": "Thursday, December 31, 2026 - Morning Edition",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "runs": [
+                {
+                  "text": "Today's Numbers",
+                  "url": "",
+                  "bold": true,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "bulleted_list_item",
+              "runs": [
+                {
+                  "text": "0.73 milliseconds",
+                  "url": "https://www.404media.co/earths-rotation-is-becoming-more-unstable-scientists-discover/",
+                  "bold": true,
+                  "italic": false
+                },
+                {
+                  "text": ": how much shorter Northern summer days have been than winter days on average since 1978, up from a 500 year average gap of 0.58 milliseconds. Tree rings going back to 1524 let researchers rebuild Earth's spin year by year for the first time, and the seasonal wobble has grown since 1850 alongside global warming. Strong El Niño winters in 1982 to 1983, 1997 to 1998, and 2015 to 2016 lined up with the biggest peaks.",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "bulleted_list_item",
+              "runs": [
+                {
+                  "text": "$4,000",
+                  "url": "https://www.wired.com/",
+                  "bold": true,
+                  "italic": false
+                },
+                {
+                  "text": ": the price of a machine that handwrites letters for you. WIRED's review frames it as the peak of fake personal touches, a robot doing the one thing that is supposed to prove a human bothered.",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "runs": [
+                {
+                  "text": "Quotes of the Day",
+                  "url": "",
+                  "bold": true,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "bulleted_list_item",
+              "runs": [
+                {
+                  "text": "\"No matter how ridiculous 2027 gets, America's editorial cartoonists will be there to document the absurdity.\" (Counterpoint, closing out 2026 with nine cartoonists and a hope that checks and balances come back with the new Congress) (",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": "Counterpoint",
+                  "url": "https://counterpoint.substack.com/",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": ")",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "runs": [
+                {
+                  "text": "AI & The Machines",
+                  "url": "",
+                  "bold": true,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "runs": [
+                {
+                  "text": "Dario Amodei wrote almost as much as Ezra Klein this year.",
+                  "url": "",
+                  "bold": true,
+                  "italic": false
+                },
+                {
+                  "text": " Anthropic's CEO published 35,791 words in 2026, just behind the New York Times columnist's 37,683, and The Argument grades his essays 9 out of 10 for saving humanity and 8 out of 10 for literary merit. The AI exec essay became the industry's default weapon this year, part policy pitch, part product launch, part warning. Amodei's phrases like \"a country of geniuses in a data center\" and \"pacing the frontier\" now set the terms of the debate, even as Anthropic takes heat for watering down AI legislation and quietly degrading Claude for rival researchers. (",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": "The Argument",
+                  "url": "https://www.theargumentmag.com/",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": ")",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "runs": [
+                {
+                  "text": "The merge is coming for your skull.",
+                  "url": "",
+                  "bold": true,
+                  "italic": false
+                },
+                {
+                  "text": " Tech founders spent years talking about fusing human and machine intelligence, and now they want to do it with brain-computer interfaces. The tech is real and already helps people with paralysis use computers by thought, but Silicon Valley's version links everyone's mind straight to AI chatbots and assistants. (",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": "WIRED",
+                  "url": "https://www.wired.com/story/expired-tired-wired-brain-computer-interfaces-ai",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": ")",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "runs": [
+                {
+                  "text": "Health & Power",
+                  "url": "",
+                  "bold": true,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "runs": [
+                {
+                  "text": "MAHA crashed and burned in 2026.",
+                  "url": "",
+                  "bold": true,
+                  "italic": false
+                },
+                {
+                  "text": " WIRED's year in review says sweeping federal cuts under health secretary Robert F. Kennedy Jr. led to disease outbreaks that were predictable and preventable. The Make America Healthy Again movement promised to fix American health and instead, in WIRED's telling, cleared the way for anti-vaxxers, supplement sellers, and conspiracy theorists while experts got purged. (",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": "WIRED",
+                  "url": "https://www.wired.com/story/expired-tired-wired-maha-waning-influence",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": ")",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "runs": [
+                {
+                  "text": "An AI will probably listen to your next doctor visit.",
+                  "url": "",
+                  "bold": true,
+                  "italic": false
+                },
+                {
+                  "text": " A nurse writes that AI medical scribes are likely to be in the room recording and transcribing appointments, and patients should know the benefits, the risks, and their rights before it happens. The quiet rollout of listening software into exam rooms is one of those changes nobody votes on. (",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": "WIRED",
+                  "url": "https://www.wired.com/",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": ")",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "runs": [
+                {
+                  "text": "Quick Hits & Curiosities",
+                  "url": "",
+                  "bold": true,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "bulleted_list_item",
+              "runs": [
+                {
+                  "text": "Fresh Polymarket accounts placed bets on the U.S. striking Cuba with suspiciously good timing, which 404 Media flags as sure looking like insider trading. (",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": "404 Media",
+                  "url": "https://www.404media.co/",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": ")",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "type": "bulleted_list_item",
+              "runs": [
+                {
+                  "text": "A WIRED writer ate nothing but high-protein foods for a week on RFK Jr.'s advice, forcing down bacon-flavored Man Cereal and vomiting at the office. (",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": "WIRED",
+                  "url": "https://www.wired.com/",
+                  "bold": false,
+                  "italic": false
+                },
+                {
+                  "text": ")",
+                  "url": "",
+                  "bold": false,
+                  "italic": false
+                }
+              ]
+            }
+          ],
+          "links": [
+            {
+              "title": "0.73 milliseconds",
+              "url": "https://www.404media.co/earths-rotation-is-becoming-more-unstable-scientists-discover/"
+            },
+            {
+              "title": "WIRED",
+              "url": "https://www.wired.com/"
+            },
+            {
+              "title": "Counterpoint",
+              "url": "https://counterpoint.substack.com/"
+            },
+            {
+              "title": "The Argument",
+              "url": "https://www.theargumentmag.com/"
+            },
+            {
+              "title": "WIRED",
+              "url": "https://www.wired.com/story/expired-tired-wired-brain-computer-interfaces-ai"
+            },
+            {
+              "title": "WIRED",
+              "url": "https://www.wired.com/story/expired-tired-wired-maha-waning-influence"
+            },
+            {
+              "title": "404 Media",
+              "url": "https://www.404media.co/"
+            }
+          ]
+        }
+      }
     }
   ]
 }
